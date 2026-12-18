@@ -1,0 +1,1 @@
+Record AMBER/AmberTools, CPPTRAJ, PLUMED (including patches), QM method/backend, Python and analysis packages, HPC/Slurm, compiler/MPI.
