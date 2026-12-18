@@ -1,0 +1,23 @@
+{
+  "segment": "09",
+  "frame": 372,
+  "status": "PASS",
+  "natoms": 113,
+  "basins": 113,
+  "expected_electrons": 436,
+  "integrated_electrons": 436.00221267,
+  "electron_error": 0.002212670000005801,
+  "unassigned_integral": 0.0,
+  "normalization_factor_reported": 1.000005,
+  "charge_raw_sum": -1.0022126698000033,
+  "charge_normalized_sum": -0.9999970000000001,
+  "grid_convergence": "not_tested",
+  "integration_seconds": 519,
+  "grid_seconds": 50,
+  "basin_seconds": 10,
+  "spacing_bohr": [
+    0.1,
+    0.1,
+    0.1
+  ]
+}

@@ -1,0 +1,1 @@
+Legacy COMPLETE chunks used original strict SCF gate. New chunks permit provisional finite nonconverged captures, tagged scf_status. Converged duplicate preferred. Strict duplicate and geometry tolerances unchanged. Backup: /home/santi/PeOpgD/newqmmm/OPES_1D/MTD_WT/ELECTRONIC_ANALYSIS_CATALYSIS_V2/backup_before_flagged_scf_20261126T080706

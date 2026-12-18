@@ -1,0 +1,6 @@
+/home/santi/PeOpgD/newqmmm/OPES_1D/MTD_WT/04/PeOpgD_QMMM_PBMTD04_40ps.nc
+208438808 1794983433
+34af23f8f0697eaba1191de5ab26ce1bc91859ef556b88ee17905ab9ee115d77  /home/santi/PeOpgD/newqmmm/OPES_1D/MTD_WT/04/system.prmtop
+8cebc3ad9ca8fdeb3811f38d6474149686ecad76ef542e4ed00cca19f60e5bf9  /home/santi/PeOpgD/newqmmm/OPES_1D/MTD_WT/04/qmmm.in
+48fdfd28bd9dece27914a671671a20c98f9a54384ef52d54e23032b716a42443  /home/santi/PeOpgD/newqmmm/OPES_1D/MTD_WT/04/plumed.dat
+132345e2012bc05803106f217e9d48cdba55a1d1bf4cf3900951788e5a021803  /home/santi/PeOpgD/newqmmm/OPES_1D/MTD_WT/04/start.rst7

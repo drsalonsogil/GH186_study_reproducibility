@@ -1,0 +1,76 @@
+{
+  "frame": {
+    "segment": "01",
+    "frame": 1,
+    "nc_time_ps": "15.100000381469727",
+    "checkpoint": "/home/santi/PeOpgD/newqmmm/OPES_1D/MTD_WT/PeOpgD_electronic_v3/results_production_v3/01/0000001_0000025/wavefunctions/00000001.npz",
+    "embedding_status": "mm_mol_coordinates_and_charges",
+    "scf_status": "converged",
+    "natoms": 113,
+    "electrons": 436,
+    "charge": -1,
+    "nao": 1051,
+    "occupied_MOs": 218,
+    "density_electron_error": 0.0,
+    "orbital_orthogonality_error": 5.551115123125783e-15,
+    "density_reconstruction_error": 1.4482327998955847e-15
+  },
+  "grid_points": 2235,
+  "points_per_atom_per_shell": 48,
+  "shell_scales": [
+    1.4,
+    1.6,
+    1.8
+  ],
+  "restraint": "non-hydrogen atoms; single stage; no equivalence constraints; QM-only potential of embedded density",
+  "fits": [
+    {
+      "a": 0.0,
+      "b": 0.1,
+      "iterations": 0,
+      "rank": 112,
+      "condition": 1657.4716077101898,
+      "rms": 0.0014448221865085802,
+      "rrms": 0.01722590324127347,
+      "total_charge": -0.9999999999999993,
+      "projected_gradient_max": 8.977596752346396e-15,
+      "objective": 0.002332793710826126
+    },
+    {
+      "a": 0.0001,
+      "b": 0.1,
+      "iterations": 8,
+      "rank": 112,
+      "condition": 1657.4716077101898,
+      "rms": 0.0014975302818461924,
+      "rrms": 0.017854315899104804,
+      "total_charge": -1.0000000000000009,
+      "projected_gradient_max": 2.117906273534781e-14,
+      "objective": 0.004148418985639621
+    },
+    {
+      "a": 0.0005,
+      "b": 0.1,
+      "iterations": 10,
+      "rank": 112,
+      "condition": 1657.4716077101898,
+      "rms": 0.0017619460765123528,
+      "rrms": 0.021006815173351415,
+      "total_charge": -1.0000000000000024,
+      "projected_gradient_max": 3.5814732256278514e-12,
+      "objective": 0.009743237826734646
+    },
+    {
+      "a": 0.001,
+      "b": 0.1,
+      "iterations": 10,
+      "rank": 112,
+      "condition": 1657.4716077101898,
+      "rms": 0.002030220213968809,
+      "rrms": 0.0242053155681497,
+      "total_charge": -1.000000000000001,
+      "projected_gradient_max": 8.829471442178827e-15,
+      "objective": 0.015572204988935497
+    }
+  ]
+}

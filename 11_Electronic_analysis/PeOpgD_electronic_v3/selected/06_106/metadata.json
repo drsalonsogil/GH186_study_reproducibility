@@ -1,0 +1,8 @@
+{
+  "segment": "06",
+  "frame": 106,
+  "scf_status": "converged",
+  "orbital_source": "saved_MO",
+  "mo_density_mismatch": 2.771769994026881e-15,
+  "resolution_bohr": 0.25
+}

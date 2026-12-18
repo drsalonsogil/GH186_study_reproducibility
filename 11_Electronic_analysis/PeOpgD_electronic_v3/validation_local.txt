@@ -1,0 +1,7 @@
+PASS CM5 charge sum and sign
+PASS constrained ESP solve and grid generation
+PASS planar C1 metric
+PASS occupied density consistency and fallback
+PASS frame merge, missing and duplicate records
+PASS selected-checkpoint pruning
+PySCF/CUDA/AMBER/SLURM integration not run in this environment.

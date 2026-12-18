@@ -1,0 +1,14 @@
+{
+  "points": 48,
+  "strengths": [
+    0.0,
+    0.0001,
+    0.0005,
+    0.001
+  ],
+  "b": 0.1,
+  "pyscf": "2.14.0",
+  "advanced_sha": "33d4ffa2b2f82cf72d5d41ad7a7dd655dab79444b5a0e699cf87e5345cec1357",
+  "fit_sha": "b64dd65c1a66d8d138c39458a2630b74701ebd10c4ad8be7d0a45197c8854de6",
+  "runner_sha": "de8ae42f1cfd7b4998f5f6d3df5b0224756578d0a33359682080c71e016700a5"
+}

@@ -1,0 +1,8 @@
+fd6bb9f876991aa80545282cd3e8c322d80eb8f562321653d53b0f6767fbf93f  /home/santi/PeOpgD/qmmm/QM_eMMa-main/bin/qm_emma
+30aebcc571c67390f929396c7506d676bd4bda6b4266c3c21c48b7dd192ff685  /home/santi/PeOpgD/qmmm/QM_eMMa-main/qm_emma/daemon.py
+8cc960a40564c73953d6d39a19711d38e5a32de2c3608dd288d256b532efe6d0  /home/santi/PeOpgD/qmmm/QM_eMMa-main/qm_emma/engine.py
+41dbdeed9fb20be1814b050fe9f49abff319434813a869f325539561bca62965  /home/santi/PeOpgD/qmmm/QM_eMMa-main/qm_emma/__init__.py
+c74293de2c9fcd8a614158c6dffe85e272c898db4b29708e22ce8831e3cfb936  /home/santi/PeOpgD/newqmmm/OPES_1D/MTD_WT/ELECTRONIC_ANALYSIS_CATALYSIS_V2/electronic_hook.py
+bb3d29da75ead89624fd2987efdb960ac201c1b71d5466d4ae45b6a613b8b77c  /home/santi/PeOpgD/newqmmm/OPES_1D/MTD_WT/ELECTRONIC_ANALYSIS_CATALYSIS_V2/patch_copy.py
+d757cfd384c5a97547f10af8fdb6511444f5dd827a9b2b44c2b6caca513b5d1d  /home/santi/PeOpgD/newqmmm/OPES_1D/MTD_WT/ELECTRONIC_ANALYSIS_CATALYSIS_V2/relay.py
+cb43aed01d65ac90c3cacd179e005a7807cb2a862e4201779c2131d4232f0780  /home/santi/PeOpgD/newqmmm/OPES_1D/MTD_WT/ELECTRONIC_ANALYSIS_CATALYSIS_V2/run_relay.sbatch

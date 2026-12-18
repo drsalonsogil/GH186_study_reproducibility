@@ -1,0 +1,16 @@
+{
+  "segment": "09",
+  "frame": 382,
+  "nc_time_ps": "257.70001220703125",
+  "checkpoint": "/home/santi/PeOpgD/newqmmm/OPES_1D/MTD_WT/PeOpgD_electronic_v3/results_production_v3/09/0000376_0000400/wavefunctions/00000013.npz",
+  "embedding_status": "mm_mol_coordinates_and_charges",
+  "scf_status": "converged",
+  "natoms": 113,
+  "electrons": 436,
+  "charge": -1,
+  "nao": 1051,
+  "occupied_MOs": 218,
+  "density_electron_error": 0.0,
+  "orbital_orthogonality_error": 4.218847493575595e-15,
+  "density_reconstruction_error": 2.0408598347234e-17
+}

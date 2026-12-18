@@ -1,0 +1,227 @@
+{
+  "n_colvar": 43861,
+  "n_nc": 438,
+  "physical_QM_atoms": 102,
+  "QM_H": 48,
+  "QM_O": 26,
+  "NC_to_local_offset_ps": -219.50000610351563,
+  "max_geometry_match_error_A": 1.5144482863327369e-06,
+  "criteria": {
+    "bond_A": 1.75,
+    "broken_A": 2.6,
+    "hold_ps": 0.2,
+    "owner_max_A": 1.25,
+    "shared_gap_A": 0.15,
+    "spath_RC_max": 1.0,
+    "central_spath": [
+      2.0,
+      3.0
+    ]
+  },
+  "events": [
+    {
+      "event": "RC_heavy",
+      "start_ps": 40.051,
+      "end_ps": 42.013,
+      "duration_ps": 1.9619999999999962,
+      "n": 1963,
+      "spath_min": 8e-06,
+      "spath_max": 1.918456,
+      "cv1_min": -1.142594,
+      "cv1_max": 0.408055
+    },
+    {
+      "event": "RC_heavy",
+      "start_ps": 42.231,
+      "end_ps": 42.596,
+      "duration_ps": 0.3649999999999949,
+      "n": 366,
+      "spath_min": 0.877383,
+      "spath_max": 1.960677,
+      "cv1_min": -0.607942,
+      "cv1_max": 0.558893
+    },
+    {
+      "event": "RC_heavy",
+      "start_ps": 42.792,
+      "end_ps": 43.011,
+      "duration_ps": 0.2190000000000012,
+      "n": 220,
+      "spath_min": 0.695901,
+      "spath_max": 1.981548,
+      "cv1_min": -0.618504,
+      "cv1_max": 0.570438
+    },
+    {
+      "event": "PC_heavy",
+      "start_ps": 0.0,
+      "end_ps": 0.545,
+      "duration_ps": 0.545,
+      "n": 546,
+      "spath_min": 3.591142,
+      "spath_max": 4.22835,
+      "cv1_min": 0.375192,
+      "cv1_max": 0.932443
+    },
+    {
+      "event": "PC_heavy",
+      "start_ps": 0.871,
+      "end_ps": 6.193,
+      "duration_ps": 5.321999999999999,
+      "n": 5323,
+      "spath_min": 3.59375,
+      "spath_max": 4.342697,
+      "cv1_min": 0.224518,
+      "cv1_max": 1.026228
+    },
+    {
+      "event": "PC_heavy",
+      "start_ps": 7.461,
+      "end_ps": 10.729,
+      "duration_ps": 3.267999999999999,
+      "n": 3269,
+      "spath_min": 3.527944,
+      "spath_max": 4.342697,
+      "cv1_min": 0.22385,
+      "cv1_max": 1.142021
+    },
+    {
+      "event": "PC_heavy",
+      "start_ps": 11.473,
+      "end_ps": 12.946,
+      "duration_ps": 1.472999999999999,
+      "n": 1474,
+      "spath_min": 3.540231,
+      "spath_max": 4.342697,
+      "cv1_min": 0.292793,
+      "cv1_max": 1.150285
+    },
+    {
+      "event": "PC_heavy",
+      "start_ps": 13.377,
+      "end_ps": 18.794,
+      "duration_ps": 5.417,
+      "n": 5418,
+      "spath_min": 3.587898,
+      "spath_max": 4.342697,
+      "cv1_min": 0.211697,
+      "cv1_max": 1.143477
+    },
+    {
+      "event": "PC_heavy",
+      "start_ps": 19.692,
+      "end_ps": 27.153,
+      "duration_ps": 7.4609999999999985,
+      "n": 7462,
+      "spath_min": 3.638155,
+      "spath_max": 4.342697,
+      "cv1_min": 0.291824,
+      "cv1_max": 1.131991
+    },
+    {
+      "event": "PC_heavy",
+      "start_ps": 27.179,
+      "end_ps": 29.772,
+      "duration_ps": 2.593,
+      "n": 2594,
+      "spath_min": 3.63373,
+      "spath_max": 4.342697,
+      "cv1_min": 0.417941,
+      "cv1_max": 1.107647
+    },
+    {
+      "event": "PC_heavy",
+      "start_ps": 30.25,
+      "end_ps": 32.853,
+      "duration_ps": 2.6030000000000015,
+      "n": 2604,
+      "spath_min": 3.532791,
+      "spath_max": 4.342697,
+      "cv1_min": 0.389684,
+      "cv1_max": 1.159379
+    },
+    {
+      "event": "RC_spath",
+      "start_ps": 40.146,
+      "end_ps": 41.779,
+      "duration_ps": 1.6330000000000027,
+      "n": 1634,
+      "spath_min": 8e-06,
+      "spath_max": 0.998019,
+      "cv1_min": -1.142594,
+      "cv1_max": -0.066398
+    },
+    {
+      "event": "RC_heavy_outside_spath_RC",
+      "start_ps": 41.797,
+      "end_ps": 42.013,
+      "duration_ps": 0.21600000000000108,
+      "n": 217,
+      "spath_min": 1.027772,
+      "spath_max": 1.876822,
+      "cv1_min": -0.350179,
+      "cv1_max": 0.345303
+    }
+  ],
+  "nc_events": [
+    {
+      "event": "RC_heavy_outside_spath_RC",
+      "first_frame": 418,
+      "last_frame": 420,
+      "start_ps": 41.8,
+      "end_ps": 42.0,
+      "n": 3,
+      "spath_min": 1.311014,
+      "spath_max": 1.526887
+    },
+    {
+      "event": "RC_heavy_outside_spath_RC",
+      "first_frame": 423,
+      "last_frame": 425,
+      "start_ps": 42.3,
+      "end_ps": 42.5,
+      "n": 3,
+      "spath_min": 1.463883,
+      "spath_max": 1.519549
+    },
+    {
+      "event": "RC_heavy_outside_spath_RC",
+      "first_frame": 430,
+      "last_frame": 432,
+      "start_ps": 43.0,
+      "end_ps": 43.2,
+      "n": 3,
+      "spath_min": 1.030974,
+      "spath_max": 1.524597
+    },
+    {
+      "event": "RC_protonation_grouped_confident",
+      "first_frame": 403,
+      "last_frame": 410,
+      "start_ps": 40.3,
+      "end_ps": 41.0,
+      "n": 8,
+      "spath_min": 0.000673,
+      "spath_max": 0.712643
+    },
+    {
+      "event": "RC_protonation_grouped_confident",
+      "first_frame": 415,
+      "last_frame": 417,
+      "start_ps": 41.5,
+      "end_ps": 41.7,
+      "n": 3,
+      "spath_min": 1.3e-05,
+      "spath_max": 0.714408
+    }
+  ],
+  "frame_counts": {
+    "RC_heavy_outside_spath_RC": 17,
+    "RC_heavy_central": 0,
+    "RC_protonation_grouped_confident": 17,
+    "RC_identity_exchange_confident": 0,
+    "central_unexpected_owner": 0,
+    "central_RC_protonation_grouped_confident": 0
+  },
+  "limitations": "Geometric screening, not bond orders. Unassigned/shared H not forced into a basin. Outside-QM acceptors not tracked. No inference of proton-transfer energetics or exact transition times from NC snapshots."
+}

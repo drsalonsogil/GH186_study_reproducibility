@@ -1,0 +1,33 @@
+COLVAR geometry events: 13 saved
+/home/santi/venvs/gpu4pyscf-cu12/lib64/python3.12/site-packages/scipy/io/_netcdf.py:321: RuntimeWarning: Cannot close a netcdf_file opened with mmap=True, when netcdf_variables or arrays referring to its data still exist. All data arrays obtained from such files refer directly to data on disk, and must be copied before the file can be cleanly closed. (See netcdf_file docstring for more information on mmap.)
+  self.close()
+{
+  "n_colvar": 43861,
+  "n_nc": 438,
+  "physical_QM_atoms": 102,
+  "QM_H": 48,
+  "QM_O": 26,
+  "NC_to_local_offset_ps": -219.50000610351563,
+  "max_geometry_match_error_A": 1.5144482863327369e-06,
+  "criteria": {
+    "bond_A": 1.75,
+    "broken_A": 2.6,
+    "hold_ps": 0.2,
+    "owner_max_A": 1.25,
+    "shared_gap_A": 0.15,
+    "spath_RC_max": 1.0,
+    "central_spath": [
+      2.0,
+      3.0
+    ]
+  },
+  "frame_counts": {
+    "RC_heavy_outside_spath_RC": 17,
+    "RC_heavy_central": 0,
+    "RC_protonation_grouped_confident": 17,
+    "RC_identity_exchange_confident": 0,
+    "central_unexpected_owner": 0,
+    "central_RC_protonation_grouped_confident": 0
+  },
+  "limitations": "Geometric screening, not bond orders. Unassigned/shared H not forced into a basin. Outside-QM acceptors not tracked. No inference of proton-transfer energetics or exact transition times from NC snapshots."
+}

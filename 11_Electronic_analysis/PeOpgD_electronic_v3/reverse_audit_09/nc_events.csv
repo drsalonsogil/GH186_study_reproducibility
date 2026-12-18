@@ -1,0 +1,6 @@
+event,first_frame,last_frame,start_ps,end_ps,n,spath_min,spath_max
+RC_heavy_outside_spath_RC,418,420,41.8,42.0,3,1.311014,1.526887
+RC_heavy_outside_spath_RC,423,425,42.3,42.5,3,1.463883,1.519549
+RC_heavy_outside_spath_RC,430,432,43.0,43.2,3,1.030974,1.524597
+RC_protonation_grouped_confident,403,410,40.3,41.0,8,0.000673,0.712643
+RC_protonation_grouped_confident,415,417,41.5,41.7,3,1.3e-05,0.714408

@@ -1,0 +1,13 @@
+SEG  NC   SCF strict prov  WF   V3  RESP  AIM  SOURCE
+01   150   150   150    0  150  150   150    1  PeOpgD_QMMM_WT01_40ps.nc 15.100–30.000 ps
+02   150   150   149    1  150  150   149    1  PeOpgD_QMMM_PBMTD02_40ps.nc 30.100–45.000 ps
+03   250   250   250    0  250  250   250    3  PeOpgD_QMMM_PBMTD03_40ps.nc 45.100–70.000 ps
+04   250   250   250    0  250  250   250    9  PeOpgD_QMMM_PBMTD04_40ps.nc 69.600–94.500 ps
+05   250   250   250    0  250  250   250    4  PeOpgD_QMMM_PBMTD05_40ps.nc 94.600–119.500 ps
+06   250   250   250    0  250  250   250    6  PeOpgD_QMMM_PBMTD06_40ps.nc 119.600–144.500 ps
+07   250   250   250    0  250  250   250    5  PeOpgD_QMMM_PBMTD07_40ps.nc 144.600–169.500 ps
+08   500   500   500    0  500  500   500    3  PeOpgD_QMMM_PBMTD08_40ps.nc 169.600–219.500 ps
+09   438   438   438    0  438  438   438   17  PeOpgD_QMMM_PBMTD09_40ps.nc 219.600–263.300 ps
+10   500   500   499    1  500  500   499   21  PeOpgD_QMMM_PBMTD10_40ps.nc 0.100–50.000 ps
+TOTAL 2988 NC frames;  0 SCF frames missing
+WF counts retained selected wavefunctions; V3 counts advanced successful frames; RESP/AIM counts accepted records.

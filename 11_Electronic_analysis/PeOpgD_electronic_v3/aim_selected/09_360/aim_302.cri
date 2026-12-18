@@ -1,0 +1,5 @@
+MOLECULE embedded.molden
+LOAD embedded.molden PYSCF
+REFERENCE 1
+AUTO
+INTEGRALS LEBEDEV 302
