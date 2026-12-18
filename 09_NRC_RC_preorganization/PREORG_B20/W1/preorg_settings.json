@@ -1,0 +1,35 @@
+{
+  "anchor_residues": [
+    151,
+    152,
+    153,
+    154,
+    236,
+    237,
+    238,
+    312,
+    343,
+    344,
+    345,
+    347
+  ],
+  "n_alignment": 36,
+  "n_displacement": 52,
+  "max_PDB_neighbor_step_A": 11.09394187081878,
+  "source": "/home/santi/PeOpgD/newqmmm/OPES_1D/MTD_WT/US/04",
+  "N_real_QM_atoms": 102,
+  "N_aux_contacts": 35,
+  "seed_distances_A": {
+    "d1": 1.0048457326017357,
+    "d2": 1.7318600117722975,
+    "d3": 1.482899541784675,
+    "d4": 3.483227230211448
+  },
+  "reference_qasp_A": 0.0804975130443033,
+  "reference_attack_angle_deg": 172.65610710529916,
+  "biasfactor": 10,
+  "pace_steps": 200,
+  "nstlim": 20000,
+  "walls": false,
+  "topology_sha256": "34af23f8f0697eaba1191de5ab26ce1bc91859ef556b88ee17905ab9ee115d77"
+}

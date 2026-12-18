@@ -1,0 +1,204 @@
+
+CPPTRAJ: Trajectory Analysis. V5.1.0
+    ___  ___  ___  ___
+     | \/ | \/ | \/ | 
+    _|_/\_|_/\_|_/\_|_
+
+| Date/time: 11/23/26 08:35:02
+| Available memory: 136.699 GB
+
+INPUT: Reading input from 'analyze_full_reaction.cpptraj'
+  [parm system.prmtop]
+	Reading 'system.prmtop' as Amber Topology
+	Radius Set: modified Bondi radii (mbondi)
+  [trajin PeOpgD_QMMM_PBMTD06_40ps.nc]
+	Reading 'PeOpgD_QMMM_PBMTD06_40ps.nc' as Amber NetCDF
+  [autoimage]
+    AUTOIMAGE: To box center based on center of mass, anchor is first molecule.
+  [distance d1 @5475 @5476 out MAIN_DISTANCES.dat noimage]
+    DISTANCE: @5475 to @5476, non-imaged, center of mass.
+  [distance d2 @5476 @7985 out MAIN_DISTANCES.dat noimage]
+    DISTANCE: @5476 to @7985, non-imaged, center of mass.
+  [distance d_alt @5476 @5474 out MAIN_DISTANCES.dat noimage]
+    DISTANCE: @5476 to @5474, non-imaged, center of mass.
+  [distance acid_OO @5475 @7985 out MAIN_DISTANCES.dat noimage]
+    DISTANCE: @5475 to @7985, non-imaged, center of mass.
+  [distance d3 @7985 @7986 out MAIN_DISTANCES.dat noimage]
+    DISTANCE: @7985 to @7986, non-imaged, center of mass.
+  [distance d4 @7986 @8414 out MAIN_DISTANCES.dat noimage]
+    DISTANCE: @7986 to @8414, non-imaged, center of mass.
+  [distance O6_H6 @8414 @8415 out RELAY_DISTANCES.dat noimage]
+    DISTANCE: @8414 to @8415, non-imaged, center of mass.
+  [distance H6_W1 @8415 @9323 out RELAY_DISTANCES.dat noimage]
+    DISTANCE: @8415 to @9323, non-imaged, center of mass.
+  [distance W1_H1 @9323 @9324 out RELAY_DISTANCES.dat noimage]
+    DISTANCE: @9323 to @9324, non-imaged, center of mass.
+  [distance H1_W2 @9324 @9110 out RELAY_DISTANCES.dat noimage]
+    DISTANCE: @9324 to @9110, non-imaged, center of mass.
+  [distance W1_H2 @9323 @9325 out RELAY_DISTANCES.dat noimage]
+    DISTANCE: @9323 to @9325, non-imaged, center of mass.
+  [distance H2_W2 @9325 @9110 out RELAY_DISTANCES.dat noimage]
+    DISTANCE: @9325 to @9110, non-imaged, center of mass.
+  [distance W2_H1 @9110 @9111 out RELAY_DISTANCES.dat noimage]
+    DISTANCE: @9110 to @9111, non-imaged, center of mass.
+  [distance H1_O4 @9111 @7998 out RELAY_DISTANCES.dat noimage]
+    DISTANCE: @9111 to @7998, non-imaged, center of mass.
+  [distance W2_H2 @9110 @9112 out RELAY_DISTANCES.dat noimage]
+    DISTANCE: @9110 to @9112, non-imaged, center of mass.
+  [distance H2_O4 @9112 @7998 out RELAY_DISTANCES.dat noimage]
+    DISTANCE: @9112 to @7998, non-imaged, center of mass.
+  [distance O4_H4 @7998 @7999 out RELAY_DISTANCES.dat noimage]
+    DISTANCE: @7998 to @7999, non-imaged, center of mass.
+  [distance H4_Asp @7999 @4104 out RELAY_DISTANCES.dat noimage]
+    DISTANCE: @7999 to @4104, non-imaged, center of mass.
+  [distance O6_W1 @8414 @9323 out RELAY_OO_DISTANCES.dat noimage]
+    DISTANCE: @8414 to @9323, non-imaged, center of mass.
+  [distance W1_W2 @9323 @9110 out RELAY_OO_DISTANCES.dat noimage]
+    DISTANCE: @9323 to @9110, non-imaged, center of mass.
+  [distance W2_O4 @9110 @7998 out RELAY_OO_DISTANCES.dat noimage]
+    DISTANCE: @9110 to @7998, non-imaged, center of mass.
+  [distance O4_Asp @7998 @4104 out RELAY_OO_DISTANCES.dat noimage]
+    DISTANCE: @7998 to @4104, non-imaged, center of mass.
+  [distance O4b_H4b @8418 @8419 out SAFETY_DISTANCES.dat noimage]
+    DISTANCE: @8418 to @8419, non-imaged, center of mass.
+  [distance H4b_O6 @8419 @8414 out SAFETY_DISTANCES.dat noimage]
+    DISTANCE: @8419 to @8414, non-imaged, center of mass.
+  [distance C6_H62 @7991 @7992 out SAFETY_DISTANCES.dat noimage]
+    DISTANCE: @7991 to @7992, non-imaged, center of mass.
+  [distance H62_Asp @7992 @5475 out SAFETY_DISTANCES.dat noimage]
+    DISTANCE: @7992 to @5475, non-imaged, center of mass.
+  [distance HD2_O5 @5476 @7988 out SAFETY_DISTANCES.dat noimage]
+    DISTANCE: @5476 to @7988, non-imaged, center of mass.
+  [run]
+---------- RUN BEGIN -------------------------------------------------
+
+PARAMETER FILES (1 total):
+ 0: system.prmtop, 69475 atoms, 20844 res, box: Truncated octahedron, 20318 mol, 20302 solvent
+
+INPUT TRAJECTORIES (1 total):
+ 0: 'PeOpgD_QMMM_PBMTD06_40ps.nc' is a NetCDF AMBER trajectory with coordinates, time, box, Parm system.prmtop (Truncated octahedron box) (reading 121 of 121)
+  Coordinate processing will occur on 121 frames.
+
+BEGIN TRAJECTORY PROCESSING:
+.....................................................
+ACTION SETUP FOR PARM 'system.prmtop' (28 actions):
+  0: [autoimage]
+	Original box is truncated octahedron, turning on 'familiar'.
+	Using first molecule as anchor.
+	2 molecules are fixed to anchor: 2 3
+	20315 molecules are mobile.
+  1: [distance d1 @5475 @5476 out MAIN_DISTANCES.dat noimage]
+	@5475 (1 atoms) to @5476 (1 atoms), imaging off.
+  2: [distance d2 @5476 @7985 out MAIN_DISTANCES.dat noimage]
+	@5476 (1 atoms) to @7985 (1 atoms), imaging off.
+  3: [distance d_alt @5476 @5474 out MAIN_DISTANCES.dat noimage]
+	@5476 (1 atoms) to @5474 (1 atoms), imaging off.
+  4: [distance acid_OO @5475 @7985 out MAIN_DISTANCES.dat noimage]
+	@5475 (1 atoms) to @7985 (1 atoms), imaging off.
+  5: [distance d3 @7985 @7986 out MAIN_DISTANCES.dat noimage]
+	@7985 (1 atoms) to @7986 (1 atoms), imaging off.
+  6: [distance d4 @7986 @8414 out MAIN_DISTANCES.dat noimage]
+	@7986 (1 atoms) to @8414 (1 atoms), imaging off.
+  7: [distance O6_H6 @8414 @8415 out RELAY_DISTANCES.dat noimage]
+	@8414 (1 atoms) to @8415 (1 atoms), imaging off.
+  8: [distance H6_W1 @8415 @9323 out RELAY_DISTANCES.dat noimage]
+	@8415 (1 atoms) to @9323 (1 atoms), imaging off.
+  9: [distance W1_H1 @9323 @9324 out RELAY_DISTANCES.dat noimage]
+	@9323 (1 atoms) to @9324 (1 atoms), imaging off.
+  10: [distance H1_W2 @9324 @9110 out RELAY_DISTANCES.dat noimage]
+	@9324 (1 atoms) to @9110 (1 atoms), imaging off.
+  11: [distance W1_H2 @9323 @9325 out RELAY_DISTANCES.dat noimage]
+	@9323 (1 atoms) to @9325 (1 atoms), imaging off.
+  12: [distance H2_W2 @9325 @9110 out RELAY_DISTANCES.dat noimage]
+	@9325 (1 atoms) to @9110 (1 atoms), imaging off.
+  13: [distance W2_H1 @9110 @9111 out RELAY_DISTANCES.dat noimage]
+	@9110 (1 atoms) to @9111 (1 atoms), imaging off.
+  14: [distance H1_O4 @9111 @7998 out RELAY_DISTANCES.dat noimage]
+	@9111 (1 atoms) to @7998 (1 atoms), imaging off.
+  15: [distance W2_H2 @9110 @9112 out RELAY_DISTANCES.dat noimage]
+	@9110 (1 atoms) to @9112 (1 atoms), imaging off.
+  16: [distance H2_O4 @9112 @7998 out RELAY_DISTANCES.dat noimage]
+	@9112 (1 atoms) to @7998 (1 atoms), imaging off.
+  17: [distance O4_H4 @7998 @7999 out RELAY_DISTANCES.dat noimage]
+	@7998 (1 atoms) to @7999 (1 atoms), imaging off.
+  18: [distance H4_Asp @7999 @4104 out RELAY_DISTANCES.dat noimage]
+	@7999 (1 atoms) to @4104 (1 atoms), imaging off.
+  19: [distance O6_W1 @8414 @9323 out RELAY_OO_DISTANCES.dat noimage]
+	@8414 (1 atoms) to @9323 (1 atoms), imaging off.
+  20: [distance W1_W2 @9323 @9110 out RELAY_OO_DISTANCES.dat noimage]
+	@9323 (1 atoms) to @9110 (1 atoms), imaging off.
+  21: [distance W2_O4 @9110 @7998 out RELAY_OO_DISTANCES.dat noimage]
+	@9110 (1 atoms) to @7998 (1 atoms), imaging off.
+  22: [distance O4_Asp @7998 @4104 out RELAY_OO_DISTANCES.dat noimage]
+	@7998 (1 atoms) to @4104 (1 atoms), imaging off.
+  23: [distance O4b_H4b @8418 @8419 out SAFETY_DISTANCES.dat noimage]
+	@8418 (1 atoms) to @8419 (1 atoms), imaging off.
+  24: [distance H4b_O6 @8419 @8414 out SAFETY_DISTANCES.dat noimage]
+	@8419 (1 atoms) to @8414 (1 atoms), imaging off.
+  25: [distance C6_H62 @7991 @7992 out SAFETY_DISTANCES.dat noimage]
+	@7991 (1 atoms) to @7992 (1 atoms), imaging off.
+  26: [distance H62_Asp @7992 @5475 out SAFETY_DISTANCES.dat noimage]
+	@7992 (1 atoms) to @5475 (1 atoms), imaging off.
+  27: [distance HD2_O5 @5476 @7988 out SAFETY_DISTANCES.dat noimage]
+	@5476 (1 atoms) to @7988 (1 atoms), imaging off.
+----- PeOpgD_QMMM_PBMTD06_40ps.nc (1-121, 1) -----
+ 0% 10% 20% 30% 40% 50% 60% 70% 80% 90% 100% Complete.
+
+Read 121 frames and processed 121 frames.
+TIME: Avg. throughput= 226.7085 frames / second.
+
+ACTION OUTPUT:
+TIME: Analyses took 0.0000 seconds.
+
+DATASETS (27 total):
+	d1 "d1" (double, distance), size is 121 (0.968 kB)
+	d2 "d2" (double, distance), size is 121 (0.968 kB)
+	d_alt "d_alt" (double, distance), size is 121 (0.968 kB)
+	acid_OO "acid_OO" (double, distance), size is 121 (0.968 kB)
+	d3 "d3" (double, distance), size is 121 (0.968 kB)
+	d4 "d4" (double, distance), size is 121 (0.968 kB)
+	O6_H6 "O6_H6" (double, distance), size is 121 (0.968 kB)
+	H6_W1 "H6_W1" (double, distance), size is 121 (0.968 kB)
+	W1_H1 "W1_H1" (double, distance), size is 121 (0.968 kB)
+	H1_W2 "H1_W2" (double, distance), size is 121 (0.968 kB)
+	W1_H2 "W1_H2" (double, distance), size is 121 (0.968 kB)
+	H2_W2 "H2_W2" (double, distance), size is 121 (0.968 kB)
+	W2_H1 "W2_H1" (double, distance), size is 121 (0.968 kB)
+	H1_O4 "H1_O4" (double, distance), size is 121 (0.968 kB)
+	W2_H2 "W2_H2" (double, distance), size is 121 (0.968 kB)
+	H2_O4 "H2_O4" (double, distance), size is 121 (0.968 kB)
+	O4_H4 "O4_H4" (double, distance), size is 121 (0.968 kB)
+	H4_Asp "H4_Asp" (double, distance), size is 121 (0.968 kB)
+	O6_W1 "O6_W1" (double, distance), size is 121 (0.968 kB)
+	W1_W2 "W1_W2" (double, distance), size is 121 (0.968 kB)
+	W2_O4 "W2_O4" (double, distance), size is 121 (0.968 kB)
+	O4_Asp "O4_Asp" (double, distance), size is 121 (0.968 kB)
+	O4b_H4b "O4b_H4b" (double, distance), size is 121 (0.968 kB)
+	H4b_O6 "H4b_O6" (double, distance), size is 121 (0.968 kB)
+	C6_H62 "C6_H62" (double, distance), size is 121 (0.968 kB)
+	H62_Asp "H62_Asp" (double, distance), size is 121 (0.968 kB)
+	HD2_O5 "HD2_O5" (double, distance), size is 121 (0.968 kB)
+    Total data set memory usage is at least 26.136 kB
+
+DATAFILES (4 total):
+  MAIN_DISTANCES.dat (Standard Data File):  d1 d2 d_alt acid_OO d3 d4
+  RELAY_DISTANCES.dat (Standard Data File):  O6_H6 H6_W1 W1_H1 H1_W2 ... W2_H2 H2_O4 O4_H4 H4_Asp
+  RELAY_OO_DISTANCES.dat (Standard Data File):  O6_W1 W1_W2 W2_O4 O4_Asp
+  SAFETY_DISTANCES.dat (Standard Data File):  O4b_H4b H4b_O6 C6_H62 H62_Asp HD2_O5
+
+RUN TIMING:
+TIME:		Init               : 0.0000 s (  0.00%)
+TIME:		Trajectory Process : 0.5337 s ( 95.96%)
+TIME:		Action Post        : 0.0000 s (  0.00%)
+TIME:		Analysis           : 0.0000 s (  0.00%)
+TIME:		Data File Write    : 0.0220 s (  3.96%)
+TIME:		Other              : 0.0004 s (  0.00%)
+TIME:	Run Total 0.5562 s
+---------- RUN END ---------------------------------------------------
+TIME: Total execution time: 0.6228 seconds.
+--------------------------------------------------------------------------------
+To cite CPPTRAJ use:
+Daniel R. Roe and Thomas E. Cheatham, III, "PTRAJ and CPPTRAJ: Software for
+  Processing and Analysis of Molecular Dynamics Trajectory Data". J. Chem.
+  Theory Comput., 2013, 9 (7), pp 3084-3095.
+

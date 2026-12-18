@@ -1,0 +1,119 @@
+
+CPPTRAJ: Trajectory Analysis. V5.1.0
+    ___  ___  ___  ___
+     | \/ | \/ | \/ | 
+    _|_/\_|_/\_|_/\_|_
+
+| Date/time: 11/21/26 22:19:54
+| Available memory: 8.998 GB
+
+INPUT: Reading input from 'check_TS.cpptraj'
+  [parm system.prmtop]
+	Reading 'system.prmtop' as Amber Topology
+	Radius Set: modified Bondi radii (mbondi)
+  [trajin PeOpgD_QMMM_PBMTD06_40ps.nc]
+	Reading 'PeOpgD_QMMM_PBMTD06_40ps.nc' as Amber NetCDF
+  [distance d1 @5475 @5476 out catalytic_distances.dat noimage]
+    DISTANCE: @5475 to @5476, non-imaged, center of mass.
+  [distance d2 @5476 @7985 out catalytic_distances.dat noimage]
+    DISTANCE: @5476 to @7985, non-imaged, center of mass.
+  [distance d_alt @5476 @5474 out catalytic_distances.dat noimage]
+    DISTANCE: @5476 to @5474, non-imaged, center of mass.
+  [distance Hacid_O5 @5476 @7988 out catalytic_distances.dat noimage]
+    DISTANCE: @5476 to @7988, non-imaged, center of mass.
+  [distance d3 @7985 @7986 out catalytic_distances.dat noimage]
+    DISTANCE: @7985 to @7986, non-imaged, center of mass.
+  [distance d4 @7986 @8414 out catalytic_distances.dat noimage]
+    DISTANCE: @7986 to @8414, non-imaged, center of mass.
+  [distance d5 @8414 @8415 out catalytic_distances.dat noimage]
+    DISTANCE: @8414 to @8415, non-imaged, center of mass.
+  [distance d6 @8415 @9323 out catalytic_distances.dat noimage]
+    DISTANCE: @8415 to @9323, non-imaged, center of mass.
+  [distance d11 @7998 @7999 out catalytic_distances.dat noimage]
+    DISTANCE: @7998 to @7999, non-imaged, center of mass.
+  [distance d12 @7999 @4104 out catalytic_distances.dat noimage]
+    DISTANCE: @7999 to @4104, non-imaged, center of mass.
+  [distance O4_H4O_0GB @8418 @8419 out catalytic_distances.dat noimage]
+    DISTANCE: @8418 to @8419, non-imaged, center of mass.
+  [distance bad_H4O_O6 @8419 @8414 out catalytic_distances.dat noimage]
+    DISTANCE: @8419 to @8414, non-imaged, center of mass.
+  [run]
+---------- RUN BEGIN -------------------------------------------------
+
+PARAMETER FILES (1 total):
+ 0: system.prmtop, 69475 atoms, 20844 res, box: Truncated octahedron, 20318 mol, 20302 solvent
+
+INPUT TRAJECTORIES (1 total):
+ 0: 'PeOpgD_QMMM_PBMTD06_40ps.nc' is a NetCDF AMBER trajectory with coordinates, time, box, Parm system.prmtop (Truncated octahedron box) (reading 26 of 26)
+  Coordinate processing will occur on 26 frames.
+
+BEGIN TRAJECTORY PROCESSING:
+.....................................................
+ACTION SETUP FOR PARM 'system.prmtop' (12 actions):
+  0: [distance d1 @5475 @5476 out catalytic_distances.dat noimage]
+	@5475 (1 atoms) to @5476 (1 atoms), imaging off.
+  1: [distance d2 @5476 @7985 out catalytic_distances.dat noimage]
+	@5476 (1 atoms) to @7985 (1 atoms), imaging off.
+  2: [distance d_alt @5476 @5474 out catalytic_distances.dat noimage]
+	@5476 (1 atoms) to @5474 (1 atoms), imaging off.
+  3: [distance Hacid_O5 @5476 @7988 out catalytic_distances.dat noimage]
+	@5476 (1 atoms) to @7988 (1 atoms), imaging off.
+  4: [distance d3 @7985 @7986 out catalytic_distances.dat noimage]
+	@7985 (1 atoms) to @7986 (1 atoms), imaging off.
+  5: [distance d4 @7986 @8414 out catalytic_distances.dat noimage]
+	@7986 (1 atoms) to @8414 (1 atoms), imaging off.
+  6: [distance d5 @8414 @8415 out catalytic_distances.dat noimage]
+	@8414 (1 atoms) to @8415 (1 atoms), imaging off.
+  7: [distance d6 @8415 @9323 out catalytic_distances.dat noimage]
+	@8415 (1 atoms) to @9323 (1 atoms), imaging off.
+  8: [distance d11 @7998 @7999 out catalytic_distances.dat noimage]
+	@7998 (1 atoms) to @7999 (1 atoms), imaging off.
+  9: [distance d12 @7999 @4104 out catalytic_distances.dat noimage]
+	@7999 (1 atoms) to @4104 (1 atoms), imaging off.
+  10: [distance O4_H4O_0GB @8418 @8419 out catalytic_distances.dat noimage]
+	@8418 (1 atoms) to @8419 (1 atoms), imaging off.
+  11: [distance bad_H4O_O6 @8419 @8414 out catalytic_distances.dat noimage]
+	@8419 (1 atoms) to @8414 (1 atoms), imaging off.
+----- PeOpgD_QMMM_PBMTD06_40ps.nc (1-26, 1) -----
+ 0% 12% 20% 32% 40% 52% 60% 72% 80% 92% 100% Complete.
+
+Read 26 frames and processed 26 frames.
+TIME: Avg. throughput= 138.9408 frames / second.
+
+ACTION OUTPUT:
+TIME: Analyses took 0.0000 seconds.
+
+DATASETS (12 total):
+	d1 "d1" (double, distance), size is 26 (0.208 kB)
+	d2 "d2" (double, distance), size is 26 (0.208 kB)
+	d_alt "d_alt" (double, distance), size is 26 (0.208 kB)
+	Hacid_O5 "Hacid_O5" (double, distance), size is 26 (0.208 kB)
+	d3 "d3" (double, distance), size is 26 (0.208 kB)
+	d4 "d4" (double, distance), size is 26 (0.208 kB)
+	d5 "d5" (double, distance), size is 26 (0.208 kB)
+	d6 "d6" (double, distance), size is 26 (0.208 kB)
+	d11 "d11" (double, distance), size is 26 (0.208 kB)
+	d12 "d12" (double, distance), size is 26 (0.208 kB)
+	O4_H4O_0GB "O4_H4O_0GB" (double, distance), size is 26 (0.208 kB)
+	bad_H4O_O6 "bad_H4O_O6" (double, distance), size is 26 (0.208 kB)
+    Total data set memory usage is at least 2.496 kB
+
+DATAFILES (1 total):
+  catalytic_distances.dat (Standard Data File):  d1 d2 d_alt Hacid_O5 ... d11 d12 O4_H4O_0GB bad_H4O_O6
+
+RUN TIMING:
+TIME:		Init               : 0.0000 s (  0.01%)
+TIME:		Trajectory Process : 0.1871 s ( 98.88%)
+TIME:		Action Post        : 0.0000 s (  0.00%)
+TIME:		Analysis           : 0.0000 s (  0.00%)
+TIME:		Data File Write    : 0.0020 s (  1.07%)
+TIME:		Other              : 0.0001 s (  0.00%)
+TIME:	Run Total 0.1893 s
+---------- RUN END ---------------------------------------------------
+TIME: Total execution time: 0.2656 seconds.
+--------------------------------------------------------------------------------
+To cite CPPTRAJ use:
+Daniel R. Roe and Thomas E. Cheatham, III, "PTRAJ and CPPTRAJ: Software for
+  Processing and Analysis of Molecular Dynamics Trajectory Data". J. Chem.
+  Theory Comput., 2013, 9 (7), pp 3084-3095.
+

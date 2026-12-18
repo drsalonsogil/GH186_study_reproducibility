@@ -1,0 +1,52 @@
+01: reading PeOpgD_QMMM_WT01_40ps.nc
+01: path validation against COLVAR PASS; max errors spath=6.42e-06 A, z=9.56e-07 A^2
+01: 150 actual NC frames, spath range 0.005–1.041 A; no time alignment required
+02: reading PeOpgD_QMMM_PBMTD02_40ps.nc
+02: path validation against COLVAR PASS; max errors spath=2.83e-06 A, z=8.83e-07 A^2
+02: 150 actual NC frames, spath range 0.001–1.368 A; no time alignment required
+03: reading PeOpgD_QMMM_PBMTD03_40ps.nc
+03: path validation against COLVAR PASS; max errors spath=3.78e-06 A, z=1.05e-06 A^2
+03: 250 actual NC frames, spath range 0.000–2.063 A; no time alignment required
+04: reading PeOpgD_QMMM_PBMTD04_40ps.nc
+04: path validation against COLVAR PASS; max errors spath=6.53e-06 A, z=1.03e-06 A^2
+04: 250 actual NC frames, spath range 0.000–1.909 A; no time alignment required
+05: reading PeOpgD_QMMM_PBMTD05_40ps.nc
+05: path validation against COLVAR PASS; max errors spath=4.82e-06 A, z=1.04e-06 A^2
+05: 250 actual NC frames, spath range 0.000–1.921 A; no time alignment required
+06: reading PeOpgD_QMMM_PBMTD06_40ps.nc
+06: path validation against COLVAR PASS; max errors spath=6.01e-06 A, z=1.04e-06 A^2
+06: 250 actual NC frames, spath range 0.002–4.343 A; no time alignment required
+07: reading PeOpgD_QMMM_PBMTD07_40ps.nc
+07: path validation against COLVAR PASS; max errors spath=2.09e-06 A, z=1.01e-06 A^2
+07: 250 actual NC frames, spath range 3.122–4.343 A; no time alignment required
+08: reading PeOpgD_QMMM_PBMTD08_40ps.nc
+08: path validation against COLVAR PASS; max errors spath=6.19e-06 A, z=9.94e-07 A^2
+08: 500 actual NC frames, spath range 3.014–4.343 A; no time alignment required
+09: reading PeOpgD_QMMM_PBMTD09_40ps.nc
+09: path validation against COLVAR PASS; max errors spath=6.23e-06 A, z=1.13e-06 A^2
+09: 438 actual NC frames, spath range 0.000–4.343 A; no time alignment required
+10: reading PeOpgD_QMMM_PBMTD10_40ps.nc
+10: path validation against COLVAR PASS; max errors spath=1.49e-05 A, z=1.07e-06 A^2
+10: 500 actual NC frames, spath range 1.363–4.343 A; no time alignment required
+WIN  s_target    CV1      d3      d4  SEG FRAME   seed_kcal  step_A  H3O
+01     0.100  -0.964   1.458   3.743  05    55     0.002   0.000  0
+02     0.263  -0.901   1.467   3.639  03   123     0.013   0.123  0
+03     0.426  -0.811   1.472   3.566  04   206     0.015   0.116  0
+04     0.589  -0.710   1.478   3.502  02    56     0.024   0.119  0
+05     0.753  -0.635   1.487   3.372  04   198     0.017   0.151  0
+06     0.916  -0.565   1.501   3.198  04    13     0.023   0.188  0
+07     1.079  -0.438   1.529   3.072  02    52     0.135   0.181  0
+08     1.242  -0.286   1.577   3.004  04    15     0.049   0.174  0
+09     1.405  -0.087   1.613   3.056  09   378     0.208   0.209  0
+10     1.568   0.060   1.658   3.056  09   420     0.049   0.154  0
+11     1.732   0.158   1.793   2.995  06    50     0.360   0.178  0
+12     1.895   0.281   1.954   2.970  09   379     0.038   0.204  0
+13     2.058   0.399   2.080   2.956  09   359     0.159   0.173  0
+14     2.221   0.510   2.234   2.881  10   365     0.133   0.204  0
+15     2.384   0.571   2.329   2.766  10   121     0.016   0.161  0
+16     2.547   0.580   2.422   2.651  10   372     0.020   0.148  0
+17     2.711   0.575   2.528   2.547  09   356     0.044   0.148  0
+18     2.874   0.605   2.625   2.441  10   495     0.039   0.147  0
+19     3.037   0.633   2.700   2.338  10   468     0.087   0.131  0
+20     3.200   0.618   2.735   2.100  09   110     0.165   0.240  0
+Prepared /home/santi/PeOpgD/newqmmm/OPES_1D/MTD_WT/US; plan_only=False. No jobs submitted.

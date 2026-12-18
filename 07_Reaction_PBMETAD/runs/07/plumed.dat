@@ -1,0 +1,128 @@
+UNITS LENGTH=A ENERGY=kcal/mol TIME=ps
+
+# ============================================================
+# PeOpgD reduced-QM
+# 3D PATH + CV3new PARALLEL-BIAS WELL-TEMPERED METADYNAMICS
+#
+# MTD_WT/07 restart
+#
+# PATH dimensions:
+#   CV1, d3, d4
+#
+# CV3new is biased independently and does NOT enter path.s/path.z.
+#
+# PATH_3CV_REFERENCE.dat
+#   nodes          = 81
+#   3D arc length  = 4.342697121 A
+#   node spacing   = 0.054283714 A
+#   LAMBDA         = 781.405711
+#
+# Reference 1:
+#   CV1=-1.066000  d3=1.423000  d4=3.870000
+# ============================================================
+
+
+# ---------------- Main reaction coordinates ----------------
+
+d1: DISTANCE ATOMS=5475,5476
+d2: DISTANCE ATOMS=5476,7985
+cv1: COMBINE ARG=d1,d2 COEFFICIENTS=1.0,-1.0 PERIODIC=NO
+
+d3: DISTANCE ATOMS=7985,7986
+d4: DISTANCE ATOMS=7986,8414
+
+
+# ---------------- Simplified relay CV3new ----------------
+# CV3new = [d(O6-H6)-d(H6-W1)] + [d(O4-H4)-d(H4-OAsp4104)]
+#
+# NOTE:
+# d11/d12 involve O4/H4O of 2GB A502 (7998/7999).
+# They are NOT the O4/H4O atoms of 0GB A522 (8418/8419).
+
+d5: DISTANCE ATOMS=8414,8415
+d6: DISTANCE ATOMS=8415,9323
+q6: COMBINE ARG=d5,d6 COEFFICIENTS=1.0,-1.0 PERIODIC=NO
+
+d11: DISTANCE ATOMS=7998,7999
+d12: DISTANCE ATOMS=7999,4104
+qasp: COMBINE ARG=d11,d12 COEFFICIENTS=1.0,-1.0 PERIODIC=NO
+
+cv3new: COMBINE ARG=q6,qasp COEFFICIENTS=1.0,1.0 PERIODIC=NO
+
+
+# ---------------- 3D path ----------------
+
+path: FUNCPATHGENERAL ARG=cv1,d3,d4 REFERENCE=PATH_3CV_REFERENCE.dat COEFFICIENTS=1.0,1.0,1.0 LAMBDA=781.405711
+
+s: CUSTOM ARG=path.s FUNC=(x-1.0)/80.0 PERIODIC=NO
+spath: CUSTOM ARG=s FUNC=4.342697121*x PERIODIC=NO
+
+
+# ---------------- Puckering diagnostic ----------------
+
+puck: PUCKERING ATOMS=7988,7986,8004,8000,7996,7989
+
+
+# ---------------- Path walls ----------------
+
+wall_s_lo: LOWER_WALLS ARG=s AT=0.0000 KAPPA=25000.0 EXP=2 EPS=1.0
+wall_s_hi: UPPER_WALLS ARG=s AT=1.0000 KAPPA=0.0 EXP=2 EPS=1.0
+wall_z: UPPER_WALLS ARG=path.z AT=0.20 KAPPA=500.0 EXP=2 EPS=1.0
+
+
+# ---------------- Chemical guardrails ----------------
+
+d_alt: DISTANCE ATOMS=5476,5474
+wall_altO: LOWER_WALLS ARG=d_alt AT=1.35 KAPPA=300.0 EXP=2 EPS=1.0
+
+wall_pt: UPPER_WALLS ARG=d1,d2 AT=2.0,2.0 KAPPA=75.0,75.0 EXP=2,2 EPS=1.0,1.0
+wall_rxn: UPPER_WALLS ARG=d3,d4 AT=3.7,3.7 KAPPA=75.0,75.0 EXP=2,2 EPS=1.0,1.0
+
+
+# ---------------- Relay corridor walls ----------------
+# H6 stays inside O6 <-> W1
+wall_d5: UPPER_WALLS ARG=d5 AT=2.00 KAPPA=75.0 EXP=2 EPS=1.0
+wall_d6: UPPER_WALLS ARG=d6 AT=2.00 KAPPA=75.0 EXP=2 EPS=1.0
+
+# H4 of 2GB A502 stays inside O4 <-> Asp258(O4104)
+wall_d11: UPPER_WALLS ARG=d11 AT=1.85 KAPPA=75.0 EXP=2 EPS=1.0
+wall_d12: UPPER_WALLS ARG=d12 AT=1.85 KAPPA=75.0 EXP=2 EPS=1.0
+
+
+# ---------------- NEW: protect lateral OH of 0GB A522 ----------------
+#
+# O4(8418)-H4O(8419) must remain an intact spectator OH.
+# This prevents H4O(8419) from transferring intramolecularly to O6(8414).
+#
+# Normal O-H ~0.98-1.05 A.
+# Wall starts at 1.30 A: enough vibrational freedom, but blocks proton transfer.
+
+d_O4_H4O_0GB: DISTANCE ATOMS=8418,8419
+wall_O4_H4O_0GB: UPPER_WALLS ARG=d_O4_H4O_0GB AT=1.30 KAPPA=200.0 EXP=2 EPS=1.0
+
+
+# ============================================================
+# Parallel-bias well-tempered metadynamics
+#
+# Separate 1D biases:
+#   spath   SIGMA=0.15 A
+#   CV3new  SIGMA=0.10 A
+#
+# HEIGHT=1.0 kcal/mol
+# PACE=150 steps
+# BIASFACTOR=23
+# ============================================================
+
+pb: PBMETAD ARG=spath,cv3new SIGMA=0.15,0.10 HEIGHT=1.0 PACE=150 BIASFACTOR=35 TEMP=300 FILE=HILLS_SP_PBMTD_07,HILLS_CV3_PBMTD_07 RESTART=YES
+
+
+# ---------------- Output ----------------
+
+PRINT ARG=d1,d2,cv1,d3,d4,path.s,s,spath,path.z,d_alt,wall_s_lo.bias,wall_s_hi.bias,wall_z.bias,wall_altO.bias,wall_pt.bias,wall_rxn.bias,pb.bias STRIDE=1 FILE=COLVAR_PBMTD_07
+
+PRINT ARG=d5,d6,q6,d11,d12,qasp,cv3new,wall_d5.bias,wall_d6.bias,wall_d11.bias,wall_d12.bias,d_O4_H4O_0GB,wall_O4_H4O_0GB.bias STRIDE=1 FILE=COLVAR_RELAY_PBMTD_07
+
+PRINT ARG=puck.phi,puck.theta STRIDE=1 FILE=COLVAR_PUCK_PBMTD_07
+
+FLUSH STRIDE=20
+

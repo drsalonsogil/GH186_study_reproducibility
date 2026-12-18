@@ -1,0 +1,70 @@
+
+CPPTRAJ: Trajectory Analysis. V5.1.0
+    ___  ___  ___  ___
+     | \/ | \/ | \/ | 
+    _|_/\_|_/\_|_/\_|_
+
+| Date/time: 12/18/26 12:23:01
+| Available memory: 6.137 GB
+
+INPUT: Reading input from '/tmp/gh186_cpptraj_60i8n9n3/cpptraj.in'
+  [parm source.parm7]
+	Reading 'source.parm7' as Amber Topology
+	Radius Set: modified Bondi radii (mbondi)
+  [trajin source.nc 1 210 1]
+	Reading 'source.nc' as Amber NetCDF
+  [strip !(:1-529,715,786) parmout reduced.parm7]
+    STRIP: Stripping atoms in mask [!(:1-529,715,786)]
+	Writing 'stripped' topology file with name 'reduced.parm7'
+  [trajout reduced.nc netcdf novelocity noforce]
+	Writing 'reduced.nc' as Amber NetCDF
+  [run]
+---------- RUN BEGIN -------------------------------------------------
+
+PARAMETER FILES (1 total):
+ 0: source.parm7, 69475 atoms, 20844 res, box: Truncated octahedron, 20318 mol, 20302 solvent
+
+INPUT TRAJECTORIES (1 total):
+ 0: 'source.nc' is a NetCDF AMBER trajectory with coordinates, time, box, Parm source.parm7 (Truncated octahedron box) (reading 210 of 210)
+  Coordinate processing will occur on 210 frames.
+
+OUTPUT TRAJECTORIES (1 total):
+  'reduced.nc' (210 frames) is a NetCDF AMBER trajectory no velocities, no forces,
+
+BEGIN TRAJECTORY PROCESSING:
+.....................................................
+ACTION SETUP FOR PARM 'source.parm7' (1 actions):
+  0: [strip !(:1-529,715,786) parmout reduced.parm7]
+	Stripping 60913 atoms.
+	Stripped topology: 8562 atoms, 531 res, box: Truncated octahedron, 5 mol, 2 solvent
+	Writing topology 0 (source.parm7) to 'reduced.parm7' with format Amber Topology
+	Memory used by full exclusion list: 189.252 kB
+	Topology has alternative residue numbering (from e.g PDB, stripping, reordering, etc).
+.....................................................
+ACTIVE OUTPUT TRAJECTORIES (1):
+  reduced.nc (coordinates, time, box)
+----- source.nc (1-210, 1) -----
+ 0% 10% 20% 30% 40% 50% 60% 70% 80% 90% 100% Complete.
+
+Read 210 frames and processed 210 frames.
+TIME: Avg. throughput= 128.4863 frames / second.
+
+ACTION OUTPUT:
+TIME: Analyses took 0.0000 seconds.
+
+RUN TIMING:
+TIME:		Init               : 0.0000 s (  0.00%)
+TIME:		Trajectory Process : 1.6344 s ( 99.96%)
+TIME:		Action Post        : 0.0000 s (  0.00%)
+TIME:		Analysis           : 0.0000 s (  0.00%)
+TIME:		Data File Write    : 0.0000 s (  0.00%)
+TIME:		Other              : 0.0007 s (  0.00%)
+TIME:	Run Total 1.6351 s
+---------- RUN END ---------------------------------------------------
+TIME: Total execution time: 1.7026 seconds.
+--------------------------------------------------------------------------------
+To cite CPPTRAJ use:
+Daniel R. Roe and Thomas E. Cheatham, III, "PTRAJ and CPPTRAJ: Software for
+  Processing and Analysis of Molecular Dynamics Trajectory Data". J. Chem.
+  Theory Comput., 2013, 9 (7), pp 3084-3095.
+

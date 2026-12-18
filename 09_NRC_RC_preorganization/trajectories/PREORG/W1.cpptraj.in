@@ -1,0 +1,5 @@
+parm source.parm7
+trajin source.nc 1 210 1
+strip !(:1-529,715,786) parmout reduced.parm7
+trajout reduced.nc netcdf novelocity noforce
+run

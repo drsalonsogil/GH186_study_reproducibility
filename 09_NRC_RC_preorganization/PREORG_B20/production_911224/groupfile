@@ -1,0 +1,2 @@
+-O -i qmmm.in -p system.prmtop -c start.rst7 -o preorg.out -r preorg.rst7 -x preorg.nc -inf preorg.mdinfo
+-O -i qmmm.in -p system.prmtop -c start.rst7 -o preorg.out -r preorg.rst7 -x preorg.nc -inf preorg.mdinfo

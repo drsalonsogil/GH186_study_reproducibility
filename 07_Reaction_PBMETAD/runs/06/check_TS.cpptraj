@@ -1,0 +1,59 @@
+parm system.prmtop
+trajin PeOpgD_QMMM_PBMTD06_40ps.nc
+
+# ============================================================
+# Acid proton / CV1
+# ============================================================
+
+# Asp346 OD2 - HD2
+distance d1 @5475 @5476 out catalytic_distances.dat noimage
+
+# HD2 - glycosidic O2
+distance d2 @5476 @7985 out catalytic_distances.dat noimage
+
+# HD2 - alternative Asp oxygen
+distance d_alt @5476 @5474 out catalytic_distances.dat noimage
+
+# Possible unwanted acceptor: sugar O5
+distance Hacid_O5 @5476 @7988 out catalytic_distances.dat noimage
+
+
+# ============================================================
+# Main reaction
+# ============================================================
+
+# Glycosidic cleavage
+distance d3 @7985 @7986 out catalytic_distances.dat noimage
+
+# Nucleophilic attack
+distance d4 @7986 @8414 out catalytic_distances.dat noimage
+
+
+# ============================================================
+# Proton relay
+# ============================================================
+
+# O6-H6
+distance d5 @8414 @8415 out catalytic_distances.dat noimage
+
+# H6-W1
+distance d6 @8415 @9323 out catalytic_distances.dat noimage
+
+# O4-H4 of 2GB A502
+distance d11 @7998 @7999 out catalytic_distances.dat noimage
+
+# H4-Asp258
+distance d12 @7999 @4104 out catalytic_distances.dat noimage
+
+
+# ============================================================
+# Guard against the lateral OH problem already detected
+# ============================================================
+
+# O4-H4O of 0GB522: should remain covalent
+distance O4_H4O_0GB @8418 @8419 out catalytic_distances.dat noimage
+
+# H4O(8419)-O6: should NOT become covalent
+distance bad_H4O_O6 @8419 @8414 out catalytic_distances.dat noimage
+
+run

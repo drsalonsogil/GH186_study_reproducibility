@@ -1,0 +1,5 @@
+stage,walker,trajectory,nframes,natoms,first_time_ps,last_time_ps,n_distance_variables,topology_sha256
+B10,W1,/home/santi/PeOpgD/newqmmm/OPES_1D/MTD_WT/PREORG/production_911185/W1/preorg.nc,210,69475,0.05,10.5,123,34af23f8f0697eaba1191de5ab26ce1bc91859ef556b88ee17905ab9ee115d77
+B10,W2,/home/santi/PeOpgD/newqmmm/OPES_1D/MTD_WT/PREORG/production_911185/W2/preorg.nc,210,69475,0.05,10.5,123,34af23f8f0697eaba1191de5ab26ce1bc91859ef556b88ee17905ab9ee115d77
+B20,W1,/home/santi/PeOpgD/newqmmm/OPES_1D/MTD_WT/PREORG_B20/production_911224/W1/preorg.nc,400,69475,10.55,30.5,123,34af23f8f0697eaba1191de5ab26ce1bc91859ef556b88ee17905ab9ee115d77
+B20,W2,/home/santi/PeOpgD/newqmmm/OPES_1D/MTD_WT/PREORG_B20/production_911224/W2/preorg.nc,400,69475,10.55,30.5,123,34af23f8f0697eaba1191de5ab26ce1bc91859ef556b88ee17905ab9ee115d77

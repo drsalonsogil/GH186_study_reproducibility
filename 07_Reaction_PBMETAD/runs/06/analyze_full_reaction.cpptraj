@@ -1,0 +1,102 @@
+parm system.prmtop
+trajin PeOpgD_QMMM_PBMTD06_40ps.nc
+
+# Keep the active site properly imaged
+autoimage
+
+
+# ============================================================
+# 1. MAIN REACTION: CV1 + d3 + d4
+# ============================================================
+
+# Acid proton transfer
+# CV1 = d1 - d2
+distance d1      @5475 @5476 out MAIN_DISTANCES.dat noimage
+distance d2      @5476 @7985 out MAIN_DISTANCES.dat noimage
+
+# Alternative Asp oxygen
+distance d_alt   @5476 @5474 out MAIN_DISTANCES.dat noimage
+
+# Donor/acceptor O...O distance for CV1
+distance acid_OO @5475 @7985 out MAIN_DISTANCES.dat noimage
+
+# Glycosidic cleavage
+distance d3      @7985 @7986 out MAIN_DISTANCES.dat noimage
+
+# Nucleophilic attack
+distance d4      @7986 @8414 out MAIN_DISTANCES.dat noimage
+
+
+# ============================================================
+# 2. PROTON RELAY: ALL INDIVIDUAL DISTANCES
+#
+# O6-H6 -> W1 -> W2 -> O4-H4 -> Asp
+#
+# NO averaging and NO hydrogen selector:
+# record every possible proton separately.
+# ============================================================
+
+# ---- O6 -> W1 ----
+distance O6_H6   @8414 @8415 out RELAY_DISTANCES.dat noimage
+distance H6_W1   @8415 @9323 out RELAY_DISTANCES.dat noimage
+
+
+# ---- W1 -> W2 ----
+# W1 = O9323, H9324/H9325
+# W2 = O9110
+
+distance W1_H1   @9323 @9324 out RELAY_DISTANCES.dat noimage
+distance H1_W2   @9324 @9110 out RELAY_DISTANCES.dat noimage
+
+distance W1_H2   @9323 @9325 out RELAY_DISTANCES.dat noimage
+distance H2_W2   @9325 @9110 out RELAY_DISTANCES.dat noimage
+
+
+# ---- W2 -> O4 ----
+# W2 = O9110, H9111/H9112
+# O4 = 7998
+
+distance W2_H1   @9110 @9111 out RELAY_DISTANCES.dat noimage
+distance H1_O4   @9111 @7998 out RELAY_DISTANCES.dat noimage
+
+distance W2_H2   @9110 @9112 out RELAY_DISTANCES.dat noimage
+distance H2_O4   @9112 @7998 out RELAY_DISTANCES.dat noimage
+
+
+# ---- O4 -> Asp ----
+distance O4_H4   @7998 @7999 out RELAY_DISTANCES.dat noimage
+distance H4_Asp  @7999 @4104 out RELAY_DISTANCES.dat noimage
+
+
+# ============================================================
+# 3. RELAY DONOR-ACCEPTOR GEOMETRY
+#
+# Useful to distinguish genuine PT from a proton being
+# artificially stretched by bias.
+# ============================================================
+
+distance O6_W1   @8414 @9323 out RELAY_OO_DISTANCES.dat noimage
+distance W1_W2   @9323 @9110 out RELAY_OO_DISTANCES.dat noimage
+distance W2_O4   @9110 @7998 out RELAY_OO_DISTANCES.dat noimage
+distance O4_Asp  @7998 @4104 out RELAY_OO_DISTANCES.dat noimage
+
+
+# ============================================================
+# 4. SAFETY DISTANCES
+#
+# Audit all unwanted chemistry previously seen in PBMetaD
+# ============================================================
+
+# Lateral OH of 0GB A522
+distance O4b_H4b @8418 @8419 out SAFETY_DISTANCES.dat noimage
+distance H4b_O6  @8419 @8414 out SAFETY_DISTANCES.dat noimage
+
+# C6-H62 unwanted deprotonation
+distance C6_H62  @7991 @7992 out SAFETY_DISTANCES.dat noimage
+distance H62_Asp @7992 @5475 out SAFETY_DISTANCES.dat noimage
+
+# Acid proton escaping towards O5
+distance HD2_O5  @5476 @7988 out SAFETY_DISTANCES.dat noimage
+
+
+run
