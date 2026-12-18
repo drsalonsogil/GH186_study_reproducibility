@@ -1,0 +1,222 @@
+# ======================================================================
+# PeOpgD QM/MM NPT equilibration
+#
+# Catalytic monitoring + two H-bond upper walls
+# NO umbrella sampling
+#
+# Starting structure:
+# PeOpgD_min04_reoriented_TYR314_WAT715.rst7
+#
+# Walls preserve:
+#   H6O(522) -> WAT786
+#   H2(WAT786) -> O3(520)
+#
+# No restraints are applied directly to d3 or d4.
+# ======================================================================
+
+UNITS LENGTH=A ENERGY=kcal/mol TIME=ps
+
+
+# ======================================================================
+# 1. CATALYTIC ACID -> GLYCOSIDIC OXYGEN
+# ======================================================================
+
+# Oacid-Hacid
+acid_oh: DISTANCE ATOMS=5475,5476
+
+# Hacid...Oglycosidic
+acid_h_leave: DISTANCE ATOMS=5476,7985
+
+
+# ======================================================================
+# 2. BOND BREAKING / FORMATION
+# ======================================================================
+
+# d3 = old glycosidic bond
+d3: DISTANCE ATOMS=7985,7986
+
+# d4 = nucleophile O6(522) -> anomeric C1
+d4: DISTANCE ATOMS=7986,8414
+
+
+# ======================================================================
+# 3. NUCLEOPHILE -> WAT786
+# ======================================================================
+
+# O6-H6O of nucleophile
+nuc_oh: DISTANCE ATOMS=8414,8415
+
+# H6O(522)...O(WAT786)
+nuc_h_w786: DISTANCE ATOMS=8415,9323
+
+# Preserve this H-bond
+wall_nuc_w786: UPPER_WALLS ARG=nuc_h_w786 AT=2.00 KAPPA=25.0 EXP=2 EPS=1.0 OFFSET=0.0
+
+
+# ======================================================================
+# 4. WAT786
+#
+# H1 -> WAT715
+# H2 -> O3(520)
+# ======================================================================
+
+# H1(WAT786)...O(WAT715)
+w786_h1_w715: DISTANCE ATOMS=9324,9110
+
+# H2(WAT786)...O3(520)
+w786_h2_o3_520: DISTANCE ATOMS=9325,8380
+
+# Preserve the MC-like WAT786 -> O3(520) interaction
+wall_w786_o3: UPPER_WALLS ARG=w786_h2_o3_520 AT=2.20 KAPPA=25.0 EXP=2 EPS=1.0 OFFSET=0.0
+
+
+# ======================================================================
+# 5. WAT715
+#
+# New reoriented min04 geometry:
+#
+# H1(WAT715) -> OH(TYR314)
+# H2(WAT715) -> O4(502)
+# ======================================================================
+
+# H1(WAT715)...OH(TYR314)
+w715_h1_tyr314: DISTANCE ATOMS=9111,4975
+
+# H2(WAT715)...O4(502)
+w715_h2_o4: DISTANCE ATOMS=9112,7998
+
+
+# ======================================================================
+# 6. TYR314 -> GLU343
+#
+# New reoriented interaction:
+# HH(TYR314) -> OE1(GLU343)
+# ======================================================================
+
+tyr314_hh_glu343: DISTANCE ATOMS=4976,5434
+
+
+# ======================================================================
+# 7. O4-H4O(502) -> ASP258
+# ======================================================================
+
+h4_asp_od1: DISTANCE ATOMS=7999,4103
+h4_asp_od2: DISTANCE ATOMS=7999,4104
+
+
+# ======================================================================
+# 8. H6O(502) -> GLU343 BACKBONE CARBONYL
+#
+# Important MC-like interaction.
+# Monitor only.
+# ======================================================================
+
+h6o502_glu343bb: DISTANCE ATOMS=7995,5437
+
+
+# ======================================================================
+# 9. ALTERNATIVE / INCORRECT CLASSICAL NETWORK
+#
+# Previous classical MD produced:
+#
+# WAT786-H -> GLU343 backbone O
+# H6O(502) -> ASP258
+#
+# Monitor only.
+# ======================================================================
+
+w786_h1_glu343bb: DISTANCE ATOMS=9324,5437
+w786_h2_glu343bb: DISTANCE ATOMS=9325,5437
+
+h6o502_asp_od1: DISTANCE ATOMS=7995,4103
+h6o502_asp_od2: DISTANCE ATOMS=7995,4104
+
+
+# ======================================================================
+# 10. PUCKERING OF REACTIVE SUGAR 502
+#
+# Ring order:
+# O5 - C1 - C2 - C3 - C4 - C5
+# ======================================================================
+
+puck: PUCKERING ATOMS=7988,7986,8004,8000,7996,7989
+
+
+# ======================================================================
+# FUTURE CV DEFINITIONS - DISABLED
+# ======================================================================
+
+# CV1 = acid_oh - acid_h_leave
+#
+# cv1: COMBINE ARG=acid_oh,acid_h_leave COEFFICIENTS=1.0,-1.0 PERIODIC=NO
+
+
+# CV2 = d3 - d4
+#
+# cv2: COMBINE ARG=d3,d4 COEFFICIENTS=1.0,-1.0 PERIODIC=NO
+
+
+# ======================================================================
+# OUTPUT
+#
+# dt = 1 fs
+# STRIDE=10 -> every 0.01 ps
+# ======================================================================
+
+
+# ----------------------------------------------------------------------
+# Main catalytic geometry
+#
+# time
+# acid_oh
+# acid_h_leave
+# d3
+# d4
+# nuc_oh
+# nuc_h_w786
+# ----------------------------------------------------------------------
+
+PRINT ARG=acid_oh,acid_h_leave,d3,d4,nuc_oh,nuc_h_w786 STRIDE=10 FILE=COLVAR_CATALYTIC
+
+
+# ----------------------------------------------------------------------
+# Critical preorganization network
+#
+# time
+# H2(WAT786)...O3(520)
+# H1(WAT715)...OH(TYR314)
+# HH(TYR314)...OE1(GLU343)
+# H6O(502)...O_bb(GLU343)
+# ----------------------------------------------------------------------
+
+PRINT ARG=w786_h2_o3_520,w715_h1_tyr314,tyr314_hh_glu343,h6o502_glu343bb STRIDE=10 FILE=COLVAR_CRITICAL
+
+
+# ----------------------------------------------------------------------
+# Proton/H-bond relay
+#
+# time
+# H1(WAT786)...O(WAT715)
+# H2(WAT715)...O4(502)
+# H4O(502)...OD1(Asp258)
+# H4O(502)...OD2(Asp258)
+# ----------------------------------------------------------------------
+
+PRINT ARG=w786_h1_w715,w715_h2_o4,h4_asp_od1,h4_asp_od2 STRIDE=10 FILE=COLVAR_RELAY
+
+
+# ----------------------------------------------------------------------
+# Incorrect classical-network diagnostics
+# ----------------------------------------------------------------------
+
+PRINT ARG=w786_h1_glu343bb,w786_h2_glu343bb,h6o502_asp_od1,h6o502_asp_od2 STRIDE=10 FILE=COLVAR_ALTERNATIVE
+
+
+# ----------------------------------------------------------------------
+# Reactive sugar puckering
+# ----------------------------------------------------------------------
+
+PRINT ARG=puck.phi,puck.theta,puck.amplitude STRIDE=10 FILE=COLVAR_PUCK
+
+
+FLUSH STRIDE=100

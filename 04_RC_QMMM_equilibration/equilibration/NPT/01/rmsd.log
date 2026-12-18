@@ -1,0 +1,27 @@
+
+CPPTRAJ: Trajectory Analysis. V5.1.0
+    ___  ___  ___  ___
+     | \/ | \/ | \/ | 
+    _|_/\_|_/\_|_/\_|_
+
+| Date/time: 10/12/26 13:55:56
+| Available memory: 28.416 GB
+
+INPUT: Reading input from 'rmsd.in'
+  [parm system.prmtop]
+	Reading 'system.prmtop' as Amber Topology
+	Radius Set: modified Bondi radii (mbondi)
+  [trajin PeOpgD_QMMM_NPT50.nc]
+	Reading 'PeOpgD_QMMM_NPT50.nc' as Amber NetCDF
+  [reference PeOpgD_min04_TIP3P_oct10_v2.rst7 [MIN04]]
+	Reading 'PeOpgD_min04_TIP3P_oct10_v2.rst7' as Amber Restart
+	Setting active reference for distance-based masks: 'PeOpgD_min04_TIP3P_oct10_v2.rst7'
+  [autoimage]
+    AUTOIMAGE: To box center based on center of mass, anchor is first molecule.
+  [rms Protein_CA :1-493@CA reference [MIN04] out RMSD_protein_CA.dat]
+    RMSD: (:1-493@CA), reference is "PeOpgD min04 - TYR314 HH and WAT715 H1 reoriented" (:1-493@CA).
+	Best-fit RMSD will be calculated, coords will be rotated and translated.
+Warning: Set 'Protein_CA' contains no data.
+Warning: File 'RMSD_protein_CA.dat' has no sets containing data.
+TIME: Total execution time: 0.3093 seconds.
+

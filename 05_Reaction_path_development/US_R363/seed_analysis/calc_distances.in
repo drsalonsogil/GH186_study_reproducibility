@@ -1,0 +1,27 @@
+parm /home/santi/PeOpgD/newqmmm/SMD/system.prmtop
+trajin /home/santi/PeOpgD/newqmmm/SMD/PeOpgD_QMMM_SMD10.nc
+
+distance d1   @5475 @5476 out US/seed_analysis/d1.dat
+distance d2   @5476 @7985 out US/seed_analysis/d2.dat
+distance d3   @7985 @7986 out US/seed_analysis/d3.dat
+distance d4   @7986 @8414 out US/seed_analysis/d4.dat
+
+distance d5   @8414 @8415 out US/seed_analysis/d5.dat
+distance d6   @8415 @9323 out US/seed_analysis/d6.dat
+
+distance d7a  @9323 @9324 out US/seed_analysis/d7a.dat
+distance d8a  @9324 @9110 out US/seed_analysis/d8a.dat
+distance d7b  @9323 @9325 out US/seed_analysis/d7b.dat
+distance d8b  @9325 @9110 out US/seed_analysis/d8b.dat
+
+distance d9a  @9110 @9111 out US/seed_analysis/d9a.dat
+distance d10a @9111 @7998 out US/seed_analysis/d10a.dat
+distance d9b  @9110 @9112 out US/seed_analysis/d9b.dat
+distance d10b @9112 @7998 out US/seed_analysis/d10b.dat
+
+distance d11  @7998 @7999 out US/seed_analysis/d11.dat
+distance d12a @7999 @4103 out US/seed_analysis/d12a.dat
+distance d12b @7999 @4104 out US/seed_analysis/d12b.dat
+
+run
+quit

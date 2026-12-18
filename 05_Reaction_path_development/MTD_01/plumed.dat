@@ -1,0 +1,231 @@
+UNITS LENGTH=A ENERGY=kcal/mol TIME=ps
+
+# ============================================================
+# PeOpgD
+# 1D STANDARD METADYNAMICS
+#
+# Start: W02
+# Explore only reactant -> TS region:
+#       0.0 <= s <= 0.70
+#
+# Bias:
+#   standard metadynamics (NOT well-tempered)
+#   HEIGHT = 1.0 kcal/mol
+#   SIGMA  = 0.15 A along the 3D reference path
+#   PACE   = 150 steps = 0.150 ps
+#
+# Proton relay remains completely FREE.
+# ============================================================
+
+
+# ============================================================
+# MAIN REACTION COORDINATES
+# ============================================================
+
+d1: DISTANCE ATOMS=5475,5476
+d2: DISTANCE ATOMS=5476,7985
+
+cv1: COMBINE ARG=d1,d2 COEFFICIENTS=1.0,-1.0 PERIODIC=NO
+
+d3: DISTANCE ATOMS=7985,7986
+d4: DISTANCE ATOMS=7986,8414
+
+
+# ============================================================
+# 3D PATH-CV
+#
+# Reference space:
+#   CV1, d3, d4
+#
+# PATH_3CV_REFERENCE.dat:
+#   62 approximately equidistant nodes
+#
+# path.s runs approximately 1 -> 62
+# path.z measures displacement transverse to the path.
+# ============================================================
+
+path: FUNCPATHGENERAL ARG=cv1,d3,d4 REFERENCE=PATH_3CV_REFERENCE.dat COEFFICIENTS=1.0,1.0,1.0 LAMBDA=521.962
+
+
+# ============================================================
+# NORMALIZED PATH PROGRESS
+#
+# W01       ~ 0.0015
+# W02       ~ 0.061
+# TS region ~ 0.6-0.7
+# product   ~ 1.0
+# ============================================================
+
+s: CUSTOM ARG=path.s FUNC=(x-1.0)/61.0 PERIODIC=NO
+
+
+# ============================================================
+# PATH ARC-LENGTH COORDINATE
+#
+# Total length of the 62-node path in (CV1,d3,d4):
+#
+#   L = 4.049188314 A
+#
+# Therefore:
+#
+#   spath = L*s
+#
+# This allows SIGMA=0.15 to correspond numerically to
+# approximately 0.15 A along the reference pathway.
+#
+# Equivalent width in normalized s:
+#
+#   sigma_s = 0.15 / 4.049188314
+#           = 0.0370445
+# ============================================================
+
+spath: CUSTOM ARG=s FUNC=4.049188314*x PERIODIC=NO
+
+
+# ============================================================
+# PROTON RELAY
+#
+# DIAGNOSTIC ONLY.
+# NO restraint or metadynamics bias on these coordinates.
+# ============================================================
+
+d5: DISTANCE ATOMS=8414,8415
+d6: DISTANCE ATOMS=8415,9323
+
+q522: COMBINE ARG=d5,d6 COEFFICIENTS=1.0,-1.0 PERIODIC=NO
+
+
+d7a: DISTANCE ATOMS=9323,9324
+d8a: DISTANCE ATOMS=9324,9110
+
+d7b: DISTANCE ATOMS=9323,9325
+d8b: DISTANCE ATOMS=9325,9110
+
+q786_h1: COMBINE ARG=d7a,d8a COEFFICIENTS=1.0,-1.0 PERIODIC=NO
+q786_h2: COMBINE ARG=d7b,d8b COEFFICIENTS=1.0,-1.0 PERIODIC=NO
+
+q786: CUSTOM ARG=q786_h1,q786_h2 FUNC=0.5*(x+y+sqrt((x-y)*(x-y)+0.0001)) PERIODIC=NO
+
+
+d9a: DISTANCE ATOMS=9110,9111
+d10a: DISTANCE ATOMS=9111,7998
+
+d9b: DISTANCE ATOMS=9110,9112
+d10b: DISTANCE ATOMS=9112,7998
+
+q715_h1: COMBINE ARG=d9a,d10a COEFFICIENTS=1.0,-1.0 PERIODIC=NO
+q715_h2: COMBINE ARG=d9b,d10b COEFFICIENTS=1.0,-1.0 PERIODIC=NO
+
+q715: CUSTOM ARG=q715_h1,q715_h2 FUNC=0.5*(x+y+sqrt((x-y)*(x-y)+0.0001)) PERIODIC=NO
+
+
+d11: DISTANCE ATOMS=7998,7999
+
+d12a: DISTANCE ATOMS=7999,4103
+d12b: DISTANCE ATOMS=7999,4104
+
+d12: CUSTOM ARG=d12a,d12b FUNC=0.5*(x+y-sqrt((x-y)*(x-y)+0.000001)) PERIODIC=NO
+
+qasp: COMBINE ARG=d11,d12 COEFFICIENTS=1.0,-1.0 PERIODIC=NO
+
+
+cv3norm: COMBINE ARG=q522,q786,q715,qasp COEFFICIENTS=0.25,0.25,0.25,0.25 PERIODIC=NO
+
+
+# ============================================================
+# PUCKERING
+# Diagnostic only
+# ============================================================
+
+puck: PUCKERING ATOMS=7988,7986,8004,8000,7996,7989
+
+
+# ============================================================
+# CHEMICAL GUARDRAIL
+#
+# Prevent H5476 from protonating alternative carboxylate
+# oxygen O5474.
+# ============================================================
+
+d_alt: DISTANCE ATOMS=5476,5474
+
+wall_altO: LOWER_WALLS ARG=d_alt AT=1.35 KAPPA=300.0 EXP=2 EPS=1.0
+
+
+# ============================================================
+# PHYSICAL SAFETY WALLS
+# ============================================================
+
+wall_pt: UPPER_WALLS ARG=d1,d2 AT=2.0,2.0 KAPPA=75.0,75.0 EXP=2,2 EPS=1.0,1.0
+
+wall_rxn: UPPER_WALLS ARG=d3,d4 AT=3.7,3.7 KAPPA=75.0,75.0 EXP=2,2 EPS=1.0,1.0
+
+
+# ============================================================
+# TRANSVERSE PATH TUBE
+#
+# path.z = 0.20 A^2 corresponds approximately to
+# sqrt(0.20) = 0.447 A transverse displacement.
+# ============================================================
+
+wall_z: UPPER_WALLS ARG=path.z AT=0.20 KAPPA=500.0 EXP=2 EPS=1.0
+
+
+# ============================================================
+# LONGITUDINAL RANGE
+#
+# Explore ONLY:
+#
+#       0.0 <= s <= 0.70
+#
+# The old OPES lower wall at 0.0309 is intentionally removed:
+# this MTD is allowed to explore the complete reactant region
+# down to the beginning of the path.
+# ============================================================
+
+wall_s_lo: LOWER_WALLS ARG=s AT=0.0000 KAPPA=25000.0 EXP=2 EPS=1.0
+
+wall_s_hi: UPPER_WALLS ARG=s AT=0.7000 KAPPA=25000.0 EXP=2 EPS=1.0
+
+
+# ============================================================
+# STANDARD 1D METADYNAMICS
+#
+# NOT well-tempered:
+#   no TEMP
+#
+# Gaussian height:
+#   1.0 kcal/mol
+#
+# Gaussian sigma:
+#   0.15 A along path
+#
+# Deposition:
+#   every 150 steps = 0.150 ps
+# ============================================================
+
+metad: METAD ARG=spath PACE=150 HEIGHT=1.0 SIGMA=0.15 FILE=HILLS_MTD_01
+
+
+# ============================================================
+# MAIN PATH / METADYNAMICS OUTPUT
+# ============================================================
+
+PRINT ARG=d1,d2,cv1,d3,d4,path.s,s,spath,path.z,d_alt,wall_s_lo.bias,wall_s_hi.bias,wall_z.bias,wall_altO.bias,wall_pt.bias,wall_rxn.bias,metad.bias STRIDE=1 FILE=COLVAR_MTD_01
+
+
+# ============================================================
+# PROTON RELAY OUTPUT
+# ============================================================
+
+PRINT ARG=d5,d6,q522,d7a,d8a,d7b,d8b,q786_h1,q786_h2,q786,d9a,d10a,d9b,d10b,q715_h1,q715_h2,q715,d11,d12a,d12b,d12,qasp,cv3norm STRIDE=1 FILE=COLVAR_RELAY_MTD_01
+
+
+# ============================================================
+# PUCKERING OUTPUT
+# ============================================================
+
+PRINT ARG=puck.phi,puck.theta STRIDE=1 FILE=COLVAR_PUCK_MTD_01
+
+
+FLUSH STRIDE=20

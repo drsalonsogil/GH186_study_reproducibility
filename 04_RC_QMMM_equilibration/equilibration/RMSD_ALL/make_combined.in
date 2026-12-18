@@ -1,0 +1,15 @@
+parm /home/santi/PeOpgD/newqmmm/equilibration/NPT/01/system.prmtop
+
+# NPT/01: accepted 8.0 ps
+trajin /home/santi/PeOpgD/newqmmm/equilibration/NPT/01/PeOpgD_QMMM_NPT50.nc 1 80 1
+
+# NPT/02: accepted 3.0 ps
+trajin /home/santi/PeOpgD/newqmmm/equilibration/NPT/02/PeOpgD_QMMM_NPT02.nc 1 30 1
+trajin /home/santi/PeOpgD/newqmmm/equilibration/NVT/00/PeOpgD_QMMM_NVT01.nc 1 100 1
+trajin /home/santi/PeOpgD/newqmmm/equilibration/NVT/01/PeOpgD_QMMM_NVT01.nc 1 32 1
+trajin /home/santi/PeOpgD/newqmmm/equilibration/NVT/02/PeOpgD_QMMM_NVT02.nc 1 68 1
+
+trajout /home/santi/PeOpgD/newqmmm/equilibration/RMSD_ALL/PeOpgD_accepted_combined.nc netcdf
+
+run
+quit

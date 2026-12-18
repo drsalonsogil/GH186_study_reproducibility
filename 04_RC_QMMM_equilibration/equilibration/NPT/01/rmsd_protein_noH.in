@@ -1,0 +1,6 @@
+parm system.prmtop
+trajin PeOpgD_QMMM_NPT50.nc
+reference PeOpgD_min04_TIP3P_oct10_v2.rst7 [MIN04]
+autoimage
+rms Protein_noH ref [MIN04] :1-493&!@H= out RMSD_protein_noH.dat
+run

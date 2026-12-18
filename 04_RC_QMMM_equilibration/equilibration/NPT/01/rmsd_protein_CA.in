@@ -1,0 +1,6 @@
+parm system.prmtop
+trajin PeOpgD_QMMM_NPT50.nc
+reference PeOpgD_min04_TIP3P_oct10_v2.rst7 [MIN04]
+autoimage
+rms Protein_CA ref [MIN04] :1-493@CA out RMSD_protein_CA.dat
+run

@@ -1,0 +1,6 @@
+parm system.prmtop
+trajin PeOpgD_QMMM_NPT50.nc
+reference PeOpgD_min04_TIP3P_oct10_v2.rst7 [MIN04]
+autoimage
+rms Sugar1_noH ref [MIN04] :494-522&!@H= out RMSD_sugar1_noH.dat
+run

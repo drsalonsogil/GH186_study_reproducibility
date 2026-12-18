@@ -1,0 +1,22 @@
+parm system.prmtop
+trajin PeOpgD_QMMM_NPT50.nc
+
+reference PeOpgD_min04_TIP3P_oct10_v2.rst7 [MIN04]
+
+# Reconstruct molecules across PBC
+autoimage
+
+# Protein C-alpha RMSD
+rms Protein_CA :1-493@CA reference [MIN04] out RMSD_protein_CA.dat
+
+# Protein heavy-atom RMSD
+rms Protein_noH :1-493&!@H= reference [MIN04] out RMSD_protein_noH.dat
+
+# Long carbohydrate chain, heavy atoms only
+rms Sugar1_noH :494-522&!@H= reference [MIN04] out RMSD_sugar1_noH.dat
+
+# Short carbohydrate chain, heavy atoms only
+rms Sugar2_noH :523-529&!@H= reference [MIN04] out RMSD_sugar2_noH.dat
+
+run
+quit

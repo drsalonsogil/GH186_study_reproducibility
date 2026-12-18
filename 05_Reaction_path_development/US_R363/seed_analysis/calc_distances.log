@@ -1,0 +1,161 @@
+
+CPPTRAJ: Trajectory Analysis. V5.1.0
+    ___  ___  ___  ___
+     | \/ | \/ | \/ | 
+    _|_/\_|_/\_|_/\_|_
+
+| Date/time: 10/17/26 18:20:42
+| Available memory: 6.316 GB
+
+INPUT: Reading input from 'US/seed_analysis/calc_distances.in'
+  [parm /home/santi/PeOpgD/newqmmm/SMD/system.prmtop]
+	Reading '/home/santi/PeOpgD/newqmmm/SMD/system.prmtop' as Amber Topology
+	Radius Set: modified Bondi radii (mbondi)
+  [trajin /home/santi/PeOpgD/newqmmm/SMD/PeOpgD_QMMM_SMD10.nc]
+	Reading '/home/santi/PeOpgD/newqmmm/SMD/PeOpgD_QMMM_SMD10.nc' as Amber NetCDF
+  [distance d1 @5475 @5476 out US/seed_analysis/d1.dat]
+    DISTANCE: @5475 to @5476, center of mass.
+  [distance d2 @5476 @7985 out US/seed_analysis/d2.dat]
+    DISTANCE: @5476 to @7985, center of mass.
+  [distance d3 @7985 @7986 out US/seed_analysis/d3.dat]
+    DISTANCE: @7985 to @7986, center of mass.
+  [distance d4 @7986 @8414 out US/seed_analysis/d4.dat]
+    DISTANCE: @7986 to @8414, center of mass.
+  [distance d5 @8414 @8415 out US/seed_analysis/d5.dat]
+    DISTANCE: @8414 to @8415, center of mass.
+  [distance d6 @8415 @9323 out US/seed_analysis/d6.dat]
+    DISTANCE: @8415 to @9323, center of mass.
+  [distance d7a @9323 @9324 out US/seed_analysis/d7a.dat]
+    DISTANCE: @9323 to @9324, center of mass.
+  [distance d8a @9324 @9110 out US/seed_analysis/d8a.dat]
+    DISTANCE: @9324 to @9110, center of mass.
+  [distance d7b @9323 @9325 out US/seed_analysis/d7b.dat]
+    DISTANCE: @9323 to @9325, center of mass.
+  [distance d8b @9325 @9110 out US/seed_analysis/d8b.dat]
+    DISTANCE: @9325 to @9110, center of mass.
+  [distance d9a @9110 @9111 out US/seed_analysis/d9a.dat]
+    DISTANCE: @9110 to @9111, center of mass.
+  [distance d10a @9111 @7998 out US/seed_analysis/d10a.dat]
+    DISTANCE: @9111 to @7998, center of mass.
+  [distance d9b @9110 @9112 out US/seed_analysis/d9b.dat]
+    DISTANCE: @9110 to @9112, center of mass.
+  [distance d10b @9112 @7998 out US/seed_analysis/d10b.dat]
+    DISTANCE: @9112 to @7998, center of mass.
+  [distance d11 @7998 @7999 out US/seed_analysis/d11.dat]
+    DISTANCE: @7998 to @7999, center of mass.
+  [distance d12a @7999 @4103 out US/seed_analysis/d12a.dat]
+    DISTANCE: @7999 to @4103, center of mass.
+  [distance d12b @7999 @4104 out US/seed_analysis/d12b.dat]
+    DISTANCE: @7999 to @4104, center of mass.
+  [run]
+---------- RUN BEGIN -------------------------------------------------
+
+PARAMETER FILES (1 total):
+ 0: system.prmtop, 69475 atoms, 20844 res, box: Truncated octahedron, 20318 mol, 20302 solvent
+
+INPUT TRAJECTORIES (1 total):
+ 0: 'PeOpgD_QMMM_SMD10.nc' is a NetCDF AMBER trajectory with coordinates, time, box, Parm system.prmtop (Truncated octahedron box) (reading 97 of 97)
+  Coordinate processing will occur on 97 frames.
+
+BEGIN TRAJECTORY PROCESSING:
+.....................................................
+ACTION SETUP FOR PARM 'system.prmtop' (17 actions):
+  0: [distance d1 @5475 @5476 out US/seed_analysis/d1.dat]
+	@5475 (1 atoms) to @5476 (1 atoms), imaged.
+  1: [distance d2 @5476 @7985 out US/seed_analysis/d2.dat]
+	@5476 (1 atoms) to @7985 (1 atoms), imaged.
+  2: [distance d3 @7985 @7986 out US/seed_analysis/d3.dat]
+	@7985 (1 atoms) to @7986 (1 atoms), imaged.
+  3: [distance d4 @7986 @8414 out US/seed_analysis/d4.dat]
+	@7986 (1 atoms) to @8414 (1 atoms), imaged.
+  4: [distance d5 @8414 @8415 out US/seed_analysis/d5.dat]
+	@8414 (1 atoms) to @8415 (1 atoms), imaged.
+  5: [distance d6 @8415 @9323 out US/seed_analysis/d6.dat]
+	@8415 (1 atoms) to @9323 (1 atoms), imaged.
+  6: [distance d7a @9323 @9324 out US/seed_analysis/d7a.dat]
+	@9323 (1 atoms) to @9324 (1 atoms), imaged.
+  7: [distance d8a @9324 @9110 out US/seed_analysis/d8a.dat]
+	@9324 (1 atoms) to @9110 (1 atoms), imaged.
+  8: [distance d7b @9323 @9325 out US/seed_analysis/d7b.dat]
+	@9323 (1 atoms) to @9325 (1 atoms), imaged.
+  9: [distance d8b @9325 @9110 out US/seed_analysis/d8b.dat]
+	@9325 (1 atoms) to @9110 (1 atoms), imaged.
+  10: [distance d9a @9110 @9111 out US/seed_analysis/d9a.dat]
+	@9110 (1 atoms) to @9111 (1 atoms), imaged.
+  11: [distance d10a @9111 @7998 out US/seed_analysis/d10a.dat]
+	@9111 (1 atoms) to @7998 (1 atoms), imaged.
+  12: [distance d9b @9110 @9112 out US/seed_analysis/d9b.dat]
+	@9110 (1 atoms) to @9112 (1 atoms), imaged.
+  13: [distance d10b @9112 @7998 out US/seed_analysis/d10b.dat]
+	@9112 (1 atoms) to @7998 (1 atoms), imaged.
+  14: [distance d11 @7998 @7999 out US/seed_analysis/d11.dat]
+	@7998 (1 atoms) to @7999 (1 atoms), imaged.
+  15: [distance d12a @7999 @4103 out US/seed_analysis/d12a.dat]
+	@7999 (1 atoms) to @4103 (1 atoms), imaged.
+  16: [distance d12b @7999 @4104 out US/seed_analysis/d12b.dat]
+	@7999 (1 atoms) to @4104 (1 atoms), imaged.
+----- PeOpgD_QMMM_SMD10.nc (1-97, 1) -----
+ 0% 10% 21% 30% 41% 50% 60% 71% 80% 91% 100% Complete.
+
+Read 97 frames and processed 97 frames.
+TIME: Avg. throughput= 627.1214 frames / second.
+
+ACTION OUTPUT:
+TIME: Analyses took 0.0000 seconds.
+
+DATASETS (17 total):
+	d1 "d1" (double, distance), size is 97 (0.776 kB)
+	d2 "d2" (double, distance), size is 97 (0.776 kB)
+	d3 "d3" (double, distance), size is 97 (0.776 kB)
+	d4 "d4" (double, distance), size is 97 (0.776 kB)
+	d5 "d5" (double, distance), size is 97 (0.776 kB)
+	d6 "d6" (double, distance), size is 97 (0.776 kB)
+	d7a "d7a" (double, distance), size is 97 (0.776 kB)
+	d8a "d8a" (double, distance), size is 97 (0.776 kB)
+	d7b "d7b" (double, distance), size is 97 (0.776 kB)
+	d8b "d8b" (double, distance), size is 97 (0.776 kB)
+	d9a "d9a" (double, distance), size is 97 (0.776 kB)
+	d10a "d10a" (double, distance), size is 97 (0.776 kB)
+	d9b "d9b" (double, distance), size is 97 (0.776 kB)
+	d10b "d10b" (double, distance), size is 97 (0.776 kB)
+	d11 "d11" (double, distance), size is 97 (0.776 kB)
+	d12a "d12a" (double, distance), size is 97 (0.776 kB)
+	d12b "d12b" (double, distance), size is 97 (0.776 kB)
+    Total data set memory usage is at least 13.192 kB
+
+DATAFILES (17 total):
+  d1.dat (Standard Data File):  d1
+  d2.dat (Standard Data File):  d2
+  d3.dat (Standard Data File):  d3
+  d4.dat (Standard Data File):  d4
+  d5.dat (Standard Data File):  d5
+  d6.dat (Standard Data File):  d6
+  d7a.dat (Standard Data File):  d7a
+  d8a.dat (Standard Data File):  d8a
+  d7b.dat (Standard Data File):  d7b
+  d8b.dat (Standard Data File):  d8b
+  d9a.dat (Standard Data File):  d9a
+  d10a.dat (Standard Data File):  d10a
+  d9b.dat (Standard Data File):  d9b
+  d10b.dat (Standard Data File):  d10b
+  d11.dat (Standard Data File):  d11
+  d12a.dat (Standard Data File):  d12a
+  d12b.dat (Standard Data File):  d12b
+
+RUN TIMING:
+TIME:		Init               : 0.0000 s (  0.00%)
+TIME:		Trajectory Process : 0.1547 s ( 14.22%)
+TIME:		Action Post        : 0.0000 s (  0.00%)
+TIME:		Analysis           : 0.0000 s (  0.00%)
+TIME:		Data File Write    : 0.9333 s ( 85.77%)
+TIME:		Other              : 0.0001 s (  0.00%)
+TIME:	Run Total 1.0880 s
+---------- RUN END ---------------------------------------------------
+  [quit]
+TIME: Total execution time: 1.1537 seconds.
+--------------------------------------------------------------------------------
+To cite CPPTRAJ use:
+Daniel R. Roe and Thomas E. Cheatham, III, "PTRAJ and CPPTRAJ: Software for
+  Processing and Analysis of Molecular Dynamics Trajectory Data". J. Chem.
+  Theory Comput., 2013, 9 (7), pp 3084-3095.
+

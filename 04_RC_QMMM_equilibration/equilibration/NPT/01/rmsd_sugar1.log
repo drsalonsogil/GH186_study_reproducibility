@@ -1,0 +1,81 @@
+
+CPPTRAJ: Trajectory Analysis. V5.1.0
+    ___  ___  ___  ___
+     | \/ | \/ | \/ | 
+    _|_/\_|_/\_|_/\_|_
+
+| Date/time: 10/12/26 13:58:11
+| Available memory: 28.460 GB
+
+INPUT: Reading input from 'rmsd_sugar1.in'
+  [parm system.prmtop]
+	Reading 'system.prmtop' as Amber Topology
+	Radius Set: modified Bondi radii (mbondi)
+  [trajin PeOpgD_QMMM_NPT50.nc]
+	Reading 'PeOpgD_QMMM_NPT50.nc' as Amber NetCDF
+  [reference PeOpgD_min04_TIP3P_oct10_v2.rst7 [MIN04]]
+	Reading 'PeOpgD_min04_TIP3P_oct10_v2.rst7' as Amber Restart
+	Setting active reference for distance-based masks: 'PeOpgD_min04_TIP3P_oct10_v2.rst7'
+  [autoimage]
+    AUTOIMAGE: To box center based on center of mass, anchor is first molecule.
+  [rms Sugar1_noH ref [MIN04] :494-522&!@H= out RMSD_sugar1_noH.dat]
+    RMSD: (:494-522&!@H*), reference is "PeOpgD min04 - TYR314 HH and WAT715 H1 reoriented" (:494-522&!@H*).
+	Best-fit RMSD will be calculated, coords will be rotated and translated.
+  [run]
+---------- RUN BEGIN -------------------------------------------------
+
+PARAMETER FILES (1 total):
+ 0: system.prmtop, 69475 atoms, 20844 res, box: Truncated octahedron, 20318 mol, 20302 solvent
+
+INPUT TRAJECTORIES (1 total):
+ 0: 'PeOpgD_QMMM_NPT50.nc' is a NetCDF AMBER trajectory with coordinates, time, box, Parm system.prmtop (Truncated octahedron box) (reading 86 of 86)
+  Coordinate processing will occur on 86 frames.
+
+REFERENCE FRAMES (1 total):
+    0: [MIN04]:1
+	Active reference frame for distance-based masks is 'PeOpgD min04 - TYR314 HH and WAT715 H1 reoriented'
+
+BEGIN TRAJECTORY PROCESSING:
+.....................................................
+ACTION SETUP FOR PARM 'system.prmtop' (2 actions):
+  0: [autoimage]
+	Original box is truncated octahedron, turning on 'familiar'.
+	Using first molecule as anchor.
+	2 molecules are fixed to anchor: 2 3
+	20315 molecules are mobile.
+  1: [rms Sugar1_noH ref [MIN04] :494-522&!@H= out RMSD_sugar1_noH.dat]
+	Target mask: [:494-522&!@H*](309)
+	Reference topology: system.prmtop
+	Reference mask: [:494-522&!@H*](309)
+----- PeOpgD_QMMM_NPT50.nc (1-86, 1) -----
+ 0% 11% 20% 31% 40% 51% 60% 71% 80% 91% 100% Complete.
+
+Read 86 frames and processed 86 frames.
+TIME: Avg. throughput= 233.3760 frames / second.
+
+ACTION OUTPUT:
+TIME: Analyses took 0.0000 seconds.
+
+DATASETS (1 total):
+	Sugar1_noH "Sugar1_noH" (double, rms), size is 86 (0.688 kB)
+    Total data set memory usage is at least 0.688 kB
+
+DATAFILES (1 total):
+  RMSD_sugar1_noH.dat (Standard Data File):  Sugar1_noH
+
+RUN TIMING:
+TIME:		Init               : 0.0000 s (  0.01%)
+TIME:		Trajectory Process : 0.3685 s ( 99.27%)
+TIME:		Action Post        : 0.0000 s (  0.00%)
+TIME:		Analysis           : 0.0000 s (  0.00%)
+TIME:		Data File Write    : 0.0024 s (  0.64%)
+TIME:		Other              : 0.0003 s (  0.00%)
+TIME:	Run Total 0.3712 s
+---------- RUN END ---------------------------------------------------
+TIME: Total execution time: 0.4693 seconds.
+--------------------------------------------------------------------------------
+To cite CPPTRAJ use:
+Daniel R. Roe and Thomas E. Cheatham, III, "PTRAJ and CPPTRAJ: Software for
+  Processing and Analysis of Molecular Dynamics Trajectory Data". J. Chem.
+  Theory Comput., 2013, 9 (7), pp 3084-3095.
+

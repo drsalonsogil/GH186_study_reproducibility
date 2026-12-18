@@ -1,0 +1,59 @@
+PeOpgD QM/MM umbrella sampling W20 - 7.5 ps - PBE/def2-SVP - QM_eMMa
+# Independent SMD-derived starting structure
+
+&cntrl
+  imin=0,
+  irest=0,
+  ntx=1,
+  ntxo=2,
+
+  nstlim=7500,
+  dt=0.001,
+
+  ntpr=100,
+  ntwx=100,
+  ntwr=100,
+  ioutfm=1,
+
+  ntr=0,
+
+  ntt=3,
+  tempi=300.0,
+  temp0=300.0,
+  gamma_ln=1.0,
+  ig=-1,
+
+  ntb=1,
+  ntp=0,
+
+  ntc=1,
+  ntf=1,
+
+  cut=10.0,
+  iwrap=1,
+
+  ifqnt=1,
+
+  plumed=1,
+  plumedfile='plumed.dat',
+/
+
+&qmmm
+  qmmask='(:258@CB,HB2,HB3,CG,OD1,OD2)|(:317@CB,HB2,HB3,CG,HG2,HG3,CD,HD2,HD3,NE,HE,CZ,NH1,HH11,HH12,NH2,HH21,HH22)|(:346@CB,HB2,HB3,CG,OD1,OD2,HD2)|(:500@C2,H2,O2)|(:501)|(:502)|(:503@C1,H1,O5,C5,H5)|(:520@C3,H3,O3,H3O,C4,H4,O4,H4O)|(:521@C2,H2,O2)|(:522)|(:715)|(:786)',
+  qmcharge=0,
+  spin=1,
+  qm_theory='EXTERN',
+  qmmm_int=1,
+  qmcut=10.0,
+  qm_ewald=0,
+  qmshake=0,
+  writepdb=1,
+  lnk_method=1,
+  adjust_q=2,
+  qxd=.true.,
+/
+
+&tc
+  method='pbe',
+  basis='def2-svp',
+/

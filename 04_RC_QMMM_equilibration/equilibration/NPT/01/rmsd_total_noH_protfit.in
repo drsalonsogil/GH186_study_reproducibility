@@ -1,0 +1,15 @@
+parm system.prmtop
+trajin PeOpgD_QMMM_NPT50.nc
+
+reference PeOpgD_min04_TIP3P_oct10_v2.rst7 [MIN04]
+
+autoimage
+
+# Align trajectory on protein C-alpha atoms
+rms Protein_CA_fit ref [MIN04] :1-493@CA
+
+# Heavy atoms of protein + both carbohydrate chains, no additional fitting
+rms Total_noH_protfit ref [MIN04] :1-529&!@H= nofit out RMSD_total_noH_protein_aligned.dat
+
+run
+quit

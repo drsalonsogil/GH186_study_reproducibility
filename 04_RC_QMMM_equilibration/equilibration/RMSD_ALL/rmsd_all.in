@@ -1,0 +1,54 @@
+parm /home/santi/PeOpgD/newqmmm/equilibration/NPT/01/system.prmtop
+trajin /home/santi/PeOpgD/newqmmm/equilibration/RMSD_ALL/PeOpgD_accepted_combined.nc
+
+reference /home/santi/PeOpgD/newqmmm/equilibration/NPT/01/PeOpgD_min04_TIP3P_oct10_v2.rst7 [MIN04]
+
+# ============================================================
+# 1. Protein C-alpha
+# ============================================================
+autoimage
+rms Protein_CA ref [MIN04] :1-493@CA     out /home/santi/PeOpgD/newqmmm/equilibration/RMSD_ALL/RMSD_protein_CA.dat
+run
+clear actions
+
+# ============================================================
+# 2. Protein heavy atoms
+# ============================================================
+autoimage
+rms Protein_noH ref [MIN04] :1-493&!@H=     out /home/santi/PeOpgD/newqmmm/equilibration/RMSD_ALL/RMSD_protein_noH.dat
+run
+clear actions
+
+# ============================================================
+# 3. Long carbohydrate chain
+# ============================================================
+autoimage
+rms Sugar1_noH ref [MIN04] :494-522&!@H=     out /home/santi/PeOpgD/newqmmm/equilibration/RMSD_ALL/RMSD_sugar1_noH.dat
+run
+clear actions
+
+# ============================================================
+# 4. Short carbohydrate chain
+# ============================================================
+autoimage
+rms Sugar2_noH ref [MIN04] :523-529&!@H=     out /home/santi/PeOpgD/newqmmm/equilibration/RMSD_ALL/RMSD_sugar2_noH.dat
+run
+clear actions
+
+# ============================================================
+# 5. Total solute heavy atoms
+# ============================================================
+autoimage
+rms Total_noH ref [MIN04] :1-529&!@H=     out /home/santi/PeOpgD/newqmmm/equilibration/RMSD_ALL/RMSD_total_noH.dat
+run
+clear actions
+
+# ============================================================
+# 6. Total heavy atoms after protein C-alpha alignment
+# ============================================================
+autoimage
+rms Protein_CA_fit ref [MIN04] :1-493@CA
+rms Total_noH_protfit ref [MIN04] :1-529&!@H= nofit     out /home/santi/PeOpgD/newqmmm/equilibration/RMSD_ALL/RMSD_total_noH_protein_aligned.dat
+run
+
+quit

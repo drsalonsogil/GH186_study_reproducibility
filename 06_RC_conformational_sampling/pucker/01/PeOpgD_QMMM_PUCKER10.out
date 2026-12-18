@@ -1,0 +1,2367 @@
+
+          -------------------------------------------------------
+          Amber 22 SANDER                              2022
+          -------------------------------------------------------
+
+| Run on 11/14/2026 at 10:00:39
+
+|   Executable path: /software/amber22/bin/sander
+| Working directory: /home/santi/PeOpgD/newqmmm/pucker/01
+|          Hostname: tryptophane
+
+  [-O]verwriting output
+
+File Assignments:
+|  MDIN: /home/santi/PeOpgD/newqmmm/pucker/01/qmmm.in                          
+| MDOUT: PeOpgD_QMMM_PUCKER10.out                                              
+|INPCRD: /home/santi/PeOpgD/newqmmm/pucker/01/start.rst7                       
+|  PARM: /home/santi/PeOpgD/newqmmm/pucker/01/system.prmtop                    
+|RESTRT: PeOpgD_QMMM_PUCKER10.rst7                                             
+|  REFC: refc                                                                  
+| MDVEL: mdvel                                                                 
+| MDFRC: mdfrc                                                                 
+|  MDEN: mden                                                                  
+| MDCRD: PeOpgD_QMMM_PUCKER10.nc                                               
+|MDINFO: PeOpgD_QMMM_PUCKER10.mdinfo                                           
+|  MTMD: mtmd                                                                  
+|INPDIP: inpdip                                                                
+|RSTDIP: rstdip                                                                
+|INPTRA: inptraj                                                               
+
+
+ Here is the input file:
+
+PeOpgD QM/MM umbrella sampling W02 - 7.5 ps - PBE/def2-SVP - QM_eMMa           
+# Independent SMD-derived starting structure                                   
+                                                                               
+&cntrl                                                                         
+  imin=0,                                                                      
+  irest=1,                                                                     
+  ntx=5,                                                                       
+  ntxo=2,                                                                      
+                                                                               
+  nstlim=15000,                                                                
+  dt=0.001,                                                                    
+                                                                               
+  ntpr=100,                                                                    
+  ntwx=100,                                                                    
+  ntwr=250,                                                                    
+  ioutfm=1,                                                                    
+                                                                               
+  ntr=0,                                                                       
+                                                                               
+  ntt=3,                                                                       
+  tempi=300.0,                                                                 
+  temp0=300.0,                                                                 
+  gamma_ln=1.0,                                                                
+  ig=-1,                                                                       
+                                                                               
+  ntb=1,                                                                       
+  ntp=0,                                                                       
+                                                                               
+  ntc=1,                                                                       
+  ntf=1,                                                                       
+                                                                               
+  cut=10.0,                                                                    
+  iwrap=1,                                                                     
+                                                                               
+  ifqnt=1,                                                                     
+                                                                               
+  plumed=1,                                                                    
+  plumedfile='plumed.dat',                                                     
+/                                                                              
+                                                                               
+&qmmm                                                                          
+  qmmask='(:258@CB,HB2,HB3,CG,OD1,OD2)|(:346@CB,HB2,HB3,CG,OD1,OD2,HD2)|(:500@C2,H2,O2)|(:501)|(:502)|(:503@C1,H1,O5,C5,H5)|(:520@C3,H3,O3,H3O,C4,H4,O4,H4O)|(:521@C2,H2,O2)|(:522)|(:715)|(:786)',
+  qmcharge=-1,                                                                 
+  spin=1,                                                                      
+  qm_theory='EXTERN',                                                          
+  qmmm_int=1,                                                                  
+  qmcut=10.0,                                                                  
+  qm_ewald=0,                                                                  
+  qmshake=0,                                                                   
+  writepdb=1,                                                                  
+  lnk_method=1,                                                                
+  adjust_q=2,                                                                  
+  qxd=.true.,                                                                  
+/                                                                              
+                                                                               
+&tc                                                                            
+  method='pbe',                                                                
+  basis='def2-svp',                                                            
+/                                                                              
+ PLUMED is on
+
+ PLUMEDfile is plumed.dat                                                                                                                                                                                                                                                      
+
+
+--------------------------------------------------------------------------------
+   1.  RESOURCE   USE: 
+--------------------------------------------------------------------------------
+
+| Flags:                                                                        
+ getting box info from netcdf restart file
+| NetCDF restart box info found
+|Largest sphere to fit in unit cell has radius =    39.058
+| New format PARM file being parsed.
+| Version =    1.000 Date = 09/24/26 Time = 01:23:31
+ NATOM  =   69475 NTYPES =      21 NBONH =   65103 MBONA  =    4497
+ NTHETH =    9567 MTHETA =    6172 NPHIH =   19460 MPHIA  =   18714
+ NHPARM =       0 NPARM  =       0 NNB   =  128971 NRES   =   20844
+ NBONA  =    4497 NTHETA =    6172 NPHIA =   18714 NUMBND =      80
+ NUMANG =     189 NPTRA  =     219 NATYP =      42 NPHB   =       1
+ IFBOX  =       2 NMXRS  =      24 IFCAP =       0 NEXTRA =       0
+ NCOPY  =       0
+
+| CMAP information read from topology file: 
+
+|     Memory Use     Allocated
+|     Real             5172902
+|     Hollerith         229271
+|     Integer          3437325
+|     Max Pairs       40017600
+|     nblistReal        833700
+|     nblist Int       2363779
+|       Total           226801 kbytes
+
+| Note: 1-4 EEL scale factors are being read from the topology file.
+
+| Note: 1-4 VDW scale factors are being read from the topology file.
+| Duplicated    0 dihedrals
+| Duplicated    0 dihedrals
+|CMAP: Reticulating splines.
+LOADING THE QUANTUM ATOMS AS GROUPS
+     Mask (:258@CB,HB2,HB3,CG,OD1,OD2)|(:346@CB,HB2,HB3,CG,OD1,OD2,HD2)|(:500@C2,H2,O2)|(:501)|(:502)|(:503@C1,H1,O5,C5,H5)|(:520@C3,H3,O3,H3O,C4,H4,O4,H4O)|(:521@C2,H2,O2)|(:522)|(:715)|(:786); matches   102 atoms
+
+     BOX TYPE: TRUNCATED OCTAHEDRON
+Note: ig = -1. Setting random seed to   891597 based on wallclock time in microseconds.
+
+--------------------------------------------------------------------------------
+   2.  CONTROL  DATA  FOR  THE  RUN
+--------------------------------------------------------------------------------
+
+default_name                                                                    
+
+General flags:
+     imin    =       0, nmropt  =       0
+
+Nature and format of input:
+     ntx     =       5, irest   =       1, ntrx    =       1
+
+Nature and format of output:
+     ntxo    =       2, ntpr    =     100, ntrx    =       1, ntwr    =     250
+     iwrap   =       1, ntwx    =     100, ntwv    =       0, ntwe    =       0
+     ioutfm  =       1, ntwprt  =       0, idecomp =       0, rbornstat=      0
+
+Potential function:
+     ntf     =       1, ntb     =       1, igb     =       0, nsnb    =      25
+     ipol    =       0, gbsa    =       0, iesp    =       0
+     dielc   =   1.00000, cut     =  10.00000, intdiel =   1.00000
+
+Frozen or restrained atoms:
+     ibelly  =       0, ntr     =       0
+
+Molecular dynamics:
+     nstlim  =     15000, nscm    =      1000, nrespa  =         1
+     t       =   0.00000, dt      =   0.00100, vlimit  =  20.00000
+
+Langevin dynamics temperature regulation:
+     ig      =  891597
+     temp0   = 300.00000, tempi   = 300.00000, gamma_ln=   1.00000
+
+Ewald parameters:
+     verbose =       0, ew_type =       0, nbflag  =       1, use_pme =       1
+     vdwmeth =       1, eedmeth =       1, netfrc  =       1
+     Box X =   95.671   Box Y =   95.671   Box Z =   95.671
+     Alpha =  109.471   Beta  =  109.471   Gamma =  109.471
+     NFFT1 =   96       NFFT2 =   96       NFFT3 =   96
+     Cutoff=   10.000   Tol   =0.100E-04
+     Ewald Coefficient =  0.27511
+     Interpolation order =    4
+
+QMMM options:
+             ifqnt = True       nquant =      102
+              qmgb =        0  qmcharge =       -1   adjust_q =        2
+              spin =        1     qmcut =  10.0000    qmshake =        0
+          qmmm_int =        1
+     lnk_atomic_no =        1   lnk_dis =   1.0900 lnk_method =        1
+          qm_theory =     EXTERN verbosity =        0
+            qmqmdx = Analytical
+          qm_ewald =        0 qm_pme = False 
+|  INFO: Old style inpcrd file read
+
+
+--------------------------------------------------------------------------------
+   3.  ATOMIC COORDINATES AND VELOCITIES
+--------------------------------------------------------------------------------
+
+default_name                                                                    
+ begin time read from input coords =    31.000 ps
+
+ Number of triangulated 3-point waters found:    20300
+
+     Sum of charges from parm topology file =  -0.00000018
+     Forcing neutrality...
+QMMM: ADJUSTING CHARGES
+QMMM: ----------------------------------------------------------------------
+QMMM: adjust_q = 2
+QMMM: Uniformly adjusting the charge of MM atoms to conserve total charge.
+QMMM:                             qm_charge =   -1
+QMMM: QM atom RESP charge sum (inc MM link) =    1.958
+QMMM: Adjusting each MM atom resp charge by =    0.000
+QMMM:          Sum of MM + QM region is now =    0.000
+QMMM: ----------------------------------------------------------------------
+|  # of SOLUTE  degrees of freedom (RNDFP):  208425.
+|  # of SOLVENT degrees of freedom (RNDFS):       0.
+|  QMSHAKE_NOSHAKEMASK_OVERLAP =      0
+|  NDFMIN =  208425.     NUM_NOSHAKE =      0     CORRECTED RNDFP =  208425.
+|  TOTAL # of degrees of freedom (RNDF) =  208425.
+ ---------------------------------------------------
+ APPROXIMATING switch and d/dx switch using CUBIC SPLINE INTERPOLATION
+ using   5000.0 points per unit in tabled values
+ TESTING RELATIVE ERROR over r ranging from 0.0 to cutoff
+| CHECK switch(x): max rel err =   0.2738E-14   at   2.422500
+| CHECK d/dx switch(x): max rel err =   0.8314E-11   at   2.736960
+ ---------------------------------------------------
+| Local SIZE OF NONBOND LIST =   25785296
+| TOTAL SIZE OF NONBOND LIST =   25785296
+
+QMMM: Link Atom Information
+QMMM: ------------------------------------------------------------------------
+QMMM:  nlink =    11                   Link Coords              Resp Charges
+QMMM:    MM(typ)  -  QM(typ)      X         Y         Z         MM        QM
+QMMM:  4097 XC     4099 2C       1.804     0.961    -7.768     0.038    -0.030
+QMMM:  5468 XC     5470 2C       5.449     1.738     0.045     0.034    -0.032
+QMMM:  7944 Cg     7962 Cg       2.178     1.926     5.359     0.384     0.310
+QMMM:  7958 Cg     7962 Cg       1.254     0.421     4.973     0.284     0.310
+QMMM:  8012 Cg     8010 Cg      -3.437     2.546     5.229     0.282     0.225
+QMMM:  8017 Cg     8010 Cg      -4.974     2.892     4.294     0.276     0.225
+QMMM:  8025 Cg     8007 Cg      -4.923     1.779     1.928     0.310     0.384
+QMMM:  8367 Cg     8374 Cg      -4.691    -7.191    -1.775     0.225     0.276
+QMMM:  8382 Cg     8378 Cg      -4.768    -7.074     0.748     0.310     0.284
+QMMM:  8385 Cg     8403 Cg      -4.804    -7.398     3.777     0.384     0.310
+QMMM:  8399 Cg     8403 Cg      -4.443    -7.266     5.539     0.284     0.310
+QMMM: ------------------------------------------------------------------------
+
+  QMMM: QM Region Cartesian Coordinates (*=link atom) 
+  QMMM: QM_NO.   MM_NO.  ATOM         X         Y         Z
+  QMMM:     1     4099      C        1.7683    1.4906   -6.8153
+  QMMM:     2     4100      H        2.7827    1.5030   -6.3990
+  QMMM:     3     4101      H        1.3273    2.4497   -6.9471
+  QMMM:     4     4102      C        0.7515    0.7652   -5.8911
+  QMMM:     5     4103      O       -0.1852    0.0215   -6.3587
+  QMMM:     6     4104      O        0.8998    0.9996   -4.6903
+  QMMM:     7     5470      C        5.0340    2.7202    0.2726
+  QMMM:     8     5471      H        5.3176    3.1358    1.2816
+  QMMM:     9     5472      H        5.3715    3.3907   -0.5484
+  QMMM:    10     5473      C        3.5242    2.7325    0.1820
+  QMMM:    11     5474      O        2.9767    3.3201   -0.7076
+  QMMM:    12     5475      O        2.8992    2.0897    1.1452
+  QMMM:    13     5476      H        1.9197    2.1181    1.1096
+  QMMM:    14     7962      C        1.6211    1.3770    4.5998
+  QMMM:    15     7963      H        2.3405    1.1524    3.6608
+  QMMM:    16     7964      O        0.4643    2.1452    4.1645
+  QMMM:    17     7965      C        0.6465    3.3083    3.5199
+  QMMM:    18     7966      H        1.6424    3.4773    3.1218
+  QMMM:    19     7967      O        0.2232    4.4982    4.2667
+  QMMM:    20     7968      C        0.1761    5.7498    3.5387
+  QMMM:    21     7969      H        1.1056    5.9849    3.0188
+  QMMM:    22     7970      C       -0.0292    6.8086    4.6122
+  QMMM:    23     7971      H       -0.6738    7.5178    4.1145
+  QMMM:    24     7972      H        0.9291    7.2849    5.0224
+  QMMM:    25     7973      O       -0.8191    6.3515    5.7111
+  QMMM:    26     7974      H       -0.3672    5.7126    6.3059
+  QMMM:    27     7975      C       -0.8328    5.6876    2.3814
+  QMMM:    28     7976      H       -1.8959    5.4937    2.8226
+  QMMM:    29     7977      O       -0.8606    6.8776    1.6210
+  QMMM:    30     7978      H       -1.6219    7.5486    1.8399
+  QMMM:    31     7979      C       -0.5377    4.4728    1.5050
+  QMMM:    32     7980      H        0.4473    4.7548    1.0990
+  QMMM:    33     7981      O       -1.5197    4.4433    0.4840
+  QMMM:    34     7982      H       -1.0644    4.4685   -0.4064
+  QMMM:    35     7983      C       -0.3348    3.1864    2.3270
+  QMMM:    36     7984      H       -1.3028    2.8184    2.7327
+  QMMM:    37     7985      O        0.1458    2.1287    1.4431
+  QMMM:    38     7986      C       -0.6602    1.0250    1.1578
+  QMMM:    39     7987      H       -0.9891    0.4538    2.1464
+  QMMM:    40     7988      O        0.2933    0.1297    0.4829
+  QMMM:    41     7989      C        0.3240   -0.2257   -0.8791
+  QMMM:    42     7990      H        0.1848   -1.3289   -1.0261
+  QMMM:    43     7991      C        1.8079   -0.0252   -1.3483
+  QMMM:    44     7992      H        2.1351    1.0079   -1.2472
+  QMMM:    45     7993      H        1.9547   -0.1844   -2.5290
+  QMMM:    46     7994      O        2.6630   -0.8147   -0.6379
+  QMMM:    47     7995      H        2.4302   -1.7698   -0.6358
+  QMMM:    48     7996      C       -0.7598    0.5762   -1.7191
+  QMMM:    49     7997      H       -0.4018    1.7023   -1.7955
+  QMMM:    50     7998      O       -0.8402   -0.0517   -2.9777
+  QMMM:    51     7999      H       -0.1892    0.4300   -3.6744
+  QMMM:    52     8000      C       -2.1179    0.4755   -0.9475
+  QMMM:    53     8001      H       -2.2826   -0.5265   -0.5242
+  QMMM:    54     8002      O       -3.3384    0.8224   -1.6785
+  QMMM:    55     8003      H       -4.0134    0.5424   -1.0288
+  QMMM:    56     8004      C       -1.9403    1.3259    0.3129
+  QMMM:    57     8005      H       -2.0287    2.3846    0.0029
+  QMMM:    58     8006      O       -3.1849    1.0261    1.1532
+  QMMM:    59     8007      C       -3.8607    2.0197    1.8765
+  QMMM:    60     8008      H       -3.7547    3.1191    1.4482
+  QMMM:    61     8009      O       -3.3306    1.9743    3.2401
+  QMMM:    62     8010      C       -3.8841    2.8618    4.2866
+  QMMM:    63     8011      H       -3.5148    3.8668    3.9949
+  QMMM:    64     8374      C       -3.8509   -6.7534   -1.2359
+  QMMM:    65     8375      H       -3.0848   -7.5486   -1.1924
+  QMMM:    66     8376      O       -3.3398   -5.5868   -1.9568
+  QMMM:    67     8377      H       -2.5896   -5.9898   -2.4461
+  QMMM:    68     8378      C       -4.2347   -6.2980    0.1988
+  QMMM:    69     8379      H       -4.8370   -5.3961    0.1196
+  QMMM:    70     8380      O       -2.9823   -5.9301    0.7627
+  QMMM:    71     8381      H       -3.0870   -5.6920    1.7338
+  QMMM:    72     8403      C       -4.5889   -6.7231    4.6049
+  QMMM:    73     8404      H       -5.3715   -5.9460    4.7515
+  QMMM:    74     8405      O       -3.4180   -5.9030    4.4254
+  QMMM:    75     8406      C       -3.3726   -4.5335    4.4932
+  QMMM:    76     8407      H       -4.3804   -4.2004    4.9910
+  QMMM:    77     8408      O       -3.3198   -4.0461    3.1811
+  QMMM:    78     8409      C       -3.4457   -2.5767    3.0290
+  QMMM:    79     8410      H       -4.4703   -2.2454    3.4114
+  QMMM:    80     8411      C       -3.3485   -2.3309    1.5299
+  QMMM:    81     8412      H       -4.0749   -1.3326    1.4929
+  QMMM:    82     8413      H       -3.8768   -3.1282    1.0120
+  QMMM:    83     8414      O       -2.0136   -2.0874    1.1832
+  QMMM:    84     8415      H       -1.7625   -2.9194    0.6014
+  QMMM:    85     8416      C       -2.3331   -1.9877    3.8764
+  QMMM:    86     8417      H       -1.3888   -2.1541    3.4049
+  QMMM:    87     8418      O       -2.4064   -0.5479    3.9159
+  QMMM:    88     8419      H       -2.7248   -0.2635    3.0529
+  QMMM:    89     8420      C       -2.1952   -2.4428    5.2639
+  QMMM:    90     8421      H       -2.9123   -2.0360    5.9680
+  QMMM:    91     8422      O       -0.8832   -1.9956    5.6423
+  QMMM:    92     8423      H       -0.5488   -1.2607    5.0219
+  QMMM:    93     8424      C       -2.1737   -4.0099    5.1755
+  QMMM:    94     8425      H       -1.2490   -4.2216    4.5718
+  QMMM:    95     8426      O       -2.0219   -4.6189    6.5021
+  QMMM:    96     8427      H       -1.2709   -4.1036    6.9471
+  QMMM:    97     9110      O       -2.2041   -2.6122   -3.1171
+  QMMM:    98     9111      H       -1.6632   -3.3068   -3.6268
+  QMMM:    99     9112      H       -1.5212   -1.9765   -2.9707
+  QMMM:   100     9323      O       -1.6424   -3.8602   -0.6050
+  QMMM:   101     9324      H       -2.0636   -3.4683   -1.4242
+  QMMM:   102     9325      H       -2.2066   -4.6821   -0.3130
+  QMMM:   103              *H        1.8039    0.9615   -7.7675
+  QMMM:   104              *H        5.4487    1.7383    0.0448
+  QMMM:   105              *H        2.1777    1.9265    5.3590
+  QMMM:   106              *H        1.2539    0.4209    4.9729
+  QMMM:   107              *H       -3.4370    2.5456    5.2290
+  QMMM:   108              *H       -4.9737    2.8924    4.2935
+  QMMM:   109              *H       -4.9226    1.7794    1.9285
+  QMMM:   110              *H       -4.6912   -7.1908   -1.7751
+  QMMM:   111              *H       -4.7675   -7.0741    0.7483
+  QMMM:   112              *H       -4.8040   -7.3982    3.7766
+  QMMM:   113              *H       -4.4428   -7.2662    5.5385
+
+--------------------------------------------------------------------------------
+  3.1 QM CALCULATION INFO
+--------------------------------------------------------------------------------
+
+| Please also cite the following work for the use of the QM/MM interface:
+
+| A. W. G"otz, M. A. Clark, R. C. Walker
+| "An extensible interface for ab initio QM/MM molecular dynamics simulations
+|  with AMBER"
+| J. Comput. Chem. 35 (2014) 95-108.
+| DOI: 10.1002/jcc.23444
+
+| C. M. Isborn , A. W. G"otz , M. A. Clark , R. C. Walker, T. J. Martinez
+| "Electronic Absorption Spectra from MM and ab initio QM/MM Molecular Dynamics:
+|  Environmental Effects on the Absorption Spectrum of Photoactive Yellow Protein"
+| J. Chem. Theory Comput. 8 (2012) 5092-5106
+| DOI: 10.1021/ct3006826
+
+ Constants for unit conversion taken from
+ Mohr, Taylor, Newell, Rev. Mod. Phys. 80 (2008) 633-730
+ and using the thermochemical calorie (1 cal = 4.184 J):
+
+ A_TO_BOHRS  =  1.889726132873E+00
+ AU_TO_KCAL  =  6.2750946943E+02
+ AU_TO_DEBYE =  2.54174623E+00
+
+   >>> Running QM calculation with TeraChem <<<
+
+| Program terachem found!
+| Executable location: /home/santi/PeOpgD/newqmmm/pucker/01/.qm_emma/bin/terachem
+
+
+| &tc
+|   basis           = DEF2-SVP            
+|   method          = pbe                 
+|   dftd            = no                  
+|   precision       = mixed               
+|   executable      = terachem            
+|   guess           = scr/c0                                                                                                                                                
+|   scrdir          = scr                                                                                                                                                   
+|   keep_scr        = yes                 
+|   cis             = no                  
+|   charge_analysis = NONE                
+|   threall         =   1.00E-11
+|   convthre        =   3.00E-05
+|   maxit           =  100
+|   dftgrid         =    1
+|   ngpus           =    0
+|   cisnumstates    =    1
+|   cistarget       =    1
+|   ntpr            = 100
+|   debug           =  0
+|   dipole          = F
+|   use_template    = F
+| /
+--------------------------------------------------------------------------------
+   4.  RESULTS
+--------------------------------------------------------------------------------
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =      100   TIME(PS) =      31.100  TEMP(K) =   303.32  PRESS =     0.0
+ Etot   =  -2063394.0011  EKtot   =     62814.2672  EPtot      =  -2126208.2682
+ BOND   =     41574.0454  ANGLE   =      4203.8718  DIHED      =      3173.1949
+ 1-4 NB =      2021.3236  1-4 EEL =     25240.6996  VDWAALS    =     35944.2524
+ EELEC  =   -323106.5240  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915628.5367
+ CMAP   =       369.4048
+ Ewald error estimate:   0.1595E-04
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =      200   TIME(PS) =      31.200  TEMP(K) =   302.31  PRESS =     0.0
+ Etot   =  -2063427.0458  EKtot   =     62605.5787  EPtot      =  -2126032.6245
+ BOND   =     41473.7785  ANGLE   =      4200.9515  DIHED      =      3118.0410
+ 1-4 NB =      1956.5718  1-4 EEL =     25195.9224  VDWAALS    =     35970.2442
+ EELEC  =   -322646.0643  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915677.3844
+ CMAP   =       375.3148
+ Ewald error estimate:   0.1635E-04
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =      300   TIME(PS) =      31.300  TEMP(K) =   301.58  PRESS =     0.0
+ Etot   =  -2063459.2118  EKtot   =     62454.8190  EPtot      =  -2125914.0308
+ BOND   =     41921.2423  ANGLE   =      4328.1642  DIHED      =      3118.1656
+ 1-4 NB =      1978.6447  1-4 EEL =     25094.8986  VDWAALS    =     36606.9876
+ EELEC  =   -323614.2481  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915712.6139
+ CMAP   =       364.7281
+ Ewald error estimate:   0.2911E-04
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =      400   TIME(PS) =      31.400  TEMP(K) =   299.61  PRESS =     0.0
+ Etot   =  -2063605.2707  EKtot   =     62045.5328  EPtot      =  -2125650.8034
+ BOND   =     41223.7933  ANGLE   =      4326.1302  DIHED      =      3169.3341
+ 1-4 NB =      1958.6670  1-4 EEL =     25184.3288  VDWAALS    =     36038.1811
+ EELEC  =   -322100.3006  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915802.4903
+ CMAP   =       351.5531
+ Ewald error estimate:   0.2777E-04
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =      500   TIME(PS) =      31.500  TEMP(K) =   300.75  PRESS =     0.0
+ Etot   =  -2063602.3527  EKtot   =     62282.2567  EPtot      =  -2125884.6094
+ BOND   =     41430.4190  ANGLE   =      4276.8216  DIHED      =      3157.3223
+ 1-4 NB =      1989.0799  1-4 EEL =     25196.2556  VDWAALS    =     35859.2049
+ EELEC  =   -322463.6218  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915672.0273
+ CMAP   =       341.9365
+ Ewald error estimate:   0.4200E-04
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =      600   TIME(PS) =      31.600  TEMP(K) =   300.44  PRESS =     0.0
+ Etot   =  -2063566.0304  EKtot   =     62219.0913  EPtot      =  -2125785.1217
+ BOND   =     41613.6517  ANGLE   =      4353.6477  DIHED      =      3122.5830
+ 1-4 NB =      1975.6996  1-4 EEL =     25166.0938  VDWAALS    =     36188.2312
+ EELEC  =   -322861.5079  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915695.5474
+ CMAP   =       352.0266
+ Ewald error estimate:   0.3849E-04
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =      700   TIME(PS) =      31.700  TEMP(K) =   301.65  PRESS =     0.0
+ Etot   =  -2063429.5705  EKtot   =     62469.5560  EPtot      =  -2125899.1265
+ BOND   =     41721.6518  ANGLE   =      4308.6650  DIHED      =      3164.9004
+ 1-4 NB =      1963.5961  1-4 EEL =     25173.8470  VDWAALS    =     36475.6276
+ EELEC  =   -323389.8389  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915666.7210
+ CMAP   =       349.1454
+ Ewald error estimate:   0.3136E-04
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =      800   TIME(PS) =      31.800  TEMP(K) =   300.77  PRESS =     0.0
+ Etot   =  -2063635.4757  EKtot   =     62286.1905  EPtot      =  -2125921.6662
+ BOND   =     41353.4319  ANGLE   =      4265.1388  DIHED      =      3128.0966
+ 1-4 NB =      2015.0424  1-4 EEL =     25288.4111  VDWAALS    =     36271.4707
+ EELEC  =   -322887.7111  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915714.5710
+ CMAP   =       359.0243
+ Ewald error estimate:   0.8356E-05
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =      900   TIME(PS) =      31.900  TEMP(K) =   300.05  PRESS =     0.0
+ Etot   =  -2063797.5348  EKtot   =     62138.3106  EPtot      =  -2125935.8454
+ BOND   =     41849.1995  ANGLE   =      4235.5770  DIHED      =      3123.4414
+ 1-4 NB =      1948.3531  1-4 EEL =     25107.9481  VDWAALS    =     36119.2510
+ EELEC  =   -322930.0412  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915756.0362
+ CMAP   =       366.4619
+ Ewald error estimate:   0.9870E-05
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =     1000   TIME(PS) =      32.000  TEMP(K) =   300.58  PRESS =     0.0
+ Etot   =  -2063838.1040  EKtot   =     62247.0771  EPtot      =  -2126085.1811
+ BOND   =     41025.8933  ANGLE   =      4344.8137  DIHED      =      3114.7162
+ 1-4 NB =      1977.9301  1-4 EEL =     25190.1170  VDWAALS    =     36002.0158
+ EELEC  =   -322429.8589  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915675.3828
+ CMAP   =       364.5745
+ Ewald error estimate:   0.4187E-04
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =     1100   TIME(PS) =      32.100  TEMP(K) =   300.24  PRESS =     0.0
+ Etot   =  -2063930.0369  EKtot   =     62176.6730  EPtot      =  -2126106.7099
+ BOND   =     41371.1230  ANGLE   =      4342.7736  DIHED      =      3135.6046
+ 1-4 NB =      1965.7564  1-4 EEL =     25172.1960  VDWAALS    =     35827.3333
+ EELEC  =   -322485.8803  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915791.8753
+ CMAP   =       356.2588
+ Ewald error estimate:   0.4910E-04
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =     1200   TIME(PS) =      32.200  TEMP(K) =   298.95  PRESS =     0.0
+ Etot   =  -2063758.4984  EKtot   =     61908.9718  EPtot      =  -2125667.4702
+ BOND   =     41222.4348  ANGLE   =      4358.1065  DIHED      =      3166.7991
+ 1-4 NB =      1977.3223  1-4 EEL =     25166.1893  VDWAALS    =     35772.1909
+ EELEC  =   -322008.4547  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915676.2026
+ CMAP   =       354.1443
+ Ewald error estimate:   0.4054E-04
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =     1300   TIME(PS) =      32.300  TEMP(K) =   300.09  PRESS =     0.0
+ Etot   =  -2063664.0315  EKtot   =     62146.1685  EPtot      =  -2125810.2000
+ BOND   =     41372.9078  ANGLE   =      4271.8573  DIHED      =      3157.2891
+ 1-4 NB =      1944.7815  1-4 EEL =     25074.6212  VDWAALS    =     35724.2784
+ EELEC  =   -322028.7459  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915685.8722
+ CMAP   =       358.6829
+ Ewald error estimate:   0.7997E-04
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =     1400   TIME(PS) =      32.400  TEMP(K) =   300.64  PRESS =     0.0
+ Etot   =  -2063562.7396  EKtot   =     62260.1395  EPtot      =  -2125822.8791
+ BOND   =     41387.3975  ANGLE   =      4312.6886  DIHED      =      3121.5667
+ 1-4 NB =      1979.0155  1-4 EEL =     25126.4001  VDWAALS    =     36029.5777
+ EELEC  =   -322437.7653  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915684.2793
+ CMAP   =       342.5194
+ Ewald error estimate:   0.2559E-04
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =     1500   TIME(PS) =      32.500  TEMP(K) =   300.61  PRESS =     0.0
+ Etot   =  -2063644.0854  EKtot   =     62254.0894  EPtot      =  -2125898.1747
+ BOND   =     41642.6232  ANGLE   =      4260.1615  DIHED      =      3160.3967
+ 1-4 NB =      1990.9282  1-4 EEL =     25204.0667  VDWAALS    =     36494.8208
+ EELEC  =   -323314.4416  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915690.6433
+ CMAP   =       353.9131
+ Ewald error estimate:   0.1141E-03
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =     1600   TIME(PS) =      32.600  TEMP(K) =   302.09  PRESS =     0.0
+ Etot   =  -2063848.9538  EKtot   =     62560.4466  EPtot      =  -2126409.4005
+ BOND   =     41266.6948  ANGLE   =      4212.5328  DIHED      =      3193.4929
+ 1-4 NB =      1990.9549  1-4 EEL =     25213.2517  VDWAALS    =     35880.9487
+ EELEC  =   -322782.3019  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915740.1008
+ CMAP   =       355.1263
+ Ewald error estimate:   0.4152E-04
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =     1700   TIME(PS) =      32.700  TEMP(K) =   300.19  PRESS =     0.0
+ Etot   =  -2063602.1746  EKtot   =     62165.7245  EPtot      =  -2125767.8991
+ BOND   =     41643.3121  ANGLE   =      4343.0185  DIHED      =      3131.3641
+ 1-4 NB =      1982.7168  1-4 EEL =     25178.8019  VDWAALS    =     36358.3937
+ EELEC  =   -322999.8709  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915762.5604
+ CMAP   =       356.9250
+ Ewald error estimate:   0.3448E-04
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =     1800   TIME(PS) =      32.800  TEMP(K) =   301.23  PRESS =     0.0
+ Etot   =  -2063681.6211  EKtot   =     62382.4333  EPtot      =  -2126064.0544
+ BOND   =     41119.3378  ANGLE   =      4277.4840  DIHED      =      3168.9573
+ 1-4 NB =      1964.9823  1-4 EEL =     25209.1983  VDWAALS    =     36437.3429
+ EELEC  =   -322898.3291  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915693.4091
+ CMAP   =       350.3811
+ Ewald error estimate:   0.3134E-04
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =     1900   TIME(PS) =      32.900  TEMP(K) =   301.26  PRESS =     0.0
+ Etot   =  -2063563.5069  EKtot   =     62388.1811  EPtot      =  -2125951.6880
+ BOND   =     41440.4654  ANGLE   =      4382.8328  DIHED      =      3186.7762
+ 1-4 NB =      1975.9569  1-4 EEL =     25141.6004  VDWAALS    =     36527.7602
+ EELEC  =   -323325.5771  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915631.3709
+ CMAP   =       349.8682
+ Ewald error estimate:   0.1092E-04
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =     2000   TIME(PS) =      33.000  TEMP(K) =   300.34  PRESS =     0.0
+ Etot   =  -2063592.4187  EKtot   =     62198.3004  EPtot      =  -2125790.7191
+ BOND   =     41559.4871  ANGLE   =      4232.0421  DIHED      =      3173.4527
+ 1-4 NB =      1971.2184  1-4 EEL =     25183.3020  VDWAALS    =     36362.8916
+ EELEC  =   -322941.4038  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915681.4346
+ CMAP   =       349.7254
+ Ewald error estimate:   0.8940E-05
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =     2100   TIME(PS) =      33.100  TEMP(K) =   300.81  PRESS =     0.0
+ Etot   =  -2063438.0429  EKtot   =     62294.1459  EPtot      =  -2125732.1888
+ BOND   =     41279.5650  ANGLE   =      4296.7262  DIHED      =      3151.3728
+ 1-4 NB =      1957.7163  1-4 EEL =     25106.1951  VDWAALS    =     36341.2239
+ EELEC  =   -322558.8387  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915649.4587
+ CMAP   =       343.3093
+ Ewald error estimate:   0.8035E-04
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =     2200   TIME(PS) =      33.200  TEMP(K) =   301.37  PRESS =     0.0
+ Etot   =  -2063657.2141  EKtot   =     62411.1240  EPtot      =  -2126068.3381
+ BOND   =     41619.9521  ANGLE   =      4240.9907  DIHED      =      3164.7952
+ 1-4 NB =      1980.5389  1-4 EEL =     25147.8201  VDWAALS    =     35689.8989
+ EELEC  =   -322626.3012  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915648.3672
+ CMAP   =       362.3342
+ Ewald error estimate:   0.2495E-04
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =     2300   TIME(PS) =      33.300  TEMP(K) =   301.14  PRESS =     0.0
+ Etot   =  -2063675.0810  EKtot   =     62363.4760  EPtot      =  -2126038.5569
+ BOND   =     41016.6136  ANGLE   =      4292.9184  DIHED      =      3177.0535
+ 1-4 NB =      1985.8428  1-4 EEL =     25284.2272  VDWAALS    =     35992.5815
+ EELEC  =   -322371.2935  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915775.3450
+ CMAP   =       358.8446
+ Ewald error estimate:   0.5377E-05
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =     2400   TIME(PS) =      33.400  TEMP(K) =   299.43  PRESS =     0.0
+ Etot   =  -2063587.0534  EKtot   =     62009.6743  EPtot      =  -2125596.7276
+ BOND   =     41456.0075  ANGLE   =      4298.8622  DIHED      =      3139.6145
+ 1-4 NB =      1945.2514  1-4 EEL =     25055.6636  VDWAALS    =     36214.9529
+ EELEC  =   -322477.6269  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915597.8555
+ CMAP   =       368.4026
+ Ewald error estimate:   0.6733E-04
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =     2500   TIME(PS) =      33.500  TEMP(K) =   301.99  PRESS =     0.0
+ Etot   =  -2063999.9619  EKtot   =     62538.6549  EPtot      =  -2126538.6168
+ BOND   =     41184.1228  ANGLE   =      4336.6804  DIHED      =      3153.2064
+ 1-4 NB =      1980.4183  1-4 EEL =     25209.1975  VDWAALS    =     36216.0051
+ EELEC  =   -323240.2644  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915730.0519
+ CMAP   =       352.0691
+ Ewald error estimate:   0.5161E-05
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =     2600   TIME(PS) =      33.600  TEMP(K) =   299.86  PRESS =     0.0
+ Etot   =  -2063874.1309  EKtot   =     62098.5725  EPtot      =  -2125972.7033
+ BOND   =     41417.4825  ANGLE   =      4328.5740  DIHED      =      3129.1265
+ 1-4 NB =      1971.8056  1-4 EEL =     25185.4482  VDWAALS    =     36230.5642
+ EELEC  =   -322874.7435  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915714.5326
+ CMAP   =       353.5717
+ Ewald error estimate:   0.5181E-04
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =     2700   TIME(PS) =      33.700  TEMP(K) =   300.03  PRESS =     0.0
+ Etot   =  -2063716.4841  EKtot   =     62134.1376  EPtot      =  -2125850.6217
+ BOND   =     41464.4472  ANGLE   =      4308.2747  DIHED      =      3149.7783
+ 1-4 NB =      1952.2959  1-4 EEL =     25097.1207  VDWAALS    =     36431.9194
+ EELEC  =   -322949.1836  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915661.3416
+ CMAP   =       356.0673
+ Ewald error estimate:   0.4541E-04
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =     2800   TIME(PS) =      33.800  TEMP(K) =   299.20  PRESS =     0.0
+ Etot   =  -2063988.3551  EKtot   =     61960.4229  EPtot      =  -2125948.7780
+ BOND   =     41482.7815  ANGLE   =      4276.1278  DIHED      =      3172.2402
+ 1-4 NB =      1972.7600  1-4 EEL =     25152.8607  VDWAALS    =     36186.2026
+ EELEC  =   -322861.2009  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915694.3739
+ CMAP   =       363.8240
+ Ewald error estimate:   0.6971E-04
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =     2900   TIME(PS) =      33.900  TEMP(K) =   301.24  PRESS =     0.0
+ Etot   =  -2063972.7705  EKtot   =     62384.7420  EPtot      =  -2126357.5125
+ BOND   =     40833.9125  ANGLE   =      4251.2432  DIHED      =      3143.8358
+ 1-4 NB =      1977.7869  1-4 EEL =     25214.7311  VDWAALS    =     36250.8150
+ EELEC  =   -322661.8889  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915712.7908
+ CMAP   =       344.8426
+ Ewald error estimate:   0.5400E-04
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =     3000   TIME(PS) =      34.000  TEMP(K) =   301.31  PRESS =     0.0
+ Etot   =  -2063781.8368  EKtot   =     62397.7350  EPtot      =  -2126179.5718
+ BOND   =     41457.2270  ANGLE   =      4304.3828  DIHED      =      3114.7606
+ 1-4 NB =      1967.4346  1-4 EEL =     25080.6378  VDWAALS    =     35890.4412
+ EELEC  =   -322691.3076  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915660.7696
+ CMAP   =       357.6214
+ Ewald error estimate:   0.1186E-04
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =     3100   TIME(PS) =      34.100  TEMP(K) =   301.63  PRESS =     0.0
+ Etot   =  -2063641.5670  EKtot   =     62464.3253  EPtot      =  -2126105.8922
+ BOND   =     41114.3940  ANGLE   =      4240.8178  DIHED      =      3119.0035
+ 1-4 NB =      1961.7078  1-4 EEL =     25135.0060  VDWAALS    =     36269.4754
+ EELEC  =   -322539.1430  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915778.7522
+ CMAP   =       371.5985
+ Ewald error estimate:   0.8593E-05
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =     3200   TIME(PS) =      34.200  TEMP(K) =   301.06  PRESS =     0.0
+ Etot   =  -2063614.2656  EKtot   =     62345.8575  EPtot      =  -2125960.1230
+ BOND   =     41030.4889  ANGLE   =      4276.2674  DIHED      =      3173.2146
+ 1-4 NB =      1930.1896  1-4 EEL =     25162.8362  VDWAALS    =     36287.3643
+ EELEC  =   -322496.6255  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915689.7493
+ CMAP   =       365.8907
+ Ewald error estimate:   0.5013E-04
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =     3300   TIME(PS) =      34.300  TEMP(K) =   301.03  PRESS =     0.0
+ Etot   =  -2063591.8931  EKtot   =     62340.4396  EPtot      =  -2125932.3327
+ BOND   =     41496.9914  ANGLE   =      4280.3258  DIHED      =      3159.8744
+ 1-4 NB =      1972.3854  1-4 EEL =     25161.3984  VDWAALS    =     36286.3790
+ EELEC  =   -322932.5327  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915710.1082
+ CMAP   =       352.9538
+ Ewald error estimate:   0.1375E-04
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =     3400   TIME(PS) =      34.400  TEMP(K) =   301.12  PRESS =     0.0
+ Etot   =  -2063702.3190  EKtot   =     62359.8046  EPtot      =  -2126062.1236
+ BOND   =     41091.7480  ANGLE   =      4309.3984  DIHED      =      3191.7728
+ 1-4 NB =      1954.5574  1-4 EEL =     25062.0838  VDWAALS    =     35725.2400
+ EELEC  =   -321995.2986  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915754.5468
+ CMAP   =       352.9215
+ Ewald error estimate:   0.5754E-05
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =     3500   TIME(PS) =      34.500  TEMP(K) =   299.49  PRESS =     0.0
+ Etot   =  -2063585.5811  EKtot   =     62020.4248  EPtot      =  -2125606.0059
+ BOND   =     41394.9938  ANGLE   =      4217.7679  DIHED      =      3180.6937
+ 1-4 NB =      1940.0098  1-4 EEL =     25225.4369  VDWAALS    =     35901.7121
+ EELEC  =   -322165.1970  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915649.2613
+ CMAP   =       347.8382
+ Ewald error estimate:   0.1295E-04
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =     3600   TIME(PS) =      34.600  TEMP(K) =   300.77  PRESS =     0.0
+ Etot   =  -2063626.0834  EKtot   =     62286.9812  EPtot      =  -2125913.0646
+ BOND   =     41036.5386  ANGLE   =      4385.5390  DIHED      =      3146.0596
+ 1-4 NB =      1977.0482  1-4 EEL =     25179.0960  VDWAALS    =     36463.6705
+ EELEC  =   -322671.8154  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915780.3058
+ CMAP   =       351.1045
+ Ewald error estimate:   0.7136E-04
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =     3700   TIME(PS) =      34.700  TEMP(K) =   299.74  PRESS =     0.0
+ Etot   =  -2063592.1668  EKtot   =     62072.4113  EPtot      =  -2125664.5781
+ BOND   =     41539.7480  ANGLE   =      4309.3077  DIHED      =      3143.4570
+ 1-4 NB =      1948.5775  1-4 EEL =     25124.9801  VDWAALS    =     36149.2471
+ EELEC  =   -322503.6642  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915729.2026
+ CMAP   =       352.9714
+ Ewald error estimate:   0.2373E-04
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =     3800   TIME(PS) =      34.800  TEMP(K) =   300.94  PRESS =     0.0
+ Etot   =  -2063358.8475  EKtot   =     62322.1642  EPtot      =  -2125681.0118
+ BOND   =     41070.1693  ANGLE   =      4233.0314  DIHED      =      3209.8511
+ 1-4 NB =      1989.6493  1-4 EEL =     25160.0444  VDWAALS    =     36414.7369
+ EELEC  =   -322312.0384  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915790.4576
+ CMAP   =       344.0018
+ Ewald error estimate:   0.7959E-05
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =     3900   TIME(PS) =      34.900  TEMP(K) =   300.63  PRESS =     0.0
+ Etot   =  -2063439.8165  EKtot   =     62257.3187  EPtot      =  -2125697.1351
+ BOND   =     41475.5436  ANGLE   =      4281.0856  DIHED      =      3162.7350
+ 1-4 NB =      1983.0048  1-4 EEL =     25167.4015  VDWAALS    =     36139.4951
+ EELEC  =   -322606.8071  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915650.5827
+ CMAP   =       350.9891
+ Ewald error estimate:   0.9079E-04
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =     4000   TIME(PS) =      35.000  TEMP(K) =   300.25  PRESS =     0.0
+ Etot   =  -2063678.7095  EKtot   =     62179.7352  EPtot      =  -2125858.4447
+ BOND   =     40930.1908  ANGLE   =      4321.8738  DIHED      =      3161.1166
+ 1-4 NB =      1948.9130  1-4 EEL =     25062.3501  VDWAALS    =     35739.3607
+ EELEC  =   -321741.2276  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915633.7895
+ CMAP   =       352.7674
+ Ewald error estimate:   0.3970E-04
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =     4100   TIME(PS) =      35.100  TEMP(K) =   301.24  PRESS =     0.0
+ Etot   =  -2063838.8976  EKtot   =     62382.9174  EPtot      =  -2126221.8150
+ BOND   =     41819.5500  ANGLE   =      4381.4614  DIHED      =      3146.8737
+ 1-4 NB =      1990.7909  1-4 EEL =     25177.7966  VDWAALS    =     36082.2299
+ EELEC  =   -323408.0198  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915748.4655
+ CMAP   =       335.9678
+ Ewald error estimate:   0.5522E-05
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =     4200   TIME(PS) =      35.200  TEMP(K) =   301.13  PRESS =     0.0
+ Etot   =  -2063665.0166  EKtot   =     62360.0684  EPtot      =  -2126025.0851
+ BOND   =     41168.0707  ANGLE   =      4302.4775  DIHED      =      3159.5174
+ 1-4 NB =      1943.7936  1-4 EEL =     25034.3239  VDWAALS    =     36589.4413
+ EELEC  =   -322948.4543  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915630.3866
+ CMAP   =       356.1316
+ Ewald error estimate:   0.2270E-04
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =     4300   TIME(PS) =      35.300  TEMP(K) =   300.81  PRESS =     0.0
+ Etot   =  -2063752.6234  EKtot   =     62294.4106  EPtot      =  -2126047.0340
+ BOND   =     41348.8474  ANGLE   =      4331.8404  DIHED      =      3119.6272
+ 1-4 NB =      1970.0031  1-4 EEL =     25129.6458  VDWAALS    =     36226.8740
+ EELEC  =   -322847.1106  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915694.9681
+ CMAP   =       368.2068
+ Ewald error estimate:   0.2325E-04
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =     4400   TIME(PS) =      35.400  TEMP(K) =   300.90  PRESS =     0.0
+ Etot   =  -2063751.4971  EKtot   =     62314.1761  EPtot      =  -2126065.6732
+ BOND   =     40826.5118  ANGLE   =      4377.3465  DIHED      =      3163.5278
+ 1-4 NB =      2010.2189  1-4 EEL =     25102.5215  VDWAALS    =     36135.0681
+ EELEC  =   -322322.2331  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915730.8652
+ CMAP   =       372.2303
+ Ewald error estimate:   0.9069E-04
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =     4500   TIME(PS) =      35.500  TEMP(K) =   300.17  PRESS =     0.0
+ Etot   =  -2063753.8282  EKtot   =     62161.2501  EPtot      =  -2125915.0783
+ BOND   =     41204.6918  ANGLE   =      4357.9487  DIHED      =      3151.0363
+ 1-4 NB =      1921.4247  1-4 EEL =     25080.7431  VDWAALS    =     36221.4673
+ EELEC  =   -322521.7321  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915712.7269
+ CMAP   =       382.0689
+ Ewald error estimate:   0.4391E-05
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =     4600   TIME(PS) =      35.600  TEMP(K) =   301.07  PRESS =     0.0
+ Etot   =  -2063781.6083  EKtot   =     62349.2021  EPtot      =  -2126130.8104
+ BOND   =     41223.3620  ANGLE   =      4379.3573  DIHED      =      3165.4665
+ 1-4 NB =      1974.6004  1-4 EEL =     25175.4947  VDWAALS    =     36073.7911
+ EELEC  =   -322859.0202  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915642.5159
+ CMAP   =       378.6537
+ Ewald error estimate:   0.8455E-05
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =     4700   TIME(PS) =      35.700  TEMP(K) =   299.54  PRESS =     0.0
+ Etot   =  -2063725.0799  EKtot   =     62032.5331  EPtot      =  -2125757.6131
+ BOND   =     41525.0098  ANGLE   =      4329.2614  DIHED      =      3155.1220
+ 1-4 NB =      1987.9000  1-4 EEL =     25065.1098  VDWAALS    =     36019.0202
+ EELEC  =   -322550.1767  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915668.7174
+ CMAP   =       379.8579
+ Ewald error estimate:   0.1103E-04
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =     4800   TIME(PS) =      35.800  TEMP(K) =   300.38  PRESS =     0.0
+ Etot   =  -2063704.7503  EKtot   =     62205.2245  EPtot      =  -2125909.9748
+ BOND   =     40706.9466  ANGLE   =      4300.3245  DIHED      =      3174.1719
+ 1-4 NB =      1961.8615  1-4 EEL =     25165.7005  VDWAALS    =     35298.2360
+ EELEC  =   -321204.8890  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915667.0867
+ CMAP   =       354.7598
+ Ewald error estimate:   0.2367E-04
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =     4900   TIME(PS) =      35.900  TEMP(K) =   299.73  PRESS =     0.0
+ Etot   =  -2063529.4939  EKtot   =     62070.4276  EPtot      =  -2125599.9214
+ BOND   =     41779.1965  ANGLE   =      4296.9655  DIHED      =      3139.0936
+ 1-4 NB =      2001.0012  1-4 EEL =     25162.0578  VDWAALS    =     35864.3124
+ EELEC  =   -322463.7731  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915730.7437
+ CMAP   =       351.9683
+ Ewald error estimate:   0.6461E-04
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =     5000   TIME(PS) =      36.000  TEMP(K) =   301.14  PRESS =     0.0
+ Etot   =  -2063813.5490  EKtot   =     62363.3719  EPtot      =  -2126176.9209
+ BOND   =     40961.4572  ANGLE   =      4235.6136  DIHED      =      3146.6340
+ 1-4 NB =      2005.3838  1-4 EEL =     25246.4271  VDWAALS    =     35970.4484
+ EELEC  =   -322297.0972  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915797.8967
+ CMAP   =       352.1089
+ Ewald error estimate:   0.6267E-04
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =     5100   TIME(PS) =      36.100  TEMP(K) =   299.94  PRESS =     0.0
+ Etot   =  -2063788.8394  EKtot   =     62114.3562  EPtot      =  -2125903.1956
+ BOND   =     40984.1112  ANGLE   =      4349.4522  DIHED      =      3190.1147
+ 1-4 NB =      1988.9198  1-4 EEL =     25251.1727  VDWAALS    =     35720.9466
+ EELEC  =   -321949.5701  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915798.5659
+ CMAP   =       360.2231
+ Ewald error estimate:   0.6041E-04
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =     5200   TIME(PS) =      36.200  TEMP(K) =   300.31  PRESS =     0.0
+ Etot   =  -2063752.7525  EKtot   =     62191.0519  EPtot      =  -2125943.8043
+ BOND   =     41341.2291  ANGLE   =      4301.9207  DIHED      =      3185.1471
+ 1-4 NB =      1958.2632  1-4 EEL =     25235.0937  VDWAALS    =     36337.7587
+ EELEC  =   -322921.8703  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915754.4326
+ CMAP   =       373.0861
+ Ewald error estimate:   0.3953E-05
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =     5300   TIME(PS) =      36.300  TEMP(K) =   300.55  PRESS =     0.0
+ Etot   =  -2063622.9291  EKtot   =     62240.0735  EPtot      =  -2125863.0027
+ BOND   =     41217.3028  ANGLE   =      4313.1284  DIHED      =      3166.4674
+ 1-4 NB =      1986.3272  1-4 EEL =     25156.9570  VDWAALS    =     36108.7806
+ EELEC  =   -322547.0538  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915630.0313
+ CMAP   =       365.1191
+ Ewald error estimate:   0.1911E-04
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =     5400   TIME(PS) =      36.400  TEMP(K) =   300.82  PRESS =     0.0
+ Etot   =  -2063454.6467  EKtot   =     62296.5358  EPtot      =  -2125751.1825
+ BOND   =     41308.3591  ANGLE   =      4199.4079  DIHED      =      3191.6625
+ 1-4 NB =      1979.3509  1-4 EEL =     25159.7865  VDWAALS    =     36298.3664
+ EELEC  =   -322647.4063  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915611.3275
+ CMAP   =       370.6180
+ Ewald error estimate:   0.2236E-04
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =     5500   TIME(PS) =      36.500  TEMP(K) =   299.73  PRESS =     0.0
+ Etot   =  -2063594.2659  EKtot   =     62071.2742  EPtot      =  -2125665.5400
+ BOND   =     41481.7125  ANGLE   =      4298.0876  DIHED      =      3141.7148
+ 1-4 NB =      1961.7711  1-4 EEL =     25149.9146  VDWAALS    =     36073.5822
+ EELEC  =   -322355.9629  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915781.0788
+ CMAP   =       364.7190
+ Ewald error estimate:   0.3902E-04
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =     5600   TIME(PS) =      36.600  TEMP(K) =   301.77  PRESS =     0.0
+ Etot   =  -2063737.5571  EKtot   =     62493.2204  EPtot      =  -2126230.7775
+ BOND   =     40896.6253  ANGLE   =      4306.3208  DIHED      =      3133.2409
+ 1-4 NB =      1985.6232  1-4 EEL =     25242.5242  VDWAALS    =     36167.7395
+ EELEC  =   -322659.0448  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915658.4932
+ CMAP   =       354.6867
+ Ewald error estimate:   0.1370E-04
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =     5700   TIME(PS) =      36.700  TEMP(K) =   299.83  PRESS =     0.0
+ Etot   =  -2063661.9626  EKtot   =     62092.1501  EPtot      =  -2125754.1127
+ BOND   =     41529.5740  ANGLE   =      4277.7643  DIHED      =      3197.9111
+ 1-4 NB =      1986.2190  1-4 EEL =     25189.1886  VDWAALS    =     35829.3920
+ EELEC  =   -322478.9683  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915653.6963
+ CMAP   =       368.5030
+ Ewald error estimate:   0.6545E-04
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =     5800   TIME(PS) =      36.800  TEMP(K) =   299.43  PRESS =     0.0
+ Etot   =  -2063689.2165  EKtot   =     62008.3480  EPtot      =  -2125697.5644
+ BOND   =     40955.3584  ANGLE   =      4369.2442  DIHED      =      3203.6976
+ 1-4 NB =      1963.2925  1-4 EEL =     25115.0583  VDWAALS    =     35613.0941
+ EELEC  =   -321704.7396  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915574.8834
+ CMAP   =       362.3136
+ Ewald error estimate:   0.1641E-04
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =     5900   TIME(PS) =      36.900  TEMP(K) =   300.98  PRESS =     0.0
+ Etot   =  -2063826.9863  EKtot   =     62330.3773  EPtot      =  -2126157.3636
+ BOND   =     41626.9156  ANGLE   =      4300.3470  DIHED      =      3195.1828
+ 1-4 NB =      1963.5718  1-4 EEL =     25194.3265  VDWAALS    =     36414.5473
+ EELEC  =   -323542.0741  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915677.5568
+ CMAP   =       367.3763
+ Ewald error estimate:   0.1601E-04
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =     6000   TIME(PS) =      37.000  TEMP(K) =   301.61  PRESS =     0.0
+ Etot   =  -2063853.5951  EKtot   =     62461.1155  EPtot      =  -2126314.7106
+ BOND   =     41047.1940  ANGLE   =      4320.4260  DIHED      =      3178.1921
+ 1-4 NB =      1951.9585  1-4 EEL =     25197.8155  VDWAALS    =     36112.9996
+ EELEC  =   -322872.8942  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915624.6032
+ CMAP   =       374.2012
+ Ewald error estimate:   0.2970E-04
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =     6100   TIME(PS) =      37.100  TEMP(K) =   299.48  PRESS =     0.0
+ Etot   =  -2064029.4128  EKtot   =     62019.6016  EPtot      =  -2126049.0144
+ BOND   =     41737.1381  ANGLE   =      4366.5642  DIHED      =      3174.6485
+ 1-4 NB =      1960.3110  1-4 EEL =     25171.3313  VDWAALS    =     36376.9133
+ EELEC  =   -323478.1696  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915711.4328
+ CMAP   =       353.6817
+ Ewald error estimate:   0.4577E-04
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =     6200   TIME(PS) =      37.200  TEMP(K) =   300.84  PRESS =     0.0
+ Etot   =  -2064088.3634  EKtot   =     62300.9604  EPtot      =  -2126389.3237
+ BOND   =     40960.3124  ANGLE   =      4230.5087  DIHED      =      3153.9709
+ 1-4 NB =      1948.1741  1-4 EEL =     25216.1394  VDWAALS    =     36325.1707
+ EELEC  =   -322930.1227  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915655.5737
+ CMAP   =       362.0964
+ Ewald error estimate:   0.3517E-04
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =     6300   TIME(PS) =      37.300  TEMP(K) =   299.46  PRESS =     0.0
+ Etot   =  -2064037.9262  EKtot   =     62014.4578  EPtot      =  -2126052.3840
+ BOND   =     41390.0564  ANGLE   =      4267.1118  DIHED      =      3132.2011
+ 1-4 NB =      1964.2302  1-4 EEL =     25179.3717  VDWAALS    =     36123.5887
+ EELEC  =   -322841.6683  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915628.5530
+ CMAP   =       361.2774
+ Ewald error estimate:   0.3112E-04
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =     6400   TIME(PS) =      37.400  TEMP(K) =   299.13  PRESS =     0.0
+ Etot   =  -2063960.2374  EKtot   =     61946.1007  EPtot      =  -2125906.3380
+ BOND   =     41322.1251  ANGLE   =      4295.8516  DIHED      =      3155.0104
+ 1-4 NB =      2000.2054  1-4 EEL =     25100.6436  VDWAALS    =     36305.4846
+ EELEC  =   -322813.6247  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915620.9424
+ CMAP   =       348.9083
+ Ewald error estimate:   0.1550E-04
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =     6500   TIME(PS) =      37.500  TEMP(K) =   299.80  PRESS =     0.0
+ Etot   =  -2063972.3736  EKtot   =     62085.9191  EPtot      =  -2126058.2927
+ BOND   =     41295.5382  ANGLE   =      4320.5623  DIHED      =      3107.5591
+ 1-4 NB =      1960.4415  1-4 EEL =     25152.5639  VDWAALS    =     36315.7097
+ EELEC  =   -322924.2569  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915648.6094
+ CMAP   =       362.1991
+ Ewald error estimate:   0.1503E-04
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =     6600   TIME(PS) =      37.600  TEMP(K) =   300.12  PRESS =     0.0
+ Etot   =  -2064080.9521  EKtot   =     62152.8668  EPtot      =  -2126233.8189
+ BOND   =     41183.3052  ANGLE   =      4234.7634  DIHED      =      3145.4496
+ 1-4 NB =      1984.5206  1-4 EEL =     25158.2560  VDWAALS    =     36055.5601
+ EELEC  =   -322624.3583  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915725.2231
+ CMAP   =       353.9074
+ Ewald error estimate:   0.5667E-04
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =     6700   TIME(PS) =      37.700  TEMP(K) =   300.16  PRESS =     0.0
+ Etot   =  -2063767.8857  EKtot   =     62159.3915  EPtot      =  -2125927.2772
+ BOND   =     41262.9739  ANGLE   =      4349.4555  DIHED      =      3184.4296
+ 1-4 NB =      1955.3409  1-4 EEL =     25131.8626  VDWAALS    =     36184.7640
+ EELEC  =   -322661.6541  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915690.3942
+ CMAP   =       355.9446
+ Ewald error estimate:   0.9273E-04
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =     6800   TIME(PS) =      37.800  TEMP(K) =   300.56  PRESS =     0.0
+ Etot   =  -2063985.9071  EKtot   =     62243.2217  EPtot      =  -2126229.1288
+ BOND   =     41668.5621  ANGLE   =      4288.6237  DIHED      =      3191.5546
+ 1-4 NB =      1974.3891  1-4 EEL =     25166.7475  VDWAALS    =     36159.9356
+ EELEC  =   -323176.6051  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915859.6229
+ CMAP   =       357.2866
+ Ewald error estimate:   0.2945E-04
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =     6900   TIME(PS) =      37.900  TEMP(K) =   301.24  PRESS =     0.0
+ Etot   =  -2064077.8689  EKtot   =     62384.8074  EPtot      =  -2126462.6763
+ BOND   =     41191.7932  ANGLE   =      4318.0686  DIHED      =      3164.9794
+ 1-4 NB =      1984.6742  1-4 EEL =     25094.7372  VDWAALS    =     36266.2875
+ EELEC  =   -323111.8770  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915724.6380
+ CMAP   =       353.2985
+ Ewald error estimate:   0.3133E-06
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =     7000   TIME(PS) =      38.000  TEMP(K) =   299.45  PRESS =     0.0
+ Etot   =  -2064188.5288  EKtot   =     62013.8551  EPtot      =  -2126202.3839
+ BOND   =     41381.8762  ANGLE   =      4291.9918  DIHED      =      3167.5828
+ 1-4 NB =      1963.5073  1-4 EEL =     25208.3261  VDWAALS    =     36140.0417
+ EELEC  =   -322935.9357  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915798.5575
+ CMAP   =       378.7834
+ Ewald error estimate:   0.7230E-04
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =     7100   TIME(PS) =      38.100  TEMP(K) =   299.47  PRESS =     0.0
+ Etot   =  -2063923.4895  EKtot   =     62016.8855  EPtot      =  -2125940.3751
+ BOND   =     41236.7795  ANGLE   =      4367.8944  DIHED      =      3164.8833
+ 1-4 NB =      1983.3393  1-4 EEL =     25109.4664  VDWAALS    =     35382.2001
+ EELEC  =   -321851.7762  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915693.8592
+ CMAP   =       360.6974
+ Ewald error estimate:   0.6858E-04
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =     7200   TIME(PS) =      38.200  TEMP(K) =   301.50  PRESS =     0.0
+ Etot   =  -2063756.7385  EKtot   =     62436.8493  EPtot      =  -2126193.5878
+ BOND   =     41176.0760  ANGLE   =      4236.9781  DIHED      =      3157.5412
+ 1-4 NB =      1966.0244  1-4 EEL =     25271.3671  VDWAALS    =     36152.0232
+ EELEC  =   -322943.6362  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915588.9014
+ CMAP   =       378.9397
+ Ewald error estimate:   0.7876E-04
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =     7300   TIME(PS) =      38.300  TEMP(K) =   300.15  PRESS =     0.0
+ Etot   =  -2063795.6390  EKtot   =     62158.3896  EPtot      =  -2125954.0286
+ BOND   =     41293.3797  ANGLE   =      4322.6289  DIHED      =      3150.6322
+ 1-4 NB =      1968.7434  1-4 EEL =     25131.3042  VDWAALS    =     36874.0735
+ EELEC  =   -323315.8729  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915736.9130
+ CMAP   =       357.9953
+ Ewald error estimate:   0.1882E-05
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =     7400   TIME(PS) =      38.400  TEMP(K) =   299.92  PRESS =     0.0
+ Etot   =  -2063741.0616  EKtot   =     62111.0462  EPtot      =  -2125852.1078
+ BOND   =     41335.2334  ANGLE   =      4356.3623  DIHED      =      3128.1914
+ 1-4 NB =      1954.8720  1-4 EEL =     25037.7145  VDWAALS    =     36336.4819
+ EELEC  =   -322727.0239  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915648.9671
+ CMAP   =       375.0276
+ Ewald error estimate:   0.5806E-04
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =     7500   TIME(PS) =      38.500  TEMP(K) =   299.43  PRESS =     0.0
+ Etot   =  -2063850.1023  EKtot   =     62008.0984  EPtot      =  -2125858.2008
+ BOND   =     41336.7518  ANGLE   =      4395.3483  DIHED      =      3130.5723
+ 1-4 NB =      1941.6444  1-4 EEL =     25143.0604  VDWAALS    =     36082.1749
+ EELEC  =   -322447.3460  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915795.6653
+ CMAP   =       355.2584
+ Ewald error estimate:   0.7047E-05
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =     7600   TIME(PS) =      38.600  TEMP(K) =   300.48  PRESS =     0.0
+ Etot   =  -2063868.5966  EKtot   =     62226.3236  EPtot      =  -2126094.9203
+ BOND   =     41236.5120  ANGLE   =      4282.6789  DIHED      =      3186.7931
+ 1-4 NB =      1982.7846  1-4 EEL =     25179.8341  VDWAALS    =     36659.5642
+ EELEC  =   -323257.3689  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915727.2481
+ CMAP   =       361.5298
+ Ewald error estimate:   0.6224E-05
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =     7700   TIME(PS) =      38.700  TEMP(K) =   300.03  PRESS =     0.0
+ Etot   =  -2064035.7886  EKtot   =     62133.5663  EPtot      =  -2126169.3549
+ BOND   =     41253.9271  ANGLE   =      4299.4725  DIHED      =      3137.8474
+ 1-4 NB =      1968.9446  1-4 EEL =     25258.0567  VDWAALS    =     35999.8513
+ EELEC  =   -322661.6353  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915811.5143
+ CMAP   =       385.6952
+ Ewald error estimate:   0.6098E-05
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =     7800   TIME(PS) =      38.800  TEMP(K) =   299.68  PRESS =     0.0
+ Etot   =  -2063915.1803  EKtot   =     62061.4115  EPtot      =  -2125976.5918
+ BOND   =     41097.0158  ANGLE   =      4300.3027  DIHED      =      3132.3812
+ 1-4 NB =      1951.4581  1-4 EEL =     25163.8253  VDWAALS    =     35886.8604
+ EELEC  =   -322098.5516  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915764.4823
+ CMAP   =       354.5985
+ Ewald error estimate:   0.1865E-04
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =     7900   TIME(PS) =      38.900  TEMP(K) =   300.00  PRESS =     0.0
+ Etot   =  -2063850.2550  EKtot   =     62126.5523  EPtot      =  -2125976.8073
+ BOND   =     41158.1815  ANGLE   =      4291.1133  DIHED      =      3210.9610
+ 1-4 NB =      1980.7686  1-4 EEL =     25143.2432  VDWAALS    =     35600.4411
+ EELEC  =   -322037.4425  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915677.1902
+ CMAP   =       353.1167
+ Ewald error estimate:   0.3218E-04
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =     8000   TIME(PS) =      39.000  TEMP(K) =   300.19  PRESS =     0.0
+ Etot   =  -2063933.1883  EKtot   =     62166.0793  EPtot      =  -2126099.2676
+ BOND   =     41405.9659  ANGLE   =      4333.0621  DIHED      =      3151.7786
+ 1-4 NB =      1999.3566  1-4 EEL =     25171.1624  VDWAALS    =     35648.3630
+ EELEC  =   -322433.3209  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915735.6992
+ CMAP   =       360.0639
+ Ewald error estimate:   0.7793E-04
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =     8100   TIME(PS) =      39.100  TEMP(K) =   299.69  PRESS =     0.0
+ Etot   =  -2063938.4136  EKtot   =     62061.9471  EPtot      =  -2126000.3607
+ BOND   =     40994.7938  ANGLE   =      4346.6176  DIHED      =      3151.0608
+ 1-4 NB =      1978.5494  1-4 EEL =     25165.8891  VDWAALS    =     36043.5305
+ EELEC  =   -322252.1374  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915768.1101
+ CMAP   =       339.4457
+ Ewald error estimate:   0.6152E-05
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =     8200   TIME(PS) =      39.200  TEMP(K) =   301.42  PRESS =     0.0
+ Etot   =  -2063968.9314  EKtot   =     62421.9607  EPtot      =  -2126390.8922
+ BOND   =     41332.3419  ANGLE   =      4288.3964  DIHED      =      3196.6260
+ 1-4 NB =      1981.9643  1-4 EEL =     25085.9495  VDWAALS    =     36023.9182
+ EELEC  =   -322924.9995  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915726.5137
+ CMAP   =       351.4247
+ Ewald error estimate:   0.3232E-04
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =     8300   TIME(PS) =      39.300  TEMP(K) =   299.15  PRESS =     0.0
+ Etot   =  -2064074.3386  EKtot   =     61951.4606  EPtot      =  -2126025.7992
+ BOND   =     41025.4780  ANGLE   =      4358.7851  DIHED      =      3203.0240
+ 1-4 NB =      1987.1321  1-4 EEL =     25078.1747  VDWAALS    =     35904.6314
+ EELEC  =   -322177.0460  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915751.4423
+ CMAP   =       345.4637
+ Ewald error estimate:   0.7747E-05
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =     8400   TIME(PS) =      39.400  TEMP(K) =   301.19  PRESS =     0.0
+ Etot   =  -2064153.3316  EKtot   =     62372.9372  EPtot      =  -2126526.2688
+ BOND   =     41081.6893  ANGLE   =      4377.7238  DIHED      =      3149.1607
+ 1-4 NB =      1928.4293  1-4 EEL =     25105.6200  VDWAALS    =     36250.8808
+ EELEC  =   -323043.8841  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915737.3834
+ CMAP   =       361.4948
+ Ewald error estimate:   0.6132E-04
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =     8500   TIME(PS) =      39.500  TEMP(K) =   298.84  PRESS =     0.0
+ Etot   =  -2064086.4351  EKtot   =     61885.9729  EPtot      =  -2125972.4080
+ BOND   =     41447.2780  ANGLE   =      4202.5470  DIHED      =      3170.4104
+ 1-4 NB =      1970.3125  1-4 EEL =     25237.9858  VDWAALS    =     36136.6652
+ EELEC  =   -322796.7962  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915701.5658
+ CMAP   =       360.7552
+ Ewald error estimate:   0.5688E-04
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =     8600   TIME(PS) =      39.600  TEMP(K) =   300.39  PRESS =     0.0
+ Etot   =  -2063971.9796  EKtot   =     62208.1806  EPtot      =  -2126180.1602
+ BOND   =     40948.5198  ANGLE   =      4184.5982  DIHED      =      3153.6459
+ 1-4 NB =      1998.6346  1-4 EEL =     25245.9319  VDWAALS    =     35688.5582
+ EELEC  =   -322075.2960  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915675.3649
+ CMAP   =       350.6121
+ Ewald error estimate:   0.5883E-04
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =     8700   TIME(PS) =      39.700  TEMP(K) =   300.03  PRESS =     0.0
+ Etot   =  -2063892.7043  EKtot   =     62133.7519  EPtot      =  -2126026.4561
+ BOND   =     41485.9697  ANGLE   =      4367.0793  DIHED      =      3178.9743
+ 1-4 NB =      1939.7543  1-4 EEL =     25122.2601  VDWAALS    =     35948.0778
+ EELEC  =   -322774.1344  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915660.1634
+ CMAP   =       365.7261
+ Ewald error estimate:   0.1232E-04
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =     8800   TIME(PS) =      39.800  TEMP(K) =   299.14  PRESS =     0.0
+ Etot   =  -2063949.3965  EKtot   =     61949.8922  EPtot      =  -2125899.2888
+ BOND   =     41508.1640  ANGLE   =      4308.2732  DIHED      =      3178.6008
+ 1-4 NB =      1989.4677  1-4 EEL =     25219.6698  VDWAALS    =     36012.3870
+ EELEC  =   -322848.3752  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915633.8738
+ CMAP   =       366.3979
+ Ewald error estimate:   0.5508E-04
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =     8900   TIME(PS) =      39.900  TEMP(K) =   300.00  PRESS =     0.0
+ Etot   =  -2064271.1441  EKtot   =     62127.2530  EPtot      =  -2126398.3971
+ BOND   =     41213.5836  ANGLE   =      4204.3438  DIHED      =      3162.7170
+ 1-4 NB =      1952.6965  1-4 EEL =     25187.4444  VDWAALS    =     36247.9926
+ EELEC  =   -322949.5913  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915764.2389
+ CMAP   =       346.6552
+ Ewald error estimate:   0.3211E-04
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =     9000   TIME(PS) =      40.000  TEMP(K) =   300.66  PRESS =     0.0
+ Etot   =  -2064239.1828  EKtot   =     62263.5143  EPtot      =  -2126502.6971
+ BOND   =     41431.1093  ANGLE   =      4263.0104  DIHED      =      3143.6136
+ 1-4 NB =      1953.9700  1-4 EEL =     25121.2490  VDWAALS    =     36469.7689
+ EELEC  =   -323452.6879  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915787.8856
+ CMAP   =       355.1552
+ Ewald error estimate:   0.2773E-04
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =     9100   TIME(PS) =      40.100  TEMP(K) =   301.95  PRESS =     0.0
+ Etot   =  -2063977.7992  EKtot   =     62531.0100  EPtot      =  -2126508.8092
+ BOND   =     40945.2705  ANGLE   =      4305.8910  DIHED      =      3165.8548
+ 1-4 NB =      1952.9754  1-4 EEL =     25131.2910  VDWAALS    =     35938.0263
+ EELEC  =   -322514.0121  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915774.6963
+ CMAP   =       340.5903
+ Ewald error estimate:   0.2413E-04
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =     9200   TIME(PS) =      40.200  TEMP(K) =   299.67  PRESS =     0.0
+ Etot   =  -2063883.5032  EKtot   =     62057.7989  EPtot      =  -2125941.3022
+ BOND   =     41605.3792  ANGLE   =      4199.8400  DIHED      =      3210.3549
+ 1-4 NB =      1985.1350  1-4 EEL =     25125.9247  VDWAALS    =     35965.6675
+ EELEC  =   -322677.6654  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915701.5789
+ CMAP   =       345.6408
+ Ewald error estimate:   0.6921E-04
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =     9300   TIME(PS) =      40.300  TEMP(K) =   299.81  PRESS =     0.0
+ Etot   =  -2063905.1827  EKtot   =     62087.1636  EPtot      =  -2125992.3463
+ BOND   =     41427.7771  ANGLE   =      4251.4539  DIHED      =      3138.6315
+ 1-4 NB =      1996.4525  1-4 EEL =     25265.1213  VDWAALS    =     36308.5775
+ EELEC  =   -322969.2551  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915768.9776
+ CMAP   =       357.8726
+ Ewald error estimate:   0.2556E-05
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =     9400   TIME(PS) =      40.400  TEMP(K) =   301.03  PRESS =     0.0
+ Etot   =  -2064064.5837  EKtot   =     62340.2024  EPtot      =  -2126404.7861
+ BOND   =     41042.9235  ANGLE   =      4334.5734  DIHED      =      3112.4787
+ 1-4 NB =      1942.4121  1-4 EEL =     25159.9955  VDWAALS    =     36347.3613
+ EELEC  =   -322873.0158  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915824.1776
+ CMAP   =       352.6629
+ Ewald error estimate:   0.2250E-04
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =     9500   TIME(PS) =      40.500  TEMP(K) =   300.17  PRESS =     0.0
+ Etot   =  -2063935.0590  EKtot   =     62163.2611  EPtot      =  -2126098.3201
+ BOND   =     41373.7313  ANGLE   =      4353.3146  DIHED      =      3158.5033
+ 1-4 NB =      1953.6179  1-4 EEL =     25123.9471  VDWAALS    =     35966.3182
+ EELEC  =   -322619.5457  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915751.6666
+ CMAP   =       343.4598
+ Ewald error estimate:   0.3818E-04
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =     9600   TIME(PS) =      40.600  TEMP(K) =   300.71  PRESS =     0.0
+ Etot   =  -2064103.1023  EKtot   =     62273.8195  EPtot      =  -2126376.9218
+ BOND   =     41149.9280  ANGLE   =      4222.9128  DIHED      =      3143.6001
+ 1-4 NB =      1952.7928  1-4 EEL =     25182.0231  VDWAALS    =     36163.9423
+ EELEC  =   -322870.3879  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915676.7539
+ CMAP   =       355.0209
+ Ewald error estimate:   0.5236E-04
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =     9700   TIME(PS) =      40.700  TEMP(K) =   300.44  PRESS =     0.0
+ Etot   =  -2064054.8217  EKtot   =     62218.8470  EPtot      =  -2126273.6686
+ BOND   =     41604.5241  ANGLE   =      4320.7898  DIHED      =      3166.7629
+ 1-4 NB =      1988.2598  1-4 EEL =     25145.3537  VDWAALS    =     36638.5803
+ EELEC  =   -323777.1660  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915712.6547
+ CMAP   =       351.8815
+ Ewald error estimate:   0.2520E-04
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =     9800   TIME(PS) =      40.800  TEMP(K) =   300.43  PRESS =     0.0
+ Etot   =  -2063953.2075  EKtot   =     62215.9573  EPtot      =  -2126169.1648
+ BOND   =     41214.9101  ANGLE   =      4255.3063  DIHED      =      3133.7977
+ 1-4 NB =      1984.2406  1-4 EEL =     25310.7995  VDWAALS    =     35829.7574
+ EELEC  =   -322582.0037  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915666.9227
+ CMAP   =       350.9499
+ Ewald error estimate:   0.2794E-04
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =     9900   TIME(PS) =      40.900  TEMP(K) =   300.65  PRESS =     0.0
+ Etot   =  -2064117.3750  EKtot   =     62261.5083  EPtot      =  -2126378.8833
+ BOND   =     41208.0173  ANGLE   =      4246.5685  DIHED      =      3179.1133
+ 1-4 NB =      2001.0064  1-4 EEL =     25226.1815  VDWAALS    =     35613.2697
+ EELEC  =   -322421.2768  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915787.2668
+ CMAP   =       355.5037
+ Ewald error estimate:   0.4956E-04
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =    10000   TIME(PS) =      41.000  TEMP(K) =   300.36  PRESS =     0.0
+ Etot   =  -2063993.2955  EKtot   =     62200.9524  EPtot      =  -2126194.2479
+ BOND   =     41376.3251  ANGLE   =      4302.6452  DIHED      =      3130.1589
+ 1-4 NB =      1990.0595  1-4 EEL =     25231.3453  VDWAALS    =     35936.6503
+ EELEC  =   -322824.5261  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915686.1124
+ CMAP   =       349.2064
+ Ewald error estimate:   0.1452E-04
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =    10100   TIME(PS) =      41.100  TEMP(K) =   300.09  PRESS =     0.0
+ Etot   =  -2064169.1793  EKtot   =     62145.9778  EPtot      =  -2126315.1571
+ BOND   =     41426.0654  ANGLE   =      4241.8023  DIHED      =      3100.2727
+ 1-4 NB =      1981.6882  1-4 EEL =     25243.6503  VDWAALS    =     35930.7432
+ EELEC  =   -322935.2313  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915657.1059
+ CMAP   =       352.9580
+ Ewald error estimate:   0.9144E-04
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =    10200   TIME(PS) =      41.200  TEMP(K) =   299.79  PRESS =     0.0
+ Etot   =  -2064272.3337  EKtot   =     62084.4013  EPtot      =  -2126356.7350
+ BOND   =     41333.8584  ANGLE   =      4247.3118  DIHED      =      3101.7338
+ 1-4 NB =      1970.9227  1-4 EEL =     25231.9526  VDWAALS    =     36237.0039
+ EELEC  =   -323073.1613  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915767.3428
+ CMAP   =       360.9859
+ Ewald error estimate:   0.2547E-04
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =    10300   TIME(PS) =      41.300  TEMP(K) =   299.95  PRESS =     0.0
+ Etot   =  -2063970.1596  EKtot   =     62117.6913  EPtot      =  -2126087.8509
+ BOND   =     41447.8119  ANGLE   =      4272.3175  DIHED      =      3133.2621
+ 1-4 NB =      2001.4924  1-4 EEL =     25183.1292  VDWAALS    =     35902.8959
+ EELEC  =   -322767.1945  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915625.2703
+ CMAP   =       363.7048
+ Ewald error estimate:   0.3623E-04
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =    10400   TIME(PS) =      41.400  TEMP(K) =   299.93  PRESS =     0.0
+ Etot   =  -2064320.2809  EKtot   =     62113.3718  EPtot      =  -2126433.6527
+ BOND   =     41059.6766  ANGLE   =      4202.5993  DIHED      =      3127.8327
+ 1-4 NB =      1946.6581  1-4 EEL =     25222.4655  VDWAALS    =     36351.4489
+ EELEC  =   -322988.8697  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915720.8181
+ CMAP   =       365.3540
+ Ewald error estimate:   0.1506E-04
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =    10500   TIME(PS) =      41.500  TEMP(K) =   299.76  PRESS =     0.0
+ Etot   =  -2064064.0246  EKtot   =     62078.0998  EPtot      =  -2126142.1245
+ BOND   =     41511.2488  ANGLE   =      4366.6300  DIHED      =      3113.8263
+ 1-4 NB =      1947.4721  1-4 EEL =     25105.2600  VDWAALS    =     36117.3497
+ EELEC  =   -323065.8608  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915611.7434
+ CMAP   =       373.6928
+ Ewald error estimate:   0.3337E-07
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =    10600   TIME(PS) =      41.600  TEMP(K) =   300.38  PRESS =     0.0
+ Etot   =  -2064173.6870  EKtot   =     62206.5156  EPtot      =  -2126380.2026
+ BOND   =     41338.6364  ANGLE   =      4294.2115  DIHED      =      3145.9514
+ 1-4 NB =      1961.9688  1-4 EEL =     25168.1065  VDWAALS    =     36012.0766
+ EELEC  =   -322939.3100  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915702.7855
+ CMAP   =       340.9418
+ Ewald error estimate:   0.5161E-05
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =    10700   TIME(PS) =      41.700  TEMP(K) =   300.06  PRESS =     0.0
+ Etot   =  -2064238.0379  EKtot   =     62139.0715  EPtot      =  -2126377.1093
+ BOND   =     41202.2177  ANGLE   =      4277.2898  DIHED      =      3100.6197
+ 1-4 NB =      1968.7099  1-4 EEL =     25226.4237  VDWAALS    =     36141.5514
+ EELEC  =   -322818.1165  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915813.3130
+ CMAP   =       337.5081
+ Ewald error estimate:   0.1201E-04
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =    10800   TIME(PS) =      41.800  TEMP(K) =   301.60  PRESS =     0.0
+ Etot   =  -2063957.6921  EKtot   =     62457.3901  EPtot      =  -2126415.0822
+ BOND   =     41268.7316  ANGLE   =      4291.7159  DIHED      =      3124.4638
+ 1-4 NB =      1950.2016  1-4 EEL =     25115.8311  VDWAALS    =     36269.8805
+ EELEC  =   -323045.6494  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915751.5741
+ CMAP   =       361.3168
+ Ewald error estimate:   0.5984E-04
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =    10900   TIME(PS) =      41.900  TEMP(K) =   301.47  PRESS =     0.0
+ Etot   =  -2063851.0533  EKtot   =     62430.4934  EPtot      =  -2126281.5468
+ BOND   =     41602.5917  ANGLE   =      4360.6833  DIHED      =      3144.0435
+ 1-4 NB =      1970.7722  1-4 EEL =     25135.4424  VDWAALS    =     36218.8459
+ EELEC  =   -323269.3671  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915799.7280
+ CMAP   =       355.1694
+ Ewald error estimate:   0.3134E-05
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =    11000   TIME(PS) =      42.000  TEMP(K) =   300.43  PRESS =     0.0
+ Etot   =  -2063679.7475  EKtot   =     62215.3510  EPtot      =  -2125895.0985
+ BOND   =     41429.7640  ANGLE   =      4357.8942  DIHED      =      3131.6904
+ 1-4 NB =      1964.2716  1-4 EEL =     25083.3223  VDWAALS    =     36220.3710
+ EELEC  =   -322699.0444  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915737.7804
+ CMAP   =       354.4128
+ Ewald error estimate:   0.3673E-04
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =    11100   TIME(PS) =      42.100  TEMP(K) =   303.01  PRESS =     0.0
+ Etot   =  -2063701.6812  EKtot   =     62750.1468  EPtot      =  -2126451.8281
+ BOND   =     41286.1097  ANGLE   =      4310.9346  DIHED      =      3140.7190
+ 1-4 NB =      1953.5231  1-4 EEL =     25148.0046  VDWAALS    =     35982.0486
+ EELEC  =   -322844.1410  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915790.4509
+ CMAP   =       361.4243
+ Ewald error estimate:   0.1784E-04
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =    11200   TIME(PS) =      42.200  TEMP(K) =   299.79  PRESS =     0.0
+ Etot   =  -2063763.8962  EKtot   =     62082.6138  EPtot      =  -2125846.5100
+ BOND   =     41465.5424  ANGLE   =      4273.4692  DIHED      =      3097.6448
+ 1-4 NB =      1930.8939  1-4 EEL =     25169.4715  VDWAALS    =     35779.5049
+ EELEC  =   -322179.5559  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915744.8938
+ CMAP   =       361.4130
+ Ewald error estimate:   0.4019E-04
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =    11300   TIME(PS) =      42.300  TEMP(K) =   300.35  PRESS =     0.0
+ Etot   =  -2063829.8411  EKtot   =     62200.0261  EPtot      =  -2126029.8673
+ BOND   =     41350.4647  ANGLE   =      4325.3829  DIHED      =      3102.9717
+ 1-4 NB =      1946.4617  1-4 EEL =     25172.0355  VDWAALS    =     35757.9795
+ EELEC  =   -322241.2524  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915803.1806
+ CMAP   =       359.2696
+ Ewald error estimate:   0.2759E-04
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =    11400   TIME(PS) =      42.400  TEMP(K) =   302.13  PRESS =     0.0
+ Etot   =  -2063747.3078  EKtot   =     62569.1583  EPtot      =  -2126316.4661
+ BOND   =     41499.0737  ANGLE   =      4343.6325  DIHED      =      3103.8417
+ 1-4 NB =      1943.9711  1-4 EEL =     25120.8969  VDWAALS    =     35830.2198
+ EELEC  =   -322887.2929  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915623.8732
+ CMAP   =       353.0644
+ Ewald error estimate:   0.4053E-04
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =    11500   TIME(PS) =      42.500  TEMP(K) =   300.92  PRESS =     0.0
+ Etot   =  -2063877.2408  EKtot   =     62317.6858  EPtot      =  -2126194.9266
+ BOND   =     41154.6003  ANGLE   =      4279.4549  DIHED      =      3098.4231
+ 1-4 NB =      1926.5976  1-4 EEL =     25192.5131  VDWAALS    =     36007.1294
+ EELEC  =   -322500.9575  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915705.8947
+ CMAP   =       353.2071
+ Ewald error estimate:   0.4843E-04
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =    11600   TIME(PS) =      42.600  TEMP(K) =   301.60  PRESS =     0.0
+ Etot   =  -2063811.7901  EKtot   =     62458.6449  EPtot      =  -2126270.4350
+ BOND   =     41499.3571  ANGLE   =      4320.4227  DIHED      =      3100.5072
+ 1-4 NB =      1979.4415  1-4 EEL =     25203.8118  VDWAALS    =     36214.3971
+ EELEC  =   -323162.2487  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915789.3553
+ CMAP   =       363.2316
+ Ewald error estimate:   0.2437E-05
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =    11700   TIME(PS) =      42.700  TEMP(K) =   300.75  PRESS =     0.0
+ Etot   =  -2063609.6203  EKtot   =     62281.7995  EPtot      =  -2125891.4198
+ BOND   =     41503.3320  ANGLE   =      4190.0338  DIHED      =      3099.1966
+ 1-4 NB =      1944.5094  1-4 EEL =     25152.4930  VDWAALS    =     35919.9413
+ EELEC  =   -322347.4808  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915716.6798
+ CMAP   =       363.2347
+ Ewald error estimate:   0.8291E-05
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =    11800   TIME(PS) =      42.800  TEMP(K) =   301.55  PRESS =     0.0
+ Etot   =  -2063462.3270  EKtot   =     62448.8466  EPtot      =  -2125911.1735
+ BOND   =     41356.8342  ANGLE   =      4296.0406  DIHED      =      3110.7597
+ 1-4 NB =      1941.9177  1-4 EEL =     25216.2541  VDWAALS    =     35786.5296
+ EELEC  =   -322325.8381  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915654.2689
+ CMAP   =       360.5977
+ Ewald error estimate:   0.2170E-04
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =    11900   TIME(PS) =      42.900  TEMP(K) =   301.72  PRESS =     0.0
+ Etot   =  -2063631.2145  EKtot   =     62483.8681  EPtot      =  -2126115.0826
+ BOND   =     41176.3233  ANGLE   =      4335.9906  DIHED      =      3128.3388
+ 1-4 NB =      1967.0310  1-4 EEL =     25087.1006  VDWAALS    =     35820.5009
+ EELEC  =   -322229.5666  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915768.3144
+ CMAP   =       367.5131
+ Ewald error estimate:   0.1198E-03
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =    12000   TIME(PS) =      43.000  TEMP(K) =   300.70  PRESS =     0.0
+ Etot   =  -2063533.2080  EKtot   =     62271.7737  EPtot      =  -2125804.9817
+ BOND   =     41477.3651  ANGLE   =      4194.5703  DIHED      =      3100.2513
+ 1-4 NB =      2000.9062  1-4 EEL =     25266.2078  VDWAALS    =     35808.0649
+ EELEC  =   -322206.8139  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915803.5275
+ CMAP   =       357.9942
+ Ewald error estimate:   0.7186E-04
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =    12100   TIME(PS) =      43.100  TEMP(K) =   300.50  PRESS =     0.0
+ Etot   =  -2063630.9071  EKtot   =     62230.5496  EPtot      =  -2125861.4568
+ BOND   =     41541.5849  ANGLE   =      4280.4820  DIHED      =      3138.6005
+ 1-4 NB =      1972.8823  1-4 EEL =     25248.2220  VDWAALS    =     35739.9048
+ EELEC  =   -322326.6573  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915820.7915
+ CMAP   =       364.3156
+ Ewald error estimate:   0.9796E-05
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =    12200   TIME(PS) =      43.200  TEMP(K) =   300.29  PRESS =     0.0
+ Etot   =  -2063834.0816  EKtot   =     62186.1236  EPtot      =  -2126020.2052
+ BOND   =     41390.5629  ANGLE   =      4302.3027  DIHED      =      3137.5119
+ 1-4 NB =      1991.9495  1-4 EEL =     25216.3228  VDWAALS    =     35967.5770
+ EELEC  =   -322587.0881  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915781.5842
+ CMAP   =       342.2403
+ Ewald error estimate:   0.5198E-05
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =    12300   TIME(PS) =      43.300  TEMP(K) =   299.27  PRESS =     0.0
+ Etot   =  -2063812.2383  EKtot   =     61975.1450  EPtot      =  -2125787.3833
+ BOND   =     41223.7150  ANGLE   =      4289.7058  DIHED      =      3118.5264
+ 1-4 NB =      1966.4023  1-4 EEL =     25177.2348  VDWAALS    =     36378.1307
+ EELEC  =   -322470.5498  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915832.6799
+ CMAP   =       362.1313
+ Ewald error estimate:   0.2834E-04
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =    12400   TIME(PS) =      43.400  TEMP(K) =   300.74  PRESS =     0.0
+ Etot   =  -2063747.5136  EKtot   =     62280.9756  EPtot      =  -2126028.4893
+ BOND   =     41017.8866  ANGLE   =      4261.4598  DIHED      =      3121.5985
+ 1-4 NB =      1983.7806  1-4 EEL =     25208.3899  VDWAALS    =     35585.5062
+ EELEC  =   -321860.9502  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915705.2153
+ CMAP   =       359.0546
+ Ewald error estimate:   0.3610E-04
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =    12500   TIME(PS) =      43.500  TEMP(K) =   300.09  PRESS =     0.0
+ Etot   =  -2063752.4979  EKtot   =     62145.3169  EPtot      =  -2125897.8148
+ BOND   =     41611.9821  ANGLE   =      4272.7182  DIHED      =      3154.0439
+ 1-4 NB =      1935.9792  1-4 EEL =     25086.1067  VDWAALS    =     36346.2632
+ EELEC  =   -322952.4075  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915719.7772
+ CMAP   =       367.2764
+ Ewald error estimate:   0.1587E-04
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =    12600   TIME(PS) =      43.600  TEMP(K) =   300.96  PRESS =     0.0
+ Etot   =  -2064019.4005  EKtot   =     62326.1691  EPtot      =  -2126345.5697
+ BOND   =     41191.9760  ANGLE   =      4249.7629  DIHED      =      3128.3998
+ 1-4 NB =      1951.9414  1-4 EEL =     25167.2865  VDWAALS    =     36505.1634
+ EELEC  =   -323111.6314  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915787.5275
+ CMAP   =       359.0594
+ Ewald error estimate:   0.1158E-04
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =    12700   TIME(PS) =      43.700  TEMP(K) =   299.77  PRESS =     0.0
+ Etot   =  -2064114.0079  EKtot   =     62079.2332  EPtot      =  -2126193.2412
+ BOND   =     41276.7886  ANGLE   =      4285.0359  DIHED      =      3135.0944
+ 1-4 NB =      1975.4423  1-4 EEL =     25197.7929  VDWAALS    =     36090.6496
+ EELEC  =   -322813.0305  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915703.1919
+ CMAP   =       362.1775
+ Ewald error estimate:   0.2214E-04
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =    12800   TIME(PS) =      43.800  TEMP(K) =   298.73  PRESS =     0.0
+ Etot   =  -2064398.9111  EKtot   =     61863.1703  EPtot      =  -2126262.0814
+ BOND   =     41349.5597  ANGLE   =      4246.8927  DIHED      =      3123.7637
+ 1-4 NB =      1924.3634  1-4 EEL =     25176.7453  VDWAALS    =     35737.6318
+ EELEC  =   -322362.1601  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915813.3358
+ CMAP   =       354.4578
+ Ewald error estimate:   0.5024E-04
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =    12900   TIME(PS) =      43.900  TEMP(K) =   299.84  PRESS =     0.0
+ Etot   =  -2064499.6830  EKtot   =     62093.6791  EPtot      =  -2126593.3622
+ BOND   =     41112.5346  ANGLE   =      4224.6727  DIHED      =      3127.1650
+ 1-4 NB =      1972.7723  1-4 EEL =     25209.7112  VDWAALS    =     35963.5847
+ EELEC  =   -322784.9868  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915761.7481
+ CMAP   =       342.9324
+ Ewald error estimate:   0.3698E-04
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =    13000   TIME(PS) =      44.000  TEMP(K) =   300.16  PRESS =     0.0
+ Etot   =  -2064619.9712  EKtot   =     62159.5700  EPtot      =  -2126779.5412
+ BOND   =     41481.0236  ANGLE   =      4187.8489  DIHED      =      3140.7946
+ 1-4 NB =      1970.5594  1-4 EEL =     25237.5802  VDWAALS    =     36179.8068
+ EELEC  =   -323391.9375  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915927.2877
+ CMAP   =       342.0705
+ Ewald error estimate:   0.3684E-04
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =    13100   TIME(PS) =      44.100  TEMP(K) =   300.48  PRESS =     0.0
+ Etot   =  -2064349.3735  EKtot   =     62226.3655  EPtot      =  -2126575.7391
+ BOND   =     41439.1607  ANGLE   =      4235.9539  DIHED      =      3144.7831
+ 1-4 NB =      1979.0927  1-4 EEL =     25192.9730  VDWAALS    =     36018.4390
+ EELEC  =   -323211.5052  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915718.8154
+ CMAP   =       344.1791
+ Ewald error estimate:   0.7265E-04
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =    13200   TIME(PS) =      44.200  TEMP(K) =   299.74  PRESS =     0.0
+ Etot   =  -2064363.9863  EKtot   =     62073.4621  EPtot      =  -2126437.4484
+ BOND   =     41449.6639  ANGLE   =      4291.1052  DIHED      =      3128.1038
+ 1-4 NB =      1949.1336  1-4 EEL =     25233.8961  VDWAALS    =     35791.5476
+ EELEC  =   -322849.7938  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915788.6817
+ CMAP   =       357.5770
+ Ewald error estimate:   0.1044E-04
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =    13300   TIME(PS) =      44.300  TEMP(K) =   301.77  PRESS =     0.0
+ Etot   =  -2064169.1559  EKtot   =     62494.0160  EPtot      =  -2126663.1719
+ BOND   =     41387.9336  ANGLE   =      4278.8436  DIHED      =      3165.8215
+ 1-4 NB =      1971.3085  1-4 EEL =     25196.8623  VDWAALS    =     36222.3911
+ EELEC  =   -323607.6570  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915635.6861
+ CMAP   =       357.0107
+ Ewald error estimate:   0.3130E-04
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =    13400   TIME(PS) =      44.400  TEMP(K) =   301.05  PRESS =     0.0
+ Etot   =  -2064245.6552  EKtot   =     62344.2489  EPtot      =  -2126589.9040
+ BOND   =     41383.6215  ANGLE   =      4221.0186  DIHED      =      3144.5004
+ 1-4 NB =      1983.6529  1-4 EEL =     25211.8281  VDWAALS    =     36330.1241
+ EELEC  =   -323469.5202  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915749.7695
+ CMAP   =       354.6401
+ Ewald error estimate:   0.3007E-04
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =    13500   TIME(PS) =      44.500  TEMP(K) =   300.50  PRESS =     0.0
+ Etot   =  -2064010.7990  EKtot   =     62230.0239  EPtot      =  -2126240.8229
+ BOND   =     41210.5251  ANGLE   =      4278.3748  DIHED      =      3130.1251
+ 1-4 NB =      1980.5619  1-4 EEL =     25237.9075  VDWAALS    =     35622.0670
+ EELEC  =   -322323.6369  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915737.6914
+ CMAP   =       360.9441
+ Ewald error estimate:   0.4481E-04
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =    13600   TIME(PS) =      44.600  TEMP(K) =   300.01  PRESS =     0.0
+ Etot   =  -2063764.9214  EKtot   =     62128.3377  EPtot      =  -2125893.2591
+ BOND   =     41287.0287  ANGLE   =      4340.3200  DIHED      =      3143.3338
+ 1-4 NB =      1968.2862  1-4 EEL =     25200.1967  VDWAALS    =     35965.3040
+ EELEC  =   -322474.3026  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915680.5355
+ CMAP   =       357.1095
+ Ewald error estimate:   0.6865E-04
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =    13700   TIME(PS) =      44.700  TEMP(K) =   301.58  PRESS =     0.0
+ Etot   =  -2063909.2580  EKtot   =     62453.6610  EPtot      =  -2126362.9190
+ BOND   =     41650.9018  ANGLE   =      4370.4938  DIHED      =      3105.1581
+ 1-4 NB =      1953.2791  1-4 EEL =     25096.0995  VDWAALS    =     35755.7464
+ EELEC  =   -322887.2737  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915778.0458
+ CMAP   =       370.7218
+ Ewald error estimate:   0.5653E-04
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =    13800   TIME(PS) =      44.800  TEMP(K) =   300.49  PRESS =     0.0
+ Etot   =  -2064069.3075  EKtot   =     62227.6906  EPtot      =  -2126296.9981
+ BOND   =     41306.6658  ANGLE   =      4209.5515  DIHED      =      3125.8068
+ 1-4 NB =      1972.7107  1-4 EEL =     25140.8229  VDWAALS    =     35835.9807
+ EELEC  =   -322519.7100  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915724.6764
+ CMAP   =       355.8498
+ Ewald error estimate:   0.1483E-04
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =    13900   TIME(PS) =      44.900  TEMP(K) =   300.37  PRESS =     0.0
+ Etot   =  -2063991.7430  EKtot   =     62203.5918  EPtot      =  -2126195.3349
+ BOND   =     41417.4645  ANGLE   =      4256.2554  DIHED      =      3144.8275
+ 1-4 NB =      1938.4749  1-4 EEL =     25187.3414  VDWAALS    =     36096.0117
+ EELEC  =   -322849.8074  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915741.1120
+ CMAP   =       355.2092
+ Ewald error estimate:   0.7108E-04
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =    14000   TIME(PS) =      45.000  TEMP(K) =   298.00  PRESS =     0.0
+ Etot   =  -2063937.3245  EKtot   =     61713.8464  EPtot      =  -2125651.1710
+ BOND   =     41575.0736  ANGLE   =      4290.1781  DIHED      =      3159.3544
+ 1-4 NB =      1980.9526  1-4 EEL =     25167.9886  VDWAALS    =     36031.9682
+ EELEC  =   -322528.8905  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915684.9095
+ CMAP   =       357.1134
+ Ewald error estimate:   0.3305E-04
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =    14100   TIME(PS) =      45.100  TEMP(K) =   300.64  PRESS =     0.0
+ Etot   =  -2063982.1517  EKtot   =     62259.2249  EPtot      =  -2126241.3767
+ BOND   =     41010.7868  ANGLE   =      4163.4038  DIHED      =      3141.6534
+ 1-4 NB =      1982.3909  1-4 EEL =     25287.2662  VDWAALS    =     36434.0252
+ EELEC  =   -322883.9065  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915734.9599
+ CMAP   =       357.9634
+ Ewald error estimate:   0.4606E-04
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =    14200   TIME(PS) =      45.200  TEMP(K) =   299.76  PRESS =     0.0
+ Etot   =  -2063933.7340  EKtot   =     62077.8067  EPtot      =  -2126011.5408
+ BOND   =     41645.8808  ANGLE   =      4234.1572  DIHED      =      3172.0901
+ 1-4 NB =      1960.3134  1-4 EEL =     25175.1868  VDWAALS    =     36153.7250
+ EELEC  =   -322963.2013  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915745.8313
+ CMAP   =       356.1386
+ Ewald error estimate:   0.6263E-05
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =    14300   TIME(PS) =      45.300  TEMP(K) =   301.54  PRESS =     0.0
+ Etot   =  -2063807.2161  EKtot   =     62446.0704  EPtot      =  -2126253.2865
+ BOND   =     41357.1259  ANGLE   =      4256.1085  DIHED      =      3135.1450
+ 1-4 NB =      1964.6073  1-4 EEL =     25208.0126  VDWAALS    =     36095.2444
+ EELEC  =   -322886.6177  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915743.0442
+ CMAP   =       360.1318
+ Ewald error estimate:   0.2951E-04
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =    14400   TIME(PS) =      45.400  TEMP(K) =   300.87  PRESS =     0.0
+ Etot   =  -2063745.5307  EKtot   =     62307.7440  EPtot      =  -2126053.2747
+ BOND   =     41652.6459  ANGLE   =      4254.2546  DIHED      =      3099.3092
+ 1-4 NB =      1954.9485  1-4 EEL =     25126.7274  VDWAALS    =     36292.2519
+ EELEC  =   -322903.7476  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915878.2544
+ CMAP   =       348.5898
+ Ewald error estimate:   0.6158E-04
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =    14500   TIME(PS) =      45.500  TEMP(K) =   300.51  PRESS =     0.0
+ Etot   =  -2063666.0668  EKtot   =     62231.9121  EPtot      =  -2125897.9789
+ BOND   =     41485.7382  ANGLE   =      4227.9251  DIHED      =      3153.0419
+ 1-4 NB =      1981.2319  1-4 EEL =     25272.7470  VDWAALS    =     36167.5443
+ EELEC  =   -322753.4653  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915805.8913
+ CMAP   =       373.1494
+ Ewald error estimate:   0.1168E-04
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =    14600   TIME(PS) =      45.600  TEMP(K) =   299.75  PRESS =     0.0
+ Etot   =  -2063475.7421  EKtot   =     62075.2503  EPtot      =  -2125550.9924
+ BOND   =     41601.9673  ANGLE   =      4323.5851  DIHED      =      3104.5200
+ 1-4 NB =      1951.9672  1-4 EEL =     25249.3471  VDWAALS    =     36152.7018
+ EELEC  =   -322604.3811  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915703.6300
+ CMAP   =       372.9303
+ Ewald error estimate:   0.1132E-04
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =    14700   TIME(PS) =      45.700  TEMP(K) =   301.54  PRESS =     0.0
+ Etot   =  -2063474.1003  EKtot   =     62445.2004  EPtot      =  -2125919.3007
+ BOND   =     41376.3334  ANGLE   =      4249.2504  DIHED      =      3164.1524
+ 1-4 NB =      1935.3576  1-4 EEL =     25193.6110  VDWAALS    =     36485.7968
+ EELEC  =   -322963.9342  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915717.9744
+ CMAP   =       358.1062
+ Ewald error estimate:   0.4778E-04
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =    14800   TIME(PS) =      45.800  TEMP(K) =   301.25  PRESS =     0.0
+ Etot   =  -2063613.2309  EKtot   =     62385.2391  EPtot      =  -2125998.4700
+ BOND   =     41297.2380  ANGLE   =      4273.9540  DIHED      =      3181.3432
+ 1-4 NB =      1941.3862  1-4 EEL =     25152.4799  VDWAALS    =     36194.7288
+ EELEC  =   -322678.0813  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915720.2944
+ CMAP   =       358.7756
+ Ewald error estimate:   0.6415E-04
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =    14900   TIME(PS) =      45.900  TEMP(K) =   300.53  PRESS =     0.0
+ Etot   =  -2063431.2529  EKtot   =     62235.8949  EPtot      =  -2125667.1478
+ BOND   =     41398.0485  ANGLE   =      4354.6534  DIHED      =      3159.0950
+ 1-4 NB =      1980.6817  1-4 EEL =     25230.7632  VDWAALS    =     36357.6912
+ EELEC  =   -322821.6197  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915690.3684
+ CMAP   =       363.9073
+ Ewald error estimate:   0.6063E-04
+ ------------------------------------------------------------------------------
+
+wrapping first mol.:      -63.78097       45.09996       78.11542
+wrapping first mol.:      -63.78097       45.09996       78.11542
+
+ NSTEP =    15000   TIME(PS) =      46.000  TEMP(K) =   301.04  PRESS =     0.0
+ Etot   =  -2063670.6103  EKtot   =     62341.5024  EPtot      =  -2126012.1127
+ BOND   =     41499.4299  ANGLE   =      4345.0921  DIHED      =      3113.5267
+ 1-4 NB =      1953.6583  1-4 EEL =     25181.7065  VDWAALS    =     36284.3529
+ EELEC  =   -322927.6701  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915809.2190
+ CMAP   =       347.0100
+ Ewald error estimate:   0.1427E-04
+ ------------------------------------------------------------------------------
+
+
+      A V E R A G E S   O V E R   15000 S T E P S
+
+
+ NSTEP =    15000   TIME(PS) =      46.000  TEMP(K) =   300.42  PRESS =     0.0
+ Etot   =  -2063837.7455  EKtot   =     62214.1332  EPtot      =  -2126051.8786
+ BOND   =     41347.5807  ANGLE   =      4288.6239  DIHED      =      3146.3162
+ 1-4 NB =      1966.7261  1-4 EEL =     25169.3819  VDWAALS    =     36114.4626
+ EELEC  =   -322727.0851  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1915715.9701
+ CMAP   =       358.0851
+ Ewald error estimate:   0.3419E-04
+ ------------------------------------------------------------------------------
+
+
+      R M S  F L U C T U A T I O N S
+
+
+ NSTEP =    15000   TIME(PS) =      46.000  TEMP(K) =     0.83  PRESS =     0.0
+ Etot   =       242.5538  EKtot   =       172.5947  EPtot      =       233.6437
+ BOND   =       220.1539  ANGLE   =        47.0937  DIHED      =        28.1628
+ 1-4 NB =        19.8742  1-4 EEL =        52.7044  VDWAALS    =       249.7048
+ EELEC  =       396.9952  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=        65.1033
+ CMAP   =         9.3863
+ Ewald error estimate:   0.2538E-04
+ ------------------------------------------------------------------------------
+
+
+--------------------------------------------------------------------------------
+   5.  TIMINGS
+--------------------------------------------------------------------------------
+
+|                Build the list           486.63 (99.72% of List )
+|                Other                      1.39 ( 0.28% of List )
+|             List time                488.02 ( 7.68% of Nonbo)
+|                   Short_ene time          5013.78 (98.87% of Direc)
+|                   Other                     57.14 ( 1.13% of Direc)
+|                Direct Ewald time       5070.93 (86.49% of Ewald)
+|                Adjust Ewald time         30.64 ( 0.52% of Ewald)
+|                   Fill Bspline coeffs       34.04 ( 4.52% of Recip)
+|                   Fill charge grid          85.64 (11.36% of Recip)
+|                   Scalar sum               247.89 (32.89% of Recip)
+|                   Grad sum                 192.26 (25.51% of Recip)
+|                   FFT time                 191.06 (25.35% of Recip)
+|                   Other                      2.72 ( 0.36% of Recip)
+|                Recip Ewald time         753.60 (12.85% of Ewald)
+|                Force Adjust               0.41 ( 0.01% of Ewald)
+|                Virial junk                2.08 ( 0.04% of Ewald)
+|                Other                      4.96 ( 0.08% of Ewald)
+|             Ewald time              5862.71 (92.32% of Nonbo)
+|          Nonbond force           6350.76 ( 9.52% of Force)
+|             QMMM list build           28.91 ( 0.05% of QMMM )
+|             QMMM prep coords          22.33 ( 0.04% of QMMM )
+|             Other                  60206.76 (100.0% of QMMM )
+|          QMMM                   60258.43 (90.37% of Force)
+|          Bond/Angle/Dihedral       68.88 ( 0.10% of Force)
+|       Force time             66678.34 (99.58% of Runmd)
+|       Verlet update time       274.73 ( 0.41% of Runmd)
+|       Other                      4.10 ( 0.01% of Runmd)
+|    Runmd Time             66957.18 (100.0% of Total)
+| Total time             66957.79 (100.0% of ALL  )
+
+| Number of list builds   :        882
+
+| Highest rstack allocated:    3748423
+| Highest istack allocated:      69475
+
+| Final Performance Info:
+| -----------------------------------------------------
+| Average timings for all steps:
+|     Elapsed(s) =   66957.18 Per Step(ms) =    4463.81
+|         ps/day =     19.356   seconds/ps =    4463.81
+| -----------------------------------------------------
+
+|           Job began  at 10:00:39.391  on 11/14/2026
+|           Setup done at 10:00:40.004  on 11/14/2026
+|           Run   done at 04:36:37.183  on 11/15/2026
+|     wallclock() was called  811927 times
+
+|3D-RISM memory allocation summary
+|Type          Maximum        Current   
+|Integer       0.00000 GB     0.00000 GB
+|Real          0.00000 GB     0.00000 GB
+|Logical       0.00000 GB     0.00000 GB
+|Character     0.00000 GB     0.00000 GB
+|---------------------------------------
+|Total         0.00000 GB     0.00000 GB

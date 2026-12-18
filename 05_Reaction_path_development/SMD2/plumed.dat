@@ -1,0 +1,176 @@
+UNITS LENGTH=A ENERGY=kcal/mol TIME=ps
+
+# ======================================================================
+# PeOpgD QM/MM SM2
+#
+# Sequential steered MD:
+#
+#   0.00 ps      3.33 ps      6.67 ps      10.00 ps
+#
+# CV1:
+#   -0.82   ->    +0.60   ->    +0.60   ->    +0.60
+#
+# d3:
+#    1.45   ->     1.75   ->     2.70   ->     3.50 A
+#
+# d4:
+#    3.60   ->     3.10   ->     2.80   ->     1.45 A
+#
+# KAPPA = 75 kcal/mol/A^2 for the three steering coordinates.
+# ======================================================================
+
+
+# ======================================================================
+# Main reaction coordinates
+# ======================================================================
+
+# Catalytic acid O-H
+d1: DISTANCE ATOMS=5475,5476
+
+# Acid H -> leaving-group oxygen
+d2: DISTANCE ATOMS=5476,7985
+
+# Breaking glycosidic bond
+d3: DISTANCE ATOMS=7985,7986
+
+# Forming nucleophilic bond
+d4: DISTANCE ATOMS=7986,8414
+
+# Nucleophile O-H
+d5: DISTANCE ATOMS=8414,8415
+
+# Nucleophile H -> WAT786 O
+d6: DISTANCE ATOMS=8415,9323
+
+
+# Proton-transfer coordinate
+cv1: COMBINE ARG=d1,d2 COEFFICIENTS=1.0,-1.0 PERIODIC=NO
+
+# Useful diagnostics
+cv2: COMBINE ARG=d3,d4 COEFFICIENTS=1.0,-1.0 PERIODIC=NO
+rc: COMBINE ARG=d3,d4,d2 COEFFICIENTS=1.0,-1.0,-1.0 PERIODIC=NO
+
+
+# ======================================================================
+# STEERING 1
+# Acid proton transfer
+#
+# 0.00 ps : -0.82
+# 3.33 ps : +0.60
+# then held at +0.60
+# ======================================================================
+
+pt: MOVINGRESTRAINT ARG=cv1 STEP0=0 AT0=-0.82 KAPPA0=75.0 STEP1=3333 AT1=0.60 KAPPA1=75.0 STEP2=6667 AT2=0.60 KAPPA2=75.0 STEP3=10000 AT3=0.60 KAPPA3=75.0
+
+
+# ======================================================================
+# STEERING 2
+# Glycosidic-bond cleavage
+#
+# d3:
+# 0.00 ps : 1.45 A
+# 3.33 ps : 1.75 A
+# 6.67 ps : 2.70 A
+# 10.0 ps : 3.50 A
+# ======================================================================
+
+cleave: MOVINGRESTRAINT ARG=d3 STEP0=0 AT0=1.45 KAPPA0=75.0 STEP1=3333 AT1=1.75 KAPPA1=75.0 STEP2=6667 AT2=2.70 KAPPA2=75.0 STEP3=10000 AT3=3.50 KAPPA3=75.0
+
+
+# ======================================================================
+# STEERING 3
+# Nucleophile approach / bond formation
+#
+# d4:
+# 0.00 ps : 3.60 A
+# 3.33 ps : 3.10 A
+# 6.67 ps : 2.80 A
+# 10.0 ps : 1.45 A
+# ======================================================================
+
+form: MOVINGRESTRAINT ARG=d4 STEP0=0 AT0=3.60 KAPPA0=75.0 STEP1=3333 AT1=3.10 KAPPA1=75.0 STEP2=6667 AT2=2.80 KAPPA2=75.0 STEP3=10000 AT3=1.45 KAPPA3=75.0
+
+
+# ======================================================================
+# Catalytic-network walls retained from equilibrated QM/MM simulations
+# ======================================================================
+
+# Nucleophile H -> WAT786
+wall_d6: UPPER_WALLS ARG=d6 AT=2.20 KAPPA=25.0 EXP=2 EPS=1.0 OFFSET=0.0
+
+# WAT786 H1 -> WAT715
+w786_h1_w715: DISTANCE ATOMS=9324,9110
+wall_w786_h1_w715: UPPER_WALLS ARG=w786_h1_w715 AT=2.00 KAPPA=25.0 EXP=2 EPS=1.0 OFFSET=0.0
+
+# WAT786 H2 -> O4 of sugar 520
+w786_h2_o4_520: DISTANCE ATOMS=9325,8376
+wall_w786_o4: UPPER_WALLS ARG=w786_h2_o4_520 AT=2.00 KAPPA=25.0 EXP=2 EPS=1.0 OFFSET=0.0
+
+
+# ======================================================================
+# Critical H-bond network
+# ======================================================================
+
+# WAT715 H1 -> Tyr314 OH
+w715_h1_tyr314: DISTANCE ATOMS=9111,4975
+
+# WAT715 H2 -> O4 sugar 502
+w715_h2_o4: DISTANCE ATOMS=9112,7998
+
+# Tyr314 HH -> Glu343 OE1
+tyr314_hh_glu343: DISTANCE ATOMS=4976,5434
+
+# H6O sugar502 -> Glu343 backbone O
+h6o502_glu343bb: DISTANCE ATOMS=7995,5437
+
+
+# ======================================================================
+# O4(502)-H -> Asp258 relay
+# ======================================================================
+
+h4_asp_od1: DISTANCE ATOMS=7999,4103
+h4_asp_od2: DISTANCE ATOMS=7999,4104
+
+
+# ======================================================================
+# Alternative / incorrect network diagnostics
+# ======================================================================
+
+w786_h1_glu343bb: DISTANCE ATOMS=9324,5437
+w786_h2_glu343bb: DISTANCE ATOMS=9325,5437
+
+h6o502_asp_od1: DISTANCE ATOMS=7995,4103
+h6o502_asp_od2: DISTANCE ATOMS=7995,4104
+
+
+# ======================================================================
+# Sugar 502 puckering
+# O5-C1-C2-C3-C4-C5
+# ======================================================================
+
+puck: PUCKERING ATOMS=7988,7986,8004,8000,7996,7989
+
+
+# ======================================================================
+# OUTPUTS
+# ======================================================================
+
+# Main SM2 output: actual coordinates + moving targets + work
+PRINT ARG=cv1,d3,d4,rc,pt.bias,pt.force2,pt.cv1_cntr,pt.cv1_work,pt.cv1_kappa,cleave.bias,cleave.force2,cleave.d3_cntr,cleave.d3_work,cleave.d3_kappa,form.bias,form.force2,form.d4_cntr,form.d4_work,form.d4_kappa STRIDE=1 FILE=COLVAR_SM2
+
+# Main catalytic distances
+PRINT ARG=d1,d2,d3,d4,d5,d6,cv1,cv2,rc STRIDE=1 FILE=COLVAR_CATALYTIC
+
+# Critical H-bond network
+PRINT ARG=w786_h2_o4_520,w715_h1_tyr314,tyr314_hh_glu343,h6o502_glu343bb STRIDE=1 FILE=COLVAR_CRITICAL
+
+# Proton relay
+PRINT ARG=w786_h1_w715,w715_h2_o4,h4_asp_od1,h4_asp_od2 STRIDE=1 FILE=COLVAR_RELAY
+
+# Alternative network
+PRINT ARG=w786_h1_glu343bb,w786_h2_glu343bb,h6o502_asp_od1,h6o502_asp_od2 STRIDE=1 FILE=COLVAR_ALTERNATIVE
+
+# Puckering
+PRINT ARG=puck.phi,puck.theta,puck.amplitude STRIDE=1 FILE=COLVAR_PUCK
+
+FLUSH STRIDE=100

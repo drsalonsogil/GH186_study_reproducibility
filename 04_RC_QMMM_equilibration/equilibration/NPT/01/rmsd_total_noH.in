@@ -1,0 +1,11 @@
+parm system.prmtop
+trajin PeOpgD_QMMM_NPT50.nc
+
+reference PeOpgD_min04_TIP3P_oct10_v2.rst7 [MIN04]
+
+autoimage
+
+rms Total_noH ref [MIN04] :1-529&!@H= out RMSD_total_noH.dat
+
+run
+quit
