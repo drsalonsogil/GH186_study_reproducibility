@@ -1,0 +1,12 @@
+parm topology/PeOpgD_min04_TIP3P_oct10_v2.prmtop
+trajin equilibration/npt03_300K_relay_flat.rst7
+
+# Glycan oxygens near the acidic proton
+mask "(:346@HD2<@4.0)&(:494-529@O=)" \
+     maskout analysis/glycO_near_HD2.dat
+
+# Same search around the protonated donor oxygen
+mask "(:346@OD2<@4.5)&(:494-529@O=)" \
+     maskout analysis/glycO_near_OD2.dat
+
+run

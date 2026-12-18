@@ -1,0 +1,344 @@
+============================================================================================
+PeOpgD STRUCTURAL ANALYSIS
+============================================================================================
+Reference: minimized min06 structure
+Trajectory: heat01b + NPT01 + NPT03 + NPT04
+NPT02 excluded
+
+============================================================================================
+1. PROTEIN RMSD VS MINIMIZED STRUCTURE
+============================================================================================
+
+Protein backbone
+  ALL      mean=  0.731 std=  0.450 min=  0.026 max=  1.291 final=  1.031
+  HEAT01b  mean=  0.090 std=  0.027 min=  0.026 max=  0.135 final=  0.131
+  NPT01    mean=  0.159 std=  0.003 min=  0.145 max=  0.171 final=  0.157
+  NPT03    mean=  0.927 std=  0.164 min=  0.277 max=  1.291 final=  1.202
+  NPT04    mean=  1.142 std=  0.066 min=  0.984 max=  1.279 final=  1.031
+
+Protein heavy atoms
+  ALL      mean=  0.935 std=  0.567 min=  0.042 max=  1.575 final=  1.392
+  HEAT01b  mean=  0.124 std=  0.033 min=  0.042 max=  0.176 final=  0.173
+  NPT01    mean=  0.216 std=  0.003 min=  0.203 max=  0.225 final=  0.215
+  NPT03    mean=  1.174 std=  0.200 min=  0.367 max=  1.556 final=  1.503
+  NPT04    mean=  1.461 std=  0.048 min=  1.345 max=  1.575 final=  1.392
+
+============================================================================================
+2. GLUCAN-CHAIN RMSD
+============================================================================================
+
+Protein-fit: movement/reorientation relative to enzyme
+Columns: Frame | Chain1_ProtFit | Chain2_ProtFit
+
+  Chain1_ProtFit
+    ALL      mean=  0.884 std=  0.506 min=  0.030 max=  1.709 final=  1.269
+    HEAT01b  mean=  0.114 std=  0.033 min=  0.030 max=  0.180 final=  0.158
+    NPT01    mean=  0.310 std=  0.052 min=  0.188 max=  0.407 final=  0.389
+    NPT03    mean=  1.086 std=  0.174 min=  0.392 max=  1.697 final=  1.537
+    NPT04    mean=  1.354 std=  0.119 min=  1.052 max=  1.709 final=  1.269
+
+  Chain2_ProtFit
+    ALL      mean=  0.689 std=  0.354 min=  0.062 max=  1.586 final=  1.179
+    HEAT01b  mean=  0.135 std=  0.030 min=  0.062 max=  0.218 final=  0.198
+    NPT01    mean=  0.371 std=  0.063 min=  0.205 max=  0.508 final=  0.459
+    NPT03    mean=  0.895 std=  0.196 min=  0.413 max=  1.586 final=  1.136
+    NPT04    mean=  0.918 std=  0.188 min=  0.510 max=  1.543 final=  1.179
+
+Self-fit: internal deformation of each glucan chain
+Columns: Frame | Chain1_Self | Chain2_Self
+
+  Chain1_Self
+    ALL      mean=  0.622 std=  0.352 min=  0.029 max=  1.307 final=  0.988
+    HEAT01b  mean=  0.112 std=  0.032 min=  0.029 max=  0.175 final=  0.154
+    NPT01    mean=  0.196 std=  0.010 min=  0.172 max=  0.227 final=  0.206
+    NPT03    mean=  0.765 std=  0.110 min=  0.322 max=  1.110 final=  1.008
+    NPT04    mean=  0.946 std=  0.108 min=  0.698 max=  1.307 final=  0.988
+
+  Chain2_Self
+    ALL      mean=  0.483 std=  0.252 min=  0.058 max=  1.145 final=  0.800
+    HEAT01b  mean=  0.124 std=  0.026 min=  0.058 max=  0.205 final=  0.180
+    NPT01    mean=  0.210 std=  0.019 min=  0.161 max=  0.292 final=  0.202
+    NPT03    mean=  0.613 std=  0.111 min=  0.275 max=  0.981 final=  0.911
+    NPT04    mean=  0.669 std=  0.159 min=  0.350 max=  1.145 final=  0.800
+
+============================================================================================
+3. INDIVIDUAL CARBOHYDRATE RMSD
+============================================================================================
+prot-fit = position/orientation relative to protein; self-fit = internal residue deformation
+ROH terminal residues may have no meaningful self-fit RMSD and are therefore reported as N/A.
+
+  Res  Type  ProtMean   ProtMax  ProtFinal  SelfMean   SelfMax  SelfFinal
+  494   ROH     1.071     3.474     0.760       N/A       N/A       N/A
+  495   2GB     0.791     2.776     1.121     0.158     0.411     0.208
+  496   2GB     0.600     1.393     0.830     0.236     0.701     0.489
+  497   2GB     1.190     3.033     1.640     0.134     0.812     0.096
+  498   2GB     0.516     1.226     0.534     0.102     0.246     0.131
+  499   2GB     0.677     1.587     0.823     0.393     0.761     0.557
+  500   2GB     0.795     2.012     1.160     0.244     0.675     0.572
+  501   2GB     0.435     1.293     0.405     0.105     0.251     0.116
+  502   2GB     0.508     1.222     0.517     0.126     0.404     0.223
+  503   2GB     0.542     1.744     0.755     0.106     0.307     0.101
+  504   2GB     0.689     1.739     0.791     0.118     0.297     0.114
+  505   2GB     0.585     1.357     0.631     0.090     0.240     0.104
+  506   2GB     0.651     1.689     0.942     0.110     0.288     0.159
+  507   2GB     0.768     1.937     0.916     0.194     0.688     0.170
+  508   2GB     0.729     1.925     1.345     0.141     0.411     0.177
+  509   2GB     0.690     1.802     1.175     0.105     0.307     0.105
+  510   2GB     0.969     3.172     2.464     0.151     0.707     0.283
+  511   2GB     0.949     2.803     0.926     0.355     0.742     0.548
+  512   2GB     0.768     1.825     0.942     0.157     0.519     0.238
+  513   2GB     0.863     2.087     1.275     0.132     0.482     0.117
+  514   2GB     0.939     2.382     1.064     0.123     0.615     0.148
+  515   2GB     1.368     3.516     2.063     0.141     0.379     0.169
+  516   2GB     1.411     4.120     2.248     0.348     0.774     0.617
+  517   2GB     1.093     3.047     2.269     0.127     0.569     0.548
+  518   2GB     1.100     2.693     1.587     0.235     0.728     0.484
+  519   2GB     0.922     2.269     1.295     0.188     0.720     0.633
+  520   2GB     0.894     2.091     0.887     0.308     0.671     0.126
+  521   2GB     0.881     2.165     0.857     0.124     0.400     0.112
+  522   0GB     0.770     1.804     0.753     0.141     0.390     0.115
+  523   ROH     0.976     3.765     0.948       N/A       N/A       N/A
+  524   2GB     0.942     2.468     1.528     0.404     0.734     0.662
+  525   2GB     0.711     2.512     1.542     0.207     0.759     0.531
+  526   2GB     0.410     1.129     0.572     0.136     0.451     0.130
+  527   2GB     0.576     1.966     0.915     0.123     0.361     0.146
+  528   2GB     0.562     1.399     0.934     0.127     0.346     0.131
+  529   0GB     0.664     1.793     1.281     0.151     0.833     0.132
+
+Reactive-region carbohydrate residues 498-503, by stage:
+
+Residue 498 2GB
+  HEAT01b  prot-fit= 0.091 +/-  0.035   self-fit= 0.055 +/-  0.022
+  NPT01    prot-fit= 0.256 +/-  0.060   self-fit= 0.080 +/-  0.017
+  NPT03    prot-fit= 0.625 +/-  0.159   self-fit= 0.116 +/-  0.034
+  NPT04    prot-fit= 0.749 +/-  0.171   self-fit= 0.122 +/-  0.032
+
+Residue 499 2GB
+  HEAT01b  prot-fit= 0.109 +/-  0.043   self-fit= 0.062 +/-  0.026
+  NPT01    prot-fit= 0.344 +/-  0.077   self-fit= 0.134 +/-  0.038
+  NPT03    prot-fit= 0.846 +/-  0.183   self-fit= 0.516 +/-  0.112
+  NPT04    prot-fit= 0.959 +/-  0.171   self-fit= 0.565 +/-  0.041
+
+Residue 500 2GB
+  HEAT01b  prot-fit= 0.106 +/-  0.045   self-fit= 0.063 +/-  0.029
+  NPT01    prot-fit= 0.278 +/-  0.061   self-fit= 0.106 +/-  0.029
+  NPT03    prot-fit= 0.879 +/-  0.301   self-fit= 0.169 +/-  0.064
+  NPT04    prot-fit= 1.315 +/-  0.202   self-fit= 0.479 +/-  0.132
+
+Residue 501 2GB
+  HEAT01b  prot-fit= 0.096 +/-  0.038   self-fit= 0.055 +/-  0.021
+  NPT01    prot-fit= 0.276 +/-  0.061   self-fit= 0.083 +/-  0.018
+  NPT03    prot-fit= 0.504 +/-  0.163   self-fit= 0.123 +/-  0.033
+  NPT04    prot-fit= 0.614 +/-  0.172   self-fit= 0.123 +/-  0.034
+
+Residue 502 2GB
+  HEAT01b  prot-fit= 0.090 +/-  0.035   self-fit= 0.056 +/-  0.022
+  NPT01    prot-fit= 0.255 +/-  0.061   self-fit= 0.103 +/-  0.026
+  NPT03    prot-fit= 0.637 +/-  0.174   self-fit= 0.150 +/-  0.050
+  NPT04    prot-fit= 0.715 +/-  0.181   self-fit= 0.149 +/-  0.048
+
+Residue 503 2GB
+  HEAT01b  prot-fit= 0.100 +/-  0.040   self-fit= 0.059 +/-  0.025
+  NPT01    prot-fit= 0.245 +/-  0.061   self-fit= 0.103 +/-  0.027
+  NPT03    prot-fit= 0.643 +/-  0.226   self-fit= 0.116 +/-  0.038
+  NPT04    prot-fit= 0.809 +/-  0.207   self-fit= 0.119 +/-  0.037
+
+Largest mean protein-relative carbohydrate RMSD:
+  516  2GB: mean=1.411 max=4.120 self-mean=0.348
+  515  2GB: mean=1.368 max=3.516 self-mean=0.141
+  497  2GB: mean=1.190 max=3.033 self-mean=0.134
+  518  2GB: mean=1.100 max=2.693 self-mean=0.235
+  517  2GB: mean=1.093 max=3.047 self-mean=0.127
+  494  ROH: mean=1.071 max=3.474 self-mean=N/A
+  523  ROH: mean=0.976 max=3.765 self-mean=N/A
+  510  2GB: mean=0.969 max=3.172 self-mean=0.151
+  511  2GB: mean=0.949 max=2.803 self-mean=0.355
+  524  2GB: mean=0.942 max=2.468 self-mean=0.404
+
+Largest mean internal carbohydrate deformation:
+  524  2GB: self-mean=0.404 self-max=0.734 prot-mean=0.942
+  499  2GB: self-mean=0.393 self-max=0.761 prot-mean=0.677
+  511  2GB: self-mean=0.355 self-max=0.742 prot-mean=0.949
+  516  2GB: self-mean=0.348 self-max=0.774 prot-mean=1.411
+  520  2GB: self-mean=0.308 self-max=0.671 prot-mean=0.894
+  500  2GB: self-mean=0.244 self-max=0.675 prot-mean=0.795
+  496  2GB: self-mean=0.236 self-max=0.701 prot-mean=0.600
+  518  2GB: self-mean=0.235 self-max=0.728 prot-mean=1.100
+  525  2GB: self-mean=0.207 self-max=0.759 prot-mean=0.711
+  507  2GB: self-mean=0.194 self-max=0.688 prot-mean=0.768
+
+============================================================================================
+4. RMSF
+============================================================================================
+
+Protein RMSF: mean=0.704 A  median=0.589 A  max=3.982 A
+20 most flexible protein residues:
+   493  RMSF=  3.982
+   109  RMSF=  2.359
+   420  RMSF=  2.238
+   396  RMSF=  2.199
+   108  RMSF=  2.072
+   399  RMSF=  1.938
+    22  RMSF=  1.913
+   395  RMSF=  1.857
+   110  RMSF=  1.786
+   492  RMSF=  1.784
+   112  RMSF=  1.770
+   106  RMSF=  1.758
+   397  RMSF=  1.733
+   400  RMSF=  1.724
+   381  RMSF=  1.713
+   398  RMSF=  1.678
+   107  RMSF=  1.642
+   111  RMSF=  1.630
+    78  RMSF=  1.576
+   462  RMSF=  1.499
+
+Carbohydrate RMSF by residue:
+  Res  Type      RMSF
+  494   ROH     1.038
+  495   2GB     0.827
+  496   2GB     0.587
+  497   2GB     1.106
+  498   2GB     0.454
+  499   2GB     0.595
+  500   2GB     0.669
+  501   2GB     0.417
+  502   2GB     0.453
+  503   2GB     0.483
+  504   2GB     0.565
+  505   2GB     0.489
+  506   2GB     0.560
+  507   2GB     0.656
+  508   2GB     0.637
+  509   2GB     0.594
+  510   2GB     0.955
+  511   2GB     0.859
+  512   2GB     0.661
+  513   2GB     0.792
+  514   2GB     0.814
+  515   2GB     1.173
+  516   2GB     1.183
+  517   2GB     0.957
+  518   2GB     0.925
+  519   2GB     0.760
+  520   2GB     0.730
+  521   2GB     0.752
+  522   0GB     0.672
+  523   ROH     1.144
+  524   2GB     0.846
+  525   2GB     0.751
+  526   2GB     0.419
+  527   2GB     0.621
+  528   2GB     0.508
+  529   0GB     0.586
+
+Crystal-water O RMSF: mean=8.901 A  median=5.798 A  max=42.650 A
+  Relay WAT715: RMSF=0.533 A
+  Relay WAT786: RMSF=0.989 A
+20 most mobile crystallographic waters:
+  WAT 752  RMSF= 42.650
+  WAT 645  RMSF= 42.463
+  WAT 734  RMSF= 38.952
+  WAT 646  RMSF= 38.888
+  WAT 714  RMSF= 36.907
+  WAT 683  RMSF= 36.583
+  WAT 531  RMSF= 36.235
+  WAT 677  RMSF= 36.132
+  WAT 675  RMSF= 35.585
+  WAT 641  RMSF= 34.235
+  WAT 780  RMSF= 32.512
+  WAT 619  RMSF= 31.250
+  WAT 599  RMSF= 31.223
+  WAT 602  RMSF= 31.035
+  WAT 773  RMSF= 30.354
+  WAT 709  RMSF= 29.960
+  WAT 760  RMSF= 29.934
+  WAT 770  RMSF= 29.304
+  WAT 716  RMSF= 28.098
+  WAT 583  RMSF= 27.799
+
+Ca2+ RMSF:
+   8557.0000     0.5269
+
+Na+ RMSF:
+   9362.0000     1.0353
+   9363.0000     2.7833
+   9364.0000     1.6572
+   9365.0000     1.4881
+   9366.0000     2.7286
+   9367.0000     1.9024
+   9368.0000     1.9064
+   9369.0000    10.1562
+   9370.0000     2.0487
+   9371.0000     2.9902
+   9372.0000     3.2310
+   9373.0000     2.2153
+
+============================================================================================
+5. MEAN PER-RESIDUE RMSD VS MINIMIZED STRUCTURE
+============================================================================================
+25 largest residue deviations:
+  residue  752: RMSD= 36.759
+  residue  683: RMSD= 32.509
+  residue  531: RMSD= 32.187
+  residue  677: RMSD= 32.115
+  residue  646: RMSD= 31.929
+  residue  645: RMSD= 31.777
+  residue  714: RMSD= 31.160
+  residue  675: RMSD= 30.960
+  residue  734: RMSD= 30.015
+  residue  641: RMSD= 27.653
+  residue  780: RMSD= 26.994
+  residue  602: RMSD= 26.541
+  residue  619: RMSD= 25.213
+  residue  709: RMSD= 24.927
+  residue  773: RMSD= 24.920
+  residue  770: RMSD= 24.503
+  residue  760: RMSD= 23.795
+  residue  783: RMSD= 23.709
+  residue  545: RMSD= 22.724
+  residue  716: RMSD= 22.462
+  residue  583: RMSD= 22.271
+  residue  599: RMSD= 22.086
+  residue  636: RMSD= 21.695
+  residue  539: RMSD= 21.621
+  residue  651: RMSD= 21.334
+
+Carbohydrate residues 494-529:
+  residue  494: RMSD=  0.767
+  residue  495: RMSD=  0.501
+  residue  496: RMSD=  0.325
+  residue  497: RMSD=  0.807
+  residue  498: RMSD=  0.287
+  residue  499: RMSD=  0.361
+  residue  500: RMSD=  0.511
+  residue  501: RMSD=  0.235
+  residue  502: RMSD=  0.285
+  residue  503: RMSD=  0.327
+  residue  504: RMSD=  0.407
+  residue  505: RMSD=  0.329
+  residue  506: RMSD=  0.375
+  residue  507: RMSD=  0.472
+  residue  508: RMSD=  0.414
+  residue  509: RMSD=  0.424
+  residue  510: RMSD=  0.745
+  residue  511: RMSD=  0.597
+  residue  512: RMSD=  0.412
+  residue  513: RMSD=  0.522
+  residue  514: RMSD=  0.567
+  residue  515: RMSD=  0.917
+  residue  516: RMSD=  0.960
+  residue  517: RMSD=  0.717
+  residue  518: RMSD=  0.705
+  residue  519: RMSD=  0.586
+  residue  520: RMSD=  0.529
+  residue  521: RMSD=  0.550
+  residue  522: RMSD=  0.462
+  residue  523: RMSD=  0.709
+  residue  524: RMSD=  0.559
+  residue  525: RMSD=  0.449
+  residue  526: RMSD=  0.218
+  residue  527: RMSD=  0.337
+  residue  528: RMSD=  0.272
+  residue  529: RMSD=  0.346

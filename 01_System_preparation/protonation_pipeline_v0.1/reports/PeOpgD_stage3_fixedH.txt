@@ -1,0 +1,42 @@
+Stage-3 preflight
+-----------------
+Protein residues renamed for LEaP : 10
+Non-protein residues renamed      : 0
+Water residues renamed            : 0
+
+PROTONATION PIPELINE — STAGE 3
+=======================================
+Amber fixed-H reconstruction
+----------------------------
+LEaP input PDB  : work/GH92_stage3_tleap_input.pdb
+LEaP built PDB  : work/GH92_stage3_tleap_built.pdb
+LEaP log        : reports/PeOpgD_stage3_tleap.log
+
+LEaP built atoms: 9263
+LEaP built H    : 4684
+
+Unresolved H removed
+--------------------
+histidine_imidazole_NH   : 10
+rotatable_OH_SH          : 83
+acidic_carboxyl_H        : 1
+glycan_OH                : 106
+special_water_H          : 536
+
+Final working model
+-------------------
+Output PDB      : work/PeOpgD_fixedH_unresolved.pdb
+Atoms           : 8527
+Heavy atoms     : 4579
+Fixed/preserved H: 3948
+Bulk waters     : 0
+Bulk H geometry : preserved exactly (0.001 A)
+
+Histidines      : 10 unresolved, written as HIS
+Histidine N-H   : 0 retained on ND1/NE2 (10 removed)
+Protein OH/SH   : unresolved
+ASH/GLH acid H  : unresolved orientation
+Glycan OH       : unresolved
+Special water H : unresolved
+
+JSON report     : reports/PeOpgD_stage3_fixedH.json

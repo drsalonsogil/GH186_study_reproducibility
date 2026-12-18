@@ -1,0 +1,24 @@
+source leaprc.protein.ff19SB
+source leaprc.GLYCAM_06j-1
+source leaprc.water.tip3p
+
+sys = loadPdb input/PeOpgD_completed_min04_final.pdb
+
+# Dry completed system
+charge sys
+check sys
+
+# Truncated octahedral TIP3P box, 10 A buffer
+solvateOct sys TIP3PBOX 10.0
+
+# Neutralization only: expected 12 Na+
+addIonsRand sys Na+ 0 6.0
+
+# Final validation
+charge sys
+check sys
+
+saveAmberParm sys topology/PeOpgD_min04_TIP3P_oct10.prmtop coordinates/PeOpgD_min04_TIP3P_oct10.rst7
+savePdb sys coordinates/PeOpgD_min04_TIP3P_oct10.pdb
+
+quit

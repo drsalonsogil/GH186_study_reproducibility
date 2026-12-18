@@ -1,0 +1,5 @@
+parm topology/PeOpgD_min04_TIP3P_oct10.prmtop
+trajin coordinates/PeOpgD_min04_TIP3P_oct10.rst7
+strip !:531-798
+trajout analysis/crystal_waters_solv.pdb pdb
+run

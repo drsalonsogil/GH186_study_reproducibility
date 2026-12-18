@@ -1,0 +1,1898 @@
+{
+  "input_pdb": "input/raw/PeOpgD.pdb",
+  "input_sha256": "d8512e7954e166a649a49d9cb480ea0f98c0edb166688df50e0f480ab3e9b415",
+  "output_pdb": "work/PeOpgD_selective_stripped.pdb",
+  "output_sha256": "d8512e7954e166a649a49d9cb480ea0f98c0edb166688df50e0f480ab3e9b415",
+  "input_atoms": 4579,
+  "output_atoms": 4579,
+  "input_heavy_atoms": 4579,
+  "output_heavy_atoms": 4579,
+  "input_hydrogens": 0,
+  "output_hydrogens": 0,
+  "removed_hydrogens": {},
+  "preserved_hydrogens": {},
+  "protein_residues": 486,
+  "glycan_residues": 36,
+  "special_waters": [
+    {
+      "residue": "A:WAT801",
+      "oxygen_serial": 4315,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT802",
+      "oxygen_serial": 4316,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT803",
+      "oxygen_serial": 4317,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT804",
+      "oxygen_serial": 4318,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT805",
+      "oxygen_serial": 4319,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT806",
+      "oxygen_serial": 4320,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT807",
+      "oxygen_serial": 4321,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT808",
+      "oxygen_serial": 4322,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT809",
+      "oxygen_serial": 4323,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT810",
+      "oxygen_serial": 4324,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT811",
+      "oxygen_serial": 4325,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT812",
+      "oxygen_serial": 4326,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT813",
+      "oxygen_serial": 4327,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT814",
+      "oxygen_serial": 4328,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT815",
+      "oxygen_serial": 4329,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT816",
+      "oxygen_serial": 4330,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT817",
+      "oxygen_serial": 4331,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT818",
+      "oxygen_serial": 4332,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT819",
+      "oxygen_serial": 4333,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT820",
+      "oxygen_serial": 4334,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT821",
+      "oxygen_serial": 4335,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT822",
+      "oxygen_serial": 4336,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT823",
+      "oxygen_serial": 4337,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT824",
+      "oxygen_serial": 4338,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT825",
+      "oxygen_serial": 4339,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT826",
+      "oxygen_serial": 4340,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT827",
+      "oxygen_serial": 4341,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT828",
+      "oxygen_serial": 4342,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT829",
+      "oxygen_serial": 4343,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT830",
+      "oxygen_serial": 4344,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT831",
+      "oxygen_serial": 4345,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT832",
+      "oxygen_serial": 4346,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT833",
+      "oxygen_serial": 4347,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT834",
+      "oxygen_serial": 4348,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT835",
+      "oxygen_serial": 4349,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT836",
+      "oxygen_serial": 4350,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT837",
+      "oxygen_serial": 4351,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT838",
+      "oxygen_serial": 4352,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT839",
+      "oxygen_serial": 4353,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT840",
+      "oxygen_serial": 4354,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT841",
+      "oxygen_serial": 4355,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT842",
+      "oxygen_serial": 4356,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT843",
+      "oxygen_serial": 4357,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT844",
+      "oxygen_serial": 4358,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT845",
+      "oxygen_serial": 4359,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT846",
+      "oxygen_serial": 4360,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT847",
+      "oxygen_serial": 4361,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT848",
+      "oxygen_serial": 4362,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT849",
+      "oxygen_serial": 4363,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT850",
+      "oxygen_serial": 4364,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT851",
+      "oxygen_serial": 4365,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT852",
+      "oxygen_serial": 4366,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT853",
+      "oxygen_serial": 4367,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT854",
+      "oxygen_serial": 4368,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT855",
+      "oxygen_serial": 4369,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT856",
+      "oxygen_serial": 4370,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT857",
+      "oxygen_serial": 4371,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT858",
+      "oxygen_serial": 4372,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT859",
+      "oxygen_serial": 4373,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT860",
+      "oxygen_serial": 4374,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT861",
+      "oxygen_serial": 4375,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT862",
+      "oxygen_serial": 4376,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT863",
+      "oxygen_serial": 4377,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT864",
+      "oxygen_serial": 4378,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT865",
+      "oxygen_serial": 4379,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT866",
+      "oxygen_serial": 4380,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT867",
+      "oxygen_serial": 4381,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT868",
+      "oxygen_serial": 4382,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT869",
+      "oxygen_serial": 4383,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT870",
+      "oxygen_serial": 4384,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT871",
+      "oxygen_serial": 4385,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT872",
+      "oxygen_serial": 4386,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT873",
+      "oxygen_serial": 4387,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT874",
+      "oxygen_serial": 4388,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT875",
+      "oxygen_serial": 4389,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT876",
+      "oxygen_serial": 4390,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT877",
+      "oxygen_serial": 4391,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT878",
+      "oxygen_serial": 4392,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT879",
+      "oxygen_serial": 4393,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT880",
+      "oxygen_serial": 4394,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT881",
+      "oxygen_serial": 4395,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT882",
+      "oxygen_serial": 4396,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT883",
+      "oxygen_serial": 4397,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT884",
+      "oxygen_serial": 4398,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT885",
+      "oxygen_serial": 4399,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT886",
+      "oxygen_serial": 4400,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT887",
+      "oxygen_serial": 4401,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT888",
+      "oxygen_serial": 4402,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT889",
+      "oxygen_serial": 4403,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT890",
+      "oxygen_serial": 4404,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT891",
+      "oxygen_serial": 4405,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT892",
+      "oxygen_serial": 4406,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT893",
+      "oxygen_serial": 4407,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT894",
+      "oxygen_serial": 4408,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT895",
+      "oxygen_serial": 4409,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT896",
+      "oxygen_serial": 4410,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT897",
+      "oxygen_serial": 4411,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT898",
+      "oxygen_serial": 4412,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT899",
+      "oxygen_serial": 4413,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT900",
+      "oxygen_serial": 4414,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT901",
+      "oxygen_serial": 4415,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT902",
+      "oxygen_serial": 4416,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT903",
+      "oxygen_serial": 4417,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT904",
+      "oxygen_serial": 4418,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT905",
+      "oxygen_serial": 4419,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT906",
+      "oxygen_serial": 4420,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT907",
+      "oxygen_serial": 4421,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT908",
+      "oxygen_serial": 4422,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT909",
+      "oxygen_serial": 4423,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT910",
+      "oxygen_serial": 4424,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT911",
+      "oxygen_serial": 4425,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT912",
+      "oxygen_serial": 4426,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT913",
+      "oxygen_serial": 4427,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT914",
+      "oxygen_serial": 4428,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT915",
+      "oxygen_serial": 4429,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT916",
+      "oxygen_serial": 4430,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT917",
+      "oxygen_serial": 4431,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT918",
+      "oxygen_serial": 4432,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT919",
+      "oxygen_serial": 4433,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT920",
+      "oxygen_serial": 4434,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT921",
+      "oxygen_serial": 4435,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT922",
+      "oxygen_serial": 4436,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT923",
+      "oxygen_serial": 4437,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT924",
+      "oxygen_serial": 4438,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT925",
+      "oxygen_serial": 4439,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT926",
+      "oxygen_serial": 4440,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT927",
+      "oxygen_serial": 4441,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT928",
+      "oxygen_serial": 4442,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT929",
+      "oxygen_serial": 4443,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT930",
+      "oxygen_serial": 4444,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT931",
+      "oxygen_serial": 4445,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT932",
+      "oxygen_serial": 4446,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT933",
+      "oxygen_serial": 4447,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT934",
+      "oxygen_serial": 4448,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT935",
+      "oxygen_serial": 4449,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT936",
+      "oxygen_serial": 4450,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT937",
+      "oxygen_serial": 4451,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT938",
+      "oxygen_serial": 4452,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT939",
+      "oxygen_serial": 4453,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT940",
+      "oxygen_serial": 4454,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT941",
+      "oxygen_serial": 4455,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT942",
+      "oxygen_serial": 4456,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT943",
+      "oxygen_serial": 4457,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT944",
+      "oxygen_serial": 4458,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT945",
+      "oxygen_serial": 4459,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT946",
+      "oxygen_serial": 4460,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT947",
+      "oxygen_serial": 4461,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT948",
+      "oxygen_serial": 4462,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT949",
+      "oxygen_serial": 4463,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT950",
+      "oxygen_serial": 4464,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT951",
+      "oxygen_serial": 4465,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT952",
+      "oxygen_serial": 4466,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT953",
+      "oxygen_serial": 4467,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT954",
+      "oxygen_serial": 4468,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT955",
+      "oxygen_serial": 4469,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT956",
+      "oxygen_serial": 4470,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT957",
+      "oxygen_serial": 4471,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT958",
+      "oxygen_serial": 4472,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT959",
+      "oxygen_serial": 4473,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT960",
+      "oxygen_serial": 4474,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT961",
+      "oxygen_serial": 4475,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT962",
+      "oxygen_serial": 4476,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT963",
+      "oxygen_serial": 4477,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT964",
+      "oxygen_serial": 4478,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT965",
+      "oxygen_serial": 4479,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT966",
+      "oxygen_serial": 4480,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT967",
+      "oxygen_serial": 4481,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT968",
+      "oxygen_serial": 4482,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT969",
+      "oxygen_serial": 4483,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT970",
+      "oxygen_serial": 4484,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT971",
+      "oxygen_serial": 4485,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT972",
+      "oxygen_serial": 4486,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT973",
+      "oxygen_serial": 4487,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT974",
+      "oxygen_serial": 4488,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT975",
+      "oxygen_serial": 4489,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT976",
+      "oxygen_serial": 4490,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT977",
+      "oxygen_serial": 4491,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT978",
+      "oxygen_serial": 4492,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT979",
+      "oxygen_serial": 4493,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT980",
+      "oxygen_serial": 4494,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT981",
+      "oxygen_serial": 4495,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT982",
+      "oxygen_serial": 4496,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT983",
+      "oxygen_serial": 4497,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT984",
+      "oxygen_serial": 4498,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT985",
+      "oxygen_serial": 4499,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT986",
+      "oxygen_serial": 4500,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT987",
+      "oxygen_serial": 4501,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT988",
+      "oxygen_serial": 4502,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT989",
+      "oxygen_serial": 4503,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT990",
+      "oxygen_serial": 4504,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT991",
+      "oxygen_serial": 4505,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT992",
+      "oxygen_serial": 4506,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT993",
+      "oxygen_serial": 4507,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT994",
+      "oxygen_serial": 4508,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT995",
+      "oxygen_serial": 4509,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT996",
+      "oxygen_serial": 4510,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT997",
+      "oxygen_serial": 4511,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT998",
+      "oxygen_serial": 4512,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT999",
+      "oxygen_serial": 4513,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT1000",
+      "oxygen_serial": 4514,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT1001",
+      "oxygen_serial": 4515,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT1002",
+      "oxygen_serial": 4516,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT1003",
+      "oxygen_serial": 4517,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT1004",
+      "oxygen_serial": 4518,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT1005",
+      "oxygen_serial": 4519,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT1006",
+      "oxygen_serial": 4520,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT1007",
+      "oxygen_serial": 4521,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT1008",
+      "oxygen_serial": 4522,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT1009",
+      "oxygen_serial": 4523,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT1010",
+      "oxygen_serial": 4524,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT1011",
+      "oxygen_serial": 4525,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT1012",
+      "oxygen_serial": 4526,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT1013",
+      "oxygen_serial": 4527,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT1014",
+      "oxygen_serial": 4528,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT1015",
+      "oxygen_serial": 4529,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT1016",
+      "oxygen_serial": 4530,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT1017",
+      "oxygen_serial": 4531,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT1018",
+      "oxygen_serial": 4532,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT1019",
+      "oxygen_serial": 4533,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT1020",
+      "oxygen_serial": 4534,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT1021",
+      "oxygen_serial": 4535,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT1022",
+      "oxygen_serial": 4536,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT1023",
+      "oxygen_serial": 4537,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT1024",
+      "oxygen_serial": 4538,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT1025",
+      "oxygen_serial": 4539,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT1026",
+      "oxygen_serial": 4540,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT1027",
+      "oxygen_serial": 4541,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT1028",
+      "oxygen_serial": 4542,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT1029",
+      "oxygen_serial": 4543,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT1030",
+      "oxygen_serial": 4544,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT1031",
+      "oxygen_serial": 4545,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT1032",
+      "oxygen_serial": 4546,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT1033",
+      "oxygen_serial": 4547,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT1034",
+      "oxygen_serial": 4548,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT1035",
+      "oxygen_serial": 4549,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT1036",
+      "oxygen_serial": 4550,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT1037",
+      "oxygen_serial": 4551,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT1038",
+      "oxygen_serial": 4552,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT1039",
+      "oxygen_serial": 4553,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT1040",
+      "oxygen_serial": 4554,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT1041",
+      "oxygen_serial": 4555,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT1042",
+      "oxygen_serial": 4556,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT1043",
+      "oxygen_serial": 4557,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT1044",
+      "oxygen_serial": 4558,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT1045",
+      "oxygen_serial": 4559,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT1046",
+      "oxygen_serial": 4560,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT1047",
+      "oxygen_serial": 4561,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT1048",
+      "oxygen_serial": 4562,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT1049",
+      "oxygen_serial": 4563,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT1050",
+      "oxygen_serial": 4564,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT1051",
+      "oxygen_serial": 4565,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT1052",
+      "oxygen_serial": 4566,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT1053",
+      "oxygen_serial": 4567,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT1054",
+      "oxygen_serial": 4568,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT1055",
+      "oxygen_serial": 4569,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT1056",
+      "oxygen_serial": 4570,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT1057",
+      "oxygen_serial": 4571,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT1058",
+      "oxygen_serial": 4572,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT1059",
+      "oxygen_serial": 4573,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT1060",
+      "oxygen_serial": 4574,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT1061",
+      "oxygen_serial": 4575,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT1062",
+      "oxygen_serial": 4576,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT1063",
+      "oxygen_serial": 4577,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT1064",
+      "oxygen_serial": 4578,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT1065",
+      "oxygen_serial": 4579,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT1066",
+      "oxygen_serial": 4580,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT1067",
+      "oxygen_serial": 4581,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    },
+    {
+      "residue": "A:WAT1068",
+      "oxygen_serial": 4582,
+      "role": "crystallographic_water",
+      "hydrogens_before": 0,
+      "hydrogens_after": 0
+    }
+  ],
+  "bulk_water": {
+    "count": 0,
+    "hydrogen_count_distribution": {}
+  }
+}

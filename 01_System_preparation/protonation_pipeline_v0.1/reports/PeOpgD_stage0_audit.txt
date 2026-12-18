@@ -1,0 +1,319 @@
+PROTONATION PIPELINE — STAGE 0
+=======================================
+Input       : input/raw/PeOpgD.pdb
+SHA256      : d8512e7954e166a649a49d9cb480ea0f98c0edb166688df50e0f480ab3e9b415
+Atoms       : 4579
+Heavy atoms : 4579
+Hydrogens   : 0
+Residues    : 791
+
+Residue classes
+----------------
+protein             : 486
+carbohydrate-like   : 34
+metal               : 1
+water               : 268
+unknown             : 2
+
+NON-PROTEIN COMPONENTS
+----------------------
+A:CA702          metal                heavy=  1 H=  0
+C:ROH1           unknown              heavy=  1 H=  0
+C:2GB2           carbohydrate-like    heavy= 11 H=  0
+C:2GB3           carbohydrate-like    heavy= 11 H=  0
+C:2GB4           carbohydrate-like    heavy= 11 H=  0
+C:2GB5           carbohydrate-like    heavy= 11 H=  0
+C:2GB6           carbohydrate-like    heavy= 11 H=  0
+C:2GB7           carbohydrate-like    heavy= 11 H=  0
+C:2GB8           carbohydrate-like    heavy= 11 H=  0
+C:2GB9           carbohydrate-like    heavy= 11 H=  0
+C:2GB10          carbohydrate-like    heavy= 11 H=  0
+C:2GB11          carbohydrate-like    heavy= 11 H=  0
+C:2GB12          carbohydrate-like    heavy= 11 H=  0
+C:2GB13          carbohydrate-like    heavy= 11 H=  0
+C:2GB14          carbohydrate-like    heavy= 11 H=  0
+C:2GB15          carbohydrate-like    heavy= 11 H=  0
+C:2GB16          carbohydrate-like    heavy= 11 H=  0
+C:2GB17          carbohydrate-like    heavy= 11 H=  0
+C:2GB18          carbohydrate-like    heavy= 11 H=  0
+C:2GB19          carbohydrate-like    heavy= 11 H=  0
+C:2GB20          carbohydrate-like    heavy= 11 H=  0
+C:2GB21          carbohydrate-like    heavy= 11 H=  0
+C:2GB22          carbohydrate-like    heavy= 11 H=  0
+C:2GB23          carbohydrate-like    heavy= 11 H=  0
+C:2GB24          carbohydrate-like    heavy= 11 H=  0
+C:2GB25          carbohydrate-like    heavy= 11 H=  0
+C:2GB26          carbohydrate-like    heavy= 11 H=  0
+C:2GB27          carbohydrate-like    heavy= 11 H=  0
+C:2GB28          carbohydrate-like    heavy= 11 H=  0
+C:0GB29          carbohydrate-like    heavy= 11 H=  0
+D:ROH1           unknown              heavy=  1 H=  0
+D:2GB2           carbohydrate-like    heavy= 11 H=  0
+D:2GB3           carbohydrate-like    heavy= 11 H=  0
+D:2GB4           carbohydrate-like    heavy= 11 H=  0
+D:2GB5           carbohydrate-like    heavy= 11 H=  0
+D:2GB6           carbohydrate-like    heavy= 11 H=  0
+D:0GB7           carbohydrate-like    heavy= 11 H=  0
+WATERS_TOTAL     268
+
+TITRATABLE / PROTONATION-SENSITIVE
+----------------------------------
+A:GLU50
+A:ARG55
+A:LYS57
+A:LYS58
+A:GLU61
+A:GLU63
+A:TYR64
+A:LYS68
+A:GLU71
+A:ASP73
+A:ASP79
+A:TYR80
+A:ASP82
+A:TYR83
+A:ARG84
+A:ARG87
+A:LYS89
+A:LYS90
+A:ASP91
+A:LYS92
+A:LYS96
+A:ASP97
+A:GLU98
+A:TYR101
+A:GLU102
+A:HIS107
+A:TYR112
+A:LYS113
+A:GLU122
+A:ASP124
+A:LYS126
+A:ARG127
+A:ARG129
+A:ASP135
+A:TYR137
+A:TYR139
+A:ASP140
+A:ASP141
+A:LYS147
+A:ASP148
+A:GLU149
+A:HIS161
+A:ARG165
+A:HIS167
+A:TYR168
+A:GLU174
+A:TYR175
+A:LYS176
+A:ASP177
+A:GLU178
+A:TYR187
+A:ARG189
+A:TYR197
+A:ARG202
+A:ASP207
+A:GLU210
+A:GLU214
+A:GLU215
+A:LYS220
+A:GLU221
+A:LYS226
+A:LYS228
+A:GLU230
+A:ASP241
+A:TYR249
+A:LYS250
+A:ASP254
+A:ASP262
+A:ASP264
+A:ARG270
+A:LYS271
+A:ASP272
+A:LYS275
+A:TYR286
+A:HIS287
+A:GLU289
+A:LYS293
+A:ASP296
+A:ASP297
+A:TYR298
+A:ARG299
+A:GLU301
+A:HIS303
+A:ASP304
+A:ASP306
+A:ASP314
+A:ASP315
+A:LYS316
+A:ARG320
+A:TYR335
+A:LYS339
+A:ARG346
+A:ASP347
+A:ARG348
+A:ASP349
+A:TYR353
+A:ASP355
+A:GLU357
+A:HIS359
+A:TYR360
+A:HIS361
+A:ARG363
+A:GLU369
+A:GLU373
+A:ARG378
+A:GLU380
+A:GLU383
+A:ASP387
+A:GLU389
+A:ASH392
+A:TYR397
+A:GLU401
+A:LYS402
+A:LYS405
+A:ASP408
+A:LYS411
+A:TYR414
+A:LYS415
+A:HIS422
+A:HIS426
+A:GLU427
+A:LYS428
+A:ARG430
+A:ARG433
+A:ARG435
+A:GLU444
+A:ASP445
+A:HIS452
+A:ARG453
+A:ASP458
+A:ASP463
+A:GLU469
+A:LYS470
+A:ASP476
+A:GLU483
+A:ARG485
+A:ASP486
+A:LYS491
+A:ARG499
+A:LYS503
+A:ASP508
+A:ASP509
+A:ASP513
+A:ARG515
+A:LYS519
+A:ARG521
+A:ASP522
+A:LYS523
+A:GLU524
+A:GLU527
+A:TYR531
+A:TYR534
+A:ASP537
+A:LYS539
+
+ROTATABLE POLAR-H CANDIDATES
+----------------------------
+A:SER47
+A:SER53
+A:TYR64
+A:TYR80
+A:TYR83
+A:SER85
+A:SER93
+A:TYR101
+A:TYR112
+A:THR114
+A:THR117
+A:THR120
+A:SER125
+A:SER133
+A:THR134
+A:TYR137
+A:TYR139
+A:THR142
+A:TYR168
+A:THR172
+A:TYR175
+A:SER186
+A:TYR187
+A:TYR197
+A:SER200
+A:THR208
+A:THR211
+A:SER212
+A:THR218
+A:THR232
+A:THR235
+A:SER242
+A:SER244
+A:SER246
+A:TYR249
+A:THR256
+A:THR257
+A:THR282
+A:SER283
+A:TYR286
+A:SER291
+A:THR292
+A:TYR298
+A:SER305
+A:THR310
+A:SER312
+A:THR326
+A:SER329
+A:THR331
+A:SER332
+A:SER334
+A:TYR335
+A:TYR353
+A:THR356
+A:TYR360
+A:SER365
+A:THR386
+A:THR388
+A:THR390
+A:SER396
+A:TYR397
+A:THR406
+A:SER409
+A:SER413
+A:TYR414
+A:SER417
+A:THR418
+A:THR424
+A:THR432
+A:THR434
+A:SER438
+A:SER451
+A:THR456
+A:SER468
+A:THR472
+A:THR480
+A:THR488
+A:SER495
+A:SER517
+A:SER526
+A:SER530
+A:TYR531
+A:TYR534
+
+HISTIDINE MICROSTATE CANDIDATES
+-------------------------------
+A:HIS107         candidates=HID,HIE,HIP
+A:HIS161         candidates=HID,HIE,HIP
+A:HIS167         candidates=HID,HIE,HIP
+A:HIS287         candidates=HID,HIE,HIP
+A:HIS303         candidates=HID,HIE,HIP
+A:HIS359         candidates=HID,HIE,HIP
+A:HIS361         candidates=HID,HIE,HIP
+A:HIS422         candidates=HID,HIE,HIP
+A:HIS426         candidates=HID,HIE,HIP
+A:HIS452         candidates=HID,HIE,HIP
+
+EXISTING HYDROGEN STATUS
+------------------------
+The input contains 0 hydrogen atoms.
+They will NOT be treated as protein/glycan protonation decisions.
+JSON inventory : reports/PeOpgD_stage0_audit.json

@@ -1,0 +1,136 @@
+parm topology/PeOpgD_min04_TIP3P_oct10_v2.prmtop
+
+reference minimization/solvent/min06_unrestrained.rst7 [MIN]
+
+# Canonical continuous equilibration only
+trajin equilibration/heat01b_10to300_relay.nc
+trajin equilibration/npt01_300K_relay5.nc
+trajin equilibration/npt03_300K_relay_flat.nc
+trajin equilibration/npt04_300K_relay_distang.nc
+
+autoimage anchor :1-493
+
+# ============================================================
+# GLOBAL ALIGNMENT: protein backbone -> minimized model
+# This transformation is inherited by subsequent nofit analyses.
+# ============================================================
+
+rms ProtBB ref [MIN] :1-493@C,CA,N     out analysis/rmsd_protein_backbone_vs_min.dat
+
+rms ProtHeavy ref [MIN] :1-493&!@H= nofit     out analysis/rmsd_protein_heavy_vs_min.dat
+
+# ============================================================
+# GLUCAN CHAINS RELATIVE TO PROTEIN
+# no extra fit: detects movement/reorientation relative to enzyme
+# ============================================================
+
+rms Chain1_ProtFit ref [MIN] ^2&:494-529&!@H= nofit     out analysis/rmsd_glucan_chains_protfit.dat
+
+rms Chain2_ProtFit ref [MIN] ^3&:494-529&!@H= nofit     out analysis/rmsd_glucan_chains_protfit.dat
+
+# ============================================================
+# INTERNAL GLUCAN RMSD
+# Best fit each glucan itself; nomod leaves trajectory unchanged
+# ============================================================
+
+rms Chain1_Self ref [MIN] ^2&:494-529&!@H= nomod     out analysis/rmsd_glucan_chains_self.dat
+
+rms Chain2_Self ref [MIN] ^3&:494-529&!@H= nomod     out analysis/rmsd_glucan_chains_self.dat
+
+# ============================================================
+# RMSF AFTER PROTEIN-BACKBONE ALIGNMENT
+# ============================================================
+
+atomicfluct ProtRMSF     out analysis/rmsf_protein_heavy_byres.dat     :1-493&!@H= byres
+
+atomicfluct SugarRMSF     out analysis/rmsf_sugars_heavy_byres.dat     :494-529&!@H= byres
+
+atomicfluct StructuralRMSF     out analysis/rmsf_structural_model_1-798_byres.dat     :1-798&!@H= byres
+
+atomicfluct CrystalWaterRMSF     out analysis/rmsf_crystal_waters_O_byres.dat     :531-798@O byres
+
+atomicfluct CaRMSF     out analysis/rmsf_Ca.dat     :530 byatom
+
+atomicfluct SodiumRMSF     out analysis/rmsf_Na.dat     :799-810 byatom
+
+# ============================================================
+# PER-RESIDUE RMSD VS MINIMIZED STRUCTURE
+# no per-residue refit; protein-aligned coordinate frame
+# ============================================================
+
+rms PerResVsMin ref [MIN] :1-798&!@H= nofit     perres     perresout analysis/rmsd_perres_vs_min_timeseries.dat     perresavg analysis/rmsd_perres_vs_min_average.dat     range 1-798     perresmask "&!@H="
+
+rms G494_rel ref [MIN] :494&!@H= nofit out analysis/rmsd_sugar_subunits_protfit.dat
+rms G494_self ref [MIN] :494&!@H= nomod out analysis/rmsd_sugar_subunits_self.dat
+rms G495_rel ref [MIN] :495&!@H= nofit out analysis/rmsd_sugar_subunits_protfit.dat
+rms G495_self ref [MIN] :495&!@H= nomod out analysis/rmsd_sugar_subunits_self.dat
+rms G496_rel ref [MIN] :496&!@H= nofit out analysis/rmsd_sugar_subunits_protfit.dat
+rms G496_self ref [MIN] :496&!@H= nomod out analysis/rmsd_sugar_subunits_self.dat
+rms G497_rel ref [MIN] :497&!@H= nofit out analysis/rmsd_sugar_subunits_protfit.dat
+rms G497_self ref [MIN] :497&!@H= nomod out analysis/rmsd_sugar_subunits_self.dat
+rms G498_rel ref [MIN] :498&!@H= nofit out analysis/rmsd_sugar_subunits_protfit.dat
+rms G498_self ref [MIN] :498&!@H= nomod out analysis/rmsd_sugar_subunits_self.dat
+rms G499_rel ref [MIN] :499&!@H= nofit out analysis/rmsd_sugar_subunits_protfit.dat
+rms G499_self ref [MIN] :499&!@H= nomod out analysis/rmsd_sugar_subunits_self.dat
+rms G500_rel ref [MIN] :500&!@H= nofit out analysis/rmsd_sugar_subunits_protfit.dat
+rms G500_self ref [MIN] :500&!@H= nomod out analysis/rmsd_sugar_subunits_self.dat
+rms G501_rel ref [MIN] :501&!@H= nofit out analysis/rmsd_sugar_subunits_protfit.dat
+rms G501_self ref [MIN] :501&!@H= nomod out analysis/rmsd_sugar_subunits_self.dat
+rms G502_rel ref [MIN] :502&!@H= nofit out analysis/rmsd_sugar_subunits_protfit.dat
+rms G502_self ref [MIN] :502&!@H= nomod out analysis/rmsd_sugar_subunits_self.dat
+rms G503_rel ref [MIN] :503&!@H= nofit out analysis/rmsd_sugar_subunits_protfit.dat
+rms G503_self ref [MIN] :503&!@H= nomod out analysis/rmsd_sugar_subunits_self.dat
+rms G504_rel ref [MIN] :504&!@H= nofit out analysis/rmsd_sugar_subunits_protfit.dat
+rms G504_self ref [MIN] :504&!@H= nomod out analysis/rmsd_sugar_subunits_self.dat
+rms G505_rel ref [MIN] :505&!@H= nofit out analysis/rmsd_sugar_subunits_protfit.dat
+rms G505_self ref [MIN] :505&!@H= nomod out analysis/rmsd_sugar_subunits_self.dat
+rms G506_rel ref [MIN] :506&!@H= nofit out analysis/rmsd_sugar_subunits_protfit.dat
+rms G506_self ref [MIN] :506&!@H= nomod out analysis/rmsd_sugar_subunits_self.dat
+rms G507_rel ref [MIN] :507&!@H= nofit out analysis/rmsd_sugar_subunits_protfit.dat
+rms G507_self ref [MIN] :507&!@H= nomod out analysis/rmsd_sugar_subunits_self.dat
+rms G508_rel ref [MIN] :508&!@H= nofit out analysis/rmsd_sugar_subunits_protfit.dat
+rms G508_self ref [MIN] :508&!@H= nomod out analysis/rmsd_sugar_subunits_self.dat
+rms G509_rel ref [MIN] :509&!@H= nofit out analysis/rmsd_sugar_subunits_protfit.dat
+rms G509_self ref [MIN] :509&!@H= nomod out analysis/rmsd_sugar_subunits_self.dat
+rms G510_rel ref [MIN] :510&!@H= nofit out analysis/rmsd_sugar_subunits_protfit.dat
+rms G510_self ref [MIN] :510&!@H= nomod out analysis/rmsd_sugar_subunits_self.dat
+rms G511_rel ref [MIN] :511&!@H= nofit out analysis/rmsd_sugar_subunits_protfit.dat
+rms G511_self ref [MIN] :511&!@H= nomod out analysis/rmsd_sugar_subunits_self.dat
+rms G512_rel ref [MIN] :512&!@H= nofit out analysis/rmsd_sugar_subunits_protfit.dat
+rms G512_self ref [MIN] :512&!@H= nomod out analysis/rmsd_sugar_subunits_self.dat
+rms G513_rel ref [MIN] :513&!@H= nofit out analysis/rmsd_sugar_subunits_protfit.dat
+rms G513_self ref [MIN] :513&!@H= nomod out analysis/rmsd_sugar_subunits_self.dat
+rms G514_rel ref [MIN] :514&!@H= nofit out analysis/rmsd_sugar_subunits_protfit.dat
+rms G514_self ref [MIN] :514&!@H= nomod out analysis/rmsd_sugar_subunits_self.dat
+rms G515_rel ref [MIN] :515&!@H= nofit out analysis/rmsd_sugar_subunits_protfit.dat
+rms G515_self ref [MIN] :515&!@H= nomod out analysis/rmsd_sugar_subunits_self.dat
+rms G516_rel ref [MIN] :516&!@H= nofit out analysis/rmsd_sugar_subunits_protfit.dat
+rms G516_self ref [MIN] :516&!@H= nomod out analysis/rmsd_sugar_subunits_self.dat
+rms G517_rel ref [MIN] :517&!@H= nofit out analysis/rmsd_sugar_subunits_protfit.dat
+rms G517_self ref [MIN] :517&!@H= nomod out analysis/rmsd_sugar_subunits_self.dat
+rms G518_rel ref [MIN] :518&!@H= nofit out analysis/rmsd_sugar_subunits_protfit.dat
+rms G518_self ref [MIN] :518&!@H= nomod out analysis/rmsd_sugar_subunits_self.dat
+rms G519_rel ref [MIN] :519&!@H= nofit out analysis/rmsd_sugar_subunits_protfit.dat
+rms G519_self ref [MIN] :519&!@H= nomod out analysis/rmsd_sugar_subunits_self.dat
+rms G520_rel ref [MIN] :520&!@H= nofit out analysis/rmsd_sugar_subunits_protfit.dat
+rms G520_self ref [MIN] :520&!@H= nomod out analysis/rmsd_sugar_subunits_self.dat
+rms G521_rel ref [MIN] :521&!@H= nofit out analysis/rmsd_sugar_subunits_protfit.dat
+rms G521_self ref [MIN] :521&!@H= nomod out analysis/rmsd_sugar_subunits_self.dat
+rms G522_rel ref [MIN] :522&!@H= nofit out analysis/rmsd_sugar_subunits_protfit.dat
+rms G522_self ref [MIN] :522&!@H= nomod out analysis/rmsd_sugar_subunits_self.dat
+rms G523_rel ref [MIN] :523&!@H= nofit out analysis/rmsd_sugar_subunits_protfit.dat
+rms G523_self ref [MIN] :523&!@H= nomod out analysis/rmsd_sugar_subunits_self.dat
+rms G524_rel ref [MIN] :524&!@H= nofit out analysis/rmsd_sugar_subunits_protfit.dat
+rms G524_self ref [MIN] :524&!@H= nomod out analysis/rmsd_sugar_subunits_self.dat
+rms G525_rel ref [MIN] :525&!@H= nofit out analysis/rmsd_sugar_subunits_protfit.dat
+rms G525_self ref [MIN] :525&!@H= nomod out analysis/rmsd_sugar_subunits_self.dat
+rms G526_rel ref [MIN] :526&!@H= nofit out analysis/rmsd_sugar_subunits_protfit.dat
+rms G526_self ref [MIN] :526&!@H= nomod out analysis/rmsd_sugar_subunits_self.dat
+rms G527_rel ref [MIN] :527&!@H= nofit out analysis/rmsd_sugar_subunits_protfit.dat
+rms G527_self ref [MIN] :527&!@H= nomod out analysis/rmsd_sugar_subunits_self.dat
+rms G528_rel ref [MIN] :528&!@H= nofit out analysis/rmsd_sugar_subunits_protfit.dat
+rms G528_self ref [MIN] :528&!@H= nomod out analysis/rmsd_sugar_subunits_self.dat
+rms G529_rel ref [MIN] :529&!@H= nofit out analysis/rmsd_sugar_subunits_protfit.dat
+rms G529_self ref [MIN] :529&!@H= nomod out analysis/rmsd_sugar_subunits_self.dat
+
+run

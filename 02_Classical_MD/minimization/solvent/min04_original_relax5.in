@@ -1,0 +1,18 @@
+Fourth minimization: weakly restrained original system
+&cntrl
+  imin=1,
+  ntmin=1,
+
+  maxcyc=15000,
+  ncyc=1500,
+  drms=0.05,
+
+  ntb=1,
+  cut=10.0,
+
+  ntr=1,
+  restraint_wt=5.0,
+  restraintmask=':1-798',
+
+  ntpr=250,
+/

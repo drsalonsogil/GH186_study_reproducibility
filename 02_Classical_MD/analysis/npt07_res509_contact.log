@@ -1,0 +1,125 @@
+
+CPPTRAJ: Trajectory Analysis. V5.1.0
+    ___  ___  ___  ___
+     | \/ | \/ | \/ | 
+    _|_/\_|_/\_|_/\_|_
+
+| Date/time: 09/25/26 09:54:39
+| Available memory: 260.491 GB
+
+INPUT: Reading input from 'analysis/npt07_res509_contact.in'
+  [parm topology/PeOpgD_min04_TIP3P_oct10_v2.prmtop]
+	Reading 'topology/PeOpgD_min04_TIP3P_oct10_v2.prmtop' as Amber Topology
+	Radius Set: modified Bondi radii (mbondi)
+  [trajin equilibration/npt07_reactive_hbond_20ns.nc]
+	Reading 'equilibration/npt07_reactive_hbond_20ns.nc' as Amber NetCDF
+  [autoimage anchor :1-493]
+    AUTOIMAGE: To box center based on center of mass, anchor mask is [:1-493]
+  [nativecontacts name C509 :509&!@H= :1-493&!@H= distance 4.0 mindist out analysis/npt07_contact_509.dat]
+Warning: No reference structure specified. Defaulting to first.
+    NATIVECONTACTS: Mask1=':509&!@H*' Mask2=':1-493&!@H*', native contacts set up based on first frame.
+	Distance cutoff is 4 Angstroms, imaging is on.
+	Mask selection will not include solvent.
+	Data set name: C509
+	Saving minimum observed distances in set 'C509[mindist]'
+	Output to 'analysis/npt07_contact_509.dat'
+	Contact stats will be written to 'STDOUT'
+	Contact res pairs will be written to 'STDOUT'
+  [run]
+---------- RUN BEGIN -------------------------------------------------
+
+PARAMETER FILES (1 total):
+ 0: PeOpgD_min04_TIP3P_oct10_v2.prmtop, 69475 atoms, 20844 res, box: Truncated octahedron, 20318 mol, 20302 solvent
+
+INPUT TRAJECTORIES (1 total):
+ 0: 'npt07_reactive_hbond_20ns.nc' is a NetCDF AMBER trajectory with coordinates, time, box, Parm PeOpgD_min04_TIP3P_oct10_v2.prmtop (Truncated octahedron box) (reading 10000 of 10000)
+  Coordinate processing will occur on 10000 frames.
+
+BEGIN TRAJECTORY PROCESSING:
+.....................................................
+ACTION SETUP FOR PARM 'PeOpgD_min04_TIP3P_oct10_v2.prmtop' (2 actions):
+  0: [autoimage anchor :1-493]
+	Original box is truncated octahedron, turning on 'familiar'.
+	Anchoring on atoms selected by mask ':1-493'
+	Mask [:1-493] corresponds to 7836 atoms.
+	Mask [:1-493] corresponds to molecule 1
+	2 molecules are fixed to anchor: 2 3
+	20315 molecules are mobile.
+  1: [nativecontacts name C509 :509&!@H= :1-493&!@H= distance 4.0 mindist out analysis/npt07_contact_509.dat]
+	Mask [:509&!@H*] corresponds to 11 atoms.
+	Mask [:1-493&!@H*] corresponds to 3983 atoms.
+	11 potential contact sites for ':509&!@H*'
+	3983 potential contact sites for ':1-493&!@H*'
+	Imaging enabled.
+----- npt07_reactive_hbond_20ns.nc (1-10000, 1) -----
+	Using first frame to determine native contacts.
+	Mask [:509&!@H*] corresponds to 11 atoms.
+	Mask [:1-493&!@H*] corresponds to 3983 atoms.
+	Setup 13 native contacts:
+		Atom ':509@C6' to ':38@NH2'
+		Atom ':509@C6' to ':119@NH1'
+		Atom ':509@O6' to ':38@CZ'
+		Atom ':509@O6' to ':38@NH1'
+		Atom ':509@O6' to ':38@NH2'
+		Atom ':509@C4' to ':38@NH2'
+		Atom ':509@C4' to ':41@NH2'
+		Atom ':509@O4' to ':41@CD'
+		Atom ':509@O4' to ':41@NE'
+		Atom ':509@O4' to ':41@CZ'
+		Atom ':509@O4' to ':41@NH2'
+		Atom ':509@C3' to ':41@NH2'
+		Atom ':509@O3' to ':41@NH2'
+ 0% 10% 20% 30% 40% 50% 60% 70% 80% 90% 100% Complete.
+
+Read 10000 frames and processed 10000 frames.
+TIME: Avg. throughput= 135.4962 frames / second.
+
+ACTION OUTPUT:
+    CONTACTS: C509
+#Res1       #Res2  TotalFrac   Contacts
+509            38     1.3104          5
+509            41     1.1555          7
+509           119     0.1533          1
+#                     Contact  Nframes    Frac.      Avg    Stdev
+       1       :509@O4_:41@CD     3578    0.358     3.57     0.23
+       2      :509@O6_:38@NH2     3469    0.347     3.07    0.289
+       3      :509@C4_:38@NH2     3351    0.335     3.76    0.165
+       4       :509@O4_:41@NE     3166    0.317     3.31    0.358
+       5      :509@O3_:41@NH2     2587    0.259     3.38    0.384
+       6       :509@O6_:38@CZ     2301     0.23     3.59    0.211
+       7      :509@O6_:38@NH1     2157    0.216     3.26    0.373
+       8      :509@C6_:38@NH2     1826    0.183     3.78    0.161
+       9     :509@C6_:119@NH1     1533    0.153     3.75    0.177
+      10       :509@O4_:41@CZ      936   0.0936     3.71    0.199
+      11      :509@O4_:41@NH2      776   0.0776     3.55    0.324
+      12      :509@C3_:41@NH2      455   0.0455      3.7    0.216
+      13      :509@C4_:41@NH2       57   0.0057      3.9   0.0872
+TIME: Analyses took 0.0000 seconds.
+
+DATASETS (3 total):
+	C509[native] "C509[native]" (integer), size is 10000 (40.000 kB)
+	C509[nonnative] "C509[nonnative]" (integer), size is 10000 (40.000 kB)
+	C509[mindist] "C509[mindist]" (double), size is 10000 (80.000 kB)
+    Total data set memory usage is at least 160.000 kB
+
+DATAFILES (3 total):
+  npt07_contact_509.dat (Standard Data File):  C509[native] C509[nonnative] C509[mindist]
+  STDOUT (Native Contacts)
+  STDOUT (Contact Res Pairs)
+
+RUN TIMING:
+TIME:		Init               : 0.0000 s (  0.00%)
+TIME:		Trajectory Process : 73.8028 s ( 99.97%)
+TIME:		Action Post        : 0.0001 s (  0.00%)
+TIME:		Analysis           : 0.0000 s (  0.00%)
+TIME:		Data File Write    : 0.0203 s (  0.03%)
+TIME:		Other              : 0.0004 s (  0.00%)
+TIME:	Run Total 73.8236 s
+---------- RUN END ---------------------------------------------------
+TIME: Total execution time: 73.8911 seconds.
+--------------------------------------------------------------------------------
+To cite CPPTRAJ use:
+Daniel R. Roe and Thomas E. Cheatham, III, "PTRAJ and CPPTRAJ: Software for
+  Processing and Analysis of Molecular Dynamics Trajectory Data". J. Chem.
+  Theory Comput., 2013, 9 (7), pp 3084-3095.
+

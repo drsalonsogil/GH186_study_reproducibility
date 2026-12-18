@@ -1,0 +1,25 @@
+
+CPPTRAJ: Trajectory Analysis. V6.24.0 (AmberTools)
+    ___  ___  ___  ___
+     | \/ | \/ | \/ | 
+    _|_/\_|_/\_|_/\_|_
+
+| Date/time: 09/24/26 16:26:47
+| Available memory: 160.599 GB
+
+INPUT: Reading input from 'analysis/make_ash346_syn_wall.in'
+  [parm topology/PeOpgD_min04_TIP3P_oct10_v2.prmtop]
+	Reading 'topology/PeOpgD_min04_TIP3P_oct10_v2.prmtop' as Amber Topology
+	Radius Set: modified Bondi radii (mbondi)
+  [rst :346@OD1 :346@CG :346@OD2 :346@HD2 r1 -80.0 r2 -40.0 r3 40.0 r4 80.0 rk2 50.0 rk3 50.0 out equilibration/ash346_syn_wall.RST]
+	Mask [:346@OD1] corresponds to 1 atoms.
+	Mask [:346@CG] corresponds to 1 atoms.
+	Mask [:346@OD2] corresponds to 1 atoms.
+	Mask [:346@HD2] corresponds to 1 atoms.
+TIME: Total execution time: 0.0646 seconds.
+--------------------------------------------------------------------------------
+To cite CPPTRAJ use:
+Daniel R. Roe and Thomas E. Cheatham, III, "PTRAJ and CPPTRAJ: Software for
+  Processing and Analysis of Molecular Dynamics Trajectory Data". J. Chem.
+  Theory Comput., 2013, 9 (7), pp 3084-3095.
+

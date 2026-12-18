@@ -1,0 +1,113 @@
+
+CPPTRAJ: Trajectory Analysis. V5.1.0
+    ___  ___  ___  ___
+     | \/ | \/ | \/ | 
+    _|_/\_|_/\_|_/\_|_
+
+| Date/time: 09/24/26 11:36:44
+| Available memory: 175.749 GB
+
+INPUT: Reading input from 'analysis/check_ash346_glycO_candidates.in'
+  [parm topology/PeOpgD_min04_TIP3P_oct10_v2.prmtop]
+	Reading 'topology/PeOpgD_min04_TIP3P_oct10_v2.prmtop' as Amber Topology
+	Radius Set: modified Bondi radii (mbondi)
+  [trajin equilibration/npt03_300K_relay_flat.nc]
+	Reading 'equilibration/npt03_300K_relay_flat.nc' as Amber NetCDF
+  [distance d499 :346@HD2 :499@O2 out analysis/ash346_O2_candidates.dat]
+    DISTANCE: :346@HD2 to :499@O2, center of mass.
+  [distance d500 :346@HD2 :500@O2 out analysis/ash346_O2_candidates.dat]
+    DISTANCE: :346@HD2 to :500@O2, center of mass.
+  [distance d501 :346@HD2 :501@O2 out analysis/ash346_O2_candidates.dat]
+    DISTANCE: :346@HD2 to :501@O2, center of mass.
+  [distance D499 :346@OD2 :499@O2 out analysis/ash346_O2_DA.dat]
+    DISTANCE: :346@OD2 to :499@O2, center of mass.
+  [distance D500 :346@OD2 :500@O2 out analysis/ash346_O2_DA.dat]
+    DISTANCE: :346@OD2 to :500@O2, center of mass.
+  [distance D501 :346@OD2 :501@O2 out analysis/ash346_O2_DA.dat]
+    DISTANCE: :346@OD2 to :501@O2, center of mass.
+  [angle a499 :346@OD2 :346@HD2 :499@O2 out analysis/ash346_O2_angles.dat]
+    ANGLE: [:346@OD2]-[:346@HD2]-[:499@O2]
+  [angle a500 :346@OD2 :346@HD2 :500@O2 out analysis/ash346_O2_angles.dat]
+    ANGLE: [:346@OD2]-[:346@HD2]-[:500@O2]
+  [angle a501 :346@OD2 :346@HD2 :501@O2 out analysis/ash346_O2_angles.dat]
+    ANGLE: [:346@OD2]-[:346@HD2]-[:501@O2]
+  [dihedral ash_syn :346@OD1 :346@CG :346@OD2 :346@HD2 out analysis/ash346_OCOH.dat]
+    DIHEDRAL: [:346@OD1]-[:346@CG]-[:346@OD2]-[:346@HD2]
+              Output range is -180 to 180 degrees.
+  [run]
+---------- RUN BEGIN -------------------------------------------------
+
+PARAMETER FILES (1 total):
+ 0: PeOpgD_min04_TIP3P_oct10_v2.prmtop, 69475 atoms, 20844 res, box: Truncated octahedron, 20318 mol, 20302 solvent
+
+INPUT TRAJECTORIES (1 total):
+ 0: 'npt03_300K_relay_flat.nc' is a NetCDF AMBER trajectory with coordinates, time, box, Parm PeOpgD_min04_TIP3P_oct10_v2.prmtop (Truncated octahedron box) (reading 1000 of 1000)
+  Coordinate processing will occur on 1000 frames.
+
+BEGIN TRAJECTORY PROCESSING:
+.....................................................
+ACTION SETUP FOR PARM 'PeOpgD_min04_TIP3P_oct10_v2.prmtop' (10 actions):
+  0: [distance d499 :346@HD2 :499@O2 out analysis/ash346_O2_candidates.dat]
+	:346@HD2 (1 atoms) to :499@O2 (1 atoms), imaged.
+  1: [distance d500 :346@HD2 :500@O2 out analysis/ash346_O2_candidates.dat]
+	:346@HD2 (1 atoms) to :500@O2 (1 atoms), imaged.
+  2: [distance d501 :346@HD2 :501@O2 out analysis/ash346_O2_candidates.dat]
+	:346@HD2 (1 atoms) to :501@O2 (1 atoms), imaged.
+  3: [distance D499 :346@OD2 :499@O2 out analysis/ash346_O2_DA.dat]
+	:346@OD2 (1 atoms) to :499@O2 (1 atoms), imaged.
+  4: [distance D500 :346@OD2 :500@O2 out analysis/ash346_O2_DA.dat]
+	:346@OD2 (1 atoms) to :500@O2 (1 atoms), imaged.
+  5: [distance D501 :346@OD2 :501@O2 out analysis/ash346_O2_DA.dat]
+	:346@OD2 (1 atoms) to :501@O2 (1 atoms), imaged.
+  6: [angle a499 :346@OD2 :346@HD2 :499@O2 out analysis/ash346_O2_angles.dat]
+	 [:346@OD2](1) [:346@HD2](1) [:499@O2](1)
+  7: [angle a500 :346@OD2 :346@HD2 :500@O2 out analysis/ash346_O2_angles.dat]
+	 [:346@OD2](1) [:346@HD2](1) [:500@O2](1)
+  8: [angle a501 :346@OD2 :346@HD2 :501@O2 out analysis/ash346_O2_angles.dat]
+	 [:346@OD2](1) [:346@HD2](1) [:501@O2](1)
+  9: [dihedral ash_syn :346@OD1 :346@CG :346@OD2 :346@HD2 out analysis/ash346_OCOH.dat]
+	 [:346@OD1](1) [:346@CG](1) [:346@OD2](1) [:346@HD2](1)
+----- npt03_300K_relay_flat.nc (1-1000, 1) -----
+ 0% 10% 20% 30% 40% 50% 60% 70% 80% 90% 100% Complete.
+
+Read 1000 frames and processed 1000 frames.
+TIME: Avg. throughput= 637.1679 frames / second.
+
+ACTION OUTPUT:
+TIME: Analyses took 0.0000 seconds.
+
+DATASETS (10 total):
+	d499 "d499" (double, distance), size is 1000 (8.000 kB)
+	d500 "d500" (double, distance), size is 1000 (8.000 kB)
+	d501 "d501" (double, distance), size is 1000 (8.000 kB)
+	D499 "D499" (double, distance), size is 1000 (8.000 kB)
+	D500 "D500" (double, distance), size is 1000 (8.000 kB)
+	D501 "D501" (double, distance), size is 1000 (8.000 kB)
+	a499 "a499" (double, angle), size is 1000 (8.000 kB)
+	a500 "a500" (double, angle), size is 1000 (8.000 kB)
+	a501 "a501" (double, angle), size is 1000 (8.000 kB)
+	ash_syn "ash_syn" (double, torsion), size is 1000 (8.000 kB)
+    Total data set memory usage is at least 80.000 kB
+
+DATAFILES (4 total):
+  ash346_O2_candidates.dat (Standard Data File):  d499 d500 d501
+  ash346_O2_DA.dat (Standard Data File):  D499 D500 D501
+  ash346_O2_angles.dat (Standard Data File):  a499 a500 a501
+  ash346_OCOH.dat (Standard Data File):  ash_syn
+
+RUN TIMING:
+TIME:		Init               : 0.0000 s (  0.00%)
+TIME:		Trajectory Process : 1.5694 s ( 91.91%)
+TIME:		Action Post        : 0.0000 s (  0.00%)
+TIME:		Analysis           : 0.0000 s (  0.00%)
+TIME:		Data File Write    : 0.1379 s (  8.08%)
+TIME:		Other              : 0.0002 s (  0.00%)
+TIME:	Run Total 1.7076 s
+---------- RUN END ---------------------------------------------------
+TIME: Total execution time: 1.7729 seconds.
+--------------------------------------------------------------------------------
+To cite CPPTRAJ use:
+Daniel R. Roe and Thomas E. Cheatham, III, "PTRAJ and CPPTRAJ: Software for
+  Processing and Analysis of Molecular Dynamics Trajectory Data". J. Chem.
+  Theory Comput., 2013, 9 (7), pp 3084-3095.
+

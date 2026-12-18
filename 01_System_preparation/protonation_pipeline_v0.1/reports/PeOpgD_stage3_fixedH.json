@@ -1,0 +1,55 @@
+{
+  "stage": 3,
+  "input_pdb": "work/PeOpgD_selective_stripped.pdb",
+  "input_sha256": "d8512e7954e166a649a49d9cb480ea0f98c0edb166688df50e0f480ab3e9b415",
+  "tleap_input_pdb": "work/GH92_stage3_tleap_input.pdb",
+  "tleap_built_pdb": "work/GH92_stage3_tleap_built.pdb",
+  "tleap_input": "work/GH92_stage3_tleap.in",
+  "tleap_log": "reports/PeOpgD_stage3_tleap.log",
+  "output_pdb": "work/PeOpgD_fixedH_unresolved.pdb",
+  "output_sha256": "1f02ccc8a1cff2af8bc87395f81d56f65bd4876a4c438c8ca0952e676023c8fc",
+  "forcefield": {
+    "protein": "ff19SB",
+    "carbohydrate": "GLYCAM06j-1",
+    "water": "tip3p"
+  },
+  "preflight": {
+    "changed_atoms": 100,
+    "changed_protein_residues": 10,
+    "nonprotein_residue_renames": 0,
+    "water_residue_renames": 0
+  },
+  "counts": {
+    "stage2_atoms": 4579,
+    "tleap_built_atoms": 9263,
+    "final_atoms": 8527,
+    "heavy_atoms": 4579,
+    "tleap_built_hydrogens": 4684,
+    "final_hydrogens": 3948,
+    "unresolved_h_removed": {
+      "rotatable_OH_SH": 83,
+      "histidine_imidazole_NH": 10,
+      "acidic_carboxyl_H": 1,
+      "glycan_OH": 106,
+      "special_water_H": 536
+    }
+  },
+  "bulk_water": {
+    "count": 0,
+    "orientations_preserved_exactly_to_0.001A": true
+  },
+  "histidine_validation": {
+    "expected_histidines": 10,
+    "histidines_found_final": 10,
+    "imidazole_NH_removed": 10,
+    "residual_imidazole_NH": 0
+  },
+  "policy": {
+    "histidines": "temporary HID template used only to build fixed atoms; ND1/NE2 hydrogens removed; output renamed HIS",
+    "rotatable_protein_OH_SH": "removed for later optimization",
+    "protonated_carboxyl_H": "removed for later explicit syn O-C-O-H placement",
+    "glycan_OH": "removed for later optimization",
+    "special_water_H": "removed for later orientation optimization",
+    "bulk_water_H": "preserved"
+  }
+}

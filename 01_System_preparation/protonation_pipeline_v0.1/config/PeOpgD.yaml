@@ -1,0 +1,285 @@
+system:
+  name: PeOpgD
+  pH: 7.0
+  temperature_K: 300.0
+
+forcefield:
+  protein: ff19SB
+  carbohydrate: GLYCAM06j-1
+  water: tip3p
+
+components:
+
+  glycan:
+    residues:
+      - chain: "C"
+        resseq: 1
+        resname: ROH
+      - chain: "C"
+        resseq: 2
+        resname: 2GB
+      - chain: "C"
+        resseq: 3
+        resname: 2GB
+      - chain: "C"
+        resseq: 4
+        resname: 2GB
+      - chain: "C"
+        resseq: 5
+        resname: 2GB
+      - chain: "C"
+        resseq: 6
+        resname: 2GB
+      - chain: "C"
+        resseq: 7
+        resname: 2GB
+      - chain: "C"
+        resseq: 8
+        resname: 2GB
+      - chain: "C"
+        resseq: 9
+        resname: 2GB
+      - chain: "C"
+        resseq: 10
+        resname: 2GB
+      - chain: "C"
+        resseq: 11
+        resname: 2GB
+      - chain: "C"
+        resseq: 12
+        resname: 2GB
+      - chain: "C"
+        resseq: 13
+        resname: 2GB
+      - chain: "C"
+        resseq: 14
+        resname: 2GB
+      - chain: "C"
+        resseq: 15
+        resname: 2GB
+      - chain: "C"
+        resseq: 16
+        resname: 2GB
+      - chain: "C"
+        resseq: 17
+        resname: 2GB
+      - chain: "C"
+        resseq: 18
+        resname: 2GB
+      - chain: "C"
+        resseq: 19
+        resname: 2GB
+      - chain: "C"
+        resseq: 20
+        resname: 2GB
+      - chain: "C"
+        resseq: 21
+        resname: 2GB
+      - chain: "C"
+        resseq: 22
+        resname: 2GB
+      - chain: "C"
+        resseq: 23
+        resname: 2GB
+      - chain: "C"
+        resseq: 24
+        resname: 2GB
+      - chain: "C"
+        resseq: 25
+        resname: 2GB
+      - chain: "C"
+        resseq: 26
+        resname: 2GB
+      - chain: "C"
+        resseq: 27
+        resname: 2GB
+      - chain: "C"
+        resseq: 28
+        resname: 2GB
+      - chain: "C"
+        resseq: 29
+        resname: 0GB
+      - chain: "D"
+        resseq: 1
+        resname: ROH
+      - chain: "D"
+        resseq: 2
+        resname: 2GB
+      - chain: "D"
+        resseq: 3
+        resname: 2GB
+      - chain: "D"
+        resseq: 4
+        resname: 2GB
+      - chain: "D"
+        resseq: 5
+        resname: 2GB
+      - chain: "D"
+        resseq: 6
+        resname: 2GB
+      - chain: "D"
+        resseq: 7
+        resname: 0GB
+
+  waters:
+    # Every crystallographic water oxygen is rebuilt as TIP3P and its
+    # orientation is optimized. This is intentionally different from
+    # the preserve policy used for an already-solvated MD box.
+    crystallographic:
+      selection: all_unassigned
+      resnames: [WAT, HOH]
+      optimize_orientation: true
+
+    bulk:
+      policy: preserve
+      optimize_orientation: false
+
+protonation:
+  reference_pKa:
+    ASP: 3.9
+    GLU: 4.2
+    HIS: 6.0
+    LYS: 10.5
+    ARG: 12.5
+
+  defaults:
+    ASP: ASP
+    GLU: GLU
+    LYS: LYS
+    ARG: ARG
+    CYS: CYS
+    TYR: TYR
+
+  histidine_states: [HID, HIE, HIP]
+
+  overrides:
+    - chain: "A"
+      resseq: 392
+      base_residue: ASP
+      state: ASH
+      role: engineered_acid
+      locked: true
+      # Original ASN392 ND2 coordinate was converted to OD2 in PeOpgD.pdb.
+      # This oxygen is explicitly the protonated acidic position.
+      protonated_oxygen: OD2
+
+constraints:
+  # Hard, directed H-bonds that define the catalytic proton-relay network.
+  # Water H1/H2 labels are intentionally not specified: either TIP3P H may
+  # satisfy the donor geometry because the two water hydrogens are equivalent.
+  forced_hbonds:
+    - id: catalytic_relay_terminal_glucan_to_WAT1056
+      role: catalytic_relay
+      donor:
+        chain: "C"
+        resseq: 29
+        resname: 0GB
+        atom: O6
+      acceptor:
+        chain: "A"
+        resseq: 1056
+        resname: WAT
+        atom: O
+      max_DA_A: 3.50
+      max_HA_A: 2.50
+      min_DHA_deg: 135.0
+
+    - id: catalytic_relay_WAT1056_to_WAT985
+      role: catalytic_relay
+      donor:
+        chain: "A"
+        resseq: 1056
+        resname: WAT
+        atom: O
+      acceptor:
+        chain: "A"
+        resseq: 985
+        resname: WAT
+        atom: O
+      max_DA_A: 3.50
+      max_HA_A: 2.50
+      min_DHA_deg: 135.0
+
+    - id: catalytic_relay_WAT985_to_glucan_O4
+      role: catalytic_relay
+      donor:
+        chain: "A"
+        resseq: 985
+        resname: WAT
+        atom: O
+      acceptor:
+        chain: "C"
+        resseq: 9
+        resname: 2GB
+        atom: O4
+      max_DA_A: 3.50
+      max_HA_A: 2.50
+      min_DHA_deg: 135.0
+
+sampling:
+  polar_H_orientations: 24
+  polar_H_step_deg: 15.0
+  global_polar_stride: 3
+  # 24 deterministic orientations per crystallographic water.
+  water_axis_directions: 12
+  water_azimuthal_rotations: 2
+
+scoring:
+  interface_cutoff_A: 6.0
+  hbond_search_cutoff_A: 3.5
+  network_cutoff_A: 3.5
+  candidate_pair_cutoff_A: 4.2
+  shared_environment_cutoff_A: 3.5
+  active_site_coupling_cutoff_A: 6.0
+  hbond_reward: 2.5
+  clash_weight: 20.0
+  buried_unsatisfied_weight: 0.6
+  electrostatic_scale: 4.0
+  shared_partner_competition: 1.0
+  catalytic_base_hbond_reward: 2.0
+  catalytic_acid_hbond_reward: 2.0
+  hbond_HA_ideal_A: 1.85
+  hbond_HA_sigma_A: 0.45
+  hbond_HA_max_A: 2.80
+  hbond_angle_min_deg: 90.0
+  burial_radius_A: 5.0
+  burial_neighbors_threshold: 18
+  electrostatic_cutoff_A: 8.0
+
+optimization:
+  exact_max_states: 200000
+  exact_max_sites: 6
+  beam_width: 500
+  top_k: 10
+
+clash_repair:
+  enabled: true
+  hh_cutoff_A: 1.40
+  h_on_A_cutoff_A: 1.35
+  h_on_C_cutoff_A: 1.55
+  h_on_S_cutoff_A: 1.45
+  h_on_metal_cutoff_A: 1.70
+  hh_soft_cutoff_A: 1.65
+  h_on_A_soft_cutoff_A: 1.55
+  h_on_C_soft_cutoff_A: 1.75
+  h_on_S_soft_cutoff_A: 1.65
+  h_on_metal_soft_cutoff_A: 1.90
+  hbond_exempt_min_HA_A: 1.30
+  hbond_exempt_angle_deg: 120.0
+  pair_search_cutoff_A: 4.5
+  coarse_first: true
+  coarse_top_k: 3
+  coarse_max_states: 5000
+  max_iterations: 30
+  neighbor_shells: 1
+  max_local_sites: 10
+  exact_max_states: 300000
+  exact_max_sites: 5
+  beam_width: 1500
+  energy_tolerance: 1.0e-9
+
+
+diagnostics:
+  # Large polysaccharides can contain >100 OH sites; do not print every
+  # glycan-containing component as a priority component in Stage 4.
+  priority_all_glycan: false

@@ -1,0 +1,795 @@
+==============================================================================================================
+NPT07 — ALL GLUCOSE RING PUCKERING
+==============================================================================================================
+Frames: 10000
+Complete 1-ns blocks: 20
+
+Res   <phi>   <theta>   <amp>   theta-range   maxΔtheta  maxΔphi   ring-RMSD   diagnostic
+--------------------------------------------------------------------------------------------------------------
+495   257.3    168.1   31.31  79.4-179.8      10.9     53.7     0.096   stable
+496   233.7    166.5   30.15 138.8-179.9       5.5     38.1     0.110   stable
+497    76.1    155.1   32.39  75.2-179.9      55.4    179.5     0.129   CHECK: family transition
+498    25.6    169.3   31.87  93.0-180.0       2.6     42.2     0.090   stable
+499   264.6    165.2   31.15 134.6-179.6       4.5     59.8     0.122   stable
+500   270.6    168.1   31.59 134.5-179.9       8.4     61.9     0.092   stable
+501    13.1    170.9   31.81 145.8-179.8       3.7     74.1     0.080   stable
+502    87.8    106.3   36.81  86.3-156.7       5.6      9.1     0.107   stable
+503     0.9    158.1   31.62  83.9-179.3      38.8     29.7     0.094   CHECK: family transition
+504   197.4    168.5   31.18 133.7-180.0       6.5     69.0     0.074   stable
+505   184.1    163.1   30.18 133.2-179.6       3.7     25.8     0.073   stable
+506   254.4    170.4   30.45 138.7-179.9       1.9    123.2     0.095   stable
+507   278.4    170.6   32.50 147.1-179.9       4.7     60.3     0.076   stable
+508   213.9    166.1   31.26 136.5-179.7       5.4     64.1     0.077   stable
+509    74.7    106.6   37.43  66.6-179.8      73.9    175.8     0.297   CHECK: family transition
+510   223.8    166.9   31.80  86.9-179.8       6.3     63.7     0.127   stable
+511   237.1    169.2   31.35 132.7-179.8       2.6    119.4     0.114   stable
+512   192.7    167.3   31.06  89.3-180.0      25.7    144.3     0.080   CHECK: family transition
+513   237.6    169.1   30.94 140.0-179.9       1.6    124.9     0.087   stable
+514   233.8    168.6   31.27 111.5-179.8       3.5    109.5     0.082   stable
+515   242.1    168.9   30.95 105.5-179.8       1.7     67.2     0.080   stable
+516   228.0    169.3   31.46 140.6-179.9       1.6     57.2     0.123   stable
+517   274.1    166.9   31.17 135.7-179.8       3.0     37.8     0.100   stable
+518   261.7    169.4   31.71 137.1-179.9       3.8     97.8     0.103   stable
+519     4.6    170.7   32.00 138.4-179.9       3.9    162.2     0.076   stable
+520   256.1    170.9   31.52 144.4-179.9       2.6    124.2     0.094   stable
+521   213.0    168.0   30.89 142.7-179.9       4.3     41.2     0.084   stable
+522   247.9    169.8   30.89 131.7-179.8       1.6     59.7     0.071   stable
+524   241.6    168.9   31.73 138.3-179.9       3.2    167.1     0.138   stable
+525   254.6    169.1   31.70  79.0-179.9      16.2     98.7     0.071   stable
+526   289.6    163.2   30.32  83.5-179.7      43.9     73.4     0.097   CHECK: family transition
+527   233.9    168.2   31.24 127.1-179.9       3.3    158.1     0.085   stable
+528   188.6    167.4   30.90  90.4-179.9       6.3     58.4     0.100   stable
+529   245.0    168.7   30.96 102.8-179.9       5.2     47.2     0.079   stable
+
+
+==============================================================================================================
+BLOCK-BY-BLOCK PUCKERING
+==============================================================================================================
+
+Residue 495
+  0- 1 ns  phi=  253.8  theta=  169.1+/-  6.1  amp= 31.41  ringRMSD= 0.094
+  1- 2 ns  phi=  245.6  theta=  168.6+/-  6.0  amp= 31.38  ringRMSD= 0.090
+  2- 3 ns  phi=  261.6  theta=  168.8+/-  5.8  amp= 31.28  ringRMSD= 0.093
+  3- 4 ns  phi=  253.2  theta=  169.5+/-  5.6  amp= 31.34  ringRMSD= 0.090
+  4- 5 ns  phi=  225.7  theta=  169.2+/-  5.5  amp= 31.53  ringRMSD= 0.087
+  5- 6 ns  phi=  214.6  theta=  167.9+/-  7.1  amp= 31.36  ringRMSD= 0.089
+  6- 7 ns  phi=  294.0  theta=  168.4+/-  6.6  amp= 31.25  ringRMSD= 0.100
+  7- 8 ns  phi=  244.1  theta=  168.5+/-  6.3  amp= 31.24  ringRMSD= 0.093
+  8- 9 ns  phi=  250.1  theta=  169.4+/-  5.5  amp= 31.38  ringRMSD= 0.090
+  9-10 ns  phi=  221.9  theta=  168.5+/-  6.2  amp= 31.08  ringRMSD= 0.087
+ 10-11 ns  phi=  270.9  theta=  168.7+/-  6.1  amp= 31.15  ringRMSD= 0.095
+ 11-12 ns  phi=  288.3  theta=  169.9+/-  5.3  amp= 31.00  ringRMSD= 0.095
+ 12-13 ns  phi=  307.5  theta=  158.1+/- 28.3  amp= 32.23  ringRMSD= 0.140
+ 13-14 ns  phi=  291.3  theta=  163.5+/- 21.2  amp= 31.82  ringRMSD= 0.116
+ 14-15 ns  phi=  264.5  theta=  169.4+/-  5.5  amp= 31.04  ringRMSD= 0.093
+ 15-16 ns  phi=  287.5  theta=  169.0+/-  6.0  amp= 31.01  ringRMSD= 0.098
+ 16-17 ns  phi=  291.0  theta=  169.5+/-  5.9  amp= 31.30  ringRMSD= 0.097
+ 17-18 ns  phi=  249.7  theta=  169.7+/-  5.7  amp= 31.14  ringRMSD= 0.090
+ 18-19 ns  phi=  212.7  theta=  168.4+/-  6.2  amp= 31.30  ringRMSD= 0.084
+ 19-20 ns  phi=  255.2  theta=  168.8+/-  6.4  amp= 31.00  ringRMSD= 0.093
+
+Residue 496
+  0- 1 ns  phi=  244.2  theta=  167.9+/-  5.9  amp= 30.67  ringRMSD= 0.102
+  1- 2 ns  phi=  253.9  theta=  166.0+/-  6.5  amp= 30.26  ringRMSD= 0.098
+  2- 3 ns  phi=  226.9  theta=  167.6+/-  5.7  amp= 30.06  ringRMSD= 0.112
+  3- 4 ns  phi=  230.5  theta=  167.4+/-  5.8  amp= 30.26  ringRMSD= 0.111
+  4- 5 ns  phi=  228.9  theta=  167.9+/-  6.0  amp= 29.97  ringRMSD= 0.112
+  5- 6 ns  phi=  257.1  theta=  167.4+/-  6.0  amp= 30.73  ringRMSD= 0.099
+  6- 7 ns  phi=  250.4  theta=  166.8+/-  6.1  amp= 30.19  ringRMSD= 0.099
+  7- 8 ns  phi=  220.4  theta=  164.7+/-  6.6  amp= 30.42  ringRMSD= 0.117
+  8- 9 ns  phi=  216.5  theta=  163.0+/-  6.8  amp= 30.22  ringRMSD= 0.123
+  9-10 ns  phi=  257.0  theta=  162.4+/-  6.5  amp= 30.95  ringRMSD= 0.100
+ 10-11 ns  phi=  248.3  theta=  164.2+/-  6.4  amp= 30.20  ringRMSD= 0.105
+ 11-12 ns  phi=  218.2  theta=  166.7+/-  6.3  amp= 29.81  ringRMSD= 0.116
+ 12-13 ns  phi=  242.7  theta=  168.3+/-  5.7  amp= 30.03  ringRMSD= 0.106
+ 13-14 ns  phi=  231.8  theta=  169.0+/-  5.6  amp= 29.88  ringRMSD= 0.109
+ 14-15 ns  phi=  206.1  theta=  164.5+/-  6.8  amp= 30.15  ringRMSD= 0.127
+ 15-16 ns  phi=  238.1  theta=  165.5+/-  7.1  amp= 30.03  ringRMSD= 0.110
+ 16-17 ns  phi=  226.4  theta=  168.6+/-  5.5  amp= 29.75  ringRMSD= 0.111
+ 17-18 ns  phi=  229.1  theta=  167.8+/-  5.7  amp= 29.87  ringRMSD= 0.111
+ 18-19 ns  phi=  218.6  theta=  165.9+/-  6.7  amp= 29.96  ringRMSD= 0.118
+ 19-20 ns  phi=  231.0  theta=  167.6+/-  6.0  amp= 29.66  ringRMSD= 0.110
+
+Residue 497
+  0- 1 ns  phi=   96.7  theta=  150.7+/- 32.3  amp= 32.39  ringRMSD= 0.143
+  1- 2 ns  phi=   93.0  theta=  146.4+/- 33.9  amp= 32.70  ringRMSD= 0.159
+  2- 3 ns  phi=  238.8  theta=  169.8+/-  5.9  amp= 30.97  ringRMSD= 0.072
+  3- 4 ns  phi=  195.5  theta=  169.1+/-  6.2  amp= 31.13  ringRMSD= 0.076
+  4- 5 ns  phi=  299.9  theta=  170.0+/-  5.4  amp= 31.48  ringRMSD= 0.076
+  5- 6 ns  phi=  263.6  theta=  170.0+/-  5.2  amp= 31.42  ringRMSD= 0.074
+  6- 7 ns  phi=  318.2  theta=  170.4+/-  5.3  amp= 31.16  ringRMSD= 0.075
+  7- 8 ns  phi=   54.0  theta=  128.6+/- 37.6  amp= 34.84  ringRMSD= 0.232
+  8- 9 ns  phi=   77.7  theta=   95.3+/-  4.8  amp= 37.47  ringRMSD= 0.354
+  9-10 ns  phi=   67.1  theta=   96.8+/-  5.1  amp= 37.33  ringRMSD= 0.352
+ 10-11 ns  phi=   48.0  theta=  110.7+/- 30.9  amp= 36.23  ringRMSD= 0.303
+ 11-12 ns  phi=  274.1  theta=  169.6+/-  5.5  amp= 31.07  ringRMSD= 0.075
+ 12-13 ns  phi=  266.5  theta=  169.9+/-  5.5  amp= 31.39  ringRMSD= 0.072
+ 13-14 ns  phi=  315.3  theta=  169.4+/-  5.5  amp= 31.46  ringRMSD= 0.077
+ 14-15 ns  phi=  200.4  theta=  168.7+/-  6.5  amp= 31.05  ringRMSD= 0.074
+ 15-16 ns  phi=  215.3  theta=  169.8+/-  5.7  amp= 31.39  ringRMSD= 0.071
+ 16-17 ns  phi=  228.0  theta=  169.3+/-  5.7  amp= 31.13  ringRMSD= 0.072
+ 17-18 ns  phi=  277.2  theta=  169.9+/-  5.6  amp= 31.18  ringRMSD= 0.075
+ 18-19 ns  phi=  170.3  theta=  168.1+/-  6.9  amp= 30.79  ringRMSD= 0.077
+ 19-20 ns  phi=  223.6  theta=  169.3+/-  6.6  amp= 31.27  ringRMSD= 0.071
+
+Residue 498
+  0- 1 ns  phi=   18.2  theta=  168.5+/-  5.5  amp= 31.88  ringRMSD= 0.094
+  1- 2 ns  phi=   16.7  theta=  169.7+/-  5.5  amp= 32.25  ringRMSD= 0.091
+  2- 3 ns  phi=   60.4  theta=  171.1+/-  5.1  amp= 30.93  ringRMSD= 0.079
+  3- 4 ns  phi=   32.7  theta=  170.3+/-  5.3  amp= 31.22  ringRMSD= 0.083
+  4- 5 ns  phi=   19.8  theta=  170.2+/-  5.0  amp= 31.78  ringRMSD= 0.087
+  5- 6 ns  phi=   51.2  theta=  170.5+/-  5.5  amp= 31.35  ringRMSD= 0.083
+  6- 7 ns  phi=   23.5  theta=  169.9+/-  5.1  amp= 32.38  ringRMSD= 0.091
+  7- 8 ns  phi=   14.8  theta=  168.4+/-  5.6  amp= 32.67  ringRMSD= 0.097
+  8- 9 ns  phi=    4.4  theta=  167.7+/-  5.1  amp= 33.59  ringRMSD= 0.103
+  9-10 ns  phi=    8.4  theta=  168.4+/-  5.3  amp= 33.17  ringRMSD= 0.101
+ 10-11 ns  phi=  359.6  theta=  168.5+/-  5.4  amp= 32.77  ringRMSD= 0.099
+ 11-12 ns  phi=   23.0  theta=  169.7+/-  5.3  amp= 32.07  ringRMSD= 0.090
+ 12-13 ns  phi=   46.4  theta=  169.4+/-  5.7  amp= 31.47  ringRMSD= 0.088
+ 13-14 ns  phi=   28.4  theta=  169.8+/-  5.3  amp= 31.24  ringRMSD= 0.087
+ 14-15 ns  phi=   24.6  theta=  169.7+/-  5.5  amp= 31.40  ringRMSD= 0.087
+ 15-16 ns  phi=   25.5  theta=  169.8+/-  5.6  amp= 31.50  ringRMSD= 0.088
+ 16-17 ns  phi=   39.1  theta=  169.8+/-  5.0  amp= 30.97  ringRMSD= 0.085
+ 17-18 ns  phi=   46.1  theta=  170.0+/-  5.3  amp= 31.74  ringRMSD= 0.085
+ 18-19 ns  phi=   24.2  theta=  169.4+/-  5.5  amp= 31.52  ringRMSD= 0.089
+ 19-20 ns  phi=   53.8  theta=  166.5+/- 14.7  amp= 31.53  ringRMSD= 0.097
+
+Residue 499
+  0- 1 ns  phi=  257.0  theta=  163.3+/-  6.6  amp= 30.49  ringRMSD= 0.131
+  1- 2 ns  phi=  229.1  theta=  164.8+/-  6.4  amp= 30.22  ringRMSD= 0.139
+  2- 3 ns  phi=  245.2  theta=  165.0+/-  6.6  amp= 30.92  ringRMSD= 0.133
+  3- 4 ns  phi=  258.4  theta=  164.6+/-  6.8  amp= 31.43  ringRMSD= 0.126
+  4- 5 ns  phi=  297.1  theta=  167.1+/-  6.2  amp= 32.22  ringRMSD= 0.105
+  5- 6 ns  phi=  316.8  theta=  167.1+/-  5.9  amp= 32.71  ringRMSD= 0.097
+  6- 7 ns  phi=  316.1  theta=  166.8+/-  6.0  amp= 32.73  ringRMSD= 0.096
+  7- 8 ns  phi=  310.4  theta=  167.9+/-  5.8  amp= 32.28  ringRMSD= 0.098
+  8- 9 ns  phi=  272.8  theta=  166.5+/-  6.7  amp= 31.26  ringRMSD= 0.116
+  9-10 ns  phi=  225.6  theta=  163.5+/-  6.6  amp= 29.85  ringRMSD= 0.145
+ 10-11 ns  phi=  231.0  theta=  163.0+/-  6.2  amp= 30.01  ringRMSD= 0.143
+ 11-12 ns  phi=  257.9  theta=  164.8+/-  6.8  amp= 30.95  ringRMSD= 0.126
+ 12-13 ns  phi=  251.9  theta=  163.8+/-  7.1  amp= 30.42  ringRMSD= 0.134
+ 13-14 ns  phi=  250.9  theta=  163.5+/-  7.1  amp= 30.34  ringRMSD= 0.136
+ 14-15 ns  phi=  243.7  theta=  164.6+/-  6.3  amp= 30.13  ringRMSD= 0.135
+ 15-16 ns  phi=  245.3  theta=  163.4+/-  6.8  amp= 30.32  ringRMSD= 0.138
+ 16-17 ns  phi=  302.6  theta=  167.2+/-  6.3  amp= 32.18  ringRMSD= 0.106
+ 17-18 ns  phi=  308.8  theta=  167.3+/-  6.0  amp= 32.21  ringRMSD= 0.100
+ 18-19 ns  phi=  298.8  theta=  166.3+/-  6.6  amp= 31.99  ringRMSD= 0.107
+ 19-20 ns  phi=  250.7  theta=  164.0+/-  6.7  amp= 30.34  ringRMSD= 0.134
+
+Residue 500
+  0- 1 ns  phi=  258.4  theta=  169.9+/-  5.2  amp= 31.99  ringRMSD= 0.090
+  1- 2 ns  phi=  300.0  theta=  168.0+/-  6.3  amp= 31.91  ringRMSD= 0.088
+  2- 3 ns  phi=  295.2  theta=  165.7+/-  7.6  amp= 31.65  ringRMSD= 0.094
+  3- 4 ns  phi=  308.7  theta=  167.7+/-  6.8  amp= 31.78  ringRMSD= 0.088
+  4- 5 ns  phi=  307.4  theta=  169.3+/-  5.8  amp= 31.79  ringRMSD= 0.084
+  5- 6 ns  phi=  299.7  theta=  168.9+/-  6.0  amp= 31.40  ringRMSD= 0.085
+  6- 7 ns  phi=  277.8  theta=  169.8+/-  5.4  amp= 31.62  ringRMSD= 0.086
+  7- 8 ns  phi=  291.0  theta=  169.6+/-  5.6  amp= 31.68  ringRMSD= 0.085
+  8- 9 ns  phi=  270.1  theta=  169.6+/-  5.6  amp= 31.77  ringRMSD= 0.087
+  9-10 ns  phi=  278.2  theta=  168.8+/-  5.6  amp= 31.93  ringRMSD= 0.088
+ 10-11 ns  phi=  267.6  theta=  169.9+/-  5.4  amp= 31.94  ringRMSD= 0.087
+ 11-12 ns  phi=  287.1  theta=  169.1+/-  5.9  amp= 32.24  ringRMSD= 0.088
+ 12-13 ns  phi=  304.1  theta=  170.5+/-  5.1  amp= 31.79  ringRMSD= 0.085
+ 13-14 ns  phi=  265.3  theta=  166.0+/-  7.6  amp= 31.40  ringRMSD= 0.099
+ 14-15 ns  phi=  275.8  theta=  169.3+/-  6.1  amp= 31.90  ringRMSD= 0.089
+ 15-16 ns  phi=  228.6  theta=  167.5+/-  7.4  amp= 31.51  ringRMSD= 0.100
+ 16-17 ns  phi=  196.5  theta=  161.5+/-  8.2  amp= 30.47  ringRMSD= 0.121
+ 17-18 ns  phi=  220.6  theta=  164.5+/-  8.9  amp= 30.66  ringRMSD= 0.107
+ 18-19 ns  phi=  240.5  theta=  168.6+/-  6.7  amp= 30.96  ringRMSD= 0.092
+ 19-20 ns  phi=  230.7  theta=  166.9+/-  8.0  amp= 31.47  ringRMSD= 0.101
+
+Residue 501
+  0- 1 ns  phi=   56.7  theta=  171.5+/-  4.9  amp= 31.91  ringRMSD= 0.079
+  1- 2 ns  phi=  349.5  theta=  170.3+/-  4.9  amp= 31.23  ringRMSD= 0.079
+  2- 3 ns  phi=    4.8  theta=  170.0+/-  5.1  amp= 30.98  ringRMSD= 0.079
+  3- 4 ns  phi=  358.5  theta=  169.9+/-  5.0  amp= 31.25  ringRMSD= 0.080
+  4- 5 ns  phi=  346.6  theta=  169.8+/-  5.2  amp= 31.91  ringRMSD= 0.083
+  5- 6 ns  phi=   26.4  theta=  172.1+/-  4.3  amp= 32.22  ringRMSD= 0.080
+  6- 7 ns  phi=   39.6  theta=  172.1+/-  4.2  amp= 31.78  ringRMSD= 0.079
+  7- 8 ns  phi=   40.8  theta=  171.7+/-  4.5  amp= 31.76  ringRMSD= 0.078
+  8- 9 ns  phi=   95.2  theta=  172.3+/-  4.4  amp= 31.46  ringRMSD= 0.079
+  9-10 ns  phi=   97.9  theta=  171.6+/-  4.5  amp= 31.08  ringRMSD= 0.080
+ 10-11 ns  phi=   26.2  theta=  171.3+/-  4.7  amp= 31.78  ringRMSD= 0.078
+ 11-12 ns  phi=   11.8  theta=  171.1+/-  5.0  amp= 31.54  ringRMSD= 0.078
+ 12-13 ns  phi=    9.5  theta=  171.6+/-  4.2  amp= 31.95  ringRMSD= 0.078
+ 13-14 ns  phi=   12.1  theta=  171.0+/-  4.7  amp= 32.11  ringRMSD= 0.078
+ 14-15 ns  phi=   27.0  theta=  171.2+/-  4.9  amp= 31.87  ringRMSD= 0.077
+ 15-16 ns  phi=    7.6  theta=  170.5+/-  4.7  amp= 32.52  ringRMSD= 0.080
+ 16-17 ns  phi=  354.9  theta=  167.8+/-  5.1  amp= 32.83  ringRMSD= 0.087
+ 17-18 ns  phi=   15.0  theta=  171.7+/-  4.2  amp= 32.01  ringRMSD= 0.083
+ 18-19 ns  phi=  342.6  theta=  170.3+/-  6.0  amp= 32.07  ringRMSD= 0.087
+ 19-20 ns  phi=    3.5  theta=  171.0+/-  4.6  amp= 31.99  ringRMSD= 0.079
+
+Residue 502
+  0- 1 ns  phi=   91.6  theta=  109.0+/-  9.1  amp= 35.76  ringRMSD= 0.125
+  1- 2 ns  phi=   84.4  theta=  103.8+/-  4.5  amp= 38.38  ringRMSD= 0.091
+  2- 3 ns  phi=   82.5  theta=  103.4+/-  4.4  amp= 38.72  ringRMSD= 0.085
+  3- 4 ns  phi=   84.2  theta=  104.4+/-  4.6  amp= 38.01  ringRMSD= 0.092
+  4- 5 ns  phi=   85.4  theta=  105.4+/-  4.8  amp= 37.88  ringRMSD= 0.098
+  5- 6 ns  phi=   86.8  theta=  106.1+/-  5.4  amp= 36.71  ringRMSD= 0.104
+  6- 7 ns  phi=   88.6  theta=  107.8+/-  5.2  amp= 36.29  ringRMSD= 0.114
+  7- 8 ns  phi=   86.8  theta=  108.8+/-  5.9  amp= 36.04  ringRMSD= 0.114
+  8- 9 ns  phi=   87.7  theta=  108.4+/-  5.8  amp= 35.63  ringRMSD= 0.114
+  9-10 ns  phi=   88.2  theta=  107.9+/-  5.5  amp= 35.74  ringRMSD= 0.114
+ 10-11 ns  phi=   87.9  theta=  106.4+/-  4.9  amp= 36.82  ringRMSD= 0.107
+ 11-12 ns  phi=   88.4  theta=  106.9+/-  5.3  amp= 36.54  ringRMSD= 0.110
+ 12-13 ns  phi=   89.3  theta=  106.1+/-  4.9  amp= 36.52  ringRMSD= 0.109
+ 13-14 ns  phi=   90.2  theta=  106.2+/-  4.9  amp= 36.71  ringRMSD= 0.112
+ 14-15 ns  phi=   89.0  theta=  106.5+/-  5.2  amp= 36.16  ringRMSD= 0.110
+ 15-16 ns  phi=   89.8  theta=  105.4+/-  5.2  amp= 36.66  ringRMSD= 0.109
+ 16-17 ns  phi=   89.4  theta=  104.2+/-  4.6  amp= 37.60  ringRMSD= 0.102
+ 17-18 ns  phi=   88.6  theta=  107.8+/-  5.2  amp= 36.55  ringRMSD= 0.112
+ 18-19 ns  phi=   88.4  theta=  106.8+/-  5.3  amp= 36.89  ringRMSD= 0.109
+ 19-20 ns  phi=   89.7  theta=  105.4+/-  5.3  amp= 36.62  ringRMSD= 0.108
+
+Residue 503
+  0- 1 ns  phi=  355.4  theta=  161.3+/-  6.6  amp= 30.41  ringRMSD= 0.079
+  1- 2 ns  phi=    1.9  theta=  161.4+/-  7.5  amp= 29.89  ringRMSD= 0.082
+  2- 3 ns  phi=   10.6  theta=  152.9+/- 22.5  amp= 31.04  ringRMSD= 0.108
+  3- 4 ns  phi=    5.9  theta=  162.8+/-  6.7  amp= 30.92  ringRMSD= 0.086
+  4- 5 ns  phi=    1.2  theta=  163.1+/-  6.1  amp= 31.48  ringRMSD= 0.084
+  5- 6 ns  phi=    3.0  theta=  161.4+/-  6.6  amp= 31.23  ringRMSD= 0.081
+  6- 7 ns  phi=  358.7  theta=  158.0+/- 16.9  amp= 31.50  ringRMSD= 0.092
+  7- 8 ns  phi=   25.1  theta=  122.4+/- 33.2  amp= 35.08  ringRMSD= 0.203
+  8- 9 ns  phi=    8.6  theta=  138.3+/- 33.4  amp= 33.42  ringRMSD= 0.154
+  9-10 ns  phi=  352.7  theta=  162.1+/-  6.1  amp= 31.30  ringRMSD= 0.080
+ 10-11 ns  phi=  355.1  theta=  163.0+/-  5.8  amp= 31.45  ringRMSD= 0.081
+ 11-12 ns  phi=  353.9  theta=  163.7+/-  6.1  amp= 31.44  ringRMSD= 0.083
+ 12-13 ns  phi=  359.8  theta=  162.8+/-  6.1  amp= 31.57  ringRMSD= 0.083
+ 13-14 ns  phi=  358.9  theta=  161.5+/-  9.3  amp= 31.74  ringRMSD= 0.084
+ 14-15 ns  phi=  353.5  theta=  162.2+/-  5.7  amp= 31.66  ringRMSD= 0.081
+ 15-16 ns  phi=  359.5  theta=  161.1+/-  6.6  amp= 31.63  ringRMSD= 0.082
+ 16-17 ns  phi=    2.1  theta=  161.7+/-  6.3  amp= 31.49  ringRMSD= 0.082
+ 17-18 ns  phi=  358.5  theta=  160.6+/-  6.7  amp= 31.35  ringRMSD= 0.079
+ 18-19 ns  phi=    0.1  theta=  159.5+/- 14.4  amp= 32.00  ringRMSD= 0.092
+ 19-20 ns  phi=  355.2  theta=  162.6+/-  6.2  amp= 31.78  ringRMSD= 0.082
+
+Residue 504
+  0- 1 ns  phi=  185.2  theta=  168.4+/-  5.6  amp= 31.18  ringRMSD= 0.071
+  1- 2 ns  phi=  180.3  theta=  164.7+/-  6.4  amp= 31.23  ringRMSD= 0.075
+  2- 3 ns  phi=  181.4  theta=  161.9+/-  7.7  amp= 31.39  ringRMSD= 0.082
+  3- 4 ns  phi=  184.4  theta=  163.6+/-  7.3  amp= 31.48  ringRMSD= 0.079
+  4- 5 ns  phi=  187.4  theta=  164.7+/-  7.0  amp= 31.34  ringRMSD= 0.076
+  5- 6 ns  phi=  194.7  theta=  168.9+/-  6.4  amp= 31.08  ringRMSD= 0.072
+  6- 7 ns  phi=  208.3  theta=  170.7+/-  5.0  amp= 31.38  ringRMSD= 0.073
+  7- 8 ns  phi=  168.9  theta=  170.6+/-  5.3  amp= 30.93  ringRMSD= 0.069
+  8- 9 ns  phi=  171.3  theta=  169.0+/-  5.2  amp= 31.14  ringRMSD= 0.069
+  9-10 ns  phi=  207.1  theta=  168.3+/-  5.1  amp= 30.57  ringRMSD= 0.073
+ 10-11 ns  phi=  217.4  theta=  168.1+/-  6.0  amp= 30.86  ringRMSD= 0.077
+ 11-12 ns  phi=  203.0  theta=  168.0+/-  5.7  amp= 30.73  ringRMSD= 0.073
+ 12-13 ns  phi=  223.8  theta=  168.6+/-  6.1  amp= 30.74  ringRMSD= 0.076
+ 13-14 ns  phi=  213.0  theta=  169.9+/-  5.1  amp= 30.94  ringRMSD= 0.073
+ 14-15 ns  phi=  208.1  theta=  169.9+/-  5.1  amp= 31.24  ringRMSD= 0.072
+ 15-16 ns  phi=  226.8  theta=  170.7+/-  5.1  amp= 31.18  ringRMSD= 0.074
+ 16-17 ns  phi=  197.4  theta=  170.8+/-  4.7  amp= 31.46  ringRMSD= 0.071
+ 17-18 ns  phi=  222.9  theta=  171.5+/-  4.9  amp= 31.51  ringRMSD= 0.073
+ 18-19 ns  phi=  254.2  theta=  171.8+/-  4.5  amp= 31.71  ringRMSD= 0.075
+ 19-20 ns  phi=  247.2  theta=  170.9+/-  5.2  amp= 31.60  ringRMSD= 0.077
+
+Residue 505
+  0- 1 ns  phi=  170.2  theta=  163.6+/-  5.3  amp= 30.46  ringRMSD= 0.073
+  1- 2 ns  phi=  178.3  theta=  166.9+/-  5.2  amp= 29.74  ringRMSD= 0.067
+  2- 3 ns  phi=  169.4  theta=  165.3+/-  6.1  amp= 29.38  ringRMSD= 0.072
+  3- 4 ns  phi=  177.6  theta=  163.3+/-  6.5  amp= 29.61  ringRMSD= 0.075
+  4- 5 ns  phi=  196.0  theta=  162.8+/-  6.5  amp= 28.94  ringRMSD= 0.074
+  5- 6 ns  phi=  190.7  theta=  163.9+/-  6.7  amp= 29.44  ringRMSD= 0.072
+  6- 7 ns  phi=  185.1  theta=  161.8+/-  6.4  amp= 30.35  ringRMSD= 0.076
+  7- 8 ns  phi=  180.9  theta=  160.2+/-  5.8  amp= 30.48  ringRMSD= 0.080
+  8- 9 ns  phi=  173.6  theta=  161.0+/-  5.3  amp= 30.71  ringRMSD= 0.078
+  9-10 ns  phi=  172.3  theta=  159.9+/-  5.1  amp= 30.54  ringRMSD= 0.081
+ 10-11 ns  phi=  187.7  theta=  162.0+/-  5.7  amp= 30.29  ringRMSD= 0.075
+ 11-12 ns  phi=  185.9  theta=  162.2+/-  5.9  amp= 29.91  ringRMSD= 0.073
+ 12-13 ns  phi=  184.7  theta=  162.1+/-  5.8  amp= 30.49  ringRMSD= 0.076
+ 13-14 ns  phi=  189.6  theta=  162.4+/-  5.7  amp= 30.25  ringRMSD= 0.074
+ 14-15 ns  phi=  192.1  theta=  163.0+/-  5.6  amp= 30.51  ringRMSD= 0.072
+ 15-16 ns  phi=  191.9  theta=  162.8+/-  5.6  amp= 30.30  ringRMSD= 0.073
+ 16-17 ns  phi=  194.2  theta=  163.6+/-  5.3  amp= 30.41  ringRMSD= 0.071
+ 17-18 ns  phi=  184.4  theta=  164.5+/-  6.4  amp= 30.39  ringRMSD= 0.070
+ 18-19 ns  phi=  188.2  theta=  166.3+/-  5.8  amp= 30.65  ringRMSD= 0.067
+ 19-20 ns  phi=  188.1  theta=  164.1+/-  5.3  amp= 30.73  ringRMSD= 0.070
+
+Residue 506
+  0- 1 ns  phi=  284.2  theta=  169.6+/-  5.2  amp= 29.91  ringRMSD= 0.094
+  1- 2 ns  phi=  313.7  theta=  168.6+/-  6.0  amp= 30.00  ringRMSD= 0.089
+  2- 3 ns  phi=  239.4  theta=  170.1+/-  5.4  amp= 30.69  ringRMSD= 0.098
+  3- 4 ns  phi=  181.2  theta=  169.6+/-  5.3  amp= 30.56  ringRMSD= 0.108
+  4- 5 ns  phi=  180.6  theta=  170.5+/-  5.2  amp= 30.61  ringRMSD= 0.102
+  5- 6 ns  phi=  161.0  theta=  170.7+/-  5.0  amp= 30.77  ringRMSD= 0.100
+  6- 7 ns  phi=  292.1  theta=  170.4+/-  4.9  amp= 30.39  ringRMSD= 0.092
+  7- 8 ns  phi=  206.9  theta=  170.6+/-  4.7  amp= 30.36  ringRMSD= 0.098
+  8- 9 ns  phi=  299.4  theta=  171.1+/-  4.6  amp= 30.58  ringRMSD= 0.090
+  9-10 ns  phi=  288.6  theta=  171.1+/-  5.0  amp= 30.65  ringRMSD= 0.092
+ 10-11 ns  phi=  323.2  theta=  170.4+/-  5.1  amp= 30.16  ringRMSD= 0.093
+ 11-12 ns  phi=  347.4  theta=  170.5+/-  5.0  amp= 30.54  ringRMSD= 0.087
+ 12-13 ns  phi=    3.9  theta=  170.4+/-  5.0  amp= 30.28  ringRMSD= 0.087
+ 13-14 ns  phi=   43.9  theta=  169.8+/-  5.7  amp= 30.23  ringRMSD= 0.093
+ 14-15 ns  phi=  302.7  theta=  170.1+/-  5.4  amp= 30.53  ringRMSD= 0.091
+ 15-16 ns  phi=  184.4  theta=  171.4+/-  4.5  amp= 30.40  ringRMSD= 0.094
+ 16-17 ns  phi=  184.7  theta=  171.5+/-  4.8  amp= 30.44  ringRMSD= 0.095
+ 17-18 ns  phi=  185.2  theta=  170.1+/-  5.2  amp= 30.68  ringRMSD= 0.097
+ 18-19 ns  phi=  177.6  theta=  170.9+/-  5.0  amp= 30.70  ringRMSD= 0.099
+ 19-20 ns  phi=  170.7  theta=  169.7+/-  5.8  amp= 30.54  ringRMSD= 0.107
+
+Residue 507
+  0- 1 ns  phi=  286.7  theta=  167.3+/-  5.7  amp= 31.38  ringRMSD= 0.066
+  1- 2 ns  phi=  262.5  theta=  169.6+/-  5.6  amp= 31.94  ringRMSD= 0.073
+  2- 3 ns  phi=  238.0  theta=  169.9+/-  4.8  amp= 31.69  ringRMSD= 0.077
+  3- 4 ns  phi=  284.4  theta=  170.6+/-  4.9  amp= 32.16  ringRMSD= 0.074
+  4- 5 ns  phi=  291.6  theta=  170.7+/-  4.9  amp= 32.67  ringRMSD= 0.074
+  5- 6 ns  phi=  280.0  theta=  170.8+/-  4.8  amp= 32.56  ringRMSD= 0.074
+  6- 7 ns  phi=  296.2  theta=  171.9+/-  4.2  amp= 32.43  ringRMSD= 0.079
+  7- 8 ns  phi=  287.3  theta=  170.7+/-  4.8  amp= 32.23  ringRMSD= 0.077
+  8- 9 ns  phi=  282.1  theta=  172.0+/-  4.5  amp= 32.74  ringRMSD= 0.078
+  9-10 ns  phi=  271.8  theta=  171.6+/-  4.5  amp= 32.66  ringRMSD= 0.079
+ 10-11 ns  phi=  286.3  theta=  170.8+/-  4.8  amp= 33.00  ringRMSD= 0.077
+ 11-12 ns  phi=  289.1  theta=  170.6+/-  4.8  amp= 32.88  ringRMSD= 0.078
+ 12-13 ns  phi=  293.7  theta=  170.6+/-  4.7  amp= 32.79  ringRMSD= 0.074
+ 13-14 ns  phi=  269.9  theta=  170.0+/-  5.0  amp= 32.34  ringRMSD= 0.075
+ 14-15 ns  phi=  288.4  theta=  169.7+/-  5.0  amp= 32.49  ringRMSD= 0.072
+ 15-16 ns  phi=  226.4  theta=  170.3+/-  4.6  amp= 32.33  ringRMSD= 0.080
+ 16-17 ns  phi=  280.8  theta=  170.9+/-  4.8  amp= 32.70  ringRMSD= 0.076
+ 17-18 ns  phi=  275.9  theta=  171.6+/-  4.2  amp= 32.87  ringRMSD= 0.074
+ 18-19 ns  phi=  281.7  theta=  171.1+/-  4.4  amp= 33.10  ringRMSD= 0.074
+ 19-20 ns  phi=  269.0  theta=  171.2+/-  4.5  amp= 33.06  ringRMSD= 0.080
+
+Residue 508
+  0- 1 ns  phi=  193.3  theta=  168.1+/-  6.5  amp= 31.30  ringRMSD= 0.074
+  1- 2 ns  phi=  193.6  theta=  167.7+/-  6.6  amp= 31.61  ringRMSD= 0.074
+  2- 3 ns  phi=  257.4  theta=  169.6+/-  5.6  amp= 31.97  ringRMSD= 0.078
+  3- 4 ns  phi=  234.7  theta=  168.4+/-  6.1  amp= 31.76  ringRMSD= 0.075
+  4- 5 ns  phi=  240.9  theta=  167.3+/-  6.5  amp= 31.84  ringRMSD= 0.078
+  5- 6 ns  phi=  246.2  theta=  167.2+/-  6.4  amp= 31.60  ringRMSD= 0.079
+  6- 7 ns  phi=  214.9  theta=  166.0+/-  6.8  amp= 30.90  ringRMSD= 0.075
+  7- 8 ns  phi=  218.8  theta=  167.2+/-  6.6  amp= 31.20  ringRMSD= 0.076
+  8- 9 ns  phi=  215.5  theta=  167.2+/-  6.1  amp= 30.98  ringRMSD= 0.074
+  9-10 ns  phi=  212.5  theta=  166.4+/-  6.7  amp= 31.10  ringRMSD= 0.076
+ 10-11 ns  phi=  214.0  theta=  164.6+/-  6.9  amp= 31.04  ringRMSD= 0.077
+ 11-12 ns  phi=  214.0  theta=  165.0+/-  6.7  amp= 31.12  ringRMSD= 0.077
+ 12-13 ns  phi=  214.8  theta=  165.8+/-  6.5  amp= 31.18  ringRMSD= 0.077
+ 13-14 ns  phi=  216.8  theta=  164.9+/-  6.9  amp= 31.41  ringRMSD= 0.078
+ 14-15 ns  phi=  214.5  theta=  165.6+/-  6.8  amp= 31.39  ringRMSD= 0.078
+ 15-16 ns  phi=  222.9  theta=  165.4+/-  6.5  amp= 31.30  ringRMSD= 0.077
+ 16-17 ns  phi=  202.9  theta=  162.9+/-  7.4  amp= 30.89  ringRMSD= 0.082
+ 17-18 ns  phi=  201.5  theta=  162.6+/-  7.2  amp= 30.97  ringRMSD= 0.082
+ 18-19 ns  phi=  196.8  theta=  164.7+/-  7.1  amp= 31.02  ringRMSD= 0.079
+ 19-20 ns  phi=  194.4  theta=  164.3+/-  6.7  amp= 30.71  ringRMSD= 0.076
+
+Residue 509
+  0- 1 ns  phi=  192.7  theta=  168.5+/-  5.4  amp= 30.26  ringRMSD= 0.073
+  1- 2 ns  phi=  163.2  theta=  167.7+/-  6.2  amp= 30.62  ringRMSD= 0.077
+  2- 3 ns  phi=    8.5  theta=  138.3+/- 36.4  amp= 34.32  ringRMSD= 0.193
+  3- 4 ns  phi=   39.3  theta=   97.6+/-  4.7  amp= 39.63  ringRMSD= 0.344
+  4- 5 ns  phi=   40.8  theta=   98.6+/-  5.3  amp= 38.29  ringRMSD= 0.334
+  5- 6 ns  phi=   47.2  theta=   94.8+/-  5.6  amp= 37.03  ringRMSD= 0.335
+  6- 7 ns  phi=   82.2  theta=   96.8+/-  5.5  amp= 37.73  ringRMSD= 0.325
+  7- 8 ns  phi=   85.2  theta=   98.1+/-  4.7  amp= 38.05  ringRMSD= 0.323
+  8- 9 ns  phi=   89.8  theta=   97.9+/-  3.8  amp= 39.04  ringRMSD= 0.328
+  9-10 ns  phi=   89.6  theta=   98.4+/-  3.9  amp= 39.07  ringRMSD= 0.327
+ 10-11 ns  phi=   91.2  theta=   99.0+/-  4.1  amp= 39.18  ringRMSD= 0.325
+ 11-12 ns  phi=   91.5  theta=   98.8+/-  4.1  amp= 38.97  ringRMSD= 0.324
+ 12-13 ns  phi=   91.2  theta=   99.3+/-  4.0  amp= 39.17  ringRMSD= 0.324
+ 13-14 ns  phi=   86.7  theta=   98.1+/-  4.4  amp= 38.65  ringRMSD= 0.326
+ 14-15 ns  phi=   93.0  theta=   98.0+/-  4.3  amp= 38.77  ringRMSD= 0.325
+ 15-16 ns  phi=   86.6  theta=   98.7+/-  4.6  amp= 38.77  ringRMSD= 0.325
+ 16-17 ns  phi=   87.7  theta=   97.4+/-  4.7  amp= 38.54  ringRMSD= 0.327
+ 17-18 ns  phi=   56.7  theta=   95.8+/-  4.7  amp= 38.10  ringRMSD= 0.336
+ 18-19 ns  phi=   44.5  theta=   94.9+/-  5.5  amp= 37.42  ringRMSD= 0.337
+ 19-20 ns  phi=   40.2  theta=   94.7+/-  5.5  amp= 37.06  ringRMSD= 0.337
+
+Residue 510
+  0- 1 ns  phi=  213.5  theta=  169.6+/-  6.0  amp= 31.00  ringRMSD= 0.107
+  1- 2 ns  phi=  213.3  theta=  168.6+/-  5.9  amp= 30.96  ringRMSD= 0.112
+  2- 3 ns  phi=  277.2  theta=  169.2+/-  5.9  amp= 30.95  ringRMSD= 0.107
+  3- 4 ns  phi=  201.7  theta=  163.4+/- 16.3  amp= 31.17  ringRMSD= 0.128
+  4- 5 ns  phi=  201.8  theta=  168.2+/-  5.8  amp= 31.28  ringRMSD= 0.121
+  5- 6 ns  phi=  207.7  theta=  167.2+/-  5.9  amp= 31.32  ringRMSD= 0.124
+  6- 7 ns  phi=  229.6  theta=  166.1+/-  7.0  amp= 32.40  ringRMSD= 0.136
+  7- 8 ns  phi=  232.6  theta=  166.0+/-  7.2  amp= 32.25  ringRMSD= 0.135
+  8- 9 ns  phi=  232.3  theta=  166.6+/-  6.7  amp= 32.27  ringRMSD= 0.133
+  9-10 ns  phi=  241.9  theta=  167.4+/-  6.4  amp= 32.62  ringRMSD= 0.130
+ 10-11 ns  phi=  232.5  theta=  166.7+/-  6.9  amp= 32.29  ringRMSD= 0.131
+ 11-12 ns  phi=  232.4  theta=  165.5+/-  6.8  amp= 32.32  ringRMSD= 0.138
+ 12-13 ns  phi=  231.7  theta=  166.3+/-  6.4  amp= 32.33  ringRMSD= 0.136
+ 13-14 ns  phi=  230.0  theta=  166.3+/-  6.6  amp= 32.49  ringRMSD= 0.137
+ 14-15 ns  phi=  229.9  theta=  165.8+/-  6.9  amp= 32.12  ringRMSD= 0.136
+ 15-16 ns  phi=  240.6  theta=  167.4+/-  6.3  amp= 32.67  ringRMSD= 0.132
+ 16-17 ns  phi=  236.6  theta=  167.0+/-  6.4  amp= 32.47  ringRMSD= 0.132
+ 17-18 ns  phi=  205.9  theta=  167.6+/-  6.2  amp= 31.34  ringRMSD= 0.123
+ 18-19 ns  phi=  193.2  theta=  164.7+/-  7.0  amp= 30.78  ringRMSD= 0.131
+ 19-20 ns  phi=  194.7  theta=  168.6+/-  5.7  amp= 30.91  ringRMSD= 0.114
+
+Residue 511
+  0- 1 ns  phi=  312.5  theta=  168.4+/-  6.0  amp= 32.45  ringRMSD= 0.098
+  1- 2 ns  phi=  268.2  theta=  168.3+/-  6.1  amp= 31.44  ringRMSD= 0.113
+  2- 3 ns  phi=  262.2  theta=  169.7+/-  5.4  amp= 31.38  ringRMSD= 0.111
+  3- 4 ns  phi=  232.1  theta=  169.1+/-  5.7  amp= 31.18  ringRMSD= 0.114
+  4- 5 ns  phi=  249.3  theta=  169.6+/-  5.7  amp= 31.45  ringRMSD= 0.112
+  5- 6 ns  phi=  227.3  theta=  170.3+/-  5.6  amp= 31.17  ringRMSD= 0.112
+  6- 7 ns  phi=  221.4  theta=  168.5+/-  6.5  amp= 30.93  ringRMSD= 0.118
+  7- 8 ns  phi=  226.4  theta=  169.2+/-  6.0  amp= 30.98  ringRMSD= 0.114
+  8- 9 ns  phi=  213.2  theta=  168.6+/-  6.5  amp= 30.70  ringRMSD= 0.121
+  9-10 ns  phi=  252.7  theta=  169.9+/-  5.6  amp= 31.60  ringRMSD= 0.109
+ 10-11 ns  phi=  217.4  theta=  168.2+/-  6.9  amp= 31.28  ringRMSD= 0.122
+ 11-12 ns  phi=  245.9  theta=  170.1+/-  5.5  amp= 31.39  ringRMSD= 0.110
+ 12-13 ns  phi=  232.1  theta=  169.0+/-  6.3  amp= 31.46  ringRMSD= 0.116
+ 13-14 ns  phi=  216.3  theta=  170.2+/-  5.4  amp= 31.50  ringRMSD= 0.111
+ 14-15 ns  phi=  222.0  theta=  169.7+/-  5.9  amp= 31.39  ringRMSD= 0.114
+ 15-16 ns  phi=  249.5  theta=  170.3+/-  5.2  amp= 31.31  ringRMSD= 0.110
+ 16-17 ns  phi=  236.7  theta=  169.4+/-  5.6  amp= 31.65  ringRMSD= 0.112
+ 17-18 ns  phi=  201.3  theta=  170.3+/-  5.4  amp= 31.57  ringRMSD= 0.112
+ 18-19 ns  phi=  193.1  theta=  165.8+/-  6.9  amp= 30.54  ringRMSD= 0.137
+ 19-20 ns  phi=  250.7  theta=  168.9+/-  5.9  amp= 31.58  ringRMSD= 0.113
+
+Residue 512
+  0- 1 ns  phi=  130.5  theta=  170.3+/-  5.3  amp= 31.67  ringRMSD= 0.078
+  1- 2 ns  phi=  178.0  theta=  166.4+/-  7.7  amp= 30.92  ringRMSD= 0.080
+  2- 3 ns  phi=  346.2  theta=  171.3+/-  4.6  amp= 32.10  ringRMSD= 0.082
+  3- 4 ns  phi=  199.8  theta=  168.6+/-  6.2  amp= 31.30  ringRMSD= 0.077
+  4- 5 ns  phi=  184.3  theta=  169.6+/-  5.8  amp= 31.29  ringRMSD= 0.076
+  5- 6 ns  phi=  191.4  theta=  169.2+/-  5.7  amp= 30.81  ringRMSD= 0.072
+  6- 7 ns  phi=  233.7  theta=  166.5+/-  7.1  amp= 30.33  ringRMSD= 0.079
+  7- 8 ns  phi=  231.4  theta=  168.0+/-  6.3  amp= 31.20  ringRMSD= 0.081
+  8- 9 ns  phi=  188.9  theta=  169.1+/-  5.8  amp= 30.98  ringRMSD= 0.075
+  9-10 ns  phi=  191.9  theta=  168.1+/-  6.4  amp= 30.72  ringRMSD= 0.074
+ 10-11 ns  phi=  190.0  theta=  166.8+/-  7.1  amp= 30.82  ringRMSD= 0.077
+ 11-12 ns  phi=  191.5  theta=  166.5+/-  6.6  amp= 30.27  ringRMSD= 0.074
+ 12-13 ns  phi=  199.1  theta=  168.6+/-  5.8  amp= 30.75  ringRMSD= 0.074
+ 13-14 ns  phi=  205.5  theta=  166.7+/-  6.4  amp= 30.75  ringRMSD= 0.076
+ 14-15 ns  phi=  178.2  theta=  170.6+/-  5.3  amp= 30.93  ringRMSD= 0.075
+ 15-16 ns  phi=  177.0  theta=  169.8+/-  5.2  amp= 30.80  ringRMSD= 0.072
+ 16-17 ns  phi=  197.3  theta=  169.8+/-  5.4  amp= 30.97  ringRMSD= 0.073
+ 17-18 ns  phi=  182.3  theta=  169.7+/-  5.7  amp= 30.76  ringRMSD= 0.073
+ 18-19 ns  phi=  208.0  theta=  165.5+/-  7.2  amp= 30.58  ringRMSD= 0.077
+ 19-20 ns  phi=  115.2  theta=  144.5+/- 33.2  amp= 33.27  ringRMSD= 0.161
+
+Residue 513
+  0- 1 ns  phi=  318.5  theta=  169.6+/-  5.5  amp= 30.99  ringRMSD= 0.085
+  1- 2 ns  phi=  242.9  theta=  168.8+/-  6.1  amp= 30.75  ringRMSD= 0.086
+  2- 3 ns  phi=  193.5  theta=  169.3+/-  5.9  amp= 30.78  ringRMSD= 0.085
+  3- 4 ns  phi=  250.8  theta=  168.6+/-  5.8  amp= 30.82  ringRMSD= 0.088
+  4- 5 ns  phi=  239.4  theta=  169.2+/-  5.8  amp= 31.02  ringRMSD= 0.086
+  5- 6 ns  phi=  226.6  theta=  169.2+/-  6.0  amp= 30.94  ringRMSD= 0.087
+  6- 7 ns  phi=  212.7  theta=  168.2+/-  6.2  amp= 30.79  ringRMSD= 0.090
+  7- 8 ns  phi=  208.3  theta=  168.0+/-  6.3  amp= 30.94  ringRMSD= 0.090
+  8- 9 ns  phi=  271.7  theta=  170.1+/-  5.5  amp= 31.64  ringRMSD= 0.086
+  9-10 ns  phi=  235.8  theta=  170.0+/-  5.5  amp= 31.12  ringRMSD= 0.086
+ 10-11 ns  phi=  244.0  theta=  168.6+/-  5.9  amp= 31.03  ringRMSD= 0.089
+ 11-12 ns  phi=  270.7  theta=  169.1+/-  6.0  amp= 31.66  ringRMSD= 0.089
+ 12-13 ns  phi=  279.3  theta=  169.6+/-  5.5  amp= 31.18  ringRMSD= 0.086
+ 13-14 ns  phi=  233.3  theta=  168.9+/-  5.9  amp= 30.92  ringRMSD= 0.089
+ 14-15 ns  phi=  239.7  theta=  169.5+/-  5.8  amp= 30.71  ringRMSD= 0.085
+ 15-16 ns  phi=  259.1  theta=  169.8+/-  5.4  amp= 30.76  ringRMSD= 0.086
+ 16-17 ns  phi=  215.3  theta=  168.5+/-  5.8  amp= 30.74  ringRMSD= 0.089
+ 17-18 ns  phi=  218.8  theta=  169.1+/-  5.4  amp= 30.70  ringRMSD= 0.086
+ 18-19 ns  phi=  220.2  theta=  169.0+/-  5.5  amp= 30.51  ringRMSD= 0.087
+ 19-20 ns  phi=  241.3  theta=  169.1+/-  6.1  amp= 30.72  ringRMSD= 0.086
+
+Residue 514
+  0- 1 ns  phi=  198.6  theta=  167.6+/-  6.0  amp= 30.66  ringRMSD= 0.080
+  1- 2 ns  phi=  227.4  theta=  167.9+/-  6.1  amp= 30.70  ringRMSD= 0.085
+  2- 3 ns  phi=  227.7  theta=  169.3+/-  5.8  amp= 31.33  ringRMSD= 0.079
+  3- 4 ns  phi=  207.1  theta=  168.2+/-  5.9  amp= 30.88  ringRMSD= 0.082
+  4- 5 ns  phi=  251.7  theta=  168.2+/-  6.1  amp= 31.33  ringRMSD= 0.085
+  5- 6 ns  phi=  269.7  theta=  170.0+/-  5.3  amp= 31.35  ringRMSD= 0.078
+  6- 7 ns  phi=  221.2  theta=  168.3+/-  6.4  amp= 30.73  ringRMSD= 0.079
+  7- 8 ns  phi=  220.5  theta=  166.2+/-  7.0  amp= 31.13  ringRMSD= 0.091
+  8- 9 ns  phi=  226.3  theta=  167.6+/-  5.7  amp= 31.24  ringRMSD= 0.087
+  9-10 ns  phi=  216.1  theta=  167.3+/-  5.6  amp= 31.83  ringRMSD= 0.088
+ 10-11 ns  phi=  231.5  theta=  167.3+/-  5.8  amp= 31.08  ringRMSD= 0.090
+ 11-12 ns  phi=  208.7  theta=  165.4+/-  6.4  amp= 30.72  ringRMSD= 0.093
+ 12-13 ns  phi=  224.2  theta=  167.9+/-  5.9  amp= 31.47  ringRMSD= 0.086
+ 13-14 ns  phi=  228.4  theta=  168.8+/-  5.4  amp= 31.35  ringRMSD= 0.083
+ 14-15 ns  phi=  258.7  theta=  169.7+/-  5.5  amp= 31.47  ringRMSD= 0.078
+ 15-16 ns  phi=  276.0  theta=  170.1+/-  5.2  amp= 31.59  ringRMSD= 0.077
+ 16-17 ns  phi=  281.8  theta=  170.1+/-  5.0  amp= 31.51  ringRMSD= 0.076
+ 17-18 ns  phi=  278.1  theta=  170.4+/-  5.2  amp= 31.58  ringRMSD= 0.074
+ 18-19 ns  phi=  278.3  theta=  171.1+/-  4.7  amp= 31.65  ringRMSD= 0.072
+ 19-20 ns  phi=  308.1  theta=  170.5+/-  5.0  amp= 31.85  ringRMSD= 0.071
+
+Residue 515
+  0- 1 ns  phi=  228.0  theta=  169.1+/-  5.9  amp= 30.65  ringRMSD= 0.076
+  1- 2 ns  phi=  287.9  theta=  169.5+/-  5.4  amp= 30.96  ringRMSD= 0.076
+  2- 3 ns  phi=  272.4  theta=  168.4+/-  5.7  amp= 31.03  ringRMSD= 0.079
+  3- 4 ns  phi=  282.5  theta=  169.6+/-  5.4  amp= 30.61  ringRMSD= 0.075
+  4- 5 ns  phi=  262.0  theta=  168.7+/-  6.4  amp= 30.85  ringRMSD= 0.079
+  5- 6 ns  phi=  234.1  theta=  168.9+/-  6.3  amp= 31.15  ringRMSD= 0.082
+  6- 7 ns  phi=  236.6  theta=  169.1+/-  5.9  amp= 31.03  ringRMSD= 0.081
+  7- 8 ns  phi=  235.8  theta=  168.6+/-  5.9  amp= 30.86  ringRMSD= 0.082
+  8- 9 ns  phi=  295.2  theta=  169.6+/-  5.7  amp= 30.36  ringRMSD= 0.076
+  9-10 ns  phi=  198.5  theta=  167.7+/-  6.2  amp= 30.77  ringRMSD= 0.084
+ 10-11 ns  phi=  212.3  theta=  169.1+/-  6.5  amp= 30.36  ringRMSD= 0.079
+ 11-12 ns  phi=  285.6  theta=  169.6+/-  5.5  amp= 30.75  ringRMSD= 0.077
+ 12-13 ns  phi=  203.9  theta=  167.3+/-  6.1  amp= 30.84  ringRMSD= 0.086
+ 13-14 ns  phi=  208.0  theta=  168.8+/-  6.1  amp= 30.89  ringRMSD= 0.083
+ 14-15 ns  phi=  258.4  theta=  169.0+/-  6.0  amp= 30.83  ringRMSD= 0.079
+ 15-16 ns  phi=  250.9  theta=  170.0+/-  5.6  amp= 31.49  ringRMSD= 0.078
+ 16-17 ns  phi=  216.7  theta=  169.2+/-  6.0  amp= 31.11  ringRMSD= 0.080
+ 17-18 ns  phi=  239.2  theta=  168.4+/-  6.2  amp= 31.30  ringRMSD= 0.082
+ 18-19 ns  phi=  242.5  theta=  169.2+/-  5.8  amp= 31.27  ringRMSD= 0.080
+ 19-20 ns  phi=  282.9  theta=  168.9+/-  5.8  amp= 31.91  ringRMSD= 0.080
+
+Residue 516
+  0- 1 ns  phi=  234.8  theta=  169.7+/-  5.5  amp= 31.07  ringRMSD= 0.120
+  1- 2 ns  phi=  218.1  theta=  169.2+/-  5.9  amp= 31.30  ringRMSD= 0.120
+  2- 3 ns  phi=  246.9  theta=  168.9+/-  5.7  amp= 31.49  ringRMSD= 0.123
+  3- 4 ns  phi=  214.6  theta=  168.3+/-  5.6  amp= 31.50  ringRMSD= 0.131
+  4- 5 ns  phi=  229.8  theta=  169.8+/-  5.6  amp= 31.62  ringRMSD= 0.123
+  5- 6 ns  phi=  233.3  theta=  168.8+/-  5.9  amp= 30.70  ringRMSD= 0.121
+  6- 7 ns  phi=  243.5  theta=  169.7+/-  5.6  amp= 31.31  ringRMSD= 0.118
+  7- 8 ns  phi=  211.8  theta=  169.5+/-  5.6  amp= 31.50  ringRMSD= 0.125
+  8- 9 ns  phi=  217.6  theta=  169.9+/-  5.3  amp= 31.77  ringRMSD= 0.125
+  9-10 ns  phi=  210.3  theta=  169.8+/-  5.2  amp= 31.87  ringRMSD= 0.126
+ 10-11 ns  phi=  220.7  theta=  169.5+/-  5.3  amp= 31.99  ringRMSD= 0.127
+ 11-12 ns  phi=  224.8  theta=  170.6+/-  4.8  amp= 31.83  ringRMSD= 0.121
+ 12-13 ns  phi=  213.6  theta=  169.6+/-  5.5  amp= 31.82  ringRMSD= 0.127
+ 13-14 ns  phi=  225.4  theta=  169.7+/-  5.7  amp= 31.71  ringRMSD= 0.125
+ 14-15 ns  phi=  235.9  theta=  169.5+/-  5.4  amp= 31.40  ringRMSD= 0.121
+ 15-16 ns  phi=  232.2  theta=  168.4+/-  6.2  amp= 31.07  ringRMSD= 0.125
+ 16-17 ns  phi=  240.4  theta=  169.3+/-  5.7  amp= 31.18  ringRMSD= 0.123
+ 17-18 ns  phi=  239.4  theta=  169.5+/-  5.8  amp= 31.51  ringRMSD= 0.119
+ 18-19 ns  phi=  292.0  theta=  169.0+/-  5.9  amp= 31.51  ringRMSD= 0.114
+ 19-20 ns  phi=  222.6  theta=  168.1+/-  6.0  amp= 31.00  ringRMSD= 0.127
+
+Residue 517
+  0- 1 ns  phi=  270.1  theta=  166.4+/-  6.8  amp= 30.85  ringRMSD= 0.098
+  1- 2 ns  phi=  269.2  theta=  165.5+/-  7.1  amp= 30.73  ringRMSD= 0.097
+  2- 3 ns  phi=  249.1  theta=  165.5+/-  7.1  amp= 30.18  ringRMSD= 0.096
+  3- 4 ns  phi=  288.7  theta=  168.0+/-  6.5  amp= 31.92  ringRMSD= 0.103
+  4- 5 ns  phi=  258.2  theta=  166.9+/-  7.0  amp= 30.74  ringRMSD= 0.102
+  5- 6 ns  phi=  269.2  theta=  168.0+/-  6.2  amp= 31.29  ringRMSD= 0.107
+  6- 7 ns  phi=  271.8  theta=  165.7+/-  6.5  amp= 31.27  ringRMSD= 0.096
+  7- 8 ns  phi=  263.8  theta=  166.9+/-  6.4  amp= 31.21  ringRMSD= 0.091
+  8- 9 ns  phi=  286.5  theta=  169.4+/-  5.4  amp= 31.58  ringRMSD= 0.105
+  9-10 ns  phi=  293.8  theta=  168.7+/-  6.2  amp= 32.04  ringRMSD= 0.103
+ 10-11 ns  phi=  302.8  theta=  168.2+/-  6.3  amp= 31.95  ringRMSD= 0.107
+ 11-12 ns  phi=  288.0  theta=  168.4+/-  6.5  amp= 31.40  ringRMSD= 0.105
+ 12-13 ns  phi=  299.2  theta=  167.4+/-  6.7  amp= 31.61  ringRMSD= 0.106
+ 13-14 ns  phi=  279.7  theta=  167.6+/-  6.6  amp= 31.45  ringRMSD= 0.100
+ 14-15 ns  phi=  246.0  theta=  165.2+/-  7.0  amp= 29.81  ringRMSD= 0.096
+ 15-16 ns  phi=  234.6  theta=  165.2+/-  6.9  amp= 30.29  ringRMSD= 0.091
+ 16-17 ns  phi=  241.2  theta=  164.6+/-  7.0  amp= 30.24  ringRMSD= 0.092
+ 17-18 ns  phi=  296.8  theta=  167.5+/-  6.3  amp= 31.68  ringRMSD= 0.107
+ 18-19 ns  phi=  307.8  theta=  167.4+/-  6.4  amp= 32.00  ringRMSD= 0.109
+ 19-20 ns  phi=  273.8  theta=  166.6+/-  6.7  amp= 31.21  ringRMSD= 0.094
+
+Residue 518
+  0- 1 ns  phi=  282.4  theta=  168.6+/-  5.6  amp= 31.22  ringRMSD= 0.115
+  1- 2 ns  phi=  297.7  theta=  169.3+/-  5.7  amp= 32.78  ringRMSD= 0.109
+  2- 3 ns  phi=  201.3  theta=  168.7+/-  6.0  amp= 31.04  ringRMSD= 0.095
+  3- 4 ns  phi=  260.7  theta=  169.5+/-  5.4  amp= 32.05  ringRMSD= 0.105
+  4- 5 ns  phi=  245.2  theta=  170.1+/-  5.1  amp= 31.91  ringRMSD= 0.102
+  5- 6 ns  phi=  304.6  theta=  170.2+/-  5.4  amp= 32.13  ringRMSD= 0.105
+  6- 7 ns  phi=  296.0  theta=  170.0+/-  5.3  amp= 31.69  ringRMSD= 0.105
+  7- 8 ns  phi=  276.0  theta=  169.8+/-  5.4  amp= 31.75  ringRMSD= 0.106
+  8- 9 ns  phi=  276.5  theta=  170.3+/-  5.2  amp= 31.74  ringRMSD= 0.106
+  9-10 ns  phi=  280.4  theta=  169.2+/-  5.5  amp= 31.80  ringRMSD= 0.112
+ 10-11 ns  phi=  243.2  theta=  170.6+/-  4.9  amp= 31.84  ringRMSD= 0.098
+ 11-12 ns  phi=  205.9  theta=  170.9+/-  4.6  amp= 31.75  ringRMSD= 0.092
+ 12-13 ns  phi=  273.6  theta=  170.6+/-  4.6  amp= 31.49  ringRMSD= 0.104
+ 13-14 ns  phi=  262.0  theta=  170.2+/-  5.2  amp= 31.40  ringRMSD= 0.102
+ 14-15 ns  phi=  266.8  theta=  170.2+/-  5.4  amp= 32.14  ringRMSD= 0.102
+ 15-16 ns  phi=  254.5  theta=  169.2+/-  6.1  amp= 31.54  ringRMSD= 0.103
+ 16-17 ns  phi=  301.8  theta=  170.3+/-  4.9  amp= 31.91  ringRMSD= 0.100
+ 17-18 ns  phi=  345.9  theta=  170.2+/-  5.4  amp= 32.37  ringRMSD= 0.101
+ 18-19 ns  phi=  196.6  theta=  164.8+/-  8.4  amp= 31.23  ringRMSD= 0.104
+ 19-20 ns  phi=  184.6  theta=  166.1+/-  7.1  amp= 30.51  ringRMSD= 0.095
+
+Residue 519
+  0- 1 ns  phi=  303.4  theta=  168.0+/-  6.3  amp= 30.75  ringRMSD= 0.086
+  1- 2 ns  phi=   88.5  theta=  170.3+/-  5.2  amp= 32.22  ringRMSD= 0.079
+  2- 3 ns  phi=  255.7  theta=  167.6+/-  6.9  amp= 31.76  ringRMSD= 0.093
+  3- 4 ns  phi=  270.1  theta=  170.7+/-  5.0  amp= 31.67  ringRMSD= 0.081
+  4- 5 ns  phi=  259.8  theta=  170.7+/-  5.6  amp= 31.59  ringRMSD= 0.080
+  5- 6 ns  phi=  105.5  theta=  171.4+/-  4.7  amp= 31.75  ringRMSD= 0.077
+  6- 7 ns  phi=  103.6  theta=  170.8+/-  5.0  amp= 31.74  ringRMSD= 0.079
+  7- 8 ns  phi=   12.6  theta=  170.8+/-  5.1  amp= 31.62  ringRMSD= 0.075
+  8- 9 ns  phi=   38.6  theta=  171.4+/-  4.7  amp= 31.60  ringRMSD= 0.074
+  9-10 ns  phi=   19.5  theta=  170.8+/-  4.9  amp= 32.15  ringRMSD= 0.070
+ 10-11 ns  phi=   28.3  theta=  170.9+/-  4.9  amp= 32.00  ringRMSD= 0.071
+ 11-12 ns  phi=   50.3  theta=  171.2+/-  5.0  amp= 31.80  ringRMSD= 0.072
+ 12-13 ns  phi=   13.5  theta=  170.9+/-  4.8  amp= 32.01  ringRMSD= 0.070
+ 13-14 ns  phi=   14.3  theta=  171.1+/-  4.9  amp= 32.06  ringRMSD= 0.069
+ 14-15 ns  phi=   34.3  theta=  171.9+/-  4.4  amp= 32.35  ringRMSD= 0.072
+ 15-16 ns  phi=    2.5  theta=  170.9+/-  4.9  amp= 32.79  ringRMSD= 0.072
+ 16-17 ns  phi=  356.1  theta=  171.4+/-  4.7  amp= 32.33  ringRMSD= 0.073
+ 17-18 ns  phi=   20.6  theta=  171.8+/-  4.5  amp= 32.39  ringRMSD= 0.071
+ 18-19 ns  phi=   12.6  theta=  170.3+/-  5.3  amp= 33.11  ringRMSD= 0.069
+ 19-20 ns  phi=  300.7  theta=  170.3+/-  5.5  amp= 32.29  ringRMSD= 0.078
+
+Residue 520
+  0- 1 ns  phi=  173.0  theta=  172.3+/-  4.0  amp= 31.86  ringRMSD= 0.096
+  1- 2 ns  phi=  201.7  theta=  172.0+/-  4.2  amp= 32.46  ringRMSD= 0.095
+  2- 3 ns  phi=  197.0  theta=  171.6+/-  5.2  amp= 32.35  ringRMSD= 0.098
+  3- 4 ns  phi=  169.9  theta=  172.4+/-  4.2  amp= 32.37  ringRMSD= 0.096
+  4- 5 ns  phi=  163.0  theta=  171.6+/-  4.4  amp= 32.42  ringRMSD= 0.098
+  5- 6 ns  phi=  257.7  theta=  169.9+/-  4.9  amp= 31.66  ringRMSD= 0.095
+  6- 7 ns  phi=  263.1  theta=  170.0+/-  5.1  amp= 31.22  ringRMSD= 0.093
+  7- 8 ns  phi=  267.1  theta=  170.6+/-  4.9  amp= 31.25  ringRMSD= 0.091
+  8- 9 ns  phi=  285.8  theta=  170.9+/-  4.6  amp= 31.16  ringRMSD= 0.088
+  9-10 ns  phi=  278.2  theta=  171.1+/-  4.7  amp= 31.47  ringRMSD= 0.088
+ 10-11 ns  phi=  242.2  theta=  170.8+/-  4.5  amp= 31.19  ringRMSD= 0.097
+ 11-12 ns  phi=  239.5  theta=  170.5+/-  5.0  amp= 31.37  ringRMSD= 0.100
+ 12-13 ns  phi=  246.5  theta=  171.7+/-  4.7  amp= 30.77  ringRMSD= 0.094
+ 13-14 ns  phi=  258.3  theta=  171.0+/-  4.5  amp= 31.25  ringRMSD= 0.093
+ 14-15 ns  phi=  250.9  theta=  170.3+/-  5.1  amp= 31.05  ringRMSD= 0.097
+ 15-16 ns  phi=  247.0  theta=  170.8+/-  4.8  amp= 31.20  ringRMSD= 0.096
+ 16-17 ns  phi=  240.1  theta=  170.2+/-  5.2  amp= 31.17  ringRMSD= 0.100
+ 17-18 ns  phi=  282.3  theta=  169.7+/-  5.1  amp= 31.31  ringRMSD= 0.088
+ 18-19 ns  phi=  297.2  theta=  170.0+/-  5.1  amp= 31.38  ringRMSD= 0.085
+ 19-20 ns  phi=  267.6  theta=  170.0+/-  5.2  amp= 31.43  ringRMSD= 0.091
+
+Residue 521
+  0- 1 ns  phi=  204.6  theta=  169.7+/-  5.3  amp= 30.84  ringRMSD= 0.097
+  1- 2 ns  phi=  212.1  theta=  166.8+/-  6.3  amp= 30.74  ringRMSD= 0.082
+  2- 3 ns  phi=  213.3  theta=  167.0+/-  6.0  amp= 30.62  ringRMSD= 0.084
+  3- 4 ns  phi=  212.5  theta=  166.3+/-  6.2  amp= 30.65  ringRMSD= 0.080
+  4- 5 ns  phi=  210.6  theta=  165.4+/-  6.2  amp= 30.25  ringRMSD= 0.078
+  5- 6 ns  phi=  224.6  theta=  165.9+/-  6.5  amp= 30.37  ringRMSD= 0.079
+  6- 7 ns  phi=  221.5  theta=  169.0+/-  5.5  amp= 30.74  ringRMSD= 0.083
+  7- 8 ns  phi=  207.3  theta=  167.4+/-  5.8  amp= 30.81  ringRMSD= 0.083
+  8- 9 ns  phi=  207.8  theta=  167.2+/-  6.6  amp= 30.88  ringRMSD= 0.082
+  9-10 ns  phi=  209.5  theta=  168.2+/-  5.5  amp= 31.21  ringRMSD= 0.083
+ 10-11 ns  phi=  207.2  theta=  168.3+/-  6.1  amp= 31.04  ringRMSD= 0.085
+ 11-12 ns  phi=  209.1  theta=  167.6+/-  6.0  amp= 30.85  ringRMSD= 0.084
+ 12-13 ns  phi=  206.7  theta=  167.1+/-  6.1  amp= 31.34  ringRMSD= 0.083
+ 13-14 ns  phi=  204.2  theta=  168.4+/-  5.4  amp= 31.07  ringRMSD= 0.086
+ 14-15 ns  phi=  211.0  theta=  169.4+/-  5.4  amp= 31.14  ringRMSD= 0.086
+ 15-16 ns  phi=  213.0  theta=  169.1+/-  5.4  amp= 30.98  ringRMSD= 0.086
+ 16-17 ns  phi=  220.5  theta=  169.4+/-  5.2  amp= 31.17  ringRMSD= 0.083
+ 17-18 ns  phi=  215.1  theta=  169.2+/-  5.6  amp= 31.25  ringRMSD= 0.085
+ 18-19 ns  phi=  217.9  theta=  167.8+/-  5.8  amp= 30.62  ringRMSD= 0.079
+ 19-20 ns  phi=  245.9  theta=  170.7+/-  4.7  amp= 31.24  ringRMSD= 0.088
+
+Residue 522
+  0- 1 ns  phi=  268.7  theta=  170.4+/-  5.1  amp= 31.25  ringRMSD= 0.070
+  1- 2 ns  phi=  293.5  theta=  169.8+/-  5.4  amp= 30.76  ringRMSD= 0.076
+  2- 3 ns  phi=  289.5  theta=  170.1+/-  5.6  amp= 30.86  ringRMSD= 0.078
+  3- 4 ns  phi=  276.1  theta=  169.7+/-  5.4  amp= 30.70  ringRMSD= 0.076
+  4- 5 ns  phi=  292.2  theta=  169.5+/-  6.0  amp= 30.75  ringRMSD= 0.078
+  5- 6 ns  phi=  209.0  theta=  169.9+/-  5.4  amp= 31.14  ringRMSD= 0.072
+  6- 7 ns  phi=  240.4  theta=  169.7+/-  5.7  amp= 30.92  ringRMSD= 0.069
+  7- 8 ns  phi=  247.4  theta=  168.7+/-  5.7  amp= 30.89  ringRMSD= 0.067
+  8- 9 ns  phi=  239.3  theta=  169.7+/-  5.3  amp= 30.73  ringRMSD= 0.069
+  9-10 ns  phi=  242.5  theta=  169.6+/-  5.6  amp= 30.84  ringRMSD= 0.068
+ 10-11 ns  phi=  231.6  theta=  169.4+/-  5.7  amp= 30.64  ringRMSD= 0.069
+ 11-12 ns  phi=  237.6  theta=  169.7+/-  5.6  amp= 30.64  ringRMSD= 0.070
+ 12-13 ns  phi=  212.4  theta=  169.8+/-  5.3  amp= 30.53  ringRMSD= 0.070
+ 13-14 ns  phi=  241.5  theta=  169.8+/-  5.2  amp= 30.95  ringRMSD= 0.070
+ 14-15 ns  phi=  248.2  theta=  169.5+/-  5.4  amp= 30.86  ringRMSD= 0.071
+ 15-16 ns  phi=  238.2  theta=  170.1+/-  5.5  amp= 31.36  ringRMSD= 0.070
+ 16-17 ns  phi=  236.3  theta=  169.9+/-  5.3  amp= 30.93  ringRMSD= 0.073
+ 17-18 ns  phi=  243.7  theta=  169.5+/-  5.3  amp= 30.92  ringRMSD= 0.072
+ 18-19 ns  phi=  242.8  theta=  169.7+/-  5.7  amp= 31.02  ringRMSD= 0.068
+ 19-20 ns  phi=  232.2  theta=  170.7+/-  5.0  amp= 31.04  ringRMSD= 0.071
+
+Residue 524
+  0- 1 ns  phi=  343.2  theta=  167.2+/-  6.3  amp= 32.16  ringRMSD= 0.126
+  1- 2 ns  phi=  352.2  theta=  168.7+/-  6.3  amp= 32.52  ringRMSD= 0.130
+  2- 3 ns  phi=  308.5  theta=  168.9+/-  5.8  amp= 31.96  ringRMSD= 0.123
+  3- 4 ns  phi=  294.2  theta=  168.9+/-  5.8  amp= 32.01  ringRMSD= 0.132
+  4- 5 ns  phi=  222.7  theta=  169.9+/-  5.4  amp= 32.44  ringRMSD= 0.139
+  5- 6 ns  phi=  322.0  theta=  169.8+/-  5.4  amp= 32.10  ringRMSD= 0.131
+  6- 7 ns  phi=  264.0  theta=  168.9+/-  5.7  amp= 31.02  ringRMSD= 0.137
+  7- 8 ns  phi=   66.6  theta=  169.2+/-  5.5  amp= 31.76  ringRMSD= 0.143
+  8- 9 ns  phi=  198.1  theta=  170.0+/-  5.2  amp= 31.00  ringRMSD= 0.142
+  9-10 ns  phi=  176.2  theta=  169.4+/-  5.8  amp= 31.36  ringRMSD= 0.146
+ 10-11 ns  phi=  199.3  theta=  167.0+/-  6.1  amp= 30.86  ringRMSD= 0.148
+ 11-12 ns  phi=  221.5  theta=  168.8+/-  5.7  amp= 31.10  ringRMSD= 0.138
+ 12-13 ns  phi=  266.2  theta=  168.8+/-  6.4  amp= 31.40  ringRMSD= 0.134
+ 13-14 ns  phi=  190.6  theta=  167.7+/-  6.4  amp= 30.73  ringRMSD= 0.152
+ 14-15 ns  phi=  223.9  theta=  170.0+/-  5.5  amp= 31.82  ringRMSD= 0.138
+ 15-16 ns  phi=  300.3  theta=  170.4+/-  5.0  amp= 32.25  ringRMSD= 0.133
+ 16-17 ns  phi=  310.5  theta=  169.5+/-  5.7  amp= 32.17  ringRMSD= 0.128
+ 17-18 ns  phi=  253.7  theta=  169.4+/-  5.3  amp= 32.65  ringRMSD= 0.139
+ 18-19 ns  phi=  180.9  theta=  166.7+/-  6.2  amp= 31.67  ringRMSD= 0.162
+ 19-20 ns  phi=  200.5  theta=  168.6+/-  5.7  amp= 31.55  ringRMSD= 0.146
+
+Residue 525
+  0- 1 ns  phi=  212.3  theta=  169.7+/-  5.6  amp= 31.59  ringRMSD= 0.068
+  1- 2 ns  phi=  242.8  theta=  170.2+/-  5.0  amp= 31.25  ringRMSD= 0.067
+  2- 3 ns  phi=  228.2  theta=  170.3+/-  5.3  amp= 31.60  ringRMSD= 0.066
+  3- 4 ns  phi=  224.3  theta=  170.3+/-  5.0  amp= 31.57  ringRMSD= 0.066
+  4- 5 ns  phi=  249.4  theta=  170.5+/-  5.2  amp= 31.40  ringRMSD= 0.066
+  5- 6 ns  phi=  233.2  theta=  170.0+/-  5.3  amp= 31.07  ringRMSD= 0.069
+  6- 7 ns  phi=  235.0  theta=  170.1+/-  5.1  amp= 31.37  ringRMSD= 0.067
+  7- 8 ns  phi=  227.1  theta=  170.6+/-  4.9  amp= 31.29  ringRMSD= 0.064
+  8- 9 ns  phi=  287.4  theta=  170.3+/-  5.0  amp= 31.75  ringRMSD= 0.066
+  9-10 ns  phi=  295.9  theta=  170.7+/-  5.1  amp= 31.79  ringRMSD= 0.065
+ 10-11 ns  phi=  267.9  theta=  169.2+/-  5.5  amp= 31.66  ringRMSD= 0.071
+ 11-12 ns  phi=  269.8  theta=  169.6+/-  5.5  amp= 31.98  ringRMSD= 0.068
+ 12-13 ns  phi=  227.1  theta=  169.7+/-  5.8  amp= 31.85  ringRMSD= 0.068
+ 13-14 ns  phi=  283.9  theta=  170.4+/-  5.4  amp= 32.03  ringRMSD= 0.067
+ 14-15 ns  phi=  257.7  theta=  169.3+/-  5.8  amp= 31.55  ringRMSD= 0.069
+ 15-16 ns  phi=  237.5  theta=  153.5+/- 29.8  amp= 32.74  ringRMSD= 0.128
+ 16-17 ns  phi=  226.0  theta=  167.7+/-  6.6  amp= 31.62  ringRMSD= 0.074
+ 17-18 ns  phi=  264.7  theta=  169.9+/-  5.7  amp= 31.92  ringRMSD= 0.068
+ 18-19 ns  phi=  287.5  theta=  170.7+/-  4.8  amp= 32.02  ringRMSD= 0.065
+ 19-20 ns  phi=  311.0  theta=  169.9+/-  5.4  amp= 31.98  ringRMSD= 0.068
+
+Residue 526
+  0- 1 ns  phi=  290.6  theta=  164.8+/-  5.7  amp= 29.97  ringRMSD= 0.085
+  1- 2 ns  phi=  280.2  theta=  165.2+/-  6.2  amp= 30.05  ringRMSD= 0.088
+  2- 3 ns  phi=  271.4  theta=  165.0+/-  6.1  amp= 29.60  ringRMSD= 0.090
+  3- 4 ns  phi=  269.8  theta=  165.7+/-  6.2  amp= 29.69  ringRMSD= 0.089
+  4- 5 ns  phi=  276.8  theta=  167.0+/-  5.4  amp= 29.70  ringRMSD= 0.084
+  5- 6 ns  phi=  279.5  theta=  163.4+/-  5.6  amp= 30.18  ringRMSD= 0.089
+  6- 7 ns  phi=  279.1  theta=  164.6+/-  5.9  amp= 29.44  ringRMSD= 0.088
+  7- 8 ns  phi=  282.6  theta=  165.3+/-  5.7  amp= 29.50  ringRMSD= 0.085
+  8- 9 ns  phi=  295.0  theta=  165.7+/-  6.6  amp= 29.56  ringRMSD= 0.083
+  9-10 ns  phi=  295.6  theta=  166.9+/-  5.2  amp= 29.54  ringRMSD= 0.081
+ 10-11 ns  phi=    4.0  theta=  120.9+/- 35.4  amp= 33.87  ringRMSD= 0.231
+ 11-12 ns  phi=  327.4  theta=  144.8+/- 33.1  amp= 31.90  ringRMSD= 0.153
+ 12-13 ns  phi=  302.0  theta=  167.0+/-  5.6  amp= 30.53  ringRMSD= 0.084
+ 13-14 ns  phi=  307.5  theta=  167.9+/-  5.5  amp= 30.41  ringRMSD= 0.082
+ 14-15 ns  phi=  299.5  theta=  167.0+/-  5.7  amp= 30.34  ringRMSD= 0.084
+ 15-16 ns  phi=  255.3  theta=  169.3+/-  5.4  amp= 30.76  ringRMSD= 0.092
+ 16-17 ns  phi=  274.4  theta=  169.3+/-  5.7  amp= 30.29  ringRMSD= 0.089
+ 17-18 ns  phi=  279.4  theta=  168.6+/-  5.6  amp= 30.46  ringRMSD= 0.088
+ 18-19 ns  phi=  285.2  theta=  167.8+/-  5.2  amp= 30.43  ringRMSD= 0.087
+ 19-20 ns  phi=  296.8  theta=  167.4+/-  5.2  amp= 30.19  ringRMSD= 0.083
+
+Residue 527
+  0- 1 ns  phi=  194.8  theta=  166.2+/-  7.0  amp= 30.66  ringRMSD= 0.092
+  1- 2 ns  phi=  207.7  theta=  168.0+/-  6.7  amp= 30.71  ringRMSD= 0.088
+  2- 3 ns  phi=  352.9  theta=  169.5+/-  5.8  amp= 31.09  ringRMSD= 0.082
+  3- 4 ns  phi=  340.4  theta=  168.6+/-  6.5  amp= 31.36  ringRMSD= 0.083
+  4- 5 ns  phi=  342.8  theta=  169.3+/-  5.6  amp= 31.66  ringRMSD= 0.078
+  5- 6 ns  phi=  346.3  theta=  168.9+/-  5.7  amp= 31.86  ringRMSD= 0.081
+  6- 7 ns  phi=  259.3  theta=  168.9+/-  6.4  amp= 31.05  ringRMSD= 0.083
+  7- 8 ns  phi=  346.4  theta=  169.0+/-  5.9  amp= 31.59  ringRMSD= 0.081
+  8- 9 ns  phi=  298.2  theta=  168.4+/-  6.1  amp= 31.49  ringRMSD= 0.080
+  9-10 ns  phi=  342.7  theta=  169.3+/-  5.9  amp= 32.02  ringRMSD= 0.078
+ 10-11 ns  phi=  329.7  theta=  169.5+/-  5.9  amp= 31.15  ringRMSD= 0.082
+ 11-12 ns  phi=  231.3  theta=  168.5+/-  6.5  amp= 30.84  ringRMSD= 0.082
+ 12-13 ns  phi=  202.8  theta=  166.6+/-  7.2  amp= 30.76  ringRMSD= 0.090
+ 13-14 ns  phi=  230.7  theta=  168.0+/-  6.5  amp= 31.15  ringRMSD= 0.083
+ 14-15 ns  phi=  194.4  theta=  165.0+/-  8.3  amp= 30.99  ringRMSD= 0.099
+ 15-16 ns  phi=  208.9  theta=  169.4+/-  5.7  amp= 30.78  ringRMSD= 0.084
+ 16-17 ns  phi=  210.6  theta=  169.0+/-  6.2  amp= 31.51  ringRMSD= 0.086
+ 17-18 ns  phi=  209.3  theta=  168.1+/-  6.3  amp= 31.56  ringRMSD= 0.087
+ 18-19 ns  phi=  197.5  theta=  164.9+/-  7.3  amp= 31.16  ringRMSD= 0.098
+ 19-20 ns  phi=  196.3  theta=  168.6+/-  6.6  amp= 31.38  ringRMSD= 0.088
+
+Residue 528
+  0- 1 ns  phi=  193.0  theta=  163.2+/-  6.8  amp= 30.68  ringRMSD= 0.099
+  1- 2 ns  phi=  202.2  theta=  166.9+/-  6.5  amp= 30.88  ringRMSD= 0.100
+  2- 3 ns  phi=  149.9  theta=  169.3+/-  5.9  amp= 31.26  ringRMSD= 0.098
+  3- 4 ns  phi=  134.6  theta=  169.5+/-  5.1  amp= 31.12  ringRMSD= 0.099
+  4- 5 ns  phi=  199.0  theta=  168.9+/-  5.5  amp= 31.20  ringRMSD= 0.100
+  5- 6 ns  phi=  174.3  theta=  167.3+/-  5.7  amp= 31.62  ringRMSD= 0.093
+  6- 7 ns  phi=  195.6  theta=  166.0+/-  6.6  amp= 30.61  ringRMSD= 0.097
+  7- 8 ns  phi=  183.3  theta=  166.6+/-  5.8  amp= 31.19  ringRMSD= 0.093
+  8- 9 ns  phi=  183.8  theta=  166.3+/-  5.9  amp= 30.93  ringRMSD= 0.095
+  9-10 ns  phi=  195.5  theta=  168.1+/-  5.5  amp= 30.50  ringRMSD= 0.096
+ 10-11 ns  phi=  190.3  theta=  166.6+/-  6.2  amp= 30.76  ringRMSD= 0.096
+ 11-12 ns  phi=  194.1  theta=  164.8+/-  6.5  amp= 30.80  ringRMSD= 0.098
+ 12-13 ns  phi=  185.1  theta=  167.4+/-  6.7  amp= 30.04  ringRMSD= 0.104
+ 13-14 ns  phi=  219.4  theta=  169.4+/-  5.8  amp= 30.55  ringRMSD= 0.106
+ 14-15 ns  phi=  186.7  theta=  166.3+/-  8.2  amp= 30.88  ringRMSD= 0.108
+ 15-16 ns  phi=  206.9  theta=  168.7+/-  6.1  amp= 30.93  ringRMSD= 0.101
+ 16-17 ns  phi=  214.8  theta=  168.9+/-  6.0  amp= 31.09  ringRMSD= 0.102
+ 17-18 ns  phi=  201.3  theta=  169.1+/-  6.0  amp= 31.02  ringRMSD= 0.104
+ 18-19 ns  phi=  181.6  theta=  165.4+/- 11.7  amp= 30.44  ringRMSD= 0.108
+ 19-20 ns  phi=  223.3  theta=  169.4+/-  5.9  amp= 31.60  ringRMSD= 0.105
+
+Residue 529
+  0- 1 ns  phi=  246.1  theta=  169.4+/-  5.9  amp= 31.10  ringRMSD= 0.078
+  1- 2 ns  phi=  223.7  theta=  169.3+/-  5.4  amp= 31.57  ringRMSD= 0.079
+  2- 3 ns  phi=  233.6  theta=  169.6+/-  5.5  amp= 31.93  ringRMSD= 0.076
+  3- 4 ns  phi=  246.0  theta=  169.2+/-  5.9  amp= 31.90  ringRMSD= 0.074
+  4- 5 ns  phi=  251.8  theta=  168.5+/-  5.8  amp= 31.05  ringRMSD= 0.078
+  5- 6 ns  phi=  223.1  theta=  169.2+/-  5.9  amp= 31.05  ringRMSD= 0.080
+  6- 7 ns  phi=  205.5  theta=  168.6+/-  5.8  amp= 30.89  ringRMSD= 0.085
+  7- 8 ns  phi=  198.9  theta=  168.5+/-  6.3  amp= 31.24  ringRMSD= 0.086
+  8- 9 ns  phi=  224.7  theta=  169.3+/-  5.6  amp= 31.31  ringRMSD= 0.079
+  9-10 ns  phi=  254.6  theta=  168.5+/-  6.0  amp= 30.99  ringRMSD= 0.077
+ 10-11 ns  phi=  218.4  theta=  169.6+/-  5.4  amp= 31.08  ringRMSD= 0.080
+ 11-12 ns  phi=  232.3  theta=  169.3+/-  5.9  amp= 30.82  ringRMSD= 0.080
+ 12-13 ns  phi=  282.0  theta=  169.1+/-  6.0  amp= 30.78  ringRMSD= 0.074
+ 13-14 ns  phi=  263.9  theta=  168.3+/-  6.4  amp= 30.54  ringRMSD= 0.077
+ 14-15 ns  phi=  285.0  theta=  164.2+/- 10.9  amp= 30.17  ringRMSD= 0.083
+ 15-16 ns  phi=  261.0  theta=  168.5+/-  6.3  amp= 30.37  ringRMSD= 0.077
+ 16-17 ns  phi=  248.5  theta=  168.6+/-  6.1  amp= 30.47  ringRMSD= 0.079
+ 17-18 ns  phi=  276.5  theta=  168.9+/-  6.0  amp= 30.55  ringRMSD= 0.076
+ 18-19 ns  phi=  279.7  theta=  168.4+/-  6.2  amp= 30.62  ringRMSD= 0.074
+ 19-20 ns  phi=  238.9  theta=  168.9+/-  6.0  amp= 30.84  ringRMSD= 0.080

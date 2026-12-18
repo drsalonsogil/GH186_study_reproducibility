@@ -1,0 +1,16 @@
+Initial minimization: bulk TIP3P + Na+ only
+&cntrl
+  imin=1,
+  maxcyc=5000,
+  ncyc=2500,
+  drms=0.05,
+
+  ntb=1,
+  cut=10.0,
+
+  ntr=1,
+  restraint_wt=1000.0,
+  restraintmask=':1-798',
+
+  ntpr=100,
+/

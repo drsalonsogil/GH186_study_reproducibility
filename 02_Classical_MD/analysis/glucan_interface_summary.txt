@@ -1,0 +1,96 @@
+Res   <dmin>   <3.5A   <4.0A   <5.0A    SASA
+       (A)      (%)     (%)     (%)     (A2)
+----------------------------------------------------------
+494    3.975    13.9    60.9    95.7     16.5
+495    2.873    98.9   100.0   100.0    106.9
+496    3.552    44.5    94.0   100.0    108.3
+497    3.942     6.3    57.2   100.0    113.9
+498    2.602   100.0   100.0   100.0    -18.1
+499    3.239    87.5   100.0   100.0     20.6
+500    2.736   100.0   100.0   100.0     -1.9
+501    2.688   100.0   100.0   100.0    -22.0
+502    2.648   100.0   100.0   100.0    -29.7
+503    3.063    99.9   100.0   100.0    -12.7
+504    2.864   100.0   100.0   100.0     -3.1
+505    2.601   100.0   100.0   100.0    -11.5
+506    2.714    99.7   100.0   100.0     28.3
+507    2.641   100.0   100.0   100.0     14.8
+508    2.953    94.2    98.7    99.9    104.3
+509    2.852   100.0   100.0   100.0     19.6
+510    5.292     0.0     0.1    38.5    134.5
+511    3.885    48.1    65.5    79.0    125.5
+512    3.314    74.9    86.6    98.2     21.7
+513    5.206    22.2    28.4    53.2    127.7
+514    3.410    55.4    90.0    99.6     89.4
+515    8.430     0.0     0.0     0.0    143.5
+516    6.958     0.0     0.0     0.3    139.2
+517    2.673    97.4    98.8   100.0     91.7
+518    3.999    24.6    48.4    96.2    142.9
+519    2.961    97.2   100.0   100.0     -0.1
+520    2.678   100.0   100.0   100.0     12.6
+521    2.982    97.4   100.0   100.0     91.9
+522    3.480    53.6    99.9   100.0     19.4
+523    4.940     5.9    21.1    51.6     28.3
+524    2.767   100.0   100.0   100.0     70.3
+525    4.390     0.0     2.4    99.6    155.8
+526    2.750   100.0   100.0   100.0    -17.2
+527    3.771    19.2    78.0   100.0    114.8
+528    2.644   100.0   100.0   100.0     56.5
+529    3.005    81.8    99.4   100.0    105.1
+
+===== CATALYTIC REGION 498-503 =====
+498: <dmin>= 2.60 A   <4A=100.0%   <5A=100.0%   SASA= -18.1 A2
+499: <dmin>= 3.24 A   <4A=100.0%   <5A=100.0%   SASA=  20.6 A2
+500: <dmin>= 2.74 A   <4A=100.0%   <5A=100.0%   SASA=  -1.9 A2
+501: <dmin>= 2.69 A   <4A=100.0%   <5A=100.0%   SASA= -22.0 A2
+502: <dmin>= 2.65 A   <4A=100.0%   <5A=100.0%   SASA= -29.7 A2
+503: <dmin>= 3.06 A   <4A=100.0%   <5A=100.0%   SASA= -12.7 A2
+
+===== MOBILE REGION 510-518 =====
+510: <dmin>= 5.29 A   <4A=  0.1%   <5A= 38.5%   SASA= 134.5 A2
+511: <dmin>= 3.88 A   <4A= 65.5%   <5A= 79.0%   SASA= 125.5 A2
+512: <dmin>= 3.31 A   <4A= 86.6%   <5A= 98.2%   SASA=  21.7 A2
+513: <dmin>= 5.21 A   <4A= 28.4%   <5A= 53.2%   SASA= 127.7 A2
+514: <dmin>= 3.41 A   <4A= 90.0%   <5A= 99.6%   SASA=  89.4 A2
+515: <dmin>= 8.43 A   <4A=  0.0%   <5A=  0.0%   SASA= 143.5 A2
+516: <dmin>= 6.96 A   <4A=  0.0%   <5A=  0.3%   SASA= 139.2 A2
+517: <dmin>= 2.67 A   <4A= 98.8%   <5A=100.0%   SASA=  91.7 A2
+518: <dmin>= 4.00 A   <4A= 48.4%   <5A= 96.2%   SASA= 142.9 A2
+
+===== CLASSIFICATION =====
+494: intermittent protein contact   (<4A  60.9%, <5A  95.7%)
+495: persistent protein interface   (<4A 100.0%, <5A 100.0%)
+496: persistent protein interface   (<4A  94.0%, <5A 100.0%)
+497: intermittent protein contact   (<4A  57.2%, <5A 100.0%)
+498: persistent protein interface   (<4A 100.0%, <5A 100.0%)
+499: persistent protein interface   (<4A 100.0%, <5A 100.0%)
+500: persistent protein interface   (<4A 100.0%, <5A 100.0%)
+501: persistent protein interface   (<4A 100.0%, <5A 100.0%)
+502: persistent protein interface   (<4A 100.0%, <5A 100.0%)
+503: persistent protein interface   (<4A 100.0%, <5A 100.0%)
+504: persistent protein interface   (<4A 100.0%, <5A 100.0%)
+505: persistent protein interface   (<4A 100.0%, <5A 100.0%)
+506: persistent protein interface   (<4A 100.0%, <5A 100.0%)
+507: persistent protein interface   (<4A 100.0%, <5A 100.0%)
+508: persistent protein interface   (<4A  98.7%, <5A  99.9%)
+509: persistent protein interface   (<4A 100.0%, <5A 100.0%)
+510: peripheral/loose contact       (<4A   0.1%, <5A  38.5%)
+511: intermittent protein contact   (<4A  65.5%, <5A  79.0%)
+512: persistent protein interface   (<4A  86.6%, <5A  98.2%)
+513: intermittent protein contact   (<4A  28.4%, <5A  53.2%)
+514: persistent protein interface   (<4A  90.0%, <5A  99.6%)
+515: mostly solvent exposed         (<4A   0.0%, <5A   0.0%)
+516: mostly solvent exposed         (<4A   0.0%, <5A   0.3%)
+517: persistent protein interface   (<4A  98.8%, <5A 100.0%)
+518: intermittent protein contact   (<4A  48.4%, <5A  96.2%)
+519: persistent protein interface   (<4A 100.0%, <5A 100.0%)
+520: persistent protein interface   (<4A 100.0%, <5A 100.0%)
+521: persistent protein interface   (<4A 100.0%, <5A 100.0%)
+522: persistent protein interface   (<4A  99.9%, <5A 100.0%)
+523: peripheral/loose contact       (<4A  21.1%, <5A  51.6%)
+524: persistent protein interface   (<4A 100.0%, <5A 100.0%)
+525: peripheral/loose contact       (<4A   2.4%, <5A  99.6%)
+526: persistent protein interface   (<4A 100.0%, <5A 100.0%)
+527: persistent protein interface   (<4A  78.0%, <5A 100.0%)
+528: persistent protein interface   (<4A 100.0%, <5A 100.0%)
+529: persistent protein interface   (<4A  99.4%, <5A 100.0%)

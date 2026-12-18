@@ -1,0 +1,119 @@
+
+CPPTRAJ: Trajectory Analysis. V6.24.0 (AmberTools)
+    ___  ___  ___  ___
+     | \/ | \/ | \/ | 
+    _|_/\_|_/\_|_/\_|_
+
+| Date/time: 09/24/26 10:42:11
+| Available memory: 180.851 GB
+
+INPUT: Reading input from 'analysis/heat01_relay.in'
+  [parm topology/PeOpgD_min04_TIP3P_oct10_v2.prmtop]
+	Reading 'topology/PeOpgD_min04_TIP3P_oct10_v2.prmtop' as Amber Topology
+	Radius Set: modified Bondi radii (mbondi)
+  [trajin equilibration/heat01_10to300.nc]
+	Reading 'equilibration/heat01_10to300.nc' as Amber NetCDF
+  [distance r1_HA :522@H6O :786@O out analysis/heat01_r1_HA.dat]
+    DISTANCE: :522@H6O to :786@O, center of mass.
+  [distance r1_DA :522@O6 :786@O out analysis/heat01_r1_DA.dat]
+    DISTANCE: :522@O6 to :786@O, center of mass.
+  [angle r1_ang :522@O6 :522@H6O :786@O out analysis/heat01_r1_ang.dat]
+    ANGLE: [:522@O6]-[:522@H6O]-[:786@O]
+  [distance r2_HA :786@H1 :715@O out analysis/heat01_r2_HA.dat]
+    DISTANCE: :786@H1 to :715@O, center of mass.
+  [distance r2_DA :786@O :715@O out analysis/heat01_r2_DA.dat]
+    DISTANCE: :786@O to :715@O, center of mass.
+  [angle r2_ang :786@O :786@H1 :715@O out analysis/heat01_r2_ang.dat]
+    ANGLE: [:786@O]-[:786@H1]-[:715@O]
+  [distance r3_HA :715@H2 :502@O4 out analysis/heat01_r3_HA.dat]
+    DISTANCE: :715@H2 to :502@O4, center of mass.
+  [distance r3_DA :715@O :502@O4 out analysis/heat01_r3_DA.dat]
+    DISTANCE: :715@O to :502@O4, center of mass.
+  [angle r3_ang :715@O :715@H2 :502@O4 out analysis/heat01_r3_ang.dat]
+    ANGLE: [:715@O]-[:715@H2]-[:502@O4]
+  [dihedral ash_syn :346@OD1 :346@CG :346@OD2 :346@HD2 out analysis/heat01_ash346_syn.dat]
+    DIHEDRAL: [:346@OD1]-[:346@CG]-[:346@OD2]-[:346@HD2]
+              Output range is -180 to 180 degrees.
+  [run]
+---------- RUN BEGIN -------------------------------------------------
+
+PARAMETER FILES (1 total):
+ 0: PeOpgD_min04_TIP3P_oct10_v2.prmtop, 69475 atoms, 20844 res, box: Truncated octahedron, 20318 mol, 20302 solvent
+
+INPUT TRAJECTORIES (1 total):
+ 0: 'heat01_10to300.nc' is a NetCDF (NetCDF3) AMBER trajectory with coordinates, time, box, Parm PeOpgD_min04_TIP3P_oct10_v2.prmtop (Truncated octahedron box) (reading 500 of 500)
+  Coordinate processing will occur on 500 frames.
+
+BEGIN TRAJECTORY PROCESSING:
+.....................................................
+ACTION SETUP FOR PARM 'PeOpgD_min04_TIP3P_oct10_v2.prmtop' (10 actions):
+  0: [distance r1_HA :522@H6O :786@O out analysis/heat01_r1_HA.dat]
+	:522@H6O (1 atoms) to :786@O (1 atoms), imaged.
+  1: [distance r1_DA :522@O6 :786@O out analysis/heat01_r1_DA.dat]
+	:522@O6 (1 atoms) to :786@O (1 atoms), imaged.
+  2: [angle r1_ang :522@O6 :522@H6O :786@O out analysis/heat01_r1_ang.dat]
+	 [:522@O6](1) [:522@H6O](1) [:786@O](1)
+  3: [distance r2_HA :786@H1 :715@O out analysis/heat01_r2_HA.dat]
+	:786@H1 (1 atoms) to :715@O (1 atoms), imaged.
+  4: [distance r2_DA :786@O :715@O out analysis/heat01_r2_DA.dat]
+	:786@O (1 atoms) to :715@O (1 atoms), imaged.
+  5: [angle r2_ang :786@O :786@H1 :715@O out analysis/heat01_r2_ang.dat]
+	 [:786@O](1) [:786@H1](1) [:715@O](1)
+  6: [distance r3_HA :715@H2 :502@O4 out analysis/heat01_r3_HA.dat]
+	:715@H2 (1 atoms) to :502@O4 (1 atoms), imaged.
+  7: [distance r3_DA :715@O :502@O4 out analysis/heat01_r3_DA.dat]
+	:715@O (1 atoms) to :502@O4 (1 atoms), imaged.
+  8: [angle r3_ang :715@O :715@H2 :502@O4 out analysis/heat01_r3_ang.dat]
+	 [:715@O](1) [:715@H2](1) [:502@O4](1)
+  9: [dihedral ash_syn :346@OD1 :346@CG :346@OD2 :346@HD2 out analysis/heat01_ash346_syn.dat]
+	 [:346@OD1](1) [:346@CG](1) [:346@OD2](1) [:346@HD2](1)
+----- heat01_10to300.nc (1-500, 1) -----
+ 0% 10% 20% 30% 40% 50% 60% 70% 80% 90% 100% Complete.
+
+Read 500 frames and processed 500 frames.
+TIME: Avg. throughput= 141.4008 frames / second.
+
+ACTION OUTPUT:
+TIME: Analyses took 0.0000 seconds.
+
+DATASETS (10 total):
+	r1_HA "r1_HA" (double, distance), size is 500 (4.000 kB)
+	r1_DA "r1_DA" (double, distance), size is 500 (4.000 kB)
+	r1_ang "r1_ang" (double, angle), size is 500 (4.000 kB)
+	r2_HA "r2_HA" (double, distance), size is 500 (4.000 kB)
+	r2_DA "r2_DA" (double, distance), size is 500 (4.000 kB)
+	r2_ang "r2_ang" (double, angle), size is 500 (4.000 kB)
+	r3_HA "r3_HA" (double, distance), size is 500 (4.000 kB)
+	r3_DA "r3_DA" (double, distance), size is 500 (4.000 kB)
+	r3_ang "r3_ang" (double, angle), size is 500 (4.000 kB)
+	ash_syn "ash_syn" (double, torsion), size is 500 (4.000 kB)
+    Total data set memory usage is at least 40.000 kB
+
+DATAFILES (10 total):
+  heat01_r1_HA.dat (Standard Data File):  r1_HA
+  heat01_r1_DA.dat (Standard Data File):  r1_DA
+  heat01_r1_ang.dat (Standard Data File):  r1_ang
+  heat01_r2_HA.dat (Standard Data File):  r2_HA
+  heat01_r2_DA.dat (Standard Data File):  r2_DA
+  heat01_r2_ang.dat (Standard Data File):  r2_ang
+  heat01_r3_HA.dat (Standard Data File):  r3_HA
+  heat01_r3_DA.dat (Standard Data File):  r3_DA
+  heat01_r3_ang.dat (Standard Data File):  r3_ang
+  heat01_ash346_syn.dat (Standard Data File):  ash_syn
+
+RUN TIMING:
+TIME:		Init               : 0.0000 s (  0.00%)
+TIME:		Trajectory Process : 3.5360 s ( 94.84%)
+TIME:		Action Post        : 0.0000 s (  0.00%)
+TIME:		Analysis           : 0.0000 s (  0.00%)
+TIME:		Data File Write    : 0.1922 s (  5.16%)
+TIME:		Other              : 0.0000 s (  0.00%)
+TIME:	Run Total 3.7283 s
+---------- RUN END ---------------------------------------------------
+TIME: Total execution time: 3.8460 seconds.
+--------------------------------------------------------------------------------
+To cite CPPTRAJ use:
+Daniel R. Roe and Thomas E. Cheatham, III, "PTRAJ and CPPTRAJ: Software for
+  Processing and Analysis of Molecular Dynamics Trajectory Data". J. Chem.
+  Theory Comput., 2013, 9 (7), pp 3084-3095.
+

@@ -1,0 +1,11 @@
+parm topology/PeOpgD_min04_TIP3P_oct10_v2.prmtop
+trajin equilibration/npt07_reactive_hbond_20ns.nc
+
+autoimage anchor :1-493
+
+nativecontacts name C509 \
+    :509&!@H= :1-493&!@H= \
+    distance 4.0 mindist \
+    out analysis/npt07_contact_509.dat
+
+run

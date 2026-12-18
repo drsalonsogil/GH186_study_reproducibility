@@ -1,0 +1,883 @@
+
+CPPTRAJ: Trajectory Analysis. V6.24.0 (AmberTools)
+    ___  ___  ___  ___
+     | \/ | \/ | \/ | 
+    _|_/\_|_/\_|_/\_|_
+
+| Date/time: 09/24/26 19:53:24
+| Available memory: 120.162 GB
+
+INPUT: Reading input from 'analysis/npt06_contacts.in'
+  [parm topology/PeOpgD_min04_TIP3P_oct10_v2.prmtop]
+	Reading 'topology/PeOpgD_min04_TIP3P_oct10_v2.prmtop' as Amber Topology
+	Radius Set: modified Bondi radii (mbondi)
+  [trajin analysis/npt06_running_snapshot.nc]
+	Reading 'analysis/npt06_running_snapshot.nc' as Amber NetCDF
+  [autoimage anchor :1-493]
+    AUTOIMAGE: To box center based on center of mass, anchor mask is [:1-493]
+  [nativecontacts name C498 :498&!@H= :1-493&!@H= distance 4.0 mindist out analysis/npt06_contact_498.dat]
+Warning: No reference structure specified. Defaulting to first.
+    NATIVECONTACTS: Mask1=':498&!@H*' Mask2=':1-493&!@H*', native contacts set up based on first frame.
+	Distance cutoff is 4 Angstroms, imaging is on.
+	Mask selection will not include solvent.
+	Data set name: C498
+	Saving minimum observed distances in set 'C498[mindist]'
+	Output to 'analysis/npt06_contact_498.dat'
+	Contact stats will be written to 'STDOUT'
+	Contact res pairs will be written to 'STDOUT'
+  [nativecontacts name C499 :499&!@H= :1-493&!@H= distance 4.0 mindist out analysis/npt06_contact_499.dat]
+Warning: No reference structure specified. Defaulting to first.
+    NATIVECONTACTS: Mask1=':499&!@H*' Mask2=':1-493&!@H*', native contacts set up based on first frame.
+	Distance cutoff is 4 Angstroms, imaging is on.
+	Mask selection will not include solvent.
+	Data set name: C499
+	Saving minimum observed distances in set 'C499[mindist]'
+	Output to 'analysis/npt06_contact_499.dat'
+	Contact stats will be written to 'STDOUT'
+	Contact res pairs will be written to 'STDOUT'
+  [nativecontacts name C500 :500&!@H= :1-493&!@H= distance 4.0 mindist out analysis/npt06_contact_500.dat]
+Warning: No reference structure specified. Defaulting to first.
+    NATIVECONTACTS: Mask1=':500&!@H*' Mask2=':1-493&!@H*', native contacts set up based on first frame.
+	Distance cutoff is 4 Angstroms, imaging is on.
+	Mask selection will not include solvent.
+	Data set name: C500
+	Saving minimum observed distances in set 'C500[mindist]'
+	Output to 'analysis/npt06_contact_500.dat'
+	Contact stats will be written to 'STDOUT'
+	Contact res pairs will be written to 'STDOUT'
+  [nativecontacts name C501 :501&!@H= :1-493&!@H= distance 4.0 mindist out analysis/npt06_contact_501.dat]
+Warning: No reference structure specified. Defaulting to first.
+    NATIVECONTACTS: Mask1=':501&!@H*' Mask2=':1-493&!@H*', native contacts set up based on first frame.
+	Distance cutoff is 4 Angstroms, imaging is on.
+	Mask selection will not include solvent.
+	Data set name: C501
+	Saving minimum observed distances in set 'C501[mindist]'
+	Output to 'analysis/npt06_contact_501.dat'
+	Contact stats will be written to 'STDOUT'
+	Contact res pairs will be written to 'STDOUT'
+  [nativecontacts name C502 :502&!@H= :1-493&!@H= distance 4.0 mindist out analysis/npt06_contact_502.dat]
+Warning: No reference structure specified. Defaulting to first.
+    NATIVECONTACTS: Mask1=':502&!@H*' Mask2=':1-493&!@H*', native contacts set up based on first frame.
+	Distance cutoff is 4 Angstroms, imaging is on.
+	Mask selection will not include solvent.
+	Data set name: C502
+	Saving minimum observed distances in set 'C502[mindist]'
+	Output to 'analysis/npt06_contact_502.dat'
+	Contact stats will be written to 'STDOUT'
+	Contact res pairs will be written to 'STDOUT'
+  [nativecontacts name C503 :503&!@H= :1-493&!@H= distance 4.0 mindist out analysis/npt06_contact_503.dat]
+Warning: No reference structure specified. Defaulting to first.
+    NATIVECONTACTS: Mask1=':503&!@H*' Mask2=':1-493&!@H*', native contacts set up based on first frame.
+	Distance cutoff is 4 Angstroms, imaging is on.
+	Mask selection will not include solvent.
+	Data set name: C503
+	Saving minimum observed distances in set 'C503[mindist]'
+	Output to 'analysis/npt06_contact_503.dat'
+	Contact stats will be written to 'STDOUT'
+	Contact res pairs will be written to 'STDOUT'
+  [nativecontacts name C510 :510&!@H= :1-493&!@H= distance 4.0 mindist out analysis/npt06_contact_510.dat]
+Warning: No reference structure specified. Defaulting to first.
+    NATIVECONTACTS: Mask1=':510&!@H*' Mask2=':1-493&!@H*', native contacts set up based on first frame.
+	Distance cutoff is 4 Angstroms, imaging is on.
+	Mask selection will not include solvent.
+	Data set name: C510
+	Saving minimum observed distances in set 'C510[mindist]'
+	Output to 'analysis/npt06_contact_510.dat'
+	Contact stats will be written to 'STDOUT'
+	Contact res pairs will be written to 'STDOUT'
+  [nativecontacts name C511 :511&!@H= :1-493&!@H= distance 4.0 mindist out analysis/npt06_contact_511.dat]
+Warning: No reference structure specified. Defaulting to first.
+    NATIVECONTACTS: Mask1=':511&!@H*' Mask2=':1-493&!@H*', native contacts set up based on first frame.
+	Distance cutoff is 4 Angstroms, imaging is on.
+	Mask selection will not include solvent.
+	Data set name: C511
+	Saving minimum observed distances in set 'C511[mindist]'
+	Output to 'analysis/npt06_contact_511.dat'
+	Contact stats will be written to 'STDOUT'
+	Contact res pairs will be written to 'STDOUT'
+  [nativecontacts name C512 :512&!@H= :1-493&!@H= distance 4.0 mindist out analysis/npt06_contact_512.dat]
+Warning: No reference structure specified. Defaulting to first.
+    NATIVECONTACTS: Mask1=':512&!@H*' Mask2=':1-493&!@H*', native contacts set up based on first frame.
+	Distance cutoff is 4 Angstroms, imaging is on.
+	Mask selection will not include solvent.
+	Data set name: C512
+	Saving minimum observed distances in set 'C512[mindist]'
+	Output to 'analysis/npt06_contact_512.dat'
+	Contact stats will be written to 'STDOUT'
+	Contact res pairs will be written to 'STDOUT'
+  [nativecontacts name C513 :513&!@H= :1-493&!@H= distance 4.0 mindist out analysis/npt06_contact_513.dat]
+Warning: No reference structure specified. Defaulting to first.
+    NATIVECONTACTS: Mask1=':513&!@H*' Mask2=':1-493&!@H*', native contacts set up based on first frame.
+	Distance cutoff is 4 Angstroms, imaging is on.
+	Mask selection will not include solvent.
+	Data set name: C513
+	Saving minimum observed distances in set 'C513[mindist]'
+	Output to 'analysis/npt06_contact_513.dat'
+	Contact stats will be written to 'STDOUT'
+	Contact res pairs will be written to 'STDOUT'
+  [nativecontacts name C514 :514&!@H= :1-493&!@H= distance 4.0 mindist out analysis/npt06_contact_514.dat]
+Warning: No reference structure specified. Defaulting to first.
+    NATIVECONTACTS: Mask1=':514&!@H*' Mask2=':1-493&!@H*', native contacts set up based on first frame.
+	Distance cutoff is 4 Angstroms, imaging is on.
+	Mask selection will not include solvent.
+	Data set name: C514
+	Saving minimum observed distances in set 'C514[mindist]'
+	Output to 'analysis/npt06_contact_514.dat'
+	Contact stats will be written to 'STDOUT'
+	Contact res pairs will be written to 'STDOUT'
+  [nativecontacts name C515 :515&!@H= :1-493&!@H= distance 4.0 mindist out analysis/npt06_contact_515.dat]
+Warning: No reference structure specified. Defaulting to first.
+    NATIVECONTACTS: Mask1=':515&!@H*' Mask2=':1-493&!@H*', native contacts set up based on first frame.
+	Distance cutoff is 4 Angstroms, imaging is on.
+	Mask selection will not include solvent.
+	Data set name: C515
+	Saving minimum observed distances in set 'C515[mindist]'
+	Output to 'analysis/npt06_contact_515.dat'
+	Contact stats will be written to 'STDOUT'
+	Contact res pairs will be written to 'STDOUT'
+  [nativecontacts name C516 :516&!@H= :1-493&!@H= distance 4.0 mindist out analysis/npt06_contact_516.dat]
+Warning: No reference structure specified. Defaulting to first.
+    NATIVECONTACTS: Mask1=':516&!@H*' Mask2=':1-493&!@H*', native contacts set up based on first frame.
+	Distance cutoff is 4 Angstroms, imaging is on.
+	Mask selection will not include solvent.
+	Data set name: C516
+	Saving minimum observed distances in set 'C516[mindist]'
+	Output to 'analysis/npt06_contact_516.dat'
+	Contact stats will be written to 'STDOUT'
+	Contact res pairs will be written to 'STDOUT'
+  [nativecontacts name C517 :517&!@H= :1-493&!@H= distance 4.0 mindist out analysis/npt06_contact_517.dat]
+Warning: No reference structure specified. Defaulting to first.
+    NATIVECONTACTS: Mask1=':517&!@H*' Mask2=':1-493&!@H*', native contacts set up based on first frame.
+	Distance cutoff is 4 Angstroms, imaging is on.
+	Mask selection will not include solvent.
+	Data set name: C517
+	Saving minimum observed distances in set 'C517[mindist]'
+	Output to 'analysis/npt06_contact_517.dat'
+	Contact stats will be written to 'STDOUT'
+	Contact res pairs will be written to 'STDOUT'
+  [nativecontacts name C518 :518&!@H= :1-493&!@H= distance 4.0 mindist out analysis/npt06_contact_518.dat]
+Warning: No reference structure specified. Defaulting to first.
+    NATIVECONTACTS: Mask1=':518&!@H*' Mask2=':1-493&!@H*', native contacts set up based on first frame.
+	Distance cutoff is 4 Angstroms, imaging is on.
+	Mask selection will not include solvent.
+	Data set name: C518
+	Saving minimum observed distances in set 'C518[mindist]'
+	Output to 'analysis/npt06_contact_518.dat'
+	Contact stats will be written to 'STDOUT'
+	Contact res pairs will be written to 'STDOUT'
+  [run]
+---------- RUN BEGIN -------------------------------------------------
+
+PARAMETER FILES (1 total):
+ 0: PeOpgD_min04_TIP3P_oct10_v2.prmtop, 69475 atoms, 20844 res, box: Truncated octahedron, 20318 mol, 20302 solvent
+
+INPUT TRAJECTORIES (1 total):
+ 0: 'npt06_running_snapshot.nc' is a NetCDF (NetCDF3) AMBER trajectory with coordinates, time, box, Parm PeOpgD_min04_TIP3P_oct10_v2.prmtop (Truncated octahedron box) (reading 7751 of 7751)
+  Coordinate processing will occur on 7751 frames.
+
+BEGIN TRAJECTORY PROCESSING:
+.....................................................
+ACTION SETUP FOR PARM 'PeOpgD_min04_TIP3P_oct10_v2.prmtop' (16 actions):
+  0: [autoimage anchor :1-493]
+	Original box is truncated octahedron, turning on 'familiar'.
+	Anchoring on atoms selected by mask ':1-493'
+	Mask [:1-493] corresponds to 7836 atoms.
+	Mask [:1-493] corresponds to molecule 1
+	2 molecules are fixed to anchor: 2 3
+	20315 molecules are mobile.
+  1: [nativecontacts name C498 :498&!@H= :1-493&!@H= distance 4.0 mindist out analysis/npt06_contact_498.dat]
+	Mask [:498&!@H*] corresponds to 11 atoms.
+	Mask [:1-493&!@H*] corresponds to 3983 atoms.
+	11 potential contact sites for ':498&!@H*'
+	3983 potential contact sites for ':1-493&!@H*'
+	Imaging enabled.
+  2: [nativecontacts name C499 :499&!@H= :1-493&!@H= distance 4.0 mindist out analysis/npt06_contact_499.dat]
+	Mask [:499&!@H*] corresponds to 11 atoms.
+	Mask [:1-493&!@H*] corresponds to 3983 atoms.
+	11 potential contact sites for ':499&!@H*'
+	3983 potential contact sites for ':1-493&!@H*'
+	Imaging enabled.
+  3: [nativecontacts name C500 :500&!@H= :1-493&!@H= distance 4.0 mindist out analysis/npt06_contact_500.dat]
+	Mask [:500&!@H*] corresponds to 11 atoms.
+	Mask [:1-493&!@H*] corresponds to 3983 atoms.
+	11 potential contact sites for ':500&!@H*'
+	3983 potential contact sites for ':1-493&!@H*'
+	Imaging enabled.
+  4: [nativecontacts name C501 :501&!@H= :1-493&!@H= distance 4.0 mindist out analysis/npt06_contact_501.dat]
+	Mask [:501&!@H*] corresponds to 11 atoms.
+	Mask [:1-493&!@H*] corresponds to 3983 atoms.
+	11 potential contact sites for ':501&!@H*'
+	3983 potential contact sites for ':1-493&!@H*'
+	Imaging enabled.
+  5: [nativecontacts name C502 :502&!@H= :1-493&!@H= distance 4.0 mindist out analysis/npt06_contact_502.dat]
+	Mask [:502&!@H*] corresponds to 11 atoms.
+	Mask [:1-493&!@H*] corresponds to 3983 atoms.
+	11 potential contact sites for ':502&!@H*'
+	3983 potential contact sites for ':1-493&!@H*'
+	Imaging enabled.
+  6: [nativecontacts name C503 :503&!@H= :1-493&!@H= distance 4.0 mindist out analysis/npt06_contact_503.dat]
+	Mask [:503&!@H*] corresponds to 11 atoms.
+	Mask [:1-493&!@H*] corresponds to 3983 atoms.
+	11 potential contact sites for ':503&!@H*'
+	3983 potential contact sites for ':1-493&!@H*'
+	Imaging enabled.
+  7: [nativecontacts name C510 :510&!@H= :1-493&!@H= distance 4.0 mindist out analysis/npt06_contact_510.dat]
+	Mask [:510&!@H*] corresponds to 11 atoms.
+	Mask [:1-493&!@H*] corresponds to 3983 atoms.
+	11 potential contact sites for ':510&!@H*'
+	3983 potential contact sites for ':1-493&!@H*'
+	Imaging enabled.
+  8: [nativecontacts name C511 :511&!@H= :1-493&!@H= distance 4.0 mindist out analysis/npt06_contact_511.dat]
+	Mask [:511&!@H*] corresponds to 11 atoms.
+	Mask [:1-493&!@H*] corresponds to 3983 atoms.
+	11 potential contact sites for ':511&!@H*'
+	3983 potential contact sites for ':1-493&!@H*'
+	Imaging enabled.
+  9: [nativecontacts name C512 :512&!@H= :1-493&!@H= distance 4.0 mindist out analysis/npt06_contact_512.dat]
+	Mask [:512&!@H*] corresponds to 11 atoms.
+	Mask [:1-493&!@H*] corresponds to 3983 atoms.
+	11 potential contact sites for ':512&!@H*'
+	3983 potential contact sites for ':1-493&!@H*'
+	Imaging enabled.
+  10: [nativecontacts name C513 :513&!@H= :1-493&!@H= distance 4.0 mindist out analysis/npt06_contact_513.dat]
+	Mask [:513&!@H*] corresponds to 11 atoms.
+	Mask [:1-493&!@H*] corresponds to 3983 atoms.
+	11 potential contact sites for ':513&!@H*'
+	3983 potential contact sites for ':1-493&!@H*'
+	Imaging enabled.
+  11: [nativecontacts name C514 :514&!@H= :1-493&!@H= distance 4.0 mindist out analysis/npt06_contact_514.dat]
+	Mask [:514&!@H*] corresponds to 11 atoms.
+	Mask [:1-493&!@H*] corresponds to 3983 atoms.
+	11 potential contact sites for ':514&!@H*'
+	3983 potential contact sites for ':1-493&!@H*'
+	Imaging enabled.
+  12: [nativecontacts name C515 :515&!@H= :1-493&!@H= distance 4.0 mindist out analysis/npt06_contact_515.dat]
+	Mask [:515&!@H*] corresponds to 11 atoms.
+	Mask [:1-493&!@H*] corresponds to 3983 atoms.
+	11 potential contact sites for ':515&!@H*'
+	3983 potential contact sites for ':1-493&!@H*'
+	Imaging enabled.
+  13: [nativecontacts name C516 :516&!@H= :1-493&!@H= distance 4.0 mindist out analysis/npt06_contact_516.dat]
+	Mask [:516&!@H*] corresponds to 11 atoms.
+	Mask [:1-493&!@H*] corresponds to 3983 atoms.
+	11 potential contact sites for ':516&!@H*'
+	3983 potential contact sites for ':1-493&!@H*'
+	Imaging enabled.
+  14: [nativecontacts name C517 :517&!@H= :1-493&!@H= distance 4.0 mindist out analysis/npt06_contact_517.dat]
+	Mask [:517&!@H*] corresponds to 11 atoms.
+	Mask [:1-493&!@H*] corresponds to 3983 atoms.
+	11 potential contact sites for ':517&!@H*'
+	3983 potential contact sites for ':1-493&!@H*'
+	Imaging enabled.
+  15: [nativecontacts name C518 :518&!@H= :1-493&!@H= distance 4.0 mindist out analysis/npt06_contact_518.dat]
+	Mask [:518&!@H*] corresponds to 11 atoms.
+	Mask [:1-493&!@H*] corresponds to 3983 atoms.
+	11 potential contact sites for ':518&!@H*'
+	3983 potential contact sites for ':1-493&!@H*'
+	Imaging enabled.
+----- npt06_running_snapshot.nc (1-7751, 1) -----
+	Using first frame to determine native contacts.
+	Mask [:498&!@H*] corresponds to 11 atoms.
+	Mask [:1-493&!@H*] corresponds to 3983 atoms.
+	Setup 33 native contacts:
+		Atom ':498@C1' to ':170@CZ'
+		Atom ':498@O5' to ':168@OE1'
+		Atom ':498@O5' to ':170@CZ'
+		Atom ':498@C6' to ':156@NH2'
+		Atom ':498@C6' to ':168@OE1'
+		Atom ':498@C6' to ':338@CD1'
+		Atom ':498@C6' to ':349@CG2'
+		Atom ':498@O6' to ':156@CZ'
+		Atom ':498@O6' to ':156@NH1'
+		Atom ':498@O6' to ':156@NH2'
+		Atom ':498@O6' to ':168@CD'
+		Atom ':498@O6' to ':168@OE1'
+		Atom ':498@O6' to ':168@OE2'
+		Atom ':498@O6' to ':349@CG2'
+		Atom ':498@C4' to ':141@OH'
+		Atom ':498@C4' to ':156@NH2'
+		Atom ':498@C4' to ':346@O'
+		Atom ':498@O4' to ':346@CB'
+		Atom ':498@O4' to ':346@C'
+		Atom ':498@O4' to ':346@O'
+		Atom ':498@O4' to ':347@N'
+		Atom ':498@O4' to ':349@CG2'
+		Atom ':498@C3' to ':141@OH'
+		Atom ':498@C3' to ':346@CB'
+		Atom ':498@C3' to ':346@O'
+		Atom ':498@O3' to ':141@CZ'
+		Atom ':498@O3' to ':141@OH'
+		Atom ':498@O3' to ':141@CE2'
+		Atom ':498@O3' to ':236@CG2'
+		Atom ':498@O3' to ':346@CB'
+		Atom ':498@O3' to ':346@CG'
+		Atom ':498@C2' to ':141@OH'
+		Atom ':498@O2' to ':141@OH'
+	Using first frame to determine native contacts.
+	Mask [:499&!@H*] corresponds to 11 atoms.
+	Mask [:1-493&!@H*] corresponds to 3983 atoms.
+	Setup 10 native contacts:
+		Atom ':499@C1' to ':141@OH'
+		Atom ':499@O5' to ':141@OH'
+		Atom ':499@C6' to ':139@CB'
+		Atom ':499@C6' to ':170@CG'
+		Atom ':499@C6' to ':170@CD1'
+		Atom ':499@O4' to ':138@CA'
+		Atom ':499@O4' to ':138@C'
+		Atom ':499@O3' to ':65@CD1'
+		Atom ':499@O3' to ':65@CD2'
+		Atom ':499@O2' to ':346@OD2'
+	Using first frame to determine native contacts.
+	Mask [:500&!@H*] corresponds to 11 atoms.
+	Mask [:1-493&!@H*] corresponds to 3983 atoms.
+	Setup 14 native contacts:
+		Atom ':500@O6' to ':345@CA'
+		Atom ':500@O6' to ':345@CB'
+		Atom ':500@O6' to ':345@CG'
+		Atom ':500@O6' to ':345@OD1'
+		Atom ':500@O6' to ':345@ND2'
+		Atom ':500@C4' to ':344@O'
+		Atom ':500@C4' to ':345@OD1'
+		Atom ':500@O4' to ':344@O'
+		Atom ':500@O4' to ':345@OD1'
+		Atom ':500@C3' to ':344@O'
+		Atom ':500@O3' to ':344@C'
+		Atom ':500@O3' to ':344@O'
+		Atom ':500@C2' to ':344@O'
+		Atom ':500@C2' to ':346@OD2'
+	Using first frame to determine native contacts.
+	Mask [:501&!@H*] corresponds to 11 atoms.
+	Mask [:1-493&!@H*] corresponds to 3983 atoms.
+	Setup 31 native contacts:
+		Atom ':501@C1' to ':346@OD2'
+		Atom ':501@O5' to ':66@OH'
+		Atom ':501@C5' to ':141@CD2'
+		Atom ':501@C6' to ':66@CE1'
+		Atom ':501@C6' to ':66@OH'
+		Atom ':501@C6' to ':137@O'
+		Atom ':501@C6' to ':141@CG'
+		Atom ':501@C6' to ':141@CD2'
+		Atom ':501@O6' to ':66@CE1'
+		Atom ':501@O6' to ':66@CZ'
+		Atom ':501@O6' to ':66@OH'
+		Atom ':501@O6' to ':137@C'
+		Atom ':501@O6' to ':137@O'
+		Atom ':501@C4' to ':141@CD2'
+		Atom ':501@C4' to ':154@OG'
+		Atom ':501@O4' to ':141@CB'
+		Atom ':501@O4' to ':141@CD2'
+		Atom ':501@O4' to ':143@CD'
+		Atom ':501@O4' to ':154@CB'
+		Atom ':501@O4' to ':154@OG'
+		Atom ':501@C3' to ':154@OG'
+		Atom ':501@O3' to ':143@CD'
+		Atom ':501@O3' to ':143@NE'
+		Atom ':501@O3' to ':143@CZ'
+		Atom ':501@O3' to ':143@NH1'
+		Atom ':501@O3' to ':143@NH2'
+		Atom ':501@O3' to ':154@OG'
+		Atom ':501@C2' to ':346@OD2'
+		Atom ':501@O2' to ':346@CG'
+		Atom ':501@O2' to ':346@OD1'
+		Atom ':501@O2' to ':346@OD2'
+	Using first frame to determine native contacts.
+	Mask [:502&!@H*] corresponds to 11 atoms.
+	Mask [:1-493&!@H*] corresponds to 3983 atoms.
+	Setup 37 native contacts:
+		Atom ':502@C1' to ':344@O'
+		Atom ':502@C1' to ':346@OD2'
+		Atom ':502@O5' to ':344@C'
+		Atom ':502@O5' to ':344@O'
+		Atom ':502@O5' to ':346@CG'
+		Atom ':502@O5' to ':346@OD1'
+		Atom ':502@O5' to ':346@OD2'
+		Atom ':502@C5' to ':343@O'
+		Atom ':502@C5' to ':344@O'
+		Atom ':502@C5' to ':346@OD2'
+		Atom ':502@C6' to ':238@CB'
+		Atom ':502@C6' to ':238@CG'
+		Atom ':502@C6' to ':258@OD2'
+		Atom ':502@C6' to ':343@O'
+		Atom ':502@C6' to ':346@CG'
+		Atom ':502@C6' to ':346@OD1'
+		Atom ':502@C6' to ':346@OD2'
+		Atom ':502@O6' to ':238@CB'
+		Atom ':502@O6' to ':238@CG'
+		Atom ':502@O6' to ':343@C'
+		Atom ':502@O6' to ':343@O'
+		Atom ':502@O6' to ':344@C'
+		Atom ':502@O6' to ':344@O'
+		Atom ':502@O6' to ':345@N'
+		Atom ':502@O6' to ':345@C'
+		Atom ':502@O6' to ':346@N'
+		Atom ':502@O6' to ':346@CA'
+		Atom ':502@O6' to ':346@CB'
+		Atom ':502@O6' to ':346@CG'
+		Atom ':502@O6' to ':346@OD1'
+		Atom ':502@O6' to ':346@OD2'
+		Atom ':502@C4' to ':258@OD2'
+		Atom ':502@O4' to ':258@CG'
+		Atom ':502@O4' to ':258@OD1'
+		Atom ':502@O4' to ':258@OD2'
+		Atom ':502@O4' to ':317@NH1'
+		Atom ':502@O3' to ':143@NH2'
+	Using first frame to determine native contacts.
+	Mask [:503&!@H*] corresponds to 11 atoms.
+	Mask [:1-493&!@H*] corresponds to 3983 atoms.
+	Setup 15 native contacts:
+		Atom ':503@C5' to ':66@OH'
+		Atom ':503@C6' to ':65@CD1'
+		Atom ':503@C6' to ':66@CZ'
+		Atom ':503@C6' to ':66@OH'
+		Atom ':503@O6' to ':34@CD1'
+		Atom ':503@O6' to ':64@CZ'
+		Atom ':503@O6' to ':64@CE2'
+		Atom ':503@O6' to ':64@CD2'
+		Atom ':503@O6' to ':65@CD1'
+		Atom ':503@C4' to ':66@OH'
+		Atom ':503@O4' to ':66@CZ'
+		Atom ':503@O4' to ':66@OH'
+		Atom ':503@O4' to ':66@CE2'
+		Atom ':503@O3' to ':38@CD'
+		Atom ':503@O2' to ':143@NH1'
+	Using first frame to determine native contacts.
+	Mask [:510&!@H*] corresponds to 11 atoms.
+	Mask [:1-493&!@H*] corresponds to 3983 atoms.
+	Setup 0 native contacts:
+	Using first frame to determine native contacts.
+	Mask [:511&!@H*] corresponds to 11 atoms.
+	Mask [:1-493&!@H*] corresponds to 3983 atoms.
+	Setup 0 native contacts:
+	Using first frame to determine native contacts.
+	Mask [:512&!@H*] corresponds to 11 atoms.
+	Mask [:1-493&!@H*] corresponds to 3983 atoms.
+	Setup 5 native contacts:
+		Atom ':512@C6' to ':38@NH2'
+		Atom ':512@O6' to ':38@CZ'
+		Atom ':512@O6' to ':38@NH2'
+		Atom ':512@O6' to ':41@NH2'
+		Atom ':512@O4' to ':35@OE1'
+	Using first frame to determine native contacts.
+	Mask [:513&!@H*] corresponds to 11 atoms.
+	Mask [:1-493&!@H*] corresponds to 3983 atoms.
+	Setup 1 native contacts:
+		Atom ':513@O6' to ':95@OD2'
+	Using first frame to determine native contacts.
+	Mask [:514&!@H*] corresponds to 11 atoms.
+	Mask [:1-493&!@H*] corresponds to 3983 atoms.
+	Setup 8 native contacts:
+		Atom ':514@C6' to ':35@CG'
+		Atom ':514@C6' to ':35@CD'
+		Atom ':514@C6' to ':35@OE1'
+		Atom ':514@C6' to ':35@NE2'
+		Atom ':514@O6' to ':35@CB'
+		Atom ':514@O6' to ':35@CG'
+		Atom ':514@O6' to ':35@CD'
+		Atom ':514@O6' to ':35@OE1'
+	Using first frame to determine native contacts.
+	Mask [:515&!@H*] corresponds to 11 atoms.
+	Mask [:1-493&!@H*] corresponds to 3983 atoms.
+	Setup 0 native contacts:
+	Using first frame to determine native contacts.
+	Mask [:516&!@H*] corresponds to 11 atoms.
+	Mask [:1-493&!@H*] corresponds to 3983 atoms.
+	Setup 0 native contacts:
+	Using first frame to determine native contacts.
+	Mask [:517&!@H*] corresponds to 11 atoms.
+	Mask [:1-493&!@H*] corresponds to 3983 atoms.
+	Setup 12 native contacts:
+		Atom ':517@C4' to ':311@OE1'
+		Atom ':517@O4' to ':311@CD'
+		Atom ':517@O4' to ':311@OE1'
+		Atom ':517@O4' to ':311@OE2'
+		Atom ':517@C3' to ':311@CD'
+		Atom ':517@C3' to ':311@OE1'
+		Atom ':517@O3' to ':310@O'
+		Atom ':517@O3' to ':311@CA'
+		Atom ':517@O3' to ':311@CB'
+		Atom ':517@O3' to ':311@CG'
+		Atom ':517@O3' to ':311@CD'
+		Atom ':517@O3' to ':311@OE1'
+	Using first frame to determine native contacts.
+	Mask [:518&!@H*] corresponds to 11 atoms.
+	Mask [:1-493&!@H*] corresponds to 3983 atoms.
+	Setup 5 native contacts:
+		Atom ':518@O4' to ':252@CE1'
+		Atom ':518@O4' to ':252@CZ'
+		Atom ':518@O4' to ':252@OH'
+		Atom ':518@O2' to ':311@CB'
+		Atom ':518@O2' to ':311@CG'
+ 0% 10% 20% 30% 40% 50% 60% 70% 80% 90% 100% Complete.
+
+Read 7751 frames and processed 7751 frames.
+TIME: Avg. throughput= 20.3333 frames / second.
+
+ACTION OUTPUT:
+    CONTACTS: C498
+#Res1       #Res2  TotalFrac   Contacts
+498           346    6.82905          8
+498           141    5.94568          7
+498           156    4.67462          5
+498           168      4.514          5
+498           349    2.42756          3
+498           170    1.53271          2
+498           236   0.816669          1
+498           338   0.615662          1
+498           347  0.0477358          1
+#                     Contact  Nframes    Frac.      Avg    Stdev
+       1     :498@O6_:168@OE1     7751        1     2.77     0.13
+       2      :498@O3_:141@OH     7751        1     2.79    0.135
+       3     :498@O6_:156@NH2     7751        1     2.88     0.11
+       4     :498@O6_:168@OE2     7750        1     3.06     0.18
+       5      :498@O6_:168@CD     7750        1      3.3    0.129
+       6      :498@C3_:141@OH     7740    0.999     3.47    0.149
+       7     :498@C6_:168@OE1     7715    0.995     3.51    0.171
+       8      :498@O3_:141@CZ     7708    0.994     3.54    0.148
+       9       :498@O4_:346@O     7688    0.992     2.78    0.174
+      10      :498@C2_:141@OH     7633    0.985     3.54    0.173
+      11      :498@O3_:346@CB     7510    0.969      3.5     0.18
+      12       :498@O4_:346@C     7509    0.969     3.62    0.174
+      13     :498@C4_:156@NH2     7415    0.957     3.59    0.183
+      14       :498@C4_:346@O     7397    0.954     3.61    0.152
+      15      :498@O6_:156@CZ     7386    0.953     3.71    0.134
+      16     :498@O3_:141@CE2     7344    0.947     3.56    0.195
+      17      :498@O4_:346@CB     7333    0.946     3.49    0.221
+      18      :498@O5_:170@CZ     7109    0.917     3.59    0.189
+      19      :498@C4_:141@OH     7104    0.917     3.61    0.189
+      20     :498@O6_:156@NH1     7048    0.909     3.64    0.194
+      21     :498@C6_:156@NH2     6633    0.856     3.82    0.112
+      22     :498@C6_:349@CG2     6593    0.851     3.75    0.137
+      23     :498@O4_:349@CG2     6578    0.849     3.58    0.235
+      24       :498@C3_:346@O     6568    0.847     3.72    0.165
+      25     :498@O3_:236@CG2     6330    0.817     3.67    0.202
+      26     :498@O6_:349@CG2     5645    0.728     3.75    0.156
+      27     :498@C6_:338@CD1     4772    0.616     3.73    0.173
+      28      :498@C1_:170@CZ     4771    0.616     3.84    0.105
+      29      :498@O3_:346@CG     4512    0.582     3.74    0.175
+      30      :498@C3_:346@CB     4415     0.57     3.83    0.111
+      31     :498@O5_:168@OE1     4022    0.519     3.82    0.132
+      32      :498@O2_:141@OH      805    0.104     3.92   0.0696
+      33       :498@O4_:347@N      370   0.0477     3.87    0.118
+    CONTACTS: C499
+#Res1       #Res2  TotalFrac   Contacts
+499           141    1.29635          2
+499           138    1.01897          2
+499           170   0.852922          2
+499            65   0.679267          2
+499           139   0.461876          1
+499           346 0.00670881          1
+#                     Contact  Nframes    Frac.      Avg    Stdev
+       1      :499@C1_:141@OH     5469    0.706     3.74    0.169
+       2      :499@O4_:138@CA     5256    0.678      3.6    0.234
+       3      :499@O5_:141@OH     4579    0.591     3.72    0.194
+       4     :499@C6_:170@CD1     4349    0.561     3.75    0.161
+       5      :499@O3_:65@CD1     3865    0.499     3.73    0.179
+       6      :499@C6_:139@CB     3580    0.462     3.75    0.165
+       7       :499@O4_:138@C     2642    0.341      3.8    0.149
+       8      :499@C6_:170@CG     2262    0.292     3.81    0.142
+       9      :499@O3_:65@CD2     1400    0.181     3.68    0.215
+      10     :499@O2_:346@OD2       52  0.00671     3.45    0.464
+    CONTACTS: C500
+#Res1       #Res2  TotalFrac   Contacts
+500           344    4.85924          6
+500           345   0.802348          7
+500           346   0.240356          1
+#                     Contact  Nframes    Frac.      Avg    Stdev
+       1       :500@C4_:344@O     7730    0.997     3.32    0.176
+       2       :500@O3_:344@O     7707    0.994     2.99    0.357
+       3       :500@O3_:344@C     7465    0.963     3.55    0.283
+       4       :500@C3_:344@O     6475    0.835     3.58    0.223
+       5       :500@O4_:344@O     6111    0.788     3.15    0.461
+       6      :500@O6_:345@CB     3143    0.405     3.64    0.218
+       7       :500@C2_:344@O     2176    0.281     3.77    0.157
+       8     :500@C2_:346@OD2     1863     0.24     3.66    0.191
+       9     :500@O6_:345@OD1     1477    0.191      3.5    0.409
+      10      :500@O6_:345@CG      931     0.12     3.57    0.293
+      11     :500@O6_:345@ND2      362   0.0467     3.62    0.269
+      12     :500@C4_:345@OD1      147    0.019     3.66    0.205
+      13      :500@O6_:345@CA       95   0.0123     3.85     0.14
+      14     :500@O4_:345@OD1       64  0.00826     3.72    0.198
+    CONTACTS: C501
+#Res1       #Res2  TotalFrac   Contacts
+501           143    4.74352          6
+501           154    3.89124          5
+501            66    3.89047          6
+501           141    3.26564          6
+501           137    2.50393          3
+501           346    1.87421          5
+#                     Contact  Nframes    Frac.      Avg    Stdev
+       1      :501@O3_:143@CZ     7724    0.997     3.32    0.198
+       2      :501@O3_:143@NE     7683    0.991     3.28    0.221
+       3       :501@O6_:66@OH     7384    0.953     2.97    0.317
+       4       :501@O6_:137@O     7145    0.922     2.99    0.354
+       5      :501@O6_:66@CE1     7048    0.909     3.49    0.217
+       6      :501@O4_:154@OG     7009    0.904     2.94    0.311
+       7      :501@O4_:154@CB     6862    0.885     3.55    0.222
+       8      :501@O3_:143@CD     6678    0.862      3.6    0.211
+       9       :501@C6_:137@O     6610    0.853     3.47    0.209
+      10     :501@O3_:143@NH2     6527    0.842     3.58    0.237
+      11       :501@O6_:66@CZ     6509     0.84     3.54    0.189
+      12     :501@C6_:141@CD2     6361    0.821     3.64    0.201
+      13     :501@O3_:143@NH1     6335    0.817     3.64    0.221
+      14     :501@O2_:346@OD1     5889     0.76     3.49    0.262
+      15     :501@O4_:141@CD2     5875    0.758     3.63    0.203
+      16      :501@C6_:141@CG     5782    0.746     3.72    0.168
+      17       :501@O6_:137@C     5653    0.729      3.7    0.163
+      18      :501@C3_:154@OG     5614    0.724     3.58    0.211
+      19      :501@C4_:154@OG     5351     0.69     3.73    0.144
+      20      :501@O3_:154@OG     5325    0.687     3.33    0.275
+      21     :501@C5_:141@CD2     5156    0.665     3.77    0.143
+      22       :501@O5_:66@OH     4722    0.609     3.51    0.273
+      23       :501@C6_:66@OH     4270    0.551     3.72      0.2
+      24     :501@O2_:346@OD2     2438    0.315     3.02    0.318
+      25     :501@C1_:346@OD2     2296    0.296     3.55    0.211
+      26      :501@O4_:141@CB     2059    0.266     3.83    0.131
+      27      :501@O2_:346@CG     1956    0.252      3.7    0.184
+      28     :501@C2_:346@OD2     1948    0.251      3.7    0.156
+      29      :501@O4_:143@CD     1820    0.235      3.8     0.15
+      30      :501@C6_:66@CE1      222   0.0286     3.91   0.0752
+      31     :501@C4_:141@CD2       79   0.0102     3.95   0.0498
+    CONTACTS: C502
+#Res1       #Res2  TotalFrac   Contacts
+502           346     6.3784         14
+502           258    4.08696          5
+502           238    2.34434          4
+502           343    2.03664          4
+502           344    1.15043          6
+502           317          1          1
+502           143   0.992904          1
+502           345    0.79551          2
+#                     Contact  Nframes    Frac.      Avg    Stdev
+       1     :502@O4_:317@NH1     7751        1        3    0.166
+       2      :502@O4_:258@CG     7745    0.999      3.5    0.144
+       3     :502@O3_:143@NH2     7696    0.993     2.93    0.182
+       4     :502@O4_:258@OD2     7686    0.992     3.03    0.436
+       5     :502@O4_:258@OD1     7629    0.984     3.19    0.426
+       6     :502@O6_:346@OD2     7589    0.979     3.12     0.28
+       7       :502@C5_:343@O     7577    0.978     3.49    0.199
+       8      :502@O6_:346@CG     7512    0.969     3.17    0.204
+       9       :502@C6_:343@O     7437    0.959     3.36    0.243
+      10      :502@C6_:238@CB     7143    0.922      3.6    0.178
+      11     :502@O6_:346@OD1     7056     0.91     3.16    0.269
+      12       :502@O6_:346@N     5687    0.734     3.46    0.278
+      13      :502@O6_:346@CA     5433    0.701     3.73    0.166
+      14       :502@O6_:345@C     5189    0.669     3.57    0.271
+      15      :502@C6_:238@CG     5166    0.666     3.79    0.129
+      16     :502@C4_:258@OD2     5093    0.657      3.4    0.163
+      17      :502@O6_:238@CB     4978    0.642     3.57    0.278
+      18     :502@C6_:346@OD2     3646     0.47     3.47    0.234
+      19       :502@O5_:344@C     3549    0.458      3.6     0.22
+      20     :502@C6_:258@OD2     3525    0.455     3.59    0.237
+      21      :502@O6_:346@CB     3493    0.451     3.84    0.138
+      22       :502@O5_:344@O     3362    0.434     3.45    0.299
+      23     :502@O5_:346@OD2     2259    0.291      3.3    0.327
+      24      :502@C6_:346@CG     2008    0.259      3.8    0.155
+      25     :502@C1_:346@OD2     1859     0.24     3.66    0.168
+      26     :502@C5_:346@OD2     1385    0.179     3.81    0.125
+      27       :502@O6_:345@N      977    0.126     3.47    0.357
+      28     :502@C6_:346@OD1      963    0.124     3.77    0.212
+      29      :502@O6_:238@CG      884    0.114     3.72    0.222
+      30       :502@C5_:344@O      598   0.0772     3.83    0.131
+      31       :502@O6_:344@C      537   0.0693      3.6    0.256
+      32       :502@C1_:344@O      481   0.0621     3.86    0.109
+      33       :502@O6_:343@O      430   0.0555     2.88    0.302
+      34       :502@O6_:344@O      390   0.0503     3.64    0.317
+      35      :502@O5_:346@CG      349    0.045     3.79    0.163
+      36       :502@O6_:343@C      342   0.0441     3.74    0.149
+      37     :502@O5_:346@OD1      200   0.0258     3.76    0.168
+    CONTACTS: C503
+#Res1       #Res2  TotalFrac   Contacts
+503            66    4.03729          7
+503           143   0.992775          1
+503            65   0.819894          2
+503            64   0.784544          3
+503            38   0.526513          1
+503            34   0.505999          1
+#                     Contact  Nframes    Frac.      Avg    Stdev
+       1     :503@O2_:143@NH1     7695    0.993     3.27    0.241
+       2       :503@C6_:66@OH     7569    0.977      3.4     0.24
+       3       :503@C5_:66@OH     6450    0.832     3.53    0.202
+       4      :503@O4_:66@CE2     5200    0.671     3.63    0.197
+       5       :503@O4_:66@OH     5124    0.661     3.33    0.441
+       6      :503@O6_:64@CE2     4203    0.542     3.57    0.202
+       7       :503@O3_:38@CD     4081    0.527     3.67    0.208
+       8      :503@O6_:34@CD1     3922    0.506     3.54    0.212
+       9      :503@O6_:65@CD1     3794    0.489     3.67    0.215
+      10       :503@O4_:66@CZ     2815    0.363     3.68    0.183
+      11      :503@C6_:65@CD1     2561     0.33     3.72    0.181
+      12       :503@C4_:66@OH     2188    0.282     3.74    0.139
+      13       :503@C6_:66@CZ     1947    0.251     3.89   0.0885
+      14       :503@O6_:64@CZ     1856    0.239     3.67    0.214
+      15      :503@O6_:64@CD2       22  0.00284     3.88    0.113
+    CONTACTS: C510
+    CONTACTS: C511
+    CONTACTS: C512
+#Res1       #Res2  TotalFrac   Contacts
+512            38   0.263192          3
+512            35   0.150174          1
+512            41  0.0105793          1
+#                     Contact  Nframes    Frac.      Avg    Stdev
+       1      :512@O6_:38@NH2     1211    0.156     3.15    0.346
+       2      :512@O4_:35@OE1     1164     0.15     3.62    0.246
+       3      :512@C6_:38@NH2      464   0.0599     3.83    0.152
+       4       :512@O6_:38@CZ      365   0.0471     3.88   0.0896
+       5      :512@O6_:41@NH2       82   0.0106     3.81    0.182
+    CONTACTS: C513
+#Res1       #Res2  TotalFrac   Contacts
+513            95   0.239711          1
+#                     Contact  Nframes    Frac.      Avg    Stdev
+       1      :513@O6_:95@OD2     1858     0.24     3.19    0.471
+    CONTACTS: C514
+#Res1       #Res2  TotalFrac   Contacts
+514            35     2.2063          8
+#                     Contact  Nframes    Frac.      Avg    Stdev
+       1      :514@C6_:35@NE2     3208    0.414     3.63    0.215
+       2       :514@C6_:35@CD     2882    0.372     3.66    0.211
+       3      :514@C6_:35@OE1     2543    0.328     3.64    0.233
+       4       :514@O6_:35@CB     2470    0.319     3.74    0.171
+       5       :514@C6_:35@CG     2155    0.278     3.79    0.143
+       6       :514@O6_:35@CG     1322    0.171     3.77    0.172
+       7       :514@O6_:35@CD     1305    0.168     3.73    0.227
+       8      :514@O6_:35@OE1     1216    0.157     3.63    0.366
+    CONTACTS: C515
+    CONTACTS: C516
+    CONTACTS: C517
+#Res1       #Res2  TotalFrac   Contacts
+517           311    4.71101         11
+517           310    0.33557          1
+#                     Contact  Nframes    Frac.      Avg    Stdev
+       1      :517@O3_:311@CB     4949    0.638      3.6    0.179
+       2     :517@C3_:311@OE1     4902    0.632     3.33    0.186
+       3     :517@O3_:311@OE1     4876    0.629     2.71    0.197
+       4      :517@O3_:311@CD     4747    0.612     3.53    0.171
+       5     :517@O4_:311@OE1     4510    0.582     3.11    0.455
+       6      :517@O3_:311@CG     3422    0.441     3.72    0.178
+       7     :517@C4_:311@OE1     3133    0.404     3.55    0.196
+       8       :517@O3_:310@O     2601    0.336     3.51    0.385
+       9      :517@O4_:311@CD     2436    0.314     3.64    0.196
+      10      :517@C3_:311@CD     1709     0.22     3.85    0.114
+      11     :517@O4_:311@OE2     1173    0.151     3.73    0.214
+      12      :517@O3_:311@CA      658   0.0849     3.86    0.115
+    CONTACTS: C518
+#Res1       #Res2  TotalFrac   Contacts
+518           311    1.02722          2
+518           252   0.820926          3
+#                     Contact  Nframes    Frac.      Avg    Stdev
+       1      :518@O2_:311@CG     5334    0.688      3.6    0.184
+       2      :518@O4_:252@OH     3064    0.395     3.26    0.416
+       3      :518@O2_:311@CB     2628    0.339     3.75    0.178
+       4     :518@O4_:252@CE1     1888    0.244     3.68    0.204
+       5      :518@O4_:252@CZ     1411    0.182      3.7     0.17
+TIME: Analyses took 0.0000 seconds.
+
+DATASETS (45 total):
+	C498[native] "C498[native]" (integer), size is 7751 (31.004 kB)
+	C498[nonnative] "C498[nonnative]" (integer), size is 7751 (31.004 kB)
+	C498[mindist] "C498[mindist]" (double), size is 7751 (62.008 kB)
+	C499[native] "C499[native]" (integer), size is 7751 (31.004 kB)
+	C499[nonnative] "C499[nonnative]" (integer), size is 7751 (31.004 kB)
+	C499[mindist] "C499[mindist]" (double), size is 7751 (62.008 kB)
+	C500[native] "C500[native]" (integer), size is 7751 (31.004 kB)
+	C500[nonnative] "C500[nonnative]" (integer), size is 7751 (31.004 kB)
+	C500[mindist] "C500[mindist]" (double), size is 7751 (62.008 kB)
+	C501[native] "C501[native]" (integer), size is 7751 (31.004 kB)
+	C501[nonnative] "C501[nonnative]" (integer), size is 7751 (31.004 kB)
+	C501[mindist] "C501[mindist]" (double), size is 7751 (62.008 kB)
+	C502[native] "C502[native]" (integer), size is 7751 (31.004 kB)
+	C502[nonnative] "C502[nonnative]" (integer), size is 7751 (31.004 kB)
+	C502[mindist] "C502[mindist]" (double), size is 7751 (62.008 kB)
+	C503[native] "C503[native]" (integer), size is 7751 (31.004 kB)
+	C503[nonnative] "C503[nonnative]" (integer), size is 7751 (31.004 kB)
+	C503[mindist] "C503[mindist]" (double), size is 7751 (62.008 kB)
+	C510[native] "C510[native]" (integer), size is 7751 (31.004 kB)
+	C510[nonnative] "C510[nonnative]" (integer), size is 7751 (31.004 kB)
+	C510[mindist] "C510[mindist]" (double), size is 7751 (62.008 kB)
+	C511[native] "C511[native]" (integer), size is 7751 (31.004 kB)
+	C511[nonnative] "C511[nonnative]" (integer), size is 7751 (31.004 kB)
+	C511[mindist] "C511[mindist]" (double), size is 7751 (62.008 kB)
+	C512[native] "C512[native]" (integer), size is 7751 (31.004 kB)
+	C512[nonnative] "C512[nonnative]" (integer), size is 7751 (31.004 kB)
+	C512[mindist] "C512[mindist]" (double), size is 7751 (62.008 kB)
+	C513[native] "C513[native]" (integer), size is 7751 (31.004 kB)
+	C513[nonnative] "C513[nonnative]" (integer), size is 7751 (31.004 kB)
+	C513[mindist] "C513[mindist]" (double), size is 7751 (62.008 kB)
+	C514[native] "C514[native]" (integer), size is 7751 (31.004 kB)
+	C514[nonnative] "C514[nonnative]" (integer), size is 7751 (31.004 kB)
+	C514[mindist] "C514[mindist]" (double), size is 7751 (62.008 kB)
+	C515[native] "C515[native]" (integer), size is 7751 (31.004 kB)
+	C515[nonnative] "C515[nonnative]" (integer), size is 7751 (31.004 kB)
+	C515[mindist] "C515[mindist]" (double), size is 7751 (62.008 kB)
+	C516[native] "C516[native]" (integer), size is 7751 (31.004 kB)
+	C516[nonnative] "C516[nonnative]" (integer), size is 7751 (31.004 kB)
+	C516[mindist] "C516[mindist]" (double), size is 7751 (62.008 kB)
+	C517[native] "C517[native]" (integer), size is 7751 (31.004 kB)
+	C517[nonnative] "C517[nonnative]" (integer), size is 7751 (31.004 kB)
+	C517[mindist] "C517[mindist]" (double), size is 7751 (62.008 kB)
+	C518[native] "C518[native]" (integer), size is 7751 (31.004 kB)
+	C518[nonnative] "C518[nonnative]" (integer), size is 7751 (31.004 kB)
+	C518[mindist] "C518[mindist]" (double), size is 7751 (62.008 kB)
+    Total data set memory usage is at least 1.860 MB
+
+DATAFILES (45 total):
+  npt06_contact_498.dat (Standard Data File):  C498[native] C498[nonnative] C498[mindist]
+  npt06_contact_499.dat (Standard Data File):  C499[native] C499[nonnative] C499[mindist]
+  npt06_contact_500.dat (Standard Data File):  C500[native] C500[nonnative] C500[mindist]
+  npt06_contact_501.dat (Standard Data File):  C501[native] C501[nonnative] C501[mindist]
+  npt06_contact_502.dat (Standard Data File):  C502[native] C502[nonnative] C502[mindist]
+  npt06_contact_503.dat (Standard Data File):  C503[native] C503[nonnative] C503[mindist]
+  npt06_contact_510.dat (Standard Data File):  C510[native] C510[nonnative] C510[mindist]
+  npt06_contact_511.dat (Standard Data File):  C511[native] C511[nonnative] C511[mindist]
+  npt06_contact_512.dat (Standard Data File):  C512[native] C512[nonnative] C512[mindist]
+  npt06_contact_513.dat (Standard Data File):  C513[native] C513[nonnative] C513[mindist]
+  npt06_contact_514.dat (Standard Data File):  C514[native] C514[nonnative] C514[mindist]
+  npt06_contact_515.dat (Standard Data File):  C515[native] C515[nonnative] C515[mindist]
+  npt06_contact_516.dat (Standard Data File):  C516[native] C516[nonnative] C516[mindist]
+  npt06_contact_517.dat (Standard Data File):  C517[native] C517[nonnative] C517[mindist]
+  npt06_contact_518.dat (Standard Data File):  C518[native] C518[nonnative] C518[mindist]
+  STDOUT (Native Contacts)
+  STDOUT (Contact Res Pairs)
+  STDOUT (Native Contacts)
+  STDOUT (Contact Res Pairs)
+  STDOUT (Native Contacts)
+  STDOUT (Contact Res Pairs)
+  STDOUT (Native Contacts)
+  STDOUT (Contact Res Pairs)
+  STDOUT (Native Contacts)
+  STDOUT (Contact Res Pairs)
+  STDOUT (Native Contacts)
+  STDOUT (Contact Res Pairs)
+  STDOUT (Native Contacts)
+  STDOUT (Contact Res Pairs)
+  STDOUT (Native Contacts)
+  STDOUT (Contact Res Pairs)
+  STDOUT (Native Contacts)
+  STDOUT (Contact Res Pairs)
+  STDOUT (Native Contacts)
+  STDOUT (Contact Res Pairs)
+  STDOUT (Native Contacts)
+  STDOUT (Contact Res Pairs)
+  STDOUT (Native Contacts)
+  STDOUT (Contact Res Pairs)
+  STDOUT (Native Contacts)
+  STDOUT (Contact Res Pairs)
+  STDOUT (Native Contacts)
+  STDOUT (Contact Res Pairs)
+  STDOUT (Native Contacts)
+  STDOUT (Contact Res Pairs)
+
+RUN TIMING:
+TIME:		Init               : 0.0000 s (  0.00%)
+TIME:		Trajectory Process : 381.1981 s ( 99.94%)
+TIME:		Action Post        : 0.0004 s (  0.00%)
+TIME:		Analysis           : 0.0000 s (  0.00%)
+TIME:		Data File Write    : 0.2187 s (  0.06%)
+TIME:		Other              : 0.0003 s (  0.00%)
+TIME:	Run Total 381.4176 s
+---------- RUN END ---------------------------------------------------
+TIME: Total execution time: 381.4855 seconds.
+--------------------------------------------------------------------------------
+To cite CPPTRAJ use:
+Daniel R. Roe and Thomas E. Cheatham, III, "PTRAJ and CPPTRAJ: Software for
+  Processing and Analysis of Molecular Dynamics Trajectory Data". J. Chem.
+  Theory Comput., 2013, 9 (7), pp 3084-3095.
+

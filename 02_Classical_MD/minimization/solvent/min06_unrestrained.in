@@ -1,0 +1,16 @@
+Final minimization: fully unrestrained solvated system
+&cntrl
+  imin=1,
+  ntmin=1,
+
+  maxcyc=20000,
+  ncyc=2000,
+  drms=0.05,
+
+  ntb=1,
+  cut=10.0,
+
+  ntr=0,
+
+  ntpr=250,
+/

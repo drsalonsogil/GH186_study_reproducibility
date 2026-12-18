@@ -1,0 +1,82 @@
+
+CPPTRAJ: Trajectory Analysis. V5.1.0
+    ___  ___  ___  ___
+     | \/ | \/ | \/ | 
+    _|_/\_|_/\_|_/\_|_
+
+| Date/time: 09/24/26 11:35:37
+| Available memory: 175.800 GB
+
+INPUT: Reading input from 'analysis/find_glycosidic_O.in'
+  [parm topology/PeOpgD_min04_TIP3P_oct10_v2.prmtop]
+	Reading 'topology/PeOpgD_min04_TIP3P_oct10_v2.prmtop' as Amber Topology
+	Radius Set: modified Bondi radii (mbondi)
+  [trajin equilibration/npt03_300K_relay_flat.rst7]
+	Reading 'equilibration/npt03_300K_relay_flat.rst7' as Amber NC Restart
+  [mask "(:346@HD2<@4.0)&(:494-529@O=)" maskout analysis/glycO_near_HD2.dat]
+    ACTIONMASK: Information on atoms in mask (:346@HD2<@4.0)&(:494-529@O*) will be printed to file analysis/glycO_near_HD2.dat.
+	Data sets will be saved with name 'MASK_00001'
+  [mask "(:346@OD2<@4.5)&(:494-529@O=)" maskout analysis/glycO_near_OD2.dat]
+    ACTIONMASK: Information on atoms in mask (:346@OD2<@4.5)&(:494-529@O*) will be printed to file analysis/glycO_near_OD2.dat.
+	Data sets will be saved with name 'MASK_00008'
+  [run]
+---------- RUN BEGIN -------------------------------------------------
+
+PARAMETER FILES (1 total):
+ 0: PeOpgD_min04_TIP3P_oct10_v2.prmtop, 69475 atoms, 20844 res, box: Truncated octahedron, 20318 mol, 20302 solvent
+
+INPUT TRAJECTORIES (1 total):
+ 0: 'npt03_300K_relay_flat.rst7' is a NetCDF AMBER restart file with coordinates, velocities, time, box, Parm PeOpgD_min04_TIP3P_oct10_v2.prmtop (Truncated octahedron box) (reading 1 of 1)
+  Coordinate processing will occur on 1 frames.
+
+BEGIN TRAJECTORY PROCESSING:
+.....................................................
+ACTION SETUP FOR PARM 'PeOpgD_min04_TIP3P_oct10_v2.prmtop' (2 actions):
+  0: [mask "(:346@HD2<@4.0)&(:494-529@O=)" maskout analysis/glycO_near_HD2.dat]
+  1: [mask "(:346@OD2<@4.5)&(:494-529@O=)" maskout analysis/glycO_near_OD2.dat]
+----- npt03_300K_relay_flat.rst7 (1-1, 1) -----
+100% Complete.
+
+Read 1 frames and processed 1 frames.
+TIME: Avg. throughput= 91.3826 frames / second.
+
+ACTION OUTPUT:
+TIME: Analyses took 0.0000 seconds.
+
+DATASETS (14 total):
+	MASK_00001 "MASK_00001" (integer), size is 1 (0.004 kB)
+	MASK_00001[Frm] "MASK_00001[Frm]" (integer), size is 4 (0.016 kB)
+	MASK_00001[AtNum] "MASK_00001[AtNum]" (integer), size is 4 (0.016 kB)
+	MASK_00001[Aname] "MASK_00001[Aname]" (string), size is 4 (0.016 kB)
+	MASK_00001[Rnum] "MASK_00001[Rnum]" (integer), size is 4 (0.016 kB)
+	MASK_00001[Rname] "MASK_00001[Rname]" (string), size is 4 (0.016 kB)
+	MASK_00001[Mnum] "MASK_00001[Mnum]" (integer), size is 4 (0.016 kB)
+	MASK_00008 "MASK_00008" (integer), size is 1 (0.004 kB)
+	MASK_00008[Frm] "MASK_00008[Frm]" (integer), size is 6 (0.024 kB)
+	MASK_00008[AtNum] "MASK_00008[AtNum]" (integer), size is 6 (0.024 kB)
+	MASK_00008[Aname] "MASK_00008[Aname]" (string), size is 6 (0.024 kB)
+	MASK_00008[Rnum] "MASK_00008[Rnum]" (integer), size is 6 (0.024 kB)
+	MASK_00008[Rname] "MASK_00008[Rname]" (string), size is 6 (0.024 kB)
+	MASK_00008[Mnum] "MASK_00008[Mnum]" (integer), size is 6 (0.024 kB)
+    Total data set memory usage is at least 0.248 kB
+
+DATAFILES (2 total):
+  glycO_near_HD2.dat (Atoms in mask)
+  glycO_near_OD2.dat (Atoms in mask)
+
+RUN TIMING:
+TIME:		Init               : 0.0000 s (  0.13%)
+TIME:		Trajectory Process : 0.0109 s ( 97.77%)
+TIME:		Action Post        : 0.0000 s (  0.00%)
+TIME:		Analysis           : 0.0000 s (  0.00%)
+TIME:		Data File Write    : 0.0000 s (  0.32%)
+TIME:		Other              : 0.0002 s (  0.02%)
+TIME:	Run Total 0.0112 s
+---------- RUN END ---------------------------------------------------
+TIME: Total execution time: 0.0789 seconds.
+--------------------------------------------------------------------------------
+To cite CPPTRAJ use:
+Daniel R. Roe and Thomas E. Cheatham, III, "PTRAJ and CPPTRAJ: Software for
+  Processing and Analysis of Molecular Dynamics Trajectory Data". J. Chem.
+  Theory Comput., 2013, 9 (7), pp 3084-3095.
+

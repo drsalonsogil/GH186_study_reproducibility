@@ -1,0 +1,297 @@
+============================================================================
+PeOpgD CRYSTAL-WATER PRESERVATION CHECK v2
+============================================================================
+
+Core-coordinate sanity check
+----------------------------------------------------------------------------
+Dry core atoms : 8557
+Matched core   : 8557
+Core RMS displacement : 52.062721 Å
+Core MAX displacement : 94.985635 Å
+
+Water counts
+----------------------------------------------------------------------------
+Dry crystallographic waters : 268
+Final waters                : 19537
+
+Crystal-water matching by O coordinate
+----------------------------------------------------------------------------
+Matched    : 0
+Missing    : 268
+Duplicates : 0
+Max O/H displacement: 0.000000 Å
+
+Missing crystallographic waters
+----------------------------------------------------------------------------
+Crystal water #  1: nearest final water # 5691, O distance =   1.841 Å
+Crystal water #  2: nearest final water # 2665, O distance =   1.236 Å
+Crystal water #  3: nearest final water # 4266, O distance =   7.581 Å
+Crystal water #  4: nearest final water # 1523, O distance =   1.965 Å
+Crystal water #  5: nearest final water # 1771, O distance =  10.704 Å
+Crystal water #  6: nearest final water #  427, O distance =   3.317 Å
+Crystal water #  7: nearest final water # 8960, O distance =   1.889 Å
+Crystal water #  8: nearest final water # 4265, O distance =  21.200 Å
+Crystal water #  9: nearest final water # 4251, O distance =   1.470 Å
+Crystal water # 10: nearest final water # 5542, O distance =   0.947 Å
+Crystal water # 11: nearest final water #  416, O distance =   1.517 Å
+Crystal water # 12: nearest final water # 4232, O distance =   1.355 Å
+Crystal water # 13: nearest final water # 1760, O distance =   1.798 Å
+Crystal water # 14: nearest final water # 4123, O distance =  22.058 Å
+Crystal water # 15: nearest final water # 4283, O distance =   2.857 Å
+Crystal water # 16: nearest final water # 5614, O distance =   1.828 Å
+Crystal water # 17: nearest final water # 5790, O distance =   1.738 Å
+Crystal water # 18: nearest final water # 1691, O distance =   2.380 Å
+Crystal water # 19: nearest final water # 4159, O distance =   7.377 Å
+Crystal water # 20: nearest final water # 5772, O distance =   1.687 Å
+Crystal water # 21: nearest final water # 1627, O distance =  14.672 Å
+Crystal water # 22: nearest final water # 1665, O distance =   3.598 Å
+Crystal water # 23: nearest final water #   46, O distance =   4.588 Å
+Crystal water # 24: nearest final water # 4872, O distance =   4.419 Å
+Crystal water # 25: nearest final water # 4978, O distance =  23.330 Å
+Crystal water # 26: nearest final water # 4675, O distance =   1.373 Å
+Crystal water # 27: nearest final water #  417, O distance =  10.563 Å
+Crystal water # 28: nearest final water # 1772, O distance =   1.531 Å
+Crystal water # 29: nearest final water # 1663, O distance =   1.448 Å
+Crystal water # 30: nearest final water # 4752, O distance =   1.253 Å
+Crystal water # 31: nearest final water #  565, O distance =   1.102 Å
+Crystal water # 32: nearest final water # 1419, O distance =   2.280 Å
+Crystal water # 33: nearest final water #  356, O distance =   1.938 Å
+Crystal water # 34: nearest final water # 4931, O distance =  23.183 Å
+Crystal water # 35: nearest final water # 1744, O distance =   1.414 Å
+Crystal water # 36: nearest final water # 4780, O distance =   1.260 Å
+Crystal water # 37: nearest final water # 4732, O distance =   1.515 Å
+Crystal water # 38: nearest final water # 1600, O distance =  14.499 Å
+Crystal water # 39: nearest final water # 4283, O distance =   8.344 Å
+Crystal water # 40: nearest final water # 4155, O distance =   0.992 Å
+Crystal water # 41: nearest final water #   16, O distance =   3.528 Å
+Crystal water # 42: nearest final water #  550, O distance =   1.772 Å
+Crystal water # 43: nearest final water #  158, O distance =   3.669 Å
+Crystal water # 44: nearest final water # 1738, O distance =   1.529 Å
+Crystal water # 45: nearest final water # 1625, O distance =   2.048 Å
+Crystal water # 46: nearest final water # 5759, O distance =   1.250 Å
+Crystal water # 47: nearest final water # 1150, O distance =  16.335 Å
+Crystal water # 48: nearest final water # 1672, O distance =  20.224 Å
+Crystal water # 49: nearest final water # 1789, O distance =   1.804 Å
+Crystal water # 50: nearest final water # 4850, O distance =   1.909 Å
+Crystal water # 51: nearest final water # 1130, O distance =  15.865 Å
+Crystal water # 52: nearest final water # 4123, O distance =  15.785 Å
+Crystal water # 53: nearest final water #  406, O distance =   9.387 Å
+Crystal water # 54: nearest final water # 4103, O distance =   1.539 Å
+Crystal water # 55: nearest final water # 4231, O distance =   8.832 Å
+Crystal water # 56: nearest final water # 4263, O distance =   4.545 Å
+Crystal water # 57: nearest final water # 4843, O distance =   2.518 Å
+Crystal water # 58: nearest final water #  726, O distance =   1.566 Å
+Crystal water # 59: nearest final water # 1744, O distance =   2.622 Å
+Crystal water # 60: nearest final water # 1759, O distance =   3.122 Å
+Crystal water # 61: nearest final water #  672, O distance =   1.353 Å
+Crystal water # 62: nearest final water # 4931, O distance =   9.307 Å
+Crystal water # 63: nearest final water # 1125, O distance =   8.350 Å
+Crystal water # 64: nearest final water # 4743, O distance =   1.265 Å
+Crystal water # 65: nearest final water # 4838, O distance =   3.398 Å
+Crystal water # 66: nearest final water # 5696, O distance =   1.049 Å
+Crystal water # 67: nearest final water #  432, O distance =   2.064 Å
+Crystal water # 68: nearest final water # 4231, O distance =   9.778 Å
+Crystal water # 69: nearest final water # 4103, O distance =   1.684 Å
+Crystal water # 70: nearest final water # 4111, O distance =   0.806 Å
+Crystal water # 71: nearest final water # 2624, O distance =   0.653 Å
+Crystal water # 72: nearest final water #  597, O distance =   1.787 Å
+Crystal water # 73: nearest final water # 1616, O distance =   8.989 Å
+Crystal water # 74: nearest final water #  103, O distance =   4.398 Å
+Crystal water # 75: nearest final water # 5748, O distance =   1.197 Å
+Crystal water # 76: nearest final water # 4230, O distance =   2.433 Å
+Crystal water # 77: nearest final water # 4832, O distance =  13.260 Å
+Crystal water # 78: nearest final water #  418, O distance =   6.386 Å
+Crystal water # 79: nearest final water # 4825, O distance =   4.243 Å
+Crystal water # 80: nearest final water # 4231, O distance =  12.023 Å
+Crystal water # 81: nearest final water # 4855, O distance =   2.048 Å
+Crystal water # 82: nearest final water # 4283, O distance =   3.422 Å
+Crystal water # 83: nearest final water # 4840, O distance =   1.313 Å
+Crystal water # 84: nearest final water # 4744, O distance =   2.120 Å
+Crystal water # 85: nearest final water #  205, O distance =   4.654 Å
+Crystal water # 86: nearest final water # 1672, O distance =  17.555 Å
+Crystal water # 87: nearest final water #   46, O distance =   3.837 Å
+Crystal water # 88: nearest final water # 4869, O distance =   1.572 Å
+Crystal water # 89: nearest final water # 4095, O distance =   0.238 Å
+Crystal water # 90: nearest final water # 1600, O distance =  12.544 Å
+Crystal water # 91: nearest final water #  436, O distance =   2.069 Å
+Crystal water # 92: nearest final water # 1625, O distance =   1.333 Å
+Crystal water # 93: nearest final water # 1227, O distance =   1.939 Å
+Crystal water # 94: nearest final water # 5549, O distance =   1.863 Å
+Crystal water # 95: nearest final water # 1047, O distance =   2.353 Å
+Crystal water # 96: nearest final water # 4290, O distance =  27.771 Å
+Crystal water # 97: nearest final water # 4838, O distance =   6.032 Å
+Crystal water # 98: nearest final water #  703, O distance =   1.238 Å
+Crystal water # 99: nearest final water # 1135, O distance =   0.875 Å
+Crystal water #100: nearest final water #  380, O distance =   7.520 Å
+Crystal water #101: nearest final water # 1790, O distance =   2.334 Å
+Crystal water #102: nearest final water # 9590, O distance =   1.141 Å
+Crystal water #103: nearest final water # 5569, O distance =   1.217 Å
+Crystal water #104: nearest final water # 5573, O distance =   1.320 Å
+Crystal water #105: nearest final water # 1789, O distance =   1.181 Å
+Crystal water #106: nearest final water #  377, O distance =   5.455 Å
+Crystal water #107: nearest final water # 4718, O distance =   1.719 Å
+Crystal water #108: nearest final water # 1440, O distance =   1.789 Å
+Crystal water #109: nearest final water # 1087, O distance =   0.750 Å
+Crystal water #110: nearest final water # 1117, O distance =   2.600 Å
+Crystal water #111: nearest final water # 8906, O distance =   1.601 Å
+Crystal water #112: nearest final water # 4231, O distance =   4.189 Å
+Crystal water #113: nearest final water # 4832, O distance =  11.578 Å
+Crystal water #114: nearest final water # 2375, O distance =   0.842 Å
+Crystal water #115: nearest final water # 4096, O distance =   1.433 Å
+Crystal water #116: nearest final water # 1316, O distance =   1.752 Å
+Crystal water #117: nearest final water # 1150, O distance =  14.798 Å
+Crystal water #118: nearest final water # 4153, O distance =   1.570 Å
+Crystal water #119: nearest final water # 1477, O distance =   1.726 Å
+Crystal water #120: nearest final water # 4001, O distance =   1.403 Å
+Crystal water #121: nearest final water # 1286, O distance =   0.632 Å
+Crystal water #122: nearest final water # 4933, O distance =   1.200 Å
+Crystal water #123: nearest final water # 5678, O distance =   1.587 Å
+Crystal water #124: nearest final water # 1747, O distance =   1.422 Å
+Crystal water #125: nearest final water # 4178, O distance =   0.338 Å
+Crystal water #126: nearest final water # 1792, O distance =   0.903 Å
+Crystal water #127: nearest final water # 4214, O distance =   3.049 Å
+Crystal water #128: nearest final water # 1596, O distance =   1.699 Å
+Crystal water #129: nearest final water # 1470, O distance =   0.981 Å
+Crystal water #130: nearest final water # 4254, O distance =   3.916 Å
+Crystal water #131: nearest final water # 1216, O distance =   2.157 Å
+Crystal water #132: nearest final water # 1672, O distance =  19.383 Å
+Crystal water #133: nearest final water # 5548, O distance =   1.158 Å
+Crystal water #134: nearest final water # 5547, O distance =   1.359 Å
+Crystal water #135: nearest final water # 4104, O distance =  10.781 Å
+Crystal water #136: nearest final water # 4231, O distance =  23.859 Å
+Crystal water #137: nearest final water # 4093, O distance =   2.322 Å
+Crystal water #138: nearest final water # 5000, O distance =   1.900 Å
+Crystal water #139: nearest final water #  606, O distance =   3.285 Å
+Crystal water #140: nearest final water # 4167, O distance =   4.020 Å
+Crystal water #141: nearest final water #  341, O distance =   8.238 Å
+Crystal water #142: nearest final water #  215, O distance =   2.146 Å
+Crystal water #143: nearest final water # 1749, O distance =   1.553 Å
+Crystal water #144: nearest final water #  305, O distance =   1.487 Å
+Crystal water #145: nearest final water #  595, O distance =   3.774 Å
+Crystal water #146: nearest final water # 4843, O distance =  15.074 Å
+Crystal water #147: nearest final water # 9598, O distance =   1.564 Å
+Crystal water #148: nearest final water # 4104, O distance =   8.166 Å
+Crystal water #149: nearest final water #  362, O distance =   6.389 Å
+Crystal water #150: nearest final water #  418, O distance =  11.125 Å
+Crystal water #151: nearest final water # 1775, O distance =   7.554 Å
+Crystal water #152: nearest final water # 1717, O distance =   0.869 Å
+Crystal water #153: nearest final water # 1328, O distance =   1.751 Å
+Crystal water #154: nearest final water # 4265, O distance =  13.524 Å
+Crystal water #155: nearest final water # 5662, O distance =   2.295 Å
+Crystal water #156: nearest final water # 1376, O distance =   1.641 Å
+Crystal water #157: nearest final water # 1337, O distance =   1.326 Å
+Crystal water #158: nearest final water # 2745, O distance =   1.100 Å
+Crystal water #159: nearest final water # 4791, O distance =   0.989 Å
+Crystal water #160: nearest final water # 4290, O distance =  11.264 Å
+Crystal water #161: nearest final water # 5915, O distance =   2.412 Å
+Crystal water #162: nearest final water #  348, O distance =   2.933 Å
+Crystal water #163: nearest final water # 2412, O distance =   1.679 Å
+Crystal water #164: nearest final water #  424, O distance =   7.126 Å
+Crystal water #165: nearest final water # 4187, O distance =   1.550 Å
+Crystal water #166: nearest final water # 4883, O distance =   1.234 Å
+Crystal water #167: nearest final water # 4843, O distance =  19.422 Å
+Crystal water #168: nearest final water #  423, O distance =   5.282 Å
+Crystal water #169: nearest final water #  388, O distance =   2.155 Å
+Crystal water #170: nearest final water # 1112, O distance =   1.157 Å
+Crystal water #171: nearest final water # 1135, O distance =   7.438 Å
+Crystal water #172: nearest final water # 4270, O distance =  15.441 Å
+Crystal water #173: nearest final water # 1122, O distance =   8.918 Å
+Crystal water #174: nearest final water # 2436, O distance =   1.335 Å
+Crystal water #175: nearest final water # 1130, O distance =   9.932 Å
+Crystal water #176: nearest final water #  434, O distance =   8.395 Å
+Crystal water #177: nearest final water # 1079, O distance =   1.405 Å
+Crystal water #178: nearest final water #  362, O distance =   6.978 Å
+Crystal water #179: nearest final water #  956, O distance =   1.450 Å
+Crystal water #180: nearest final water # 4123, O distance =  14.477 Å
+Crystal water #181: nearest final water #  414, O distance =   5.148 Å
+Crystal water #182: nearest final water # 1501, O distance =   2.225 Å
+Crystal water #183: nearest final water # 4888, O distance =   2.809 Å
+Crystal water #184: nearest final water # 4290, O distance =  21.267 Å
+Crystal water #185: nearest final water # 1627, O distance =   9.191 Å
+Crystal water #186: nearest final water # 2337, O distance =   1.288 Å
+Crystal water #187: nearest final water # 5549, O distance =   1.920 Å
+Crystal water #188: nearest final water # 4872, O distance =   5.688 Å
+Crystal water #189: nearest final water # 1771, O distance =   5.256 Å
+Crystal water #190: nearest final water # 5676, O distance =   1.177 Å
+Crystal water #191: nearest final water # 1534, O distance =   1.508 Å
+Crystal water #192: nearest final water #  325, O distance =   1.894 Å
+Crystal water #193: nearest final water # 4104, O distance =   8.034 Å
+Crystal water #194: nearest final water # 1720, O distance =   5.281 Å
+Crystal water #195: nearest final water #  423, O distance =  11.531 Å
+Crystal water #196: nearest final water # 4083, O distance =   1.569 Å
+Crystal water #197: nearest final water # 5701, O distance =   1.475 Å
+Crystal water #198: nearest final water #  627, O distance =   1.319 Å
+Crystal water #199: nearest final water # 1582, O distance =   0.579 Å
+Crystal water #200: nearest final water #  417, O distance =   5.853 Å
+Crystal water #201: nearest final water # 2200, O distance =   1.489 Å
+Crystal water #202: nearest final water # 5549, O distance =   2.986 Å
+Crystal water #203: nearest final water #  645, O distance =   1.951 Å
+Crystal water #204: nearest final water #  273, O distance =   3.965 Å
+Crystal water #205: nearest final water # 2720, O distance =   1.766 Å
+Crystal water #206: nearest final water # 1126, O distance =   1.167 Å
+Crystal water #207: nearest final water # 4931, O distance =  11.594 Å
+Crystal water #208: nearest final water #  726, O distance =   3.159 Å
+Crystal water #209: nearest final water # 4265, O distance =  25.489 Å
+Crystal water #210: nearest final water # 1762, O distance =   3.718 Å
+Crystal water #211: nearest final water # 4277, O distance =   2.273 Å
+Crystal water #212: nearest final water # 1125, O distance =  10.146 Å
+Crystal water #213: nearest final water # 1767, O distance =  15.909 Å
+Crystal water #214: nearest final water # 9740, O distance =   1.830 Å
+Crystal water #215: nearest final water # 5768, O distance =   1.583 Å
+Crystal water #216: nearest final water #  364, O distance =   6.914 Å
+Crystal water #217: nearest final water # 5909, O distance =   1.710 Å
+Crystal water #218: nearest final water # 1051, O distance =   1.811 Å
+Crystal water #219: nearest final water # 4265, O distance =  13.108 Å
+Crystal water #220: nearest final water # 4644, O distance =   0.794 Å
+Crystal water #221: nearest final water #   88, O distance =   3.613 Å
+Crystal water #222: nearest final water #  295, O distance =   1.879 Å
+Crystal water #223: nearest final water #  627, O distance =   1.824 Å
+Crystal water #224: nearest final water # 1767, O distance =  19.189 Å
+Crystal water #225: nearest final water #  364, O distance =   2.044 Å
+Crystal water #226: nearest final water # 8292, O distance =   1.434 Å
+Crystal water #227: nearest final water #  364, O distance =   2.810 Å
+Crystal water #228: nearest final water #  642, O distance =   0.783 Å
+Crystal water #229: nearest final water #  428, O distance =   1.811 Å
+Crystal water #230: nearest final water # 4632, O distance =   1.815 Å
+Crystal water #231: nearest final water #  303, O distance =   1.667 Å
+Crystal water #232: nearest final water # 2363, O distance =   1.162 Å
+Crystal water #233: nearest final water #  302, O distance =   0.941 Å
+Crystal water #234: nearest final water # 2074, O distance =   1.349 Å
+Crystal water #235: nearest final water # 1622, O distance =   1.840 Å
+Crystal water #236: nearest final water # 5492, O distance =   2.117 Å
+Crystal water #237: nearest final water # 4123, O distance =  12.069 Å
+Crystal water #238: nearest final water # 1383, O distance =   1.789 Å
+Crystal water #239: nearest final water # 4673, O distance =   1.797 Å
+Crystal water #240: nearest final water # 5663, O distance =   1.119 Å
+Crystal water #241: nearest final water #   50, O distance =   4.550 Å
+Crystal water #242: nearest final water # 4863, O distance =   2.370 Å
+Crystal water #243: nearest final water #  360, O distance =   7.768 Å
+Crystal water #244: nearest final water # 4966, O distance =   1.566 Å
+Crystal water #245: nearest final water # 2499, O distance =   2.375 Å
+Crystal water #246: nearest final water # 5483, O distance =   2.412 Å
+Crystal water #247: nearest final water # 1555, O distance =   1.540 Å
+Crystal water #248: nearest final water # 4096, O distance =   2.117 Å
+Crystal water #249: nearest final water # 5740, O distance =   0.264 Å
+Crystal water #250: nearest final water #  102, O distance =   3.580 Å
+Crystal water #251: nearest final water #  353, O distance =   3.585 Å
+Crystal water #252: nearest final water # 4663, O distance =   2.231 Å
+Crystal water #253: nearest final water # 1288, O distance =   2.170 Å
+Crystal water #254: nearest final water # 9590, O distance =   1.847 Å
+Crystal water #255: nearest final water # 1730, O distance =  14.921 Å
+Crystal water #256: nearest final water # 1600, O distance =  10.704 Å
+Crystal water #257: nearest final water #  353, O distance =   3.182 Å
+Crystal water #258: nearest final water #  348, O distance =   9.674 Å
+Crystal water #259: nearest final water # 1130, O distance =   7.755 Å
+Crystal water #260: nearest final water # 4821, O distance =   1.517 Å
+Crystal water #261: nearest final water # 4097, O distance =   0.308 Å
+Crystal water #262: nearest final water # 1130, O distance =  18.643 Å
+Crystal water #263: nearest final water # 1337, O distance =   1.904 Å
+Crystal water #264: nearest final water # 1130, O distance =   8.773 Å
+Crystal water #265: nearest final water # 1130, O distance =   9.684 Å
+Crystal water #266: nearest final water # 1795, O distance =   1.596 Å
+Crystal water #267: nearest final water # 4104, O distance =  12.703 Å
+Crystal water #268: nearest final water # 1767, O distance =   7.351 Å
+
+============================================================================
+CHECK REQUIRED
+============================================================================

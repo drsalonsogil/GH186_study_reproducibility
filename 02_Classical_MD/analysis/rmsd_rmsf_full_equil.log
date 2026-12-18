@@ -1,0 +1,1606 @@
+
+CPPTRAJ: Trajectory Analysis. V6.24.0 (AmberTools)
+    ___  ___  ___  ___
+     | \/ | \/ | \/ | 
+    _|_/\_|_/\_|_/\_|_
+
+| Date/time: 09/24/26 12:00:40
+| Available memory: 174.212 GB
+
+INPUT: Reading input from 'analysis/rmsd_rmsf_full_equil.in'
+  [parm topology/PeOpgD_min04_TIP3P_oct10_v2.prmtop]
+	Reading 'topology/PeOpgD_min04_TIP3P_oct10_v2.prmtop' as Amber Topology
+	Radius Set: modified Bondi radii (mbondi)
+  [reference minimization/solvent/min06_unrestrained.rst7 [MIN]]
+	Reading 'minimization/solvent/min06_unrestrained.rst7' as Amber NC Restart
+	Setting active reference for distance-based masks: 'min06_unrestrained.rst7'
+  [trajin equilibration/heat01b_10to300_relay.nc]
+	Reading 'equilibration/heat01b_10to300_relay.nc' as Amber NetCDF
+  [trajin equilibration/npt01_300K_relay5.nc]
+	Reading 'equilibration/npt01_300K_relay5.nc' as Amber NetCDF
+  [trajin equilibration/npt03_300K_relay_flat.nc]
+	Reading 'equilibration/npt03_300K_relay_flat.nc' as Amber NetCDF
+  [trajin equilibration/npt04_300K_relay_distang.nc]
+	Reading 'equilibration/npt04_300K_relay_distang.nc' as Amber NetCDF
+  [autoimage anchor :1-493]
+    AUTOIMAGE: To box center based on center of mass, anchor mask is [:1-493]
+  [rms ProtBB ref [MIN] :1-493@C,CA,N out analysis/rmsd_protein_backbone_vs_min.dat]
+    RMSD: (:1-493@C,CA,N), reference is "default_name" (:1-493@C,CA,N).
+	Best-fit RMSD will be calculated, coords will be rotated and translated.
+  [rms ProtHeavy ref [MIN] :1-493&!@H= nofit out analysis/rmsd_protein_heavy_vs_min.dat]
+    RMSD: (:1-493&!@H*), reference is "default_name" (:1-493&!@H*).
+	No fitting will be performed.
+  [rms Chain1_ProtFit ref [MIN] ^2&:494-529&!@H= nofit out analysis/rmsd_glucan_chains_protfit.dat]
+    RMSD: (^2&:494-529&!@H*), reference is "default_name" (^2&:494-529&!@H*).
+	No fitting will be performed.
+  [rms Chain2_ProtFit ref [MIN] ^3&:494-529&!@H= nofit out analysis/rmsd_glucan_chains_protfit.dat]
+    RMSD: (^3&:494-529&!@H*), reference is "default_name" (^3&:494-529&!@H*).
+	No fitting will be performed.
+  [rms Chain1_Self ref [MIN] ^2&:494-529&!@H= nomod out analysis/rmsd_glucan_chains_self.dat]
+    RMSD: (^2&:494-529&!@H*), reference is "default_name" (^2&:494-529&!@H*).
+	Best-fit RMSD will be calculated, coords will not be modified.
+  [rms Chain2_Self ref [MIN] ^3&:494-529&!@H= nomod out analysis/rmsd_glucan_chains_self.dat]
+    RMSD: (^3&:494-529&!@H*), reference is "default_name" (^3&:494-529&!@H*).
+	Best-fit RMSD will be calculated, coords will not be modified.
+  [atomicfluct ProtRMSF out analysis/rmsf_protein_heavy_byres.dat :1-493&!@H= byres]
+    ATOMICFLUCT: calculating atomic positional fluctuations over residues.
+	Output to file analysis/rmsf_protein_heavy_byres.dat
+	Atom mask: [:1-493&!@H*]
+	Start: 1  Stop: Final frame
+	Data will be saved to set named ProtRMSF
+  [atomicfluct SugarRMSF out analysis/rmsf_sugars_heavy_byres.dat :494-529&!@H= byres]
+    ATOMICFLUCT: calculating atomic positional fluctuations over residues.
+	Output to file analysis/rmsf_sugars_heavy_byres.dat
+	Atom mask: [:494-529&!@H*]
+	Start: 1  Stop: Final frame
+	Data will be saved to set named SugarRMSF
+  [atomicfluct StructuralRMSF out analysis/rmsf_structural_model_1-798_byres.dat :1-798&!@H= byres]
+    ATOMICFLUCT: calculating atomic positional fluctuations over residues.
+	Output to file analysis/rmsf_structural_model_1-798_byres.dat
+	Atom mask: [:1-798&!@H*]
+	Start: 1  Stop: Final frame
+	Data will be saved to set named StructuralRMSF
+  [atomicfluct CrystalWaterRMSF out analysis/rmsf_crystal_waters_O_byres.dat :531-798@O byres]
+    ATOMICFLUCT: calculating atomic positional fluctuations over residues.
+	Output to file analysis/rmsf_crystal_waters_O_byres.dat
+	Atom mask: [:531-798@O]
+	Start: 1  Stop: Final frame
+	Data will be saved to set named CrystalWaterRMSF
+  [atomicfluct CaRMSF out analysis/rmsf_Ca.dat :530 byatom]
+    ATOMICFLUCT: calculating atomic positional fluctuations for atoms.
+	Output to file analysis/rmsf_Ca.dat
+	Atom mask: [:530]
+	Start: 1  Stop: Final frame
+	Data will be saved to set named CaRMSF
+  [atomicfluct SodiumRMSF out analysis/rmsf_Na.dat :799-810 byatom]
+    ATOMICFLUCT: calculating atomic positional fluctuations for atoms.
+	Output to file analysis/rmsf_Na.dat
+	Atom mask: [:799-810]
+	Start: 1  Stop: Final frame
+	Data will be saved to set named SodiumRMSF
+  [rms PerResVsMin ref [MIN] :1-798&!@H= nofit perres perresout analysis/rmsd_perres_vs_min_timeseries.dat perresavg analysis/rmsd_perres_vs_min_average.dat range 1-798 perresmask "&!@H="]
+    RMSD: (:1-798&!@H*), reference is "default_name" (:1-798&!@H*).
+	No fitting will be performed.
+          No-fit RMSD will also be calculated for residues 1-798 using mask [:X&!@H=].
+          Per-residue output file is rmsd_perres_vs_min_timeseries.dat
+          Avg per-residue output file is rmsd_perres_vs_min_average.dat
+  [rms G494_rel ref [MIN] :494&!@H= nofit out analysis/rmsd_sugar_subunits_protfit.dat]
+    RMSD: (:494&!@H*), reference is "default_name" (:494&!@H*).
+	No fitting will be performed.
+  [rms G494_self ref [MIN] :494&!@H= nomod out analysis/rmsd_sugar_subunits_self.dat]
+    RMSD: (:494&!@H*), reference is "default_name" (:494&!@H*).
+	Best-fit RMSD will be calculated, coords will not be modified.
+  [rms G495_rel ref [MIN] :495&!@H= nofit out analysis/rmsd_sugar_subunits_protfit.dat]
+    RMSD: (:495&!@H*), reference is "default_name" (:495&!@H*).
+	No fitting will be performed.
+  [rms G495_self ref [MIN] :495&!@H= nomod out analysis/rmsd_sugar_subunits_self.dat]
+    RMSD: (:495&!@H*), reference is "default_name" (:495&!@H*).
+	Best-fit RMSD will be calculated, coords will not be modified.
+  [rms G496_rel ref [MIN] :496&!@H= nofit out analysis/rmsd_sugar_subunits_protfit.dat]
+    RMSD: (:496&!@H*), reference is "default_name" (:496&!@H*).
+	No fitting will be performed.
+  [rms G496_self ref [MIN] :496&!@H= nomod out analysis/rmsd_sugar_subunits_self.dat]
+    RMSD: (:496&!@H*), reference is "default_name" (:496&!@H*).
+	Best-fit RMSD will be calculated, coords will not be modified.
+  [rms G497_rel ref [MIN] :497&!@H= nofit out analysis/rmsd_sugar_subunits_protfit.dat]
+    RMSD: (:497&!@H*), reference is "default_name" (:497&!@H*).
+	No fitting will be performed.
+  [rms G497_self ref [MIN] :497&!@H= nomod out analysis/rmsd_sugar_subunits_self.dat]
+    RMSD: (:497&!@H*), reference is "default_name" (:497&!@H*).
+	Best-fit RMSD will be calculated, coords will not be modified.
+  [rms G498_rel ref [MIN] :498&!@H= nofit out analysis/rmsd_sugar_subunits_protfit.dat]
+    RMSD: (:498&!@H*), reference is "default_name" (:498&!@H*).
+	No fitting will be performed.
+  [rms G498_self ref [MIN] :498&!@H= nomod out analysis/rmsd_sugar_subunits_self.dat]
+    RMSD: (:498&!@H*), reference is "default_name" (:498&!@H*).
+	Best-fit RMSD will be calculated, coords will not be modified.
+  [rms G499_rel ref [MIN] :499&!@H= nofit out analysis/rmsd_sugar_subunits_protfit.dat]
+    RMSD: (:499&!@H*), reference is "default_name" (:499&!@H*).
+	No fitting will be performed.
+  [rms G499_self ref [MIN] :499&!@H= nomod out analysis/rmsd_sugar_subunits_self.dat]
+    RMSD: (:499&!@H*), reference is "default_name" (:499&!@H*).
+	Best-fit RMSD will be calculated, coords will not be modified.
+  [rms G500_rel ref [MIN] :500&!@H= nofit out analysis/rmsd_sugar_subunits_protfit.dat]
+    RMSD: (:500&!@H*), reference is "default_name" (:500&!@H*).
+	No fitting will be performed.
+  [rms G500_self ref [MIN] :500&!@H= nomod out analysis/rmsd_sugar_subunits_self.dat]
+    RMSD: (:500&!@H*), reference is "default_name" (:500&!@H*).
+	Best-fit RMSD will be calculated, coords will not be modified.
+  [rms G501_rel ref [MIN] :501&!@H= nofit out analysis/rmsd_sugar_subunits_protfit.dat]
+    RMSD: (:501&!@H*), reference is "default_name" (:501&!@H*).
+	No fitting will be performed.
+  [rms G501_self ref [MIN] :501&!@H= nomod out analysis/rmsd_sugar_subunits_self.dat]
+    RMSD: (:501&!@H*), reference is "default_name" (:501&!@H*).
+	Best-fit RMSD will be calculated, coords will not be modified.
+  [rms G502_rel ref [MIN] :502&!@H= nofit out analysis/rmsd_sugar_subunits_protfit.dat]
+    RMSD: (:502&!@H*), reference is "default_name" (:502&!@H*).
+	No fitting will be performed.
+  [rms G502_self ref [MIN] :502&!@H= nomod out analysis/rmsd_sugar_subunits_self.dat]
+    RMSD: (:502&!@H*), reference is "default_name" (:502&!@H*).
+	Best-fit RMSD will be calculated, coords will not be modified.
+  [rms G503_rel ref [MIN] :503&!@H= nofit out analysis/rmsd_sugar_subunits_protfit.dat]
+    RMSD: (:503&!@H*), reference is "default_name" (:503&!@H*).
+	No fitting will be performed.
+  [rms G503_self ref [MIN] :503&!@H= nomod out analysis/rmsd_sugar_subunits_self.dat]
+    RMSD: (:503&!@H*), reference is "default_name" (:503&!@H*).
+	Best-fit RMSD will be calculated, coords will not be modified.
+  [rms G504_rel ref [MIN] :504&!@H= nofit out analysis/rmsd_sugar_subunits_protfit.dat]
+    RMSD: (:504&!@H*), reference is "default_name" (:504&!@H*).
+	No fitting will be performed.
+  [rms G504_self ref [MIN] :504&!@H= nomod out analysis/rmsd_sugar_subunits_self.dat]
+    RMSD: (:504&!@H*), reference is "default_name" (:504&!@H*).
+	Best-fit RMSD will be calculated, coords will not be modified.
+  [rms G505_rel ref [MIN] :505&!@H= nofit out analysis/rmsd_sugar_subunits_protfit.dat]
+    RMSD: (:505&!@H*), reference is "default_name" (:505&!@H*).
+	No fitting will be performed.
+  [rms G505_self ref [MIN] :505&!@H= nomod out analysis/rmsd_sugar_subunits_self.dat]
+    RMSD: (:505&!@H*), reference is "default_name" (:505&!@H*).
+	Best-fit RMSD will be calculated, coords will not be modified.
+  [rms G506_rel ref [MIN] :506&!@H= nofit out analysis/rmsd_sugar_subunits_protfit.dat]
+    RMSD: (:506&!@H*), reference is "default_name" (:506&!@H*).
+	No fitting will be performed.
+  [rms G506_self ref [MIN] :506&!@H= nomod out analysis/rmsd_sugar_subunits_self.dat]
+    RMSD: (:506&!@H*), reference is "default_name" (:506&!@H*).
+	Best-fit RMSD will be calculated, coords will not be modified.
+  [rms G507_rel ref [MIN] :507&!@H= nofit out analysis/rmsd_sugar_subunits_protfit.dat]
+    RMSD: (:507&!@H*), reference is "default_name" (:507&!@H*).
+	No fitting will be performed.
+  [rms G507_self ref [MIN] :507&!@H= nomod out analysis/rmsd_sugar_subunits_self.dat]
+    RMSD: (:507&!@H*), reference is "default_name" (:507&!@H*).
+	Best-fit RMSD will be calculated, coords will not be modified.
+  [rms G508_rel ref [MIN] :508&!@H= nofit out analysis/rmsd_sugar_subunits_protfit.dat]
+    RMSD: (:508&!@H*), reference is "default_name" (:508&!@H*).
+	No fitting will be performed.
+  [rms G508_self ref [MIN] :508&!@H= nomod out analysis/rmsd_sugar_subunits_self.dat]
+    RMSD: (:508&!@H*), reference is "default_name" (:508&!@H*).
+	Best-fit RMSD will be calculated, coords will not be modified.
+  [rms G509_rel ref [MIN] :509&!@H= nofit out analysis/rmsd_sugar_subunits_protfit.dat]
+    RMSD: (:509&!@H*), reference is "default_name" (:509&!@H*).
+	No fitting will be performed.
+  [rms G509_self ref [MIN] :509&!@H= nomod out analysis/rmsd_sugar_subunits_self.dat]
+    RMSD: (:509&!@H*), reference is "default_name" (:509&!@H*).
+	Best-fit RMSD will be calculated, coords will not be modified.
+  [rms G510_rel ref [MIN] :510&!@H= nofit out analysis/rmsd_sugar_subunits_protfit.dat]
+    RMSD: (:510&!@H*), reference is "default_name" (:510&!@H*).
+	No fitting will be performed.
+  [rms G510_self ref [MIN] :510&!@H= nomod out analysis/rmsd_sugar_subunits_self.dat]
+    RMSD: (:510&!@H*), reference is "default_name" (:510&!@H*).
+	Best-fit RMSD will be calculated, coords will not be modified.
+  [rms G511_rel ref [MIN] :511&!@H= nofit out analysis/rmsd_sugar_subunits_protfit.dat]
+    RMSD: (:511&!@H*), reference is "default_name" (:511&!@H*).
+	No fitting will be performed.
+  [rms G511_self ref [MIN] :511&!@H= nomod out analysis/rmsd_sugar_subunits_self.dat]
+    RMSD: (:511&!@H*), reference is "default_name" (:511&!@H*).
+	Best-fit RMSD will be calculated, coords will not be modified.
+  [rms G512_rel ref [MIN] :512&!@H= nofit out analysis/rmsd_sugar_subunits_protfit.dat]
+    RMSD: (:512&!@H*), reference is "default_name" (:512&!@H*).
+	No fitting will be performed.
+  [rms G512_self ref [MIN] :512&!@H= nomod out analysis/rmsd_sugar_subunits_self.dat]
+    RMSD: (:512&!@H*), reference is "default_name" (:512&!@H*).
+	Best-fit RMSD will be calculated, coords will not be modified.
+  [rms G513_rel ref [MIN] :513&!@H= nofit out analysis/rmsd_sugar_subunits_protfit.dat]
+    RMSD: (:513&!@H*), reference is "default_name" (:513&!@H*).
+	No fitting will be performed.
+  [rms G513_self ref [MIN] :513&!@H= nomod out analysis/rmsd_sugar_subunits_self.dat]
+    RMSD: (:513&!@H*), reference is "default_name" (:513&!@H*).
+	Best-fit RMSD will be calculated, coords will not be modified.
+  [rms G514_rel ref [MIN] :514&!@H= nofit out analysis/rmsd_sugar_subunits_protfit.dat]
+    RMSD: (:514&!@H*), reference is "default_name" (:514&!@H*).
+	No fitting will be performed.
+  [rms G514_self ref [MIN] :514&!@H= nomod out analysis/rmsd_sugar_subunits_self.dat]
+    RMSD: (:514&!@H*), reference is "default_name" (:514&!@H*).
+	Best-fit RMSD will be calculated, coords will not be modified.
+  [rms G515_rel ref [MIN] :515&!@H= nofit out analysis/rmsd_sugar_subunits_protfit.dat]
+    RMSD: (:515&!@H*), reference is "default_name" (:515&!@H*).
+	No fitting will be performed.
+  [rms G515_self ref [MIN] :515&!@H= nomod out analysis/rmsd_sugar_subunits_self.dat]
+    RMSD: (:515&!@H*), reference is "default_name" (:515&!@H*).
+	Best-fit RMSD will be calculated, coords will not be modified.
+  [rms G516_rel ref [MIN] :516&!@H= nofit out analysis/rmsd_sugar_subunits_protfit.dat]
+    RMSD: (:516&!@H*), reference is "default_name" (:516&!@H*).
+	No fitting will be performed.
+  [rms G516_self ref [MIN] :516&!@H= nomod out analysis/rmsd_sugar_subunits_self.dat]
+    RMSD: (:516&!@H*), reference is "default_name" (:516&!@H*).
+	Best-fit RMSD will be calculated, coords will not be modified.
+  [rms G517_rel ref [MIN] :517&!@H= nofit out analysis/rmsd_sugar_subunits_protfit.dat]
+    RMSD: (:517&!@H*), reference is "default_name" (:517&!@H*).
+	No fitting will be performed.
+  [rms G517_self ref [MIN] :517&!@H= nomod out analysis/rmsd_sugar_subunits_self.dat]
+    RMSD: (:517&!@H*), reference is "default_name" (:517&!@H*).
+	Best-fit RMSD will be calculated, coords will not be modified.
+  [rms G518_rel ref [MIN] :518&!@H= nofit out analysis/rmsd_sugar_subunits_protfit.dat]
+    RMSD: (:518&!@H*), reference is "default_name" (:518&!@H*).
+	No fitting will be performed.
+  [rms G518_self ref [MIN] :518&!@H= nomod out analysis/rmsd_sugar_subunits_self.dat]
+    RMSD: (:518&!@H*), reference is "default_name" (:518&!@H*).
+	Best-fit RMSD will be calculated, coords will not be modified.
+  [rms G519_rel ref [MIN] :519&!@H= nofit out analysis/rmsd_sugar_subunits_protfit.dat]
+    RMSD: (:519&!@H*), reference is "default_name" (:519&!@H*).
+	No fitting will be performed.
+  [rms G519_self ref [MIN] :519&!@H= nomod out analysis/rmsd_sugar_subunits_self.dat]
+    RMSD: (:519&!@H*), reference is "default_name" (:519&!@H*).
+	Best-fit RMSD will be calculated, coords will not be modified.
+  [rms G520_rel ref [MIN] :520&!@H= nofit out analysis/rmsd_sugar_subunits_protfit.dat]
+    RMSD: (:520&!@H*), reference is "default_name" (:520&!@H*).
+	No fitting will be performed.
+  [rms G520_self ref [MIN] :520&!@H= nomod out analysis/rmsd_sugar_subunits_self.dat]
+    RMSD: (:520&!@H*), reference is "default_name" (:520&!@H*).
+	Best-fit RMSD will be calculated, coords will not be modified.
+  [rms G521_rel ref [MIN] :521&!@H= nofit out analysis/rmsd_sugar_subunits_protfit.dat]
+    RMSD: (:521&!@H*), reference is "default_name" (:521&!@H*).
+	No fitting will be performed.
+  [rms G521_self ref [MIN] :521&!@H= nomod out analysis/rmsd_sugar_subunits_self.dat]
+    RMSD: (:521&!@H*), reference is "default_name" (:521&!@H*).
+	Best-fit RMSD will be calculated, coords will not be modified.
+  [rms G522_rel ref [MIN] :522&!@H= nofit out analysis/rmsd_sugar_subunits_protfit.dat]
+    RMSD: (:522&!@H*), reference is "default_name" (:522&!@H*).
+	No fitting will be performed.
+  [rms G522_self ref [MIN] :522&!@H= nomod out analysis/rmsd_sugar_subunits_self.dat]
+    RMSD: (:522&!@H*), reference is "default_name" (:522&!@H*).
+	Best-fit RMSD will be calculated, coords will not be modified.
+  [rms G523_rel ref [MIN] :523&!@H= nofit out analysis/rmsd_sugar_subunits_protfit.dat]
+    RMSD: (:523&!@H*), reference is "default_name" (:523&!@H*).
+	No fitting will be performed.
+  [rms G523_self ref [MIN] :523&!@H= nomod out analysis/rmsd_sugar_subunits_self.dat]
+    RMSD: (:523&!@H*), reference is "default_name" (:523&!@H*).
+	Best-fit RMSD will be calculated, coords will not be modified.
+  [rms G524_rel ref [MIN] :524&!@H= nofit out analysis/rmsd_sugar_subunits_protfit.dat]
+    RMSD: (:524&!@H*), reference is "default_name" (:524&!@H*).
+	No fitting will be performed.
+  [rms G524_self ref [MIN] :524&!@H= nomod out analysis/rmsd_sugar_subunits_self.dat]
+    RMSD: (:524&!@H*), reference is "default_name" (:524&!@H*).
+	Best-fit RMSD will be calculated, coords will not be modified.
+  [rms G525_rel ref [MIN] :525&!@H= nofit out analysis/rmsd_sugar_subunits_protfit.dat]
+    RMSD: (:525&!@H*), reference is "default_name" (:525&!@H*).
+	No fitting will be performed.
+  [rms G525_self ref [MIN] :525&!@H= nomod out analysis/rmsd_sugar_subunits_self.dat]
+    RMSD: (:525&!@H*), reference is "default_name" (:525&!@H*).
+	Best-fit RMSD will be calculated, coords will not be modified.
+  [rms G526_rel ref [MIN] :526&!@H= nofit out analysis/rmsd_sugar_subunits_protfit.dat]
+    RMSD: (:526&!@H*), reference is "default_name" (:526&!@H*).
+	No fitting will be performed.
+  [rms G526_self ref [MIN] :526&!@H= nomod out analysis/rmsd_sugar_subunits_self.dat]
+    RMSD: (:526&!@H*), reference is "default_name" (:526&!@H*).
+	Best-fit RMSD will be calculated, coords will not be modified.
+  [rms G527_rel ref [MIN] :527&!@H= nofit out analysis/rmsd_sugar_subunits_protfit.dat]
+    RMSD: (:527&!@H*), reference is "default_name" (:527&!@H*).
+	No fitting will be performed.
+  [rms G527_self ref [MIN] :527&!@H= nomod out analysis/rmsd_sugar_subunits_self.dat]
+    RMSD: (:527&!@H*), reference is "default_name" (:527&!@H*).
+	Best-fit RMSD will be calculated, coords will not be modified.
+  [rms G528_rel ref [MIN] :528&!@H= nofit out analysis/rmsd_sugar_subunits_protfit.dat]
+    RMSD: (:528&!@H*), reference is "default_name" (:528&!@H*).
+	No fitting will be performed.
+  [rms G528_self ref [MIN] :528&!@H= nomod out analysis/rmsd_sugar_subunits_self.dat]
+    RMSD: (:528&!@H*), reference is "default_name" (:528&!@H*).
+	Best-fit RMSD will be calculated, coords will not be modified.
+  [rms G529_rel ref [MIN] :529&!@H= nofit out analysis/rmsd_sugar_subunits_protfit.dat]
+    RMSD: (:529&!@H*), reference is "default_name" (:529&!@H*).
+	No fitting will be performed.
+  [rms G529_self ref [MIN] :529&!@H= nomod out analysis/rmsd_sugar_subunits_self.dat]
+    RMSD: (:529&!@H*), reference is "default_name" (:529&!@H*).
+	Best-fit RMSD will be calculated, coords will not be modified.
+  [run]
+---------- RUN BEGIN -------------------------------------------------
+
+PARAMETER FILES (1 total):
+ 0: PeOpgD_min04_TIP3P_oct10_v2.prmtop, 69475 atoms, 20844 res, box: Truncated octahedron, 20318 mol, 20302 solvent
+
+INPUT TRAJECTORIES (4 total):
+ 0: 'heat01b_10to300_relay.nc' is a NetCDF (NetCDF3) AMBER trajectory with coordinates, time, box, Parm PeOpgD_min04_TIP3P_oct10_v2.prmtop (Truncated octahedron box) (reading 500 of 500)
+ 1: 'npt01_300K_relay5.nc' is a NetCDF (NetCDF3) AMBER trajectory with coordinates, time, box, Parm PeOpgD_min04_TIP3P_oct10_v2.prmtop (Truncated octahedron box) (reading 500 of 500)
+ 2: 'npt03_300K_relay_flat.nc' is a NetCDF (NetCDF3) AMBER trajectory with coordinates, time, box, Parm PeOpgD_min04_TIP3P_oct10_v2.prmtop (Truncated octahedron box) (reading 1000 of 1000)
+ 3: 'npt04_300K_relay_distang.nc' is a NetCDF (NetCDF3) AMBER trajectory with coordinates, time, box, Parm PeOpgD_min04_TIP3P_oct10_v2.prmtop (Truncated octahedron box) (reading 1000 of 1000)
+  Coordinate processing will occur on 3000 frames.
+
+REFERENCE FRAMES (1 total):
+    0: [MIN]:1
+	Active reference frame for distance-based masks is 'default_name'
+
+BEGIN TRAJECTORY PROCESSING:
+.....................................................
+ACTION SETUP FOR PARM 'PeOpgD_min04_TIP3P_oct10_v2.prmtop' (86 actions):
+  0: [autoimage anchor :1-493]
+	Original box is truncated octahedron, turning on 'familiar'.
+	Anchoring on atoms selected by mask ':1-493'
+	Mask [:1-493] corresponds to 7836 atoms.
+	Mask [:1-493] corresponds to molecule 1
+	2 molecules are fixed to anchor: 2 3
+	20315 molecules are mobile.
+  1: [rms ProtBB ref [MIN] :1-493@C,CA,N out analysis/rmsd_protein_backbone_vs_min.dat]
+	Target mask: [:1-493@C,CA,N](1479)
+	Reference topology: PeOpgD_min04_TIP3P_oct10_v2.prmtop
+	Reference mask: [:1-493@C,CA,N](1479)
+  2: [rms ProtHeavy ref [MIN] :1-493&!@H= nofit out analysis/rmsd_protein_heavy_vs_min.dat]
+	Target mask: [:1-493&!@H*](3983)
+	Reference topology: PeOpgD_min04_TIP3P_oct10_v2.prmtop
+	Reference mask: [:1-493&!@H*](3983)
+  3: [rms Chain1_ProtFit ref [MIN] ^2&:494-529&!@H= nofit out analysis/rmsd_glucan_chains_protfit.dat]
+	Target mask: [^2&:494-529&!@H*](309)
+	Reference topology: PeOpgD_min04_TIP3P_oct10_v2.prmtop
+	Reference mask: [^2&:494-529&!@H*](309)
+  4: [rms Chain2_ProtFit ref [MIN] ^3&:494-529&!@H= nofit out analysis/rmsd_glucan_chains_protfit.dat]
+	Target mask: [^3&:494-529&!@H*](67)
+	Reference topology: PeOpgD_min04_TIP3P_oct10_v2.prmtop
+	Reference mask: [^3&:494-529&!@H*](67)
+  5: [rms Chain1_Self ref [MIN] ^2&:494-529&!@H= nomod out analysis/rmsd_glucan_chains_self.dat]
+	Target mask: [^2&:494-529&!@H*](309)
+	Reference topology: PeOpgD_min04_TIP3P_oct10_v2.prmtop
+	Reference mask: [^2&:494-529&!@H*](309)
+  6: [rms Chain2_Self ref [MIN] ^3&:494-529&!@H= nomod out analysis/rmsd_glucan_chains_self.dat]
+	Target mask: [^3&:494-529&!@H*](67)
+	Reference topology: PeOpgD_min04_TIP3P_oct10_v2.prmtop
+	Reference mask: [^3&:494-529&!@H*](67)
+  7: [atomicfluct ProtRMSF out analysis/rmsf_protein_heavy_byres.dat :1-493&!@H= byres]
+	Mask [:1-493&!@H*] corresponds to 3983 atoms.
+  8: [atomicfluct SugarRMSF out analysis/rmsf_sugars_heavy_byres.dat :494-529&!@H= byres]
+	Mask [:494-529&!@H*] corresponds to 376 atoms.
+  9: [atomicfluct StructuralRMSF out analysis/rmsf_structural_model_1-798_byres.dat :1-798&!@H= byres]
+	Mask [:1-798&!@H*] corresponds to 4628 atoms.
+  10: [atomicfluct CrystalWaterRMSF out analysis/rmsf_crystal_waters_O_byres.dat :531-798@O byres]
+	Mask [:531-798@O] corresponds to 268 atoms.
+  11: [atomicfluct CaRMSF out analysis/rmsf_Ca.dat :530 byatom]
+	Mask [:530] corresponds to 1 atoms.
+  12: [atomicfluct SodiumRMSF out analysis/rmsf_Na.dat :799-810 byatom]
+	Mask [:799-810] corresponds to 12 atoms.
+  13: [rms PerResVsMin ref [MIN] :1-798&!@H= nofit perres perresout analysis/rmsd_perres_vs_min_timeseries.dat perresavg analysis/rmsd_perres_vs_min_average.dat range 1-798 perresmask "&!@H="]
+	Target mask: [:1-798&!@H*](4628)
+	Reference topology: PeOpgD_min04_TIP3P_oct10_v2.prmtop
+	Reference mask: [:1-798&!@H*](4628)
+	Max # selected atoms in residues: 14
+  14: [rms G494_rel ref [MIN] :494&!@H= nofit out analysis/rmsd_sugar_subunits_protfit.dat]
+	Target mask: [:494&!@H*](1)
+	Reference topology: PeOpgD_min04_TIP3P_oct10_v2.prmtop
+	Reference mask: [:494&!@H*](1)
+  15: [rms G494_self ref [MIN] :494&!@H= nomod out analysis/rmsd_sugar_subunits_self.dat]
+	Target mask: [:494&!@H*](1)
+Warning: Less than 3 atoms selected for best-fit RMSD. Cannot fully
+Warning:   populate the coordinate covariance matrix.
+Warning: Skipping.
+Warning: Setup incomplete for [rms]: Skipping
+  16: [rms G495_rel ref [MIN] :495&!@H= nofit out analysis/rmsd_sugar_subunits_protfit.dat]
+	Target mask: [:495&!@H*](11)
+	Reference topology: PeOpgD_min04_TIP3P_oct10_v2.prmtop
+	Reference mask: [:495&!@H*](11)
+  17: [rms G495_self ref [MIN] :495&!@H= nomod out analysis/rmsd_sugar_subunits_self.dat]
+	Target mask: [:495&!@H*](11)
+	Reference topology: PeOpgD_min04_TIP3P_oct10_v2.prmtop
+	Reference mask: [:495&!@H*](11)
+  18: [rms G496_rel ref [MIN] :496&!@H= nofit out analysis/rmsd_sugar_subunits_protfit.dat]
+	Target mask: [:496&!@H*](11)
+	Reference topology: PeOpgD_min04_TIP3P_oct10_v2.prmtop
+	Reference mask: [:496&!@H*](11)
+  19: [rms G496_self ref [MIN] :496&!@H= nomod out analysis/rmsd_sugar_subunits_self.dat]
+	Target mask: [:496&!@H*](11)
+	Reference topology: PeOpgD_min04_TIP3P_oct10_v2.prmtop
+	Reference mask: [:496&!@H*](11)
+  20: [rms G497_rel ref [MIN] :497&!@H= nofit out analysis/rmsd_sugar_subunits_protfit.dat]
+	Target mask: [:497&!@H*](11)
+	Reference topology: PeOpgD_min04_TIP3P_oct10_v2.prmtop
+	Reference mask: [:497&!@H*](11)
+  21: [rms G497_self ref [MIN] :497&!@H= nomod out analysis/rmsd_sugar_subunits_self.dat]
+	Target mask: [:497&!@H*](11)
+	Reference topology: PeOpgD_min04_TIP3P_oct10_v2.prmtop
+	Reference mask: [:497&!@H*](11)
+  22: [rms G498_rel ref [MIN] :498&!@H= nofit out analysis/rmsd_sugar_subunits_protfit.dat]
+	Target mask: [:498&!@H*](11)
+	Reference topology: PeOpgD_min04_TIP3P_oct10_v2.prmtop
+	Reference mask: [:498&!@H*](11)
+  23: [rms G498_self ref [MIN] :498&!@H= nomod out analysis/rmsd_sugar_subunits_self.dat]
+	Target mask: [:498&!@H*](11)
+	Reference topology: PeOpgD_min04_TIP3P_oct10_v2.prmtop
+	Reference mask: [:498&!@H*](11)
+  24: [rms G499_rel ref [MIN] :499&!@H= nofit out analysis/rmsd_sugar_subunits_protfit.dat]
+	Target mask: [:499&!@H*](11)
+	Reference topology: PeOpgD_min04_TIP3P_oct10_v2.prmtop
+	Reference mask: [:499&!@H*](11)
+  25: [rms G499_self ref [MIN] :499&!@H= nomod out analysis/rmsd_sugar_subunits_self.dat]
+	Target mask: [:499&!@H*](11)
+	Reference topology: PeOpgD_min04_TIP3P_oct10_v2.prmtop
+	Reference mask: [:499&!@H*](11)
+  26: [rms G500_rel ref [MIN] :500&!@H= nofit out analysis/rmsd_sugar_subunits_protfit.dat]
+	Target mask: [:500&!@H*](11)
+	Reference topology: PeOpgD_min04_TIP3P_oct10_v2.prmtop
+	Reference mask: [:500&!@H*](11)
+  27: [rms G500_self ref [MIN] :500&!@H= nomod out analysis/rmsd_sugar_subunits_self.dat]
+	Target mask: [:500&!@H*](11)
+	Reference topology: PeOpgD_min04_TIP3P_oct10_v2.prmtop
+	Reference mask: [:500&!@H*](11)
+  28: [rms G501_rel ref [MIN] :501&!@H= nofit out analysis/rmsd_sugar_subunits_protfit.dat]
+	Target mask: [:501&!@H*](11)
+	Reference topology: PeOpgD_min04_TIP3P_oct10_v2.prmtop
+	Reference mask: [:501&!@H*](11)
+  29: [rms G501_self ref [MIN] :501&!@H= nomod out analysis/rmsd_sugar_subunits_self.dat]
+	Target mask: [:501&!@H*](11)
+	Reference topology: PeOpgD_min04_TIP3P_oct10_v2.prmtop
+	Reference mask: [:501&!@H*](11)
+  30: [rms G502_rel ref [MIN] :502&!@H= nofit out analysis/rmsd_sugar_subunits_protfit.dat]
+	Target mask: [:502&!@H*](11)
+	Reference topology: PeOpgD_min04_TIP3P_oct10_v2.prmtop
+	Reference mask: [:502&!@H*](11)
+  31: [rms G502_self ref [MIN] :502&!@H= nomod out analysis/rmsd_sugar_subunits_self.dat]
+	Target mask: [:502&!@H*](11)
+	Reference topology: PeOpgD_min04_TIP3P_oct10_v2.prmtop
+	Reference mask: [:502&!@H*](11)
+  32: [rms G503_rel ref [MIN] :503&!@H= nofit out analysis/rmsd_sugar_subunits_protfit.dat]
+	Target mask: [:503&!@H*](11)
+	Reference topology: PeOpgD_min04_TIP3P_oct10_v2.prmtop
+	Reference mask: [:503&!@H*](11)
+  33: [rms G503_self ref [MIN] :503&!@H= nomod out analysis/rmsd_sugar_subunits_self.dat]
+	Target mask: [:503&!@H*](11)
+	Reference topology: PeOpgD_min04_TIP3P_oct10_v2.prmtop
+	Reference mask: [:503&!@H*](11)
+  34: [rms G504_rel ref [MIN] :504&!@H= nofit out analysis/rmsd_sugar_subunits_protfit.dat]
+	Target mask: [:504&!@H*](11)
+	Reference topology: PeOpgD_min04_TIP3P_oct10_v2.prmtop
+	Reference mask: [:504&!@H*](11)
+  35: [rms G504_self ref [MIN] :504&!@H= nomod out analysis/rmsd_sugar_subunits_self.dat]
+	Target mask: [:504&!@H*](11)
+	Reference topology: PeOpgD_min04_TIP3P_oct10_v2.prmtop
+	Reference mask: [:504&!@H*](11)
+  36: [rms G505_rel ref [MIN] :505&!@H= nofit out analysis/rmsd_sugar_subunits_protfit.dat]
+	Target mask: [:505&!@H*](11)
+	Reference topology: PeOpgD_min04_TIP3P_oct10_v2.prmtop
+	Reference mask: [:505&!@H*](11)
+  37: [rms G505_self ref [MIN] :505&!@H= nomod out analysis/rmsd_sugar_subunits_self.dat]
+	Target mask: [:505&!@H*](11)
+	Reference topology: PeOpgD_min04_TIP3P_oct10_v2.prmtop
+	Reference mask: [:505&!@H*](11)
+  38: [rms G506_rel ref [MIN] :506&!@H= nofit out analysis/rmsd_sugar_subunits_protfit.dat]
+	Target mask: [:506&!@H*](11)
+	Reference topology: PeOpgD_min04_TIP3P_oct10_v2.prmtop
+	Reference mask: [:506&!@H*](11)
+  39: [rms G506_self ref [MIN] :506&!@H= nomod out analysis/rmsd_sugar_subunits_self.dat]
+	Target mask: [:506&!@H*](11)
+	Reference topology: PeOpgD_min04_TIP3P_oct10_v2.prmtop
+	Reference mask: [:506&!@H*](11)
+  40: [rms G507_rel ref [MIN] :507&!@H= nofit out analysis/rmsd_sugar_subunits_protfit.dat]
+	Target mask: [:507&!@H*](11)
+	Reference topology: PeOpgD_min04_TIP3P_oct10_v2.prmtop
+	Reference mask: [:507&!@H*](11)
+  41: [rms G507_self ref [MIN] :507&!@H= nomod out analysis/rmsd_sugar_subunits_self.dat]
+	Target mask: [:507&!@H*](11)
+	Reference topology: PeOpgD_min04_TIP3P_oct10_v2.prmtop
+	Reference mask: [:507&!@H*](11)
+  42: [rms G508_rel ref [MIN] :508&!@H= nofit out analysis/rmsd_sugar_subunits_protfit.dat]
+	Target mask: [:508&!@H*](11)
+	Reference topology: PeOpgD_min04_TIP3P_oct10_v2.prmtop
+	Reference mask: [:508&!@H*](11)
+  43: [rms G508_self ref [MIN] :508&!@H= nomod out analysis/rmsd_sugar_subunits_self.dat]
+	Target mask: [:508&!@H*](11)
+	Reference topology: PeOpgD_min04_TIP3P_oct10_v2.prmtop
+	Reference mask: [:508&!@H*](11)
+  44: [rms G509_rel ref [MIN] :509&!@H= nofit out analysis/rmsd_sugar_subunits_protfit.dat]
+	Target mask: [:509&!@H*](11)
+	Reference topology: PeOpgD_min04_TIP3P_oct10_v2.prmtop
+	Reference mask: [:509&!@H*](11)
+  45: [rms G509_self ref [MIN] :509&!@H= nomod out analysis/rmsd_sugar_subunits_self.dat]
+	Target mask: [:509&!@H*](11)
+	Reference topology: PeOpgD_min04_TIP3P_oct10_v2.prmtop
+	Reference mask: [:509&!@H*](11)
+  46: [rms G510_rel ref [MIN] :510&!@H= nofit out analysis/rmsd_sugar_subunits_protfit.dat]
+	Target mask: [:510&!@H*](11)
+	Reference topology: PeOpgD_min04_TIP3P_oct10_v2.prmtop
+	Reference mask: [:510&!@H*](11)
+  47: [rms G510_self ref [MIN] :510&!@H= nomod out analysis/rmsd_sugar_subunits_self.dat]
+	Target mask: [:510&!@H*](11)
+	Reference topology: PeOpgD_min04_TIP3P_oct10_v2.prmtop
+	Reference mask: [:510&!@H*](11)
+  48: [rms G511_rel ref [MIN] :511&!@H= nofit out analysis/rmsd_sugar_subunits_protfit.dat]
+	Target mask: [:511&!@H*](11)
+	Reference topology: PeOpgD_min04_TIP3P_oct10_v2.prmtop
+	Reference mask: [:511&!@H*](11)
+  49: [rms G511_self ref [MIN] :511&!@H= nomod out analysis/rmsd_sugar_subunits_self.dat]
+	Target mask: [:511&!@H*](11)
+	Reference topology: PeOpgD_min04_TIP3P_oct10_v2.prmtop
+	Reference mask: [:511&!@H*](11)
+  50: [rms G512_rel ref [MIN] :512&!@H= nofit out analysis/rmsd_sugar_subunits_protfit.dat]
+	Target mask: [:512&!@H*](11)
+	Reference topology: PeOpgD_min04_TIP3P_oct10_v2.prmtop
+	Reference mask: [:512&!@H*](11)
+  51: [rms G512_self ref [MIN] :512&!@H= nomod out analysis/rmsd_sugar_subunits_self.dat]
+	Target mask: [:512&!@H*](11)
+	Reference topology: PeOpgD_min04_TIP3P_oct10_v2.prmtop
+	Reference mask: [:512&!@H*](11)
+  52: [rms G513_rel ref [MIN] :513&!@H= nofit out analysis/rmsd_sugar_subunits_protfit.dat]
+	Target mask: [:513&!@H*](11)
+	Reference topology: PeOpgD_min04_TIP3P_oct10_v2.prmtop
+	Reference mask: [:513&!@H*](11)
+  53: [rms G513_self ref [MIN] :513&!@H= nomod out analysis/rmsd_sugar_subunits_self.dat]
+	Target mask: [:513&!@H*](11)
+	Reference topology: PeOpgD_min04_TIP3P_oct10_v2.prmtop
+	Reference mask: [:513&!@H*](11)
+  54: [rms G514_rel ref [MIN] :514&!@H= nofit out analysis/rmsd_sugar_subunits_protfit.dat]
+	Target mask: [:514&!@H*](11)
+	Reference topology: PeOpgD_min04_TIP3P_oct10_v2.prmtop
+	Reference mask: [:514&!@H*](11)
+  55: [rms G514_self ref [MIN] :514&!@H= nomod out analysis/rmsd_sugar_subunits_self.dat]
+	Target mask: [:514&!@H*](11)
+	Reference topology: PeOpgD_min04_TIP3P_oct10_v2.prmtop
+	Reference mask: [:514&!@H*](11)
+  56: [rms G515_rel ref [MIN] :515&!@H= nofit out analysis/rmsd_sugar_subunits_protfit.dat]
+	Target mask: [:515&!@H*](11)
+	Reference topology: PeOpgD_min04_TIP3P_oct10_v2.prmtop
+	Reference mask: [:515&!@H*](11)
+  57: [rms G515_self ref [MIN] :515&!@H= nomod out analysis/rmsd_sugar_subunits_self.dat]
+	Target mask: [:515&!@H*](11)
+	Reference topology: PeOpgD_min04_TIP3P_oct10_v2.prmtop
+	Reference mask: [:515&!@H*](11)
+  58: [rms G516_rel ref [MIN] :516&!@H= nofit out analysis/rmsd_sugar_subunits_protfit.dat]
+	Target mask: [:516&!@H*](11)
+	Reference topology: PeOpgD_min04_TIP3P_oct10_v2.prmtop
+	Reference mask: [:516&!@H*](11)
+  59: [rms G516_self ref [MIN] :516&!@H= nomod out analysis/rmsd_sugar_subunits_self.dat]
+	Target mask: [:516&!@H*](11)
+	Reference topology: PeOpgD_min04_TIP3P_oct10_v2.prmtop
+	Reference mask: [:516&!@H*](11)
+  60: [rms G517_rel ref [MIN] :517&!@H= nofit out analysis/rmsd_sugar_subunits_protfit.dat]
+	Target mask: [:517&!@H*](11)
+	Reference topology: PeOpgD_min04_TIP3P_oct10_v2.prmtop
+	Reference mask: [:517&!@H*](11)
+  61: [rms G517_self ref [MIN] :517&!@H= nomod out analysis/rmsd_sugar_subunits_self.dat]
+	Target mask: [:517&!@H*](11)
+	Reference topology: PeOpgD_min04_TIP3P_oct10_v2.prmtop
+	Reference mask: [:517&!@H*](11)
+  62: [rms G518_rel ref [MIN] :518&!@H= nofit out analysis/rmsd_sugar_subunits_protfit.dat]
+	Target mask: [:518&!@H*](11)
+	Reference topology: PeOpgD_min04_TIP3P_oct10_v2.prmtop
+	Reference mask: [:518&!@H*](11)
+  63: [rms G518_self ref [MIN] :518&!@H= nomod out analysis/rmsd_sugar_subunits_self.dat]
+	Target mask: [:518&!@H*](11)
+	Reference topology: PeOpgD_min04_TIP3P_oct10_v2.prmtop
+	Reference mask: [:518&!@H*](11)
+  64: [rms G519_rel ref [MIN] :519&!@H= nofit out analysis/rmsd_sugar_subunits_protfit.dat]
+	Target mask: [:519&!@H*](11)
+	Reference topology: PeOpgD_min04_TIP3P_oct10_v2.prmtop
+	Reference mask: [:519&!@H*](11)
+  65: [rms G519_self ref [MIN] :519&!@H= nomod out analysis/rmsd_sugar_subunits_self.dat]
+	Target mask: [:519&!@H*](11)
+	Reference topology: PeOpgD_min04_TIP3P_oct10_v2.prmtop
+	Reference mask: [:519&!@H*](11)
+  66: [rms G520_rel ref [MIN] :520&!@H= nofit out analysis/rmsd_sugar_subunits_protfit.dat]
+	Target mask: [:520&!@H*](11)
+	Reference topology: PeOpgD_min04_TIP3P_oct10_v2.prmtop
+	Reference mask: [:520&!@H*](11)
+  67: [rms G520_self ref [MIN] :520&!@H= nomod out analysis/rmsd_sugar_subunits_self.dat]
+	Target mask: [:520&!@H*](11)
+	Reference topology: PeOpgD_min04_TIP3P_oct10_v2.prmtop
+	Reference mask: [:520&!@H*](11)
+  68: [rms G521_rel ref [MIN] :521&!@H= nofit out analysis/rmsd_sugar_subunits_protfit.dat]
+	Target mask: [:521&!@H*](11)
+	Reference topology: PeOpgD_min04_TIP3P_oct10_v2.prmtop
+	Reference mask: [:521&!@H*](11)
+  69: [rms G521_self ref [MIN] :521&!@H= nomod out analysis/rmsd_sugar_subunits_self.dat]
+	Target mask: [:521&!@H*](11)
+	Reference topology: PeOpgD_min04_TIP3P_oct10_v2.prmtop
+	Reference mask: [:521&!@H*](11)
+  70: [rms G522_rel ref [MIN] :522&!@H= nofit out analysis/rmsd_sugar_subunits_protfit.dat]
+	Target mask: [:522&!@H*](11)
+	Reference topology: PeOpgD_min04_TIP3P_oct10_v2.prmtop
+	Reference mask: [:522&!@H*](11)
+  71: [rms G522_self ref [MIN] :522&!@H= nomod out analysis/rmsd_sugar_subunits_self.dat]
+	Target mask: [:522&!@H*](11)
+	Reference topology: PeOpgD_min04_TIP3P_oct10_v2.prmtop
+	Reference mask: [:522&!@H*](11)
+  72: [rms G523_rel ref [MIN] :523&!@H= nofit out analysis/rmsd_sugar_subunits_protfit.dat]
+	Target mask: [:523&!@H*](1)
+	Reference topology: PeOpgD_min04_TIP3P_oct10_v2.prmtop
+	Reference mask: [:523&!@H*](1)
+  73: [rms G523_self ref [MIN] :523&!@H= nomod out analysis/rmsd_sugar_subunits_self.dat]
+	Target mask: [:523&!@H*](1)
+Warning: Less than 3 atoms selected for best-fit RMSD. Cannot fully
+Warning:   populate the coordinate covariance matrix.
+Warning: Skipping.
+Warning: Setup incomplete for [rms]: Skipping
+  74: [rms G524_rel ref [MIN] :524&!@H= nofit out analysis/rmsd_sugar_subunits_protfit.dat]
+	Target mask: [:524&!@H*](11)
+	Reference topology: PeOpgD_min04_TIP3P_oct10_v2.prmtop
+	Reference mask: [:524&!@H*](11)
+  75: [rms G524_self ref [MIN] :524&!@H= nomod out analysis/rmsd_sugar_subunits_self.dat]
+	Target mask: [:524&!@H*](11)
+	Reference topology: PeOpgD_min04_TIP3P_oct10_v2.prmtop
+	Reference mask: [:524&!@H*](11)
+  76: [rms G525_rel ref [MIN] :525&!@H= nofit out analysis/rmsd_sugar_subunits_protfit.dat]
+	Target mask: [:525&!@H*](11)
+	Reference topology: PeOpgD_min04_TIP3P_oct10_v2.prmtop
+	Reference mask: [:525&!@H*](11)
+  77: [rms G525_self ref [MIN] :525&!@H= nomod out analysis/rmsd_sugar_subunits_self.dat]
+	Target mask: [:525&!@H*](11)
+	Reference topology: PeOpgD_min04_TIP3P_oct10_v2.prmtop
+	Reference mask: [:525&!@H*](11)
+  78: [rms G526_rel ref [MIN] :526&!@H= nofit out analysis/rmsd_sugar_subunits_protfit.dat]
+	Target mask: [:526&!@H*](11)
+	Reference topology: PeOpgD_min04_TIP3P_oct10_v2.prmtop
+	Reference mask: [:526&!@H*](11)
+  79: [rms G526_self ref [MIN] :526&!@H= nomod out analysis/rmsd_sugar_subunits_self.dat]
+	Target mask: [:526&!@H*](11)
+	Reference topology: PeOpgD_min04_TIP3P_oct10_v2.prmtop
+	Reference mask: [:526&!@H*](11)
+  80: [rms G527_rel ref [MIN] :527&!@H= nofit out analysis/rmsd_sugar_subunits_protfit.dat]
+	Target mask: [:527&!@H*](11)
+	Reference topology: PeOpgD_min04_TIP3P_oct10_v2.prmtop
+	Reference mask: [:527&!@H*](11)
+  81: [rms G527_self ref [MIN] :527&!@H= nomod out analysis/rmsd_sugar_subunits_self.dat]
+	Target mask: [:527&!@H*](11)
+	Reference topology: PeOpgD_min04_TIP3P_oct10_v2.prmtop
+	Reference mask: [:527&!@H*](11)
+  82: [rms G528_rel ref [MIN] :528&!@H= nofit out analysis/rmsd_sugar_subunits_protfit.dat]
+	Target mask: [:528&!@H*](11)
+	Reference topology: PeOpgD_min04_TIP3P_oct10_v2.prmtop
+	Reference mask: [:528&!@H*](11)
+  83: [rms G528_self ref [MIN] :528&!@H= nomod out analysis/rmsd_sugar_subunits_self.dat]
+	Target mask: [:528&!@H*](11)
+	Reference topology: PeOpgD_min04_TIP3P_oct10_v2.prmtop
+	Reference mask: [:528&!@H*](11)
+  84: [rms G529_rel ref [MIN] :529&!@H= nofit out analysis/rmsd_sugar_subunits_protfit.dat]
+	Target mask: [:529&!@H*](11)
+	Reference topology: PeOpgD_min04_TIP3P_oct10_v2.prmtop
+	Reference mask: [:529&!@H*](11)
+  85: [rms G529_self ref [MIN] :529&!@H= nomod out analysis/rmsd_sugar_subunits_self.dat]
+	Target mask: [:529&!@H*](11)
+	Reference topology: PeOpgD_min04_TIP3P_oct10_v2.prmtop
+	Reference mask: [:529&!@H*](11)
+----- heat01b_10to300_relay.nc (1-500, 1) -----
+ 0% 10% 
+----- npt01_300K_relay5.nc (1-500, 1) -----
+20% 30% 
+----- npt03_300K_relay_flat.nc (1-1000, 1) -----
+40% 50% 60% 
+----- npt04_300K_relay_distang.nc (1-1000, 1) -----
+70% 80% 90% 100% Complete.
+
+Read 3000 frames and processed 3000 frames.
+TIME: Avg. throughput= 197.7730 frames / second.
+
+ACTION OUTPUT:
+    ATOMICFLUCT: Calculating fluctuations for 3000 sets.
+    ATOMICFLUCT: Calculating fluctuations for 3000 sets.
+    ATOMICFLUCT: Calculating fluctuations for 3000 sets.
+    ATOMICFLUCT: Calculating fluctuations for 3000 sets.
+    ATOMICFLUCT: Calculating fluctuations for 3000 sets.
+    ATOMICFLUCT: Calculating fluctuations for 3000 sets.
+    RMSD: Per-residue: Writing data for 798 residues to analysis/rmsd_perres_vs_min_timeseries.dat
+TIME: Analyses took 0.0000 seconds.
+
+DATASETS (885 total):
+	ProtBB "ProtBB" (double, rms), size is 3000 (24.000 kB)
+	ProtHeavy "ProtHeavy" (double, rms), size is 3000 (24.000 kB)
+	Chain1_ProtFit "Chain1_ProtFit" (double, rms), size is 3000 (24.000 kB)
+	Chain2_ProtFit "Chain2_ProtFit" (double, rms), size is 3000 (24.000 kB)
+	Chain1_Self "Chain1_Self" (double, rms), size is 3000 (24.000 kB)
+	Chain2_Self "Chain2_Self" (double, rms), size is 3000 (24.000 kB)
+	ProtRMSF "ProtRMSF" (X-Y mesh), size is 493 (7.888 kB)
+	SugarRMSF "SugarRMSF" (X-Y mesh), size is 36 (0.576 kB)
+	StructuralRMSF "StructuralRMSF" (X-Y mesh), size is 798 (12.768 kB)
+	CrystalWaterRMSF "CrystalWaterRMSF" (X-Y mesh), size is 268 (4.288 kB)
+	CaRMSF "CaRMSF" (X-Y mesh), size is 1 (0.016 kB)
+	SodiumRMSF "SodiumRMSF" (X-Y mesh), size is 12 (0.192 kB)
+	PerResVsMin "PerResVsMin" (double, rms), size is 3000 (24.000 kB)
+	G494_rel "G494_rel" (double, rms), size is 3000 (24.000 kB)
+	G494_self "G494_self" (double, rms), size is 0
+	G495_rel "G495_rel" (double, rms), size is 3000 (24.000 kB)
+	G495_self "G495_self" (double, rms), size is 3000 (24.000 kB)
+	G496_rel "G496_rel" (double, rms), size is 3000 (24.000 kB)
+	G496_self "G496_self" (double, rms), size is 3000 (24.000 kB)
+	G497_rel "G497_rel" (double, rms), size is 3000 (24.000 kB)
+	G497_self "G497_self" (double, rms), size is 3000 (24.000 kB)
+	G498_rel "G498_rel" (double, rms), size is 3000 (24.000 kB)
+	G498_self "G498_self" (double, rms), size is 3000 (24.000 kB)
+	G499_rel "G499_rel" (double, rms), size is 3000 (24.000 kB)
+	G499_self "G499_self" (double, rms), size is 3000 (24.000 kB)
+	G500_rel "G500_rel" (double, rms), size is 3000 (24.000 kB)
+	G500_self "G500_self" (double, rms), size is 3000 (24.000 kB)
+	G501_rel "G501_rel" (double, rms), size is 3000 (24.000 kB)
+	G501_self "G501_self" (double, rms), size is 3000 (24.000 kB)
+	G502_rel "G502_rel" (double, rms), size is 3000 (24.000 kB)
+	G502_self "G502_self" (double, rms), size is 3000 (24.000 kB)
+	G503_rel "G503_rel" (double, rms), size is 3000 (24.000 kB)
+	G503_self "G503_self" (double, rms), size is 3000 (24.000 kB)
+	G504_rel "G504_rel" (double, rms), size is 3000 (24.000 kB)
+	G504_self "G504_self" (double, rms), size is 3000 (24.000 kB)
+	G505_rel "G505_rel" (double, rms), size is 3000 (24.000 kB)
+	G505_self "G505_self" (double, rms), size is 3000 (24.000 kB)
+	G506_rel "G506_rel" (double, rms), size is 3000 (24.000 kB)
+	G506_self "G506_self" (double, rms), size is 3000 (24.000 kB)
+	G507_rel "G507_rel" (double, rms), size is 3000 (24.000 kB)
+	G507_self "G507_self" (double, rms), size is 3000 (24.000 kB)
+	G508_rel "G508_rel" (double, rms), size is 3000 (24.000 kB)
+	G508_self "G508_self" (double, rms), size is 3000 (24.000 kB)
+	G509_rel "G509_rel" (double, rms), size is 3000 (24.000 kB)
+	G509_self "G509_self" (double, rms), size is 3000 (24.000 kB)
+	G510_rel "G510_rel" (double, rms), size is 3000 (24.000 kB)
+	G510_self "G510_self" (double, rms), size is 3000 (24.000 kB)
+	G511_rel "G511_rel" (double, rms), size is 3000 (24.000 kB)
+	G511_self "G511_self" (double, rms), size is 3000 (24.000 kB)
+	G512_rel "G512_rel" (double, rms), size is 3000 (24.000 kB)
+	G512_self "G512_self" (double, rms), size is 3000 (24.000 kB)
+	G513_rel "G513_rel" (double, rms), size is 3000 (24.000 kB)
+	G513_self "G513_self" (double, rms), size is 3000 (24.000 kB)
+	G514_rel "G514_rel" (double, rms), size is 3000 (24.000 kB)
+	G514_self "G514_self" (double, rms), size is 3000 (24.000 kB)
+	G515_rel "G515_rel" (double, rms), size is 3000 (24.000 kB)
+	G515_self "G515_self" (double, rms), size is 3000 (24.000 kB)
+	G516_rel "G516_rel" (double, rms), size is 3000 (24.000 kB)
+	G516_self "G516_self" (double, rms), size is 3000 (24.000 kB)
+	G517_rel "G517_rel" (double, rms), size is 3000 (24.000 kB)
+	G517_self "G517_self" (double, rms), size is 3000 (24.000 kB)
+	G518_rel "G518_rel" (double, rms), size is 3000 (24.000 kB)
+	G518_self "G518_self" (double, rms), size is 3000 (24.000 kB)
+	G519_rel "G519_rel" (double, rms), size is 3000 (24.000 kB)
+	G519_self "G519_self" (double, rms), size is 3000 (24.000 kB)
+	G520_rel "G520_rel" (double, rms), size is 3000 (24.000 kB)
+	G520_self "G520_self" (double, rms), size is 3000 (24.000 kB)
+	G521_rel "G521_rel" (double, rms), size is 3000 (24.000 kB)
+	G521_self "G521_self" (double, rms), size is 3000 (24.000 kB)
+	G522_rel "G522_rel" (double, rms), size is 3000 (24.000 kB)
+	G522_self "G522_self" (double, rms), size is 3000 (24.000 kB)
+	G523_rel "G523_rel" (double, rms), size is 3000 (24.000 kB)
+	G523_self "G523_self" (double, rms), size is 0
+	G524_rel "G524_rel" (double, rms), size is 3000 (24.000 kB)
+	G524_self "G524_self" (double, rms), size is 3000 (24.000 kB)
+	G525_rel "G525_rel" (double, rms), size is 3000 (24.000 kB)
+	G525_self "G525_self" (double, rms), size is 3000 (24.000 kB)
+	G526_rel "G526_rel" (double, rms), size is 3000 (24.000 kB)
+	G526_self "G526_self" (double, rms), size is 3000 (24.000 kB)
+	G527_rel "G527_rel" (double, rms), size is 3000 (24.000 kB)
+	G527_self "G527_self" (double, rms), size is 3000 (24.000 kB)
+	G528_rel "G528_rel" (double, rms), size is 3000 (24.000 kB)
+	G528_self "G528_self" (double, rms), size is 3000 (24.000 kB)
+	G529_rel "G529_rel" (double, rms), size is 3000 (24.000 kB)
+	G529_self "G529_self" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:1 "SER:1" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:2 "LEU:2" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:3 "PHE:3" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:4 "GLU:4" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:5 "VAL:5" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:6 "ILE:6" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:7 "SER:7" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:8 "ALA:8" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:9 "ARG:9" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:10 "ALA:10" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:11 "LYS:11" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:12 "LYS:12" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:13 "LEU:13" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:14 "ALA:14" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:15 "GLU:15" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:16 "GLN:16" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:17 "GLU:17" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:18 "TYR:18" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:19 "VAL:19" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:20 "ALA:20" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:21 "PRO:21" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:22 "LYS:22" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:23 "ASN:23" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:24 "ILE:24" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:25 "GLU:25" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:26 "LEU:26" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:27 "ASP:27" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:28 "ALA:28" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:29 "LEU:29" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:30 "ASN:30" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:31 "ASN:31" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:32 "ILE:32" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:33 "ASP:33" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:34 "TYR:34" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:35 "GLN:35" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:36 "ASP:36" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:37 "TYR:37" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:38 "ARG:38" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:39 "SER:39" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:40 "ILE:40" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:41 "ARG:41" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:42 "PHE:42" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:43 "LYS:43" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:44 "LYS:44" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:45 "ASP:45" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:46 "LYS:46" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:47 "SER:47" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:48 "VAL:48" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:49 "TRP:49" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:50 "LYS:50" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:51 "ASP:51" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:52 "GLU:52" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:53 "GLY:53" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:54 "LEU:54" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:55 "TYR:55" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:56 "GLU:56" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:57 "LEU:57" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:58 "GLN:58" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:59 "LEU:59" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:60 "PHE:60" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:61 "HID:61" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:62 "PRO:62" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:63 "GLY:63" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:64 "PHE:64" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:65 "LEU:65" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:66 "TYR:66" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:67 "LYS:67" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:68 "THR:68" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:69 "PRO:69" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:70 "VAL:70" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:71 "THR:71" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:72 "ILE:72" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:73 "ASN:73" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:74 "THR:74" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:75 "VAL:75" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:76 "GLU:76" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:77 "GLY:77" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:78 "ASP:78" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:79 "SER:79" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:80 "LYS:80" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:81 "ARG:81" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:82 "ASN:82" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:83 "ARG:83" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:84 "LEU:84" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:85 "PRO:85" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:86 "PHE:86" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:87 "SER:87" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:88 "THR:88" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:89 "ASP:89" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:90 "PHE:90" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:91 "TYR:91" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:92 "GLN:92" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:93 "TYR:93" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:94 "ASP:94" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:95 "ASP:95" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:96 "THR:96" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:97 "ALA:97" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:98 "ALA:98" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:99 "PRO:99" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:100 "LEU:100" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:101 "LYS:101" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:102 "ASP:102" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:103 "GLU:103" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:104 "ILE:104" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:105 "ALA:105" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:106 "LYS:106" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:107 "GLY:107" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:108 "VAL:108" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:109 "GLU:109" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:110 "GLY:110" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:111 "THR:111" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:112 "GLN:112" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:113 "LEU:113" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:114 "GLY:114" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:115 "HIE:115" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:116 "ALA:116" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:117 "GLY:117" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:118 "PHE:118" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:119 "ARG:119" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:120 "VAL:120" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:121 "HID:121" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:122 "TYR:122" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:123 "PRO:123" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:124 "LEU:124" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:125 "ASN:125" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:126 "THR:126" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:127 "ASN:127" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:128 "GLU:128" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:129 "TYR:129" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:130 "LYS:130" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:131 "ASP:131" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:132 "GLU:132" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:133 "VAL:133" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:134 "MET:134" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:135 "VAL:135" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:136 "PHE:136" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:137 "GLN:137" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:138 "GLY:138" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:139 "ALA:139" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:140 "SER:140" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:141 "TYR:141" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:142 "PHE:142" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:143 "ARG:143" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:144 "VAL:144" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:145 "VAL:145" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:146 "GLY:146" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:147 "PRO:147" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:148 "ASN:148" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:149 "GLN:149" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:150 "VAL:150" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:151 "TYR:151" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:152 "GLY:152" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:153 "LEU:153" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:154 "SER:154" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:155 "ALA:155" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:156 "ARG:156" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:157 "GLY:157" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:158 "LEU:158" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:159 "ALA:159" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:160 "ILE:160" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:161 "ASP:161" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:162 "THR:162" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:163 "ALA:163" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:164 "GLU:164" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:165 "THR:165" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:166 "SER:166" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:167 "GLY:167" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:168 "GLU:168" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:169 "GLU:169" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:170 "PHE:170" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:171 "PRO:171" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:172 "THR:172" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:173 "PHE:173" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:174 "LYS:174" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:175 "GLU:175" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:176 "PHE:176" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:177 "TRP:177" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:178 "LEU:178" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:179 "VAL:179" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:180 "LYS:180" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:181 "PRO:181" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:182 "LYS:182" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:183 "ALA:183" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:184 "GLU:184" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:185 "GLN:185" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:186 "THR:186" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:187 "ASN:187" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:188 "ILE:188" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:189 "THR:189" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:190 "ILE:190" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:191 "PHE:191" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:192 "ALA:192" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:193 "LEU:193" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:194 "LEU:194" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:195 "ASP:195" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:196 "SER:196" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:197 "PRO:197" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:198 "SER:198" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:199 "VAL:199" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:200 "SER:200" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:201 "GLY:201" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:202 "ALA:202" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:203 "TYR:203" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:204 "LYS:204" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:205 "PHE:205" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:206 "ASN:206" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:207 "ILE:207" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:208 "ASP:208" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:209 "PRO:209" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:210 "THR:210" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:211 "THR:211" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:212 "ASN:212" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:213 "MET:213" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:214 "LEU:214" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:215 "VAL:215" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:216 "ASP:216" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:217 "VAL:217" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:218 "ASP:218" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:219 "MET:219" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:220 "GLN:220" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:221 "ILE:221" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:222 "PHE:222" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:223 "ALA:223" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:224 "ARG:224" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:225 "LYS:225" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:226 "ASP:226" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:227 "ILE:227" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:228 "ILE:228" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:229 "LYS:229" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:230 "LEU:230" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:231 "GLY:231" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:232 "VAL:232" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:233 "ALA:233" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:234 "PRO:234" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:235 "LEU:235" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:236 "THR:236" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:237 "SER:237" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:238 "MET:238" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:239 "PHE:239" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:240 "TYR:240" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:241 "HIE:241" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:242 "GLY:242" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:243 "GLU:243" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:244 "ASN:244" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:245 "SER:245" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:246 "THR:246" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:247 "LYS:247" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:248 "PHE:248" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:249 "PHE:249" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:250 "ASP:250" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:251 "ASP:251" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:252 "TYR:252" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:253 "ARG:253" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:254 "PRO:254" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:255 "GLU:255" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:256 "VAL:256" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:257 "HIE:257" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:258 "ASP:258" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:259 "SER:259" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:260 "ASP:260" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:261 "GLY:261" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:262 "LEU:262" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:263 "LEU:263" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:264 "THR:264" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:265 "GLN:265" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:266 "SER:266" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:267 "ALA:267" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:268 "ASP:268" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:269 "ASP:269" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:270 "LYS:270" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:271 "TRP:271" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:272 "VAL:272" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:273 "TRP:273" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:274 "ARG:274" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:275 "PRO:275" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:276 "LEU:276" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:277 "ASN:277" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:278 "ASN:278" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:279 "PRO:279" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:280 "THR:280" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:281 "GLN:281" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:282 "LEU:282" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:283 "SER:283" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:284 "VAL:284" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:285 "THR:285" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:286 "SER:286" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:287 "PHE:287" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:288 "SER:288" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:289 "TYR:289" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:290 "ASN:290" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:291 "ASN:291" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:292 "PRO:292" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:293 "LYS:293" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:294 "GLY:294" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:295 "PHE:295" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:296 "GLY:296" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:297 "LEU:297" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:298 "ALA:298" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:299 "GLN:299" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:300 "ARG:300" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:301 "ASP:301" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:302 "ARG:302" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:303 "ASP:303" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:304 "PHE:304" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:305 "ASN:305" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:306 "ASN:306" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:307 "TYR:307" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:308 "LEU:308" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:309 "ASP:309" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:310 "THR:310" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:311 "GLU:311" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:312 "ALA:312" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:313 "HID:313" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:314 "TYR:314" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:315 "HIE:315" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:316 "ASN:316" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:317 "ARG:317" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:318 "PRO:318" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:319 "SER:319" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:320 "LEU:320" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:321 "TRP:321" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:322 "ILE:322" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:323 "GLU:323" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:324 "PRO:324" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:325 "GLN:325" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:326 "GLY:326" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:327 "GLU:327" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:328 "TRP:328" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:329 "GLY:329" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:330 "ASN:330" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:331 "GLY:331" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:332 "ARG:332" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:333 "VAL:333" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:334 "GLU:334" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:335 "LEU:335" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:336 "VAL:336" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:337 "GLU:337" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:338 "ILE:338" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:339 "PRO:339" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:340 "THR:340" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:341 "ASP:341" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:342 "THR:342" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:343 "GLU:343" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:344 "THR:344" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:345 "ASN:345" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:346 "ASH:346" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:347 "ASN:347" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:348 "ILE:348" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:349 "VAL:349" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:350 "SER:350" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:351 "TYR:351" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:352 "TRP:352" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:353 "VAL:353" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:354 "PRO:354" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:355 "GLU:355" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:356 "LYS:356" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:357 "PRO:357" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:358 "MET:358" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:359 "LYS:359" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:360 "THR:360" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:361 "GLY:361" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:362 "ASP:362" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:363 "SER:363" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:364 "LEU:364" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:365 "LYS:365" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:366 "LEU:366" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:367 "SER:367" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:368 "TYR:368" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:369 "LYS:369" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:370 "MET:370" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:371 "SER:371" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:372 "THR:372" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:373 "PHE:373" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:374 "ASN:374" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:375 "ALA:375" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:376 "HID:376" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:377 "LEU:377" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:378 "THR:378" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:379 "GLN:379" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:380 "HIE:380" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:381 "GLU:381" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:382 "LYS:382" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:383 "ALA:383" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:384 "ARG:384" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:385 "VAL:385" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:386 "THR:386" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:387 "ARG:387" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:388 "THR:388" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:389 "ARG:389" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:390 "ILE:390" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:391 "GLY:391" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:392 "SER:392" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:393 "ALA:393" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:394 "ALA:394" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:395 "LEU:395" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:396 "PRO:396" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:397 "GLY:397" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:398 "GLU:398" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:399 "ASP:399" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:400 "ASN:400" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:401 "PRO:401" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:402 "PRO:402" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:403 "PRO:403" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:404 "GLN:404" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:405 "SER:405" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:406 "HIE:406" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:407 "ARG:407" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:408 "GLN:408" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:409 "PHE:409" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:410 "THR:410" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:411 "VAL:411" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:412 "ASP:412" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:413 "PHE:413" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:414 "ALA:414" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:415 "GLY:415" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:416 "PRO:416" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:417 "ASP:417" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:418 "LEU:418" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:419 "ASN:419" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:420 "ASN:420" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:421 "LEU:421" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:422 "SER:422" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:423 "GLU:423" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:424 "LYS:424" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:425 "LEU:425" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:426 "THR:426" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:427 "LEU:427" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:428 "ASN:428" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:429 "PRO:429" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:430 "ASP:430" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:431 "ILE:431" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:432 "GLN:432" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:433 "LEU:433" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:434 "THR:434" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:435 "ALA:435" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:436 "GLY:436" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:437 "GLU:437" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:438 "VAL:438" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:439 "ARG:439" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:440 "ASP:440" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:441 "VAL:441" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:442 "THR:442" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:443 "VAL:443" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:444 "GLN:444" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:445 "LYS:445" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:446 "LEU:446" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:447 "PRO:447" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:448 "ASN:448" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:449 "SER:449" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:450 "LEU:450" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:451 "GLY:451" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:452 "TRP:452" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:453 "ARG:453" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:454 "VAL:454" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:455 "ALA:455" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:456 "PHE:456" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:457 "LYS:457" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:458 "ILE:458" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:459 "ALA:459" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:460 "PRO:460" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:461 "GLN:461" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:462 "ASP:462" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:463 "ASP:463" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:464 "GLN:464" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:465 "PRO:465" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:466 "VAL:466" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:467 "ASP:467" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:468 "MET:468" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:469 "ARG:469" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:470 "LEU:470" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:471 "SER:471" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:472 "LEU:472" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:473 "LYS:473" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:474 "LEU:474" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:475 "ARG:475" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:476 "ASP:476" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:477 "LYS:477" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:478 "GLU:478" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:479 "ILE:479" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:480 "SER:480" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:481 "GLU:481" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:482 "VAL:482" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:483 "TRP:483" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:484 "SER:484" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:485 "TYR:485" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:486 "VAL:486" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:487 "TRP:487" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:488 "TYR:488" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:489 "PRO:489" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:490 "ASN:490" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:491 "ASP:491" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:492 "ILE:492" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:493 "LYS:493" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:494 "ROH:494" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:495 "2GB:495" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:496 "2GB:496" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:497 "2GB:497" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:498 "2GB:498" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:499 "2GB:499" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:500 "2GB:500" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:501 "2GB:501" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:502 "2GB:502" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:503 "2GB:503" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:504 "2GB:504" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:505 "2GB:505" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:506 "2GB:506" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:507 "2GB:507" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:508 "2GB:508" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:509 "2GB:509" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:510 "2GB:510" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:511 "2GB:511" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:512 "2GB:512" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:513 "2GB:513" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:514 "2GB:514" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:515 "2GB:515" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:516 "2GB:516" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:517 "2GB:517" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:518 "2GB:518" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:519 "2GB:519" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:520 "2GB:520" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:521 "2GB:521" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:522 "0GB:522" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:523 "ROH:523" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:524 "2GB:524" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:525 "2GB:525" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:526 "2GB:526" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:527 "2GB:527" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:528 "2GB:528" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:529 "0GB:529" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:530 "CA:530" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:531 "WAT:531" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:532 "WAT:532" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:533 "WAT:533" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:534 "WAT:534" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:535 "WAT:535" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:536 "WAT:536" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:537 "WAT:537" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:538 "WAT:538" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:539 "WAT:539" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:540 "WAT:540" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:541 "WAT:541" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:542 "WAT:542" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:543 "WAT:543" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:544 "WAT:544" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:545 "WAT:545" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:546 "WAT:546" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:547 "WAT:547" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:548 "WAT:548" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:549 "WAT:549" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:550 "WAT:550" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:551 "WAT:551" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:552 "WAT:552" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:553 "WAT:553" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:554 "WAT:554" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:555 "WAT:555" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:556 "WAT:556" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:557 "WAT:557" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:558 "WAT:558" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:559 "WAT:559" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:560 "WAT:560" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:561 "WAT:561" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:562 "WAT:562" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:563 "WAT:563" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:564 "WAT:564" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:565 "WAT:565" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:566 "WAT:566" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:567 "WAT:567" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:568 "WAT:568" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:569 "WAT:569" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:570 "WAT:570" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:571 "WAT:571" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:572 "WAT:572" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:573 "WAT:573" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:574 "WAT:574" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:575 "WAT:575" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:576 "WAT:576" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:577 "WAT:577" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:578 "WAT:578" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:579 "WAT:579" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:580 "WAT:580" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:581 "WAT:581" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:582 "WAT:582" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:583 "WAT:583" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:584 "WAT:584" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:585 "WAT:585" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:586 "WAT:586" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:587 "WAT:587" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:588 "WAT:588" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:589 "WAT:589" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:590 "WAT:590" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:591 "WAT:591" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:592 "WAT:592" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:593 "WAT:593" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:594 "WAT:594" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:595 "WAT:595" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:596 "WAT:596" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:597 "WAT:597" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:598 "WAT:598" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:599 "WAT:599" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:600 "WAT:600" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:601 "WAT:601" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:602 "WAT:602" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:603 "WAT:603" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:604 "WAT:604" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:605 "WAT:605" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:606 "WAT:606" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:607 "WAT:607" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:608 "WAT:608" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:609 "WAT:609" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:610 "WAT:610" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:611 "WAT:611" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:612 "WAT:612" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:613 "WAT:613" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:614 "WAT:614" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:615 "WAT:615" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:616 "WAT:616" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:617 "WAT:617" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:618 "WAT:618" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:619 "WAT:619" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:620 "WAT:620" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:621 "WAT:621" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:622 "WAT:622" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:623 "WAT:623" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:624 "WAT:624" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:625 "WAT:625" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:626 "WAT:626" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:627 "WAT:627" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:628 "WAT:628" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:629 "WAT:629" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:630 "WAT:630" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:631 "WAT:631" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:632 "WAT:632" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:633 "WAT:633" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:634 "WAT:634" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:635 "WAT:635" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:636 "WAT:636" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:637 "WAT:637" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:638 "WAT:638" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:639 "WAT:639" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:640 "WAT:640" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:641 "WAT:641" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:642 "WAT:642" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:643 "WAT:643" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:644 "WAT:644" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:645 "WAT:645" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:646 "WAT:646" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:647 "WAT:647" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:648 "WAT:648" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:649 "WAT:649" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:650 "WAT:650" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:651 "WAT:651" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:652 "WAT:652" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:653 "WAT:653" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:654 "WAT:654" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:655 "WAT:655" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:656 "WAT:656" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:657 "WAT:657" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:658 "WAT:658" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:659 "WAT:659" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:660 "WAT:660" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:661 "WAT:661" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:662 "WAT:662" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:663 "WAT:663" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:664 "WAT:664" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:665 "WAT:665" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:666 "WAT:666" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:667 "WAT:667" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:668 "WAT:668" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:669 "WAT:669" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:670 "WAT:670" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:671 "WAT:671" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:672 "WAT:672" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:673 "WAT:673" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:674 "WAT:674" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:675 "WAT:675" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:676 "WAT:676" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:677 "WAT:677" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:678 "WAT:678" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:679 "WAT:679" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:680 "WAT:680" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:681 "WAT:681" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:682 "WAT:682" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:683 "WAT:683" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:684 "WAT:684" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:685 "WAT:685" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:686 "WAT:686" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:687 "WAT:687" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:688 "WAT:688" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:689 "WAT:689" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:690 "WAT:690" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:691 "WAT:691" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:692 "WAT:692" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:693 "WAT:693" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:694 "WAT:694" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:695 "WAT:695" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:696 "WAT:696" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:697 "WAT:697" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:698 "WAT:698" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:699 "WAT:699" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:700 "WAT:700" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:701 "WAT:701" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:702 "WAT:702" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:703 "WAT:703" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:704 "WAT:704" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:705 "WAT:705" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:706 "WAT:706" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:707 "WAT:707" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:708 "WAT:708" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:709 "WAT:709" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:710 "WAT:710" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:711 "WAT:711" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:712 "WAT:712" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:713 "WAT:713" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:714 "WAT:714" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:715 "WAT:715" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:716 "WAT:716" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:717 "WAT:717" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:718 "WAT:718" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:719 "WAT:719" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:720 "WAT:720" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:721 "WAT:721" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:722 "WAT:722" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:723 "WAT:723" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:724 "WAT:724" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:725 "WAT:725" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:726 "WAT:726" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:727 "WAT:727" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:728 "WAT:728" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:729 "WAT:729" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:730 "WAT:730" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:731 "WAT:731" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:732 "WAT:732" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:733 "WAT:733" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:734 "WAT:734" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:735 "WAT:735" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:736 "WAT:736" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:737 "WAT:737" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:738 "WAT:738" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:739 "WAT:739" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:740 "WAT:740" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:741 "WAT:741" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:742 "WAT:742" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:743 "WAT:743" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:744 "WAT:744" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:745 "WAT:745" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:746 "WAT:746" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:747 "WAT:747" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:748 "WAT:748" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:749 "WAT:749" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:750 "WAT:750" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:751 "WAT:751" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:752 "WAT:752" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:753 "WAT:753" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:754 "WAT:754" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:755 "WAT:755" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:756 "WAT:756" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:757 "WAT:757" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:758 "WAT:758" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:759 "WAT:759" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:760 "WAT:760" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:761 "WAT:761" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:762 "WAT:762" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:763 "WAT:763" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:764 "WAT:764" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:765 "WAT:765" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:766 "WAT:766" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:767 "WAT:767" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:768 "WAT:768" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:769 "WAT:769" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:770 "WAT:770" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:771 "WAT:771" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:772 "WAT:772" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:773 "WAT:773" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:774 "WAT:774" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:775 "WAT:775" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:776 "WAT:776" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:777 "WAT:777" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:778 "WAT:778" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:779 "WAT:779" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:780 "WAT:780" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:781 "WAT:781" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:782 "WAT:782" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:783 "WAT:783" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:784 "WAT:784" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:785 "WAT:785" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:786 "WAT:786" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:787 "WAT:787" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:788 "WAT:788" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:789 "WAT:789" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:790 "WAT:790" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:791 "WAT:791" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:792 "WAT:792" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:793 "WAT:793" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:794 "WAT:794" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:795 "WAT:795" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:796 "WAT:796" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:797 "WAT:797" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[res]:798 "WAT:798" (double, rms), size is 3000 (24.000 kB)
+	PerResVsMin[Avg] "PerResVsMin[Avg]" (X-Y mesh), size is 798 (12.768 kB)
+	PerResVsMin[Stdev] "PerResVsMin[Stdev]" (X-Y mesh), size is 798 (12.768 kB)
+    Total data set memory usage is at least 21.051 MB
+
+DATAFILES (14 total):
+  rmsd_protein_backbone_vs_min.dat (Standard Data File):  ProtBB
+  rmsd_protein_heavy_vs_min.dat (Standard Data File):  ProtHeavy
+  rmsd_glucan_chains_protfit.dat (Standard Data File):  Chain1_ProtFit Chain2_ProtFit
+  rmsd_glucan_chains_self.dat (Standard Data File):  Chain1_Self Chain2_Self
+  rmsf_protein_heavy_byres.dat (Standard Data File):  ProtRMSF
+  rmsf_sugars_heavy_byres.dat (Standard Data File):  SugarRMSF
+  rmsf_structural_model_1-798_byres.dat (Standard Data File):  StructuralRMSF
+  rmsf_crystal_waters_O_byres.dat (Standard Data File):  CrystalWaterRMSF
+  rmsf_Ca.dat (Standard Data File):  CaRMSF
+  rmsf_Na.dat (Standard Data File):  SodiumRMSF
+  rmsd_perres_vs_min_timeseries.dat (Standard Data File):  SER:1 LEU:2 PHE:3 GLU:4 ... WAT:795 WAT:796 WAT:797 WAT:798
+  rmsd_perres_vs_min_average.dat (Standard Data File):  PerResVsMin[Avg] PerResVsMin[Stdev]
+  rmsd_sugar_subunits_protfit.dat (Standard Data File):  G494_rel G495_rel G496_rel G497_rel ... G526_rel G527_rel G528_rel G529_rel
+  rmsd_sugar_subunits_self.dat (Standard Data File):  G494_self G495_self G496_self G497_self ... G526_self G527_self G528_self G529_self
+Warning: Set 'G494_self' contains no data.
+Warning: Set 'G523_self' contains no data.
+
+RUN TIMING:
+TIME:		Init               : 0.0001 s (  0.00%)
+TIME:		Trajectory Process : 15.1689 s ( 92.13%)
+TIME:		Action Post        : 0.0163 s (  0.10%)
+TIME:		Analysis           : 0.0000 s (  0.00%)
+TIME:		Data File Write    : 1.2792 s (  7.77%)
+TIME:		Other              : 0.0005 s (  0.00%)
+TIME:	Run Total 16.4651 s
+---------- RUN END ---------------------------------------------------
+TIME: Total execution time: 16.6139 seconds.
+--------------------------------------------------------------------------------
+To cite CPPTRAJ use:
+Daniel R. Roe and Thomas E. Cheatham, III, "PTRAJ and CPPTRAJ: Software for
+  Processing and Analysis of Molecular Dynamics Trajectory Data". J. Chem.
+  Theory Comput., 2013, 9 (7), pp 3084-3095.
+

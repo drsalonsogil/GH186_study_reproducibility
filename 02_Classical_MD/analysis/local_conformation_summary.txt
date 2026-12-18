@@ -1,0 +1,375 @@
+====================================================================================================
+LOCAL GLUCAN CONFORMATION ANALYSIS
+====================================================================================================
+
+====================================================================================================
+RING RMSD relative to protein
+====================================================================================================
+
+R498_rel
+  HEAT01b  mean= 0.079  std= 0.032  min= 0.015  max= 0.181  final= 0.133
+  NPT01    mean= 0.245  std= 0.064  min= 0.086  max= 0.417  final= 0.268
+  NPT03    mean= 0.617  std= 0.163  min= 0.084  max= 1.066  final= 0.837
+  NPT04    mean= 0.705  std= 0.175  min= 0.176  max= 1.240  final= 0.472
+
+R499_rel
+  HEAT01b  mean= 0.084  std= 0.034  min= 0.018  max= 0.203  final= 0.109
+  NPT01    mean= 0.311  std= 0.082  min= 0.091  max= 0.498  final= 0.428
+  NPT03    mean= 0.662  std= 0.195  min= 0.169  max= 1.270  final= 0.979
+  NPT04    mean= 0.719  std= 0.207  min= 0.180  max= 1.335  final= 0.635
+
+R500_rel
+  HEAT01b  mean= 0.085  std= 0.039  min= 0.012  max= 0.227  final= 0.114
+  NPT01    mean= 0.255  std= 0.069  min= 0.093  max= 0.446  final= 0.424
+  NPT03    mean= 0.772  std= 0.289  min= 0.116  max= 1.592  final= 1.369
+  NPT04    mean= 1.103  std= 0.220  min= 0.407  max= 1.839  final= 0.757
+
+R501_rel
+  HEAT01b  mean= 0.082  std= 0.035  min= 0.012  max= 0.194  final= 0.146
+  NPT01    mean= 0.274  std= 0.068  min= 0.092  max= 0.475  final= 0.428
+  NPT03    mean= 0.486  std= 0.177  min= 0.095  max= 1.052  final= 0.541
+  NPT04    mean= 0.604  std= 0.181  min= 0.133  max= 1.291  final= 0.412
+
+R502_rel
+  HEAT01b  mean= 0.078  std= 0.034  min= 0.012  max= 0.225  final= 0.096
+  NPT01    mean= 0.279  std= 0.076  min= 0.053  max= 0.518  final= 0.300
+  NPT03    mean= 0.632  std= 0.189  min= 0.100  max= 1.260  final= 0.887
+  NPT04    mean= 0.725  std= 0.195  min= 0.199  max= 1.285  final= 0.543
+
+R503_rel
+  HEAT01b  mean= 0.081  std= 0.036  min= 0.012  max= 0.217  final= 0.154
+  NPT01    mean= 0.213  std= 0.066  min= 0.070  max= 0.386  final= 0.321
+  NPT03    mean= 0.620  std= 0.221  min= 0.125  max= 1.397  final= 0.813
+  NPT04    mean= 0.791  std= 0.207  min= 0.179  max= 1.702  final= 0.702
+
+====================================================================================================
+RING self-fit RMSD
+====================================================================================================
+
+R498_self
+  HEAT01b  mean= 0.032  std= 0.014  min= 0.005  max= 0.072  final= 0.046
+  NPT01    mean= 0.048  std= 0.013  min= 0.021  max= 0.103  final= 0.037
+  NPT03    mean= 0.063  std= 0.020  min= 0.019  max= 0.137  final= 0.078
+  NPT04    mean= 0.069  std= 0.019  min= 0.021  max= 0.143  final= 0.085
+
+R499_self
+  HEAT01b  mean= 0.033  std= 0.014  min= 0.006  max= 0.090  final= 0.042
+  NPT01    mean= 0.056  std= 0.015  min= 0.024  max= 0.103  final= 0.064
+  NPT03    mean= 0.077  std= 0.025  min= 0.015  max= 0.180  final= 0.062
+  NPT04    mean= 0.081  std= 0.027  min= 0.022  max= 0.172  final= 0.067
+
+R500_self
+  HEAT01b  mean= 0.033  std= 0.014  min= 0.004  max= 0.098  final= 0.037
+  NPT01    mean= 0.051  std= 0.014  min= 0.019  max= 0.093  final= 0.034
+  NPT03    mean= 0.067  std= 0.019  min= 0.024  max= 0.135  final= 0.076
+  NPT04    mean= 0.061  std= 0.018  min= 0.016  max= 0.145  final= 0.068
+
+R501_self
+  HEAT01b  mean= 0.032  std= 0.013  min= 0.006  max= 0.080  final= 0.036
+  NPT01    mean= 0.047  std= 0.012  min= 0.020  max= 0.082  final= 0.058
+  NPT03    mean= 0.061  std= 0.017  min= 0.017  max= 0.154  final= 0.072
+  NPT04    mean= 0.062  std= 0.018  min= 0.023  max= 0.135  final= 0.086
+
+R502_self
+  HEAT01b  mean= 0.035  std= 0.016  min= 0.006  max= 0.084  final= 0.058
+  NPT01    mean= 0.064  std= 0.022  min= 0.024  max= 0.162  final= 0.037
+  NPT03    mean= 0.079  std= 0.033  min= 0.022  max= 0.223  final= 0.072
+  NPT04    mean= 0.077  std= 0.031  min= 0.023  max= 0.221  final= 0.139
+
+R503_self
+  HEAT01b  mean= 0.033  std= 0.014  min= 0.005  max= 0.079  final= 0.060
+  NPT01    mean= 0.055  std= 0.015  min= 0.017  max= 0.099  final= 0.081
+  NPT03    mean= 0.057  std= 0.018  min= 0.019  max= 0.188  final= 0.077
+  NPT04    mean= 0.058  std= 0.017  min= 0.024  max= 0.120  final= 0.057
+
+====================================================================================================
+GLYCOSIDIC PHI / PSI
+====================================================================================================
+
+phi_498_499
+  HEAT01b  circ.mean=  -78.51 deg   circ.sd=   3.64 deg
+  NPT01    circ.mean=  -79.55 deg   circ.sd=   4.75 deg
+  NPT03    circ.mean=  -72.97 deg   circ.sd=   7.05 deg
+  NPT04    circ.mean=  -72.84 deg   circ.sd=   6.38 deg
+
+psi_498_499
+  HEAT01b  circ.mean=  141.21 deg   circ.sd=   3.21 deg
+  NPT01    circ.mean=  140.02 deg   circ.sd=   4.40 deg
+  NPT03    circ.mean=  136.05 deg   circ.sd=   6.74 deg
+  NPT04    circ.mean=  131.85 deg   circ.sd=   6.13 deg
+
+phi_499_500
+  HEAT01b  circ.mean=  -74.80 deg   circ.sd=   3.27 deg
+  NPT01    circ.mean=  -75.82 deg   circ.sd=   4.29 deg
+  NPT03    circ.mean=  -71.57 deg   circ.sd=   6.69 deg
+  NPT04    circ.mean=  -70.02 deg   circ.sd=   6.46 deg
+
+psi_499_500
+  HEAT01b  circ.mean=  132.80 deg   circ.sd=   3.09 deg
+  NPT01    circ.mean=  132.68 deg   circ.sd=   4.47 deg
+  NPT03    circ.mean=  137.18 deg   circ.sd=   7.54 deg
+  NPT04    circ.mean=  142.31 deg   circ.sd=   7.03 deg
+
+phi_500_501
+  HEAT01b  circ.mean= -119.59 deg   circ.sd=   3.57 deg
+  NPT01    circ.mean= -120.63 deg   circ.sd=   5.36 deg
+  NPT03    circ.mean= -114.10 deg   circ.sd=   6.89 deg
+  NPT04    circ.mean= -112.15 deg   circ.sd=   7.12 deg
+
+psi_500_501
+  HEAT01b  circ.mean=   76.36 deg   circ.sd=   3.23 deg
+  NPT01    circ.mean=   76.62 deg   circ.sd=   5.00 deg
+  NPT03    circ.mean=   75.95 deg   circ.sd=   6.02 deg
+  NPT04    circ.mean=   76.09 deg   circ.sd=   6.51 deg
+
+phi_501_502
+  HEAT01b  circ.mean= -165.10 deg   circ.sd=   3.32 deg
+  NPT01    circ.mean= -163.84 deg   circ.sd=   4.70 deg
+  NPT03    circ.mean= -161.79 deg   circ.sd=   6.56 deg
+  NPT04    circ.mean= -159.17 deg   circ.sd=   6.77 deg
+
+psi_501_502
+  HEAT01b  circ.mean=  105.02 deg   circ.sd=   3.48 deg
+  NPT01    circ.mean=  103.35 deg   circ.sd=   5.02 deg
+  NPT03    circ.mean=  104.83 deg   circ.sd=   6.64 deg
+  NPT04    circ.mean=  102.32 deg   circ.sd=   6.51 deg
+
+phi_502_503
+  HEAT01b  circ.mean=  -94.85 deg   circ.sd=   3.75 deg
+  NPT01    circ.mean=  -96.66 deg   circ.sd=   5.21 deg
+  NPT03    circ.mean=  -94.36 deg   circ.sd=   6.51 deg
+  NPT04    circ.mean=  -92.29 deg   circ.sd=   6.88 deg
+
+psi_502_503
+  HEAT01b  circ.mean=   86.19 deg   circ.sd=   3.48 deg
+  NPT01    circ.mean=   85.21 deg   circ.sd=   4.81 deg
+  NPT03    circ.mean=   85.19 deg   circ.sd=   6.91 deg
+  NPT04    circ.mean=   84.03 deg   circ.sd=   7.30 deg
+
+====================================================================================================
+C5-C6 / O6 ROTAMERS
+====================================================================================================
+
+omega6_498
+  HEAT01b  mean=  -71.79 sd=   4.22   (-120..0)=100.0%  (0..120)=  0.0%  trans=  0.0%
+  NPT01    mean=  -70.05 sd=   5.80   (-120..0)=100.0%  (0..120)=  0.0%  trans=  0.0%
+  NPT03    mean=  -69.96 sd=   7.79   (-120..0)=100.0%  (0..120)=  0.0%  trans=  0.0%
+  NPT04    mean=  -67.08 sd=   7.76   (-120..0)=100.0%  (0..120)=  0.0%  trans=  0.0%
+
+omega6_499
+  HEAT01b  mean=   64.36 sd=   6.30   (-120..0)=  0.0%  (0..120)=100.0%  trans=  0.0%
+  NPT01    mean=   59.84 sd=  11.11   (-120..0)=  0.0%  (0..120)=100.0%  trans=  0.0%
+  NPT03    mean= -109.33 sd=  82.65   (-120..0)= 51.5%  (0..120)=  8.8%  trans= 39.7%
+  NPT04    mean=  -67.74 sd=  11.41   (-120..0)=100.0%  (0..120)=  0.0%  trans=  0.0%
+
+omega6_500
+  HEAT01b  mean=   56.64 sd=   6.77   (-120..0)=  0.0%  (0..120)=100.0%  trans=  0.0%
+  NPT01    mean=   63.94 sd=   9.37   (-120..0)=  0.0%  (0..120)=100.0%  trans=  0.0%
+  NPT03    mean=   68.30 sd=  16.39   (-120..0)=  0.0%  (0..120)= 98.6%  trans=  1.4%
+  NPT04    mean=  -46.01 sd=  37.16   (-120..0)= 87.8%  (0..120)= 12.2%  trans=  0.0%
+
+omega6_501
+  HEAT01b  mean=  -69.74 sd=   5.10   (-120..0)=100.0%  (0..120)=  0.0%  trans=  0.0%
+  NPT01    mean=  -67.24 sd=   7.62   (-120..0)=100.0%  (0..120)=  0.0%  trans=  0.0%
+  NPT03    mean=  -70.87 sd=  10.24   (-120..0)=100.0%  (0..120)=  0.0%  trans=  0.0%
+  NPT04    mean=  -70.93 sd=  10.15   (-120..0)=100.0%  (0..120)=  0.0%  trans=  0.0%
+
+omega6_502
+  HEAT01b  mean=   49.88 sd=   4.41   (-120..0)=  0.0%  (0..120)=100.0%  trans=  0.0%
+  NPT01    mean=   53.86 sd=   6.95   (-120..0)=  0.0%  (0..120)=100.0%  trans=  0.0%
+  NPT03    mean=   58.69 sd=   9.61   (-120..0)=  0.0%  (0..120)=100.0%  trans=  0.0%
+  NPT04    mean=   59.01 sd=   9.84   (-120..0)=  0.0%  (0..120)=100.0%  trans=  0.0%
+
+omega6_503
+  HEAT01b  mean=  -59.64 sd=   4.65   (-120..0)=100.0%  (0..120)=  0.0%  trans=  0.0%
+  NPT01    mean=  -61.91 sd=   6.88   (-120..0)=100.0%  (0..120)=  0.0%  trans=  0.0%
+  NPT03    mean=  -59.92 sd=   7.95   (-120..0)=100.0%  (0..120)=  0.0%  trans=  0.0%
+  NPT04    mean=  -61.97 sd=   7.79   (-120..0)=100.0%  (0..120)=  0.0%  trans=  0.0%
+
+====================================================================================================
+CREMER-POPLE PUCKERING
+====================================================================================================
+Columns found:
+  Frame | puck498 | puck498[Amp] | puck498[Theta] | puck499 | puck499[Amp] | puck499[Theta] | puck500 | puck500[Amp] | puck500[Theta] | puck501 | puck501[Amp] | puck501[Theta] | puck502 | puck502[Amp] | puck502[Theta] | puck503 | puck503[Amp] | puck503[Theta]
+
+puck498
+  HEAT01b  circ.mean=    8.18 circ.sd=  19.45
+  NPT01    circ.mean=   -5.97 circ.sd=  26.90
+  NPT03    circ.mean=   28.83 circ.sd=  56.34
+  NPT04    circ.mean=   61.38 circ.sd=  54.21
+
+puck498[Amp]
+  HEAT01b  mean= 32.180 std=  1.382 min= 27.721 max= 36.603
+  NPT01    mean= 32.864 std=  1.815 min= 27.690 max= 37.662
+  NPT03    mean= 31.851 std=  2.273 min= 24.436 max= 38.264
+  NPT04    mean= 30.634 std=  2.186 min= 23.587 max= 36.912
+
+puck498[Theta]
+  HEAT01b  theta= 168.94+/-  3.16 range= 157.6- 178.5 4C1-like=  0.0% middle=  0.0% 1C4-like=100.0%
+  NPT01    theta= 167.88+/-  4.00 range= 155.2- 178.9 4C1-like=  0.0% middle=  0.0% 1C4-like=100.0%
+  NPT03    theta= 167.71+/-  5.83 range= 146.7- 179.6 4C1-like=  0.0% middle=  0.3% 1C4-like= 99.7%
+  NPT04    theta= 168.53+/-  6.29 range= 142.6- 179.8 4C1-like=  0.0% middle=  0.9% 1C4-like= 99.1%
+
+puck499
+  HEAT01b  circ.mean=   19.53 circ.sd=  19.99
+  NPT01    circ.mean=   -1.21 circ.sd=  23.74
+  NPT03    circ.mean=  -42.98 circ.sd=  59.47
+  NPT04    circ.mean=  -63.15 circ.sd=  63.72
+
+puck499[Amp]
+  HEAT01b  mean= 32.553 std=  1.364 min= 27.651 max= 36.600
+  NPT01    mean= 31.164 std=  1.910 min= 25.732 max= 37.898
+  NPT03    mean= 32.409 std=  2.324 min= 23.516 max= 39.415
+  NPT04    mean= 32.506 std=  2.342 min= 23.889 max= 39.216
+
+puck499[Theta]
+  HEAT01b  theta= 168.85+/-  3.52 range= 156.8- 179.1 4C1-like=  0.0% middle=  0.0% 1C4-like=100.0%
+  NPT01    theta= 164.73+/-  5.19 range= 147.2- 176.8 4C1-like=  0.0% middle=  0.6% 1C4-like= 99.4%
+  NPT03    theta= 167.90+/-  5.72 range= 140.2- 179.5 4C1-like=  0.0% middle=  0.4% 1C4-like= 99.6%
+  NPT04    theta= 169.11+/-  5.43 range= 140.4- 179.6 4C1-like=  0.0% middle=  0.2% 1C4-like= 99.8%
+
+puck500
+  HEAT01b  circ.mean= -106.80 circ.sd=  54.38
+  NPT01    circ.mean=  -69.94 circ.sd=  66.29
+  NPT03    circ.mean=  -59.22 circ.sd=  67.48
+  NPT04    circ.mean= -117.33 circ.sd= 102.86
+
+puck500[Amp]
+  HEAT01b  mean= 33.552 std=  1.476 min= 28.401 max= 37.331
+  NPT01    mean= 32.471 std=  1.887 min= 26.423 max= 38.481
+  NPT03    mean= 31.597 std=  2.228 min= 24.288 max= 37.855
+  NPT04    mean= 31.839 std=  2.221 min= 23.838 max= 38.172
+
+puck500[Theta]
+  HEAT01b  theta= 174.57+/-  2.78 range= 162.3- 179.7 4C1-like=  0.0% middle=  0.0% 1C4-like=100.0%
+  NPT01    theta= 172.96+/-  3.70 range= 158.9- 179.8 4C1-like=  0.0% middle=  0.0% 1C4-like=100.0%
+  NPT03    theta= 169.10+/-  5.87 range= 146.7- 179.5 4C1-like=  0.0% middle=  0.2% 1C4-like= 99.8%
+  NPT04    theta= 171.28+/-  4.74 range= 152.1- 179.8 4C1-like=  0.0% middle=  0.0% 1C4-like=100.0%
+
+puck501
+  HEAT01b  circ.mean= -100.88 circ.sd=  33.42
+  NPT01    circ.mean=  -90.19 circ.sd=  68.19
+  NPT03    circ.mean=   30.14 circ.sd= 106.26
+  NPT04    circ.mean=   51.46 circ.sd= 102.01
+
+puck501[Amp]
+  HEAT01b  mean= 31.443 std=  1.329 min= 27.560 max= 35.114
+  NPT01    mean= 31.480 std=  1.915 min= 26.222 max= 37.282
+  NPT03    mean= 32.046 std=  2.205 min= 25.795 max= 38.328
+  NPT04    mean= 31.923 std=  2.190 min= 23.992 max= 39.850
+
+puck501[Theta]
+  HEAT01b  theta= 172.41+/-  3.07 range= 159.9- 179.9 4C1-like=  0.0% middle=  0.0% 1C4-like=100.0%
+  NPT01    theta= 173.23+/-  3.44 range= 163.4- 179.8 4C1-like=  0.0% middle=  0.0% 1C4-like=100.0%
+  NPT03    theta= 172.50+/-  4.07 range= 149.3- 179.8 4C1-like=  0.0% middle=  0.1% 1C4-like= 99.9%
+  NPT04    theta= 172.42+/-  4.18 range= 155.7- 179.6 4C1-like=  0.0% middle=  0.0% 1C4-like=100.0%
+
+puck502
+  HEAT01b  circ.mean=   96.65 circ.sd=   3.89
+  NPT01    circ.mean=  102.98 circ.sd=   6.39
+  NPT03    circ.mean=   92.30 circ.sd=  12.79
+  NPT04    circ.mean=   94.22 circ.sd=  12.14
+
+puck502[Amp]
+  HEAT01b  mean= 34.528 std=  1.554 min= 30.130 max= 38.762
+  NPT01    mean= 33.472 std=  2.158 min= 27.522 max= 39.259
+  NPT03    mean= 34.223 std=  3.389 min= 23.175 max= 44.474
+  NPT04    mean= 34.598 std=  3.227 min= 25.750 max= 44.834
+
+puck502[Theta]
+  HEAT01b  theta= 114.38+/-  4.12 range= 100.7- 128.1 4C1-like=  0.0% middle=100.0% 1C4-like=  0.0%
+  NPT01    theta= 119.06+/-  5.95 range= 102.6- 141.9 4C1-like=  0.0% middle=100.0% 1C4-like=  0.0%
+  NPT03    theta= 110.69+/- 11.62 range=  89.4- 158.4 4C1-like=  0.0% middle= 99.1% 1C4-like=  0.9%
+  NPT04    theta= 109.01+/- 10.51 range=  86.8- 155.5 4C1-like=  0.0% middle= 99.7% 1C4-like=  0.3%
+
+puck503
+  HEAT01b  circ.mean=  -20.56 circ.sd=  14.32
+  NPT01    circ.mean=  -36.39 circ.sd=  18.88
+  NPT03    circ.mean=  -10.88 circ.sd=  29.44
+  NPT04    circ.mean=   -7.78 circ.sd=  30.20
+
+puck503[Amp]
+  HEAT01b  mean= 30.413 std=  1.404 min= 25.426 max= 35.786
+  NPT01    mean= 30.289 std=  1.978 min= 23.764 max= 36.306
+  NPT03    mean= 30.748 std=  2.257 min= 24.035 max= 37.149
+  NPT04    mean= 30.859 std=  2.170 min= 23.523 max= 37.523
+
+puck503[Theta]
+  HEAT01b  theta= 162.32+/-  3.65 range= 149.6- 173.2 4C1-like=  0.0% middle=  0.2% 1C4-like= 99.8%
+  NPT01    theta= 159.75+/-  4.97 range= 141.5- 172.1 4C1-like=  0.0% middle=  3.0% 1C4-like= 97.0%
+  NPT03    theta= 162.73+/-  6.30 range= 126.1- 178.7 4C1-like=  0.0% middle=  2.9% 1C4-like= 97.1%
+  NPT04    theta= 162.43+/-  6.12 range= 142.0- 179.2 4C1-like=  0.0% middle=  2.4% 1C4-like= 97.6%
+
+====================================================================================================
+NPT04-ONLY RMSF
+====================================================================================================
+
+--- Sugars ---
+#Res           Sugars
+ 494.000       0.8381
+ 495.000       0.6930
+ 496.000       0.5335
+ 497.000       0.5749
+ 498.000       0.3617
+ 499.000       0.4869
+ 500.000       0.4619
+ 501.000       0.3936
+ 502.000       0.3922
+ 503.000       0.3871
+ 504.000       0.3937
+ 505.000       0.3428
+ 506.000       0.5055
+ 507.000       0.5452
+ 508.000       0.5628
+ 509.000       0.4974
+ 510.000       0.9148
+ 511.000       0.6779
+ 512.000       0.5347
+ 513.000       0.6441
+ 514.000       0.5771
+ 515.000       0.9369
+ 516.000       0.8302
+ 517.000       0.8436
+ 518.000       0.6326
+ 519.000       0.5350
+ 520.000       0.5145
+ 521.000       0.4711
+ 522.000       0.4916
+ 523.000       1.0255
+ 524.000       0.7953
+ 525.000       0.8266
+ 526.000       0.4529
+ 527.000       0.7136
+ 528.000       0.5119
+ 529.000       0.7162
+
+--- Relay waters ---
+#Res            Relay
+ 715.000       0.5365
+ 786.000       0.6217
+
+--- Ca2+ ---
+#Atom              Ca
+8557.000       0.4043
+
+--- 20 most flexible protein residues in NPT04 ---
+  396     2.680
+  400     2.191
+  397     2.086
+  395     2.076
+  399     1.923
+  112     1.676
+  128     1.659
+  127     1.618
+  398     1.603
+  106     1.530
+  476     1.522
+  401     1.515
+   78     1.450
+  493     1.412
+  417     1.389
+  109     1.380
+  327     1.351
+  423     1.256
+  111     1.243
+  448     1.221

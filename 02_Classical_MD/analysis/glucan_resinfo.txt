@@ -1,0 +1,59 @@
+
+CPPTRAJ: Trajectory Analysis. V6.24.0 (AmberTools)
+    ___  ___  ___  ___
+     | \/ | \/ | \/ | 
+    _|_/\_|_/\_|_/\_|_
+
+| Date/time: 09/24/26 11:59:21
+| Available memory: 173.819 GB
+
+	Reading 'topology/PeOpgD_min04_TIP3P_oct10_v2.prmtop' as Amber Topology
+	Radius Set: modified Bondi radii (mbondi)
+INPUT: Reading input from 'STDIN'
+  [resinfo :494-529]
+36 residues selected.
+#Res  Name First  Last Natom #Orig  #Mol C I
+  494 ROH   7837  7838     2   494     2    
+  495 2GB   7839  7859    21   495     2    
+  496 2GB   7860  7880    21   496     2    
+  497 2GB   7881  7901    21   497     2    
+  498 2GB   7902  7922    21   498     2    
+  499 2GB   7923  7943    21   499     2    
+  500 2GB   7944  7964    21   500     2    
+  501 2GB   7965  7985    21   501     2    
+  502 2GB   7986  8006    21   502     2    
+  503 2GB   8007  8027    21   503     2    
+  504 2GB   8028  8048    21   504     2    
+  505 2GB   8049  8069    21   505     2    
+  506 2GB   8070  8090    21   506     2    
+  507 2GB   8091  8111    21   507     2    
+  508 2GB   8112  8132    21   508     2    
+  509 2GB   8133  8153    21   509     2    
+  510 2GB   8154  8174    21   510     2    
+  511 2GB   8175  8195    21   511     2    
+  512 2GB   8196  8216    21   512     2    
+  513 2GB   8217  8237    21   513     2    
+  514 2GB   8238  8258    21   514     2    
+  515 2GB   8259  8279    21   515     2    
+  516 2GB   8280  8300    21   516     2    
+  517 2GB   8301  8321    21   517     2    
+  518 2GB   8322  8342    21   518     2    
+  519 2GB   8343  8363    21   519     2    
+  520 2GB   8364  8384    21   520     2    
+  521 2GB   8385  8405    21   521     2    
+  522 0GB   8406  8427    22   522     2    
+  523 ROH   8428  8429     2   523     3    
+  524 2GB   8430  8450    21   524     3    
+  525 2GB   8451  8471    21   525     3    
+  526 2GB   8472  8492    21   526     3    
+  527 2GB   8493  8513    21   527     3    
+  528 2GB   8514  8534    21   528     3    
+  529 0GB   8535  8556    22   529     3    
+  [quit]
+TIME: Total execution time: 0.0634 seconds.
+--------------------------------------------------------------------------------
+To cite CPPTRAJ use:
+Daniel R. Roe and Thomas E. Cheatham, III, "PTRAJ and CPPTRAJ: Software for
+  Processing and Analysis of Molecular Dynamics Trajectory Data". J. Chem.
+  Theory Comput., 2013, 9 (7), pp 3084-3095.
+

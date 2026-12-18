@@ -1,0 +1,29 @@
+======================================================================================
+NPT07 ASH346 -> O2(501) CATALYTIC H-BOND
+======================================================================================
+ 0- 1 ns  OD2-O2=2.887+/-0.169  HD2-O2=2.017  angle= 153.0  free= 98.4%  wall=  1.6%  outside=  0.0%  HB= 89.0%  HBstrict= 72.4%
+ 1- 2 ns  OD2-O2=2.887+/-0.144  HD2-O2=2.099  angle= 141.8  free=100.0%  wall=  0.0%  outside=  0.0%  HB= 65.6%  HBstrict= 42.0%
+ 2- 3 ns  OD2-O2=2.917+/-0.143  HD2-O2=2.176  angle= 136.5  free= 99.8%  wall=  0.2%  outside=  0.0%  HB= 50.6%  HBstrict= 32.0%
+ 3- 4 ns  OD2-O2=2.861+/-0.140  HD2-O2=2.038  angle= 146.0  free= 99.6%  wall=  0.4%  outside=  0.0%  HB= 76.4%  HBstrict= 56.6%
+ 4- 5 ns  OD2-O2=2.824+/-0.140  HD2-O2=1.973  angle= 150.2  free=100.0%  wall=  0.0%  outside=  0.0%  HB= 83.2%  HBstrict= 68.0%
+ 5- 6 ns  OD2-O2=2.827+/-0.134  HD2-O2=1.943  angle= 155.1  free= 99.6%  wall=  0.4%  outside=  0.0%  HB= 93.6%  HBstrict= 79.0%
+ 6- 7 ns  OD2-O2=2.791+/-0.126  HD2-O2=1.895  angle= 156.7  free= 99.8%  wall=  0.2%  outside=  0.0%  HB= 96.0%  HBstrict= 86.8%
+ 7- 8 ns  OD2-O2=2.780+/-0.123  HD2-O2=1.895  angle= 155.4  free= 99.8%  wall=  0.2%  outside=  0.0%  HB= 93.4%  HBstrict= 82.2%
+ 8- 9 ns  OD2-O2=2.799+/-0.137  HD2-O2=1.909  angle= 156.2  free= 99.6%  wall=  0.4%  outside=  0.0%  HB= 93.8%  HBstrict= 82.6%
+ 9-10 ns  OD2-O2=2.785+/-0.122  HD2-O2=1.893  angle= 156.3  free= 99.8%  wall=  0.2%  outside=  0.0%  HB= 94.6%  HBstrict= 84.2%
+10-11 ns  OD2-O2=2.775+/-0.121  HD2-O2=1.898  angle= 153.9  free=100.0%  wall=  0.0%  outside=  0.0%  HB= 92.6%  HBstrict= 77.0%
+11-12 ns  OD2-O2=2.777+/-0.139  HD2-O2=1.902  angle= 154.0  free= 99.4%  wall=  0.6%  outside=  0.0%  HB= 89.2%  HBstrict= 77.0%
+12-13 ns  OD2-O2=2.749+/-0.107  HD2-O2=1.857  angle= 156.4  free=100.0%  wall=  0.0%  outside=  0.0%  HB= 94.8%  HBstrict= 85.4%
+13-14 ns  OD2-O2=2.768+/-0.119  HD2-O2=1.891  angle= 153.9  free=100.0%  wall=  0.0%  outside=  0.0%  HB= 90.4%  HBstrict= 75.8%
+14-15 ns  OD2-O2=2.764+/-0.123  HD2-O2=1.890  angle= 153.4  free= 99.6%  wall=  0.4%  outside=  0.0%  HB= 91.4%  HBstrict= 78.0%
+15-16 ns  OD2-O2=2.796+/-0.126  HD2-O2=1.944  angle= 149.8  free=100.0%  wall=  0.0%  outside=  0.0%  HB= 84.2%  HBstrict= 69.6%
+16-17 ns  OD2-O2=2.799+/-0.132  HD2-O2=1.977  angle= 145.3  free= 99.8%  wall=  0.2%  outside=  0.0%  HB= 77.4%  HBstrict= 52.2%
+17-18 ns  OD2-O2=2.817+/-0.134  HD2-O2=1.950  angle= 152.1  free=100.0%  wall=  0.0%  outside=  0.0%  HB= 90.8%  HBstrict= 73.6%
+18-19 ns  OD2-O2=2.865+/-0.154  HD2-O2=2.036  angle= 147.3  free= 99.6%  wall=  0.4%  outside=  0.0%  HB= 79.8%  HBstrict= 59.4%
+19-20 ns  OD2-O2=2.783+/-0.118  HD2-O2=1.926  angle= 150.8  free= 99.6%  wall=  0.4%  outside=  0.0%  HB= 86.2%  HBstrict= 68.2%
+
+OVERALL
+OD2-O2       = 2.812 +/- 0.141 A
+HD2-O2       = 1.955 +/- 0.199 A
+angle        = 151.2 +/- 14.9 deg
+HB occupancy = 85.7%

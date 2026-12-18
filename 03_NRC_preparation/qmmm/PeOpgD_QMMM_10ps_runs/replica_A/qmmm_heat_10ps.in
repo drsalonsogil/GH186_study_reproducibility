@@ -1,0 +1,77 @@
+PeOpgD QM/MM MD - 10 ps initial QM/MM heating 100 to 300 K
+&cntrl
+  imin=0,
+  irest=0,
+  ntx=1,
+  ntxo=2,
+
+  nstlim=10000,
+  dt=0.001,
+
+  ntpr=100,
+  ntwx=100,
+  ntwr=1000,
+  ioutfm=1,
+
+  ntr=0,
+
+  ntt=3,
+  tempi=100.0,
+  temp0=300.0,
+  gamma_ln=1.0,
+  ig=-1,
+
+  ntb=1,
+  ntp=0,
+
+  ntc=1,
+  ntf=1,
+
+  cut=10.0,
+  iwrap=1,
+
+  ifqnt=1,
+
+  plumed=1,
+  plumedfile='plumed-qmmm.dat',
+
+  nmropt=1,
+/
+
+&wt
+  TYPE='TEMP0',
+  istep1=0,
+  istep2=5000,
+  value1=100.0,
+  value2=300.0,
+/
+
+&wt
+  TYPE='TEMP0',
+  istep1=5001,
+  istep2=10000,
+  value1=300.0,
+  value2=300.0,
+/
+
+&wt TYPE='END' /
+
+&qmmm
+  qmmask='(:258@CB,HB2,HB3,CG,OD1,OD2)|(:346@CB,HB2,HB3,CG,OD1,OD2,HD2)|(:500@C2,H2,O2)|(:501)|(:502)|(:503@C1,H1,O5,C5,H5)|(:521@C2,H2,O2)|(:522)|(:715)|(:786)',
+  qmcharge=-1,
+  spin=1,
+  qm_theory='EXTERN',
+  qmmm_int=1,
+  qmcut=10.0,
+  qm_ewald=0,
+  qmshake=0,
+  writepdb=1,
+  lnk_method=1,
+  adjust_q=2,
+  qxd=.true.,
+/
+
+&tc
+  method='pbe',
+  basis='def2-svp',
+/

@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "protonation-pipeline"
+version = "0.1.0"
+description = "Environment-aware protonation and hydrogen-network optimization for biomolecular systems"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy",
+    "scipy",
+    "PyYAML",
+    "networkx",
+]
+
+[tool.setuptools]
+packages = ["protonate"]

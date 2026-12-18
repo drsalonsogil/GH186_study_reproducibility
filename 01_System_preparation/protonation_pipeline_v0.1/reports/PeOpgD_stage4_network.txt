@@ -1,0 +1,54 @@
+PROTONATION PIPELINE — STAGE 4
+=======================================
+Polar-site candidate generation
+-------------------------------
+Stage-3 PDB      : work/PeOpgD_fixedH_unresolved.pdb
+Reference PDB    : input/raw/PeOpgD.pdb
+
+Site census
+-----------
+protein_rotatable   : 83
+histidine           : 10
+carboxylic_acid     : 1
+glycan_oh           : 106
+special_water       : 268
+TOTAL               : 468
+
+Candidate census
+----------------
+Protein OH/SH orientations : 83 x 24
+Histidine microstates       : 10 x 3
+Carboxylic-acid candidates  : 1 total across 1 site(s)
+Glycan OH orientations      : 106 x 24
+Water orientations          : 268 x 24
+Total candidate states      : 10999
+
+Interaction graph
+-----------------
+Heavy-atom cutoff : 3.50 A
+Edges             : 273
+Components        : 222
+Largest component : 65
+Isolated sites    : 145
+Priority comps.   : 1
+
+Priority components
+-------------------
+Component   5  size=  6  edges=  5
+  * carboxylic_acid    A:ASH392        engineered_acid
+    glycan_oh          C:2GB5          glycan_OH
+    glycan_oh          C:2GB5          glycan_OH
+    glycan_oh          C:2GB5          glycan_OH
+    glycan_oh          C:2GB9          glycan_OH
+    protein_rotatable  A:TYR187        
+
+Special-water placement sets
+----------------------------
+Crystallographic waters: 268 sites; candidate counts/site=[24]
+
+Output
+------
+JSON    : reports/PeOpgD_stage4_sites.json
+GraphML : reports/PeOpgD_stage4_network.graphml
+
+No candidate has been selected yet; Stage 4 is diagnostic only.

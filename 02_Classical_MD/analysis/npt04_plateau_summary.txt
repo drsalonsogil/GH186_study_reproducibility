@@ -1,0 +1,183 @@
+==============================================================================
+NPT04 RMSD PLATEAU ANALYSIS
+==============================================================================
+
+Protein backbone
+  total mean =   1.142 A
+  total std  =   0.066 A
+  slope      =  -0.751 A/ns
+    0- 50 ps: mean=  1.174 std=  0.039
+   50-100 ps: mean=  1.176 std=  0.051
+  100-150 ps: mean=  1.157 std=  0.055
+  150-200 ps: mean=  1.062 std=  0.036
+  delta(last-first 50 ps) = -0.112 A
+
+Protein heavy atoms
+  total mean =   1.461 A
+  total std  =   0.048 A
+  slope      =  -0.497 A/ns
+    0- 50 ps: mean=  1.487 std=  0.036
+   50-100 ps: mean=  1.476 std=  0.045
+  100-150 ps: mean=  1.466 std=  0.043
+  150-200 ps: mean=  1.416 std=  0.033
+  delta(last-first 50 ps) = -0.072 A
+
+Glucan chain 1 relative to protein
+  total mean =   1.354 A
+  total std  =   0.119 A
+  slope      =   1.040 A/ns
+    0- 50 ps: mean=  1.256 std=  0.107
+   50-100 ps: mean=  1.337 std=  0.099
+  100-150 ps: mean=  1.387 std=  0.088
+  150-200 ps: mean=  1.435 std=  0.100
+  delta(last-first 50 ps) = +0.179 A
+
+Glucan chain 2 relative to protein
+  total mean =   0.918 A
+  total std  =   0.188 A
+  slope      =   1.199 A/ns
+    0- 50 ps: mean=  0.919 std=  0.135
+   50-100 ps: mean=  0.763 std=  0.125
+  100-150 ps: mean=  0.919 std=  0.131
+  150-200 ps: mean=  1.072 std=  0.206
+  delta(last-first 50 ps) = +0.153 A
+
+Glucan chain 1 internal
+  total mean =   0.946 A
+  total std  =   0.108 A
+  slope      =   1.339 A/ns
+    0- 50 ps: mean=  0.858 std=  0.069
+   50-100 ps: mean=  0.911 std=  0.065
+  100-150 ps: mean=  0.938 std=  0.051
+  150-200 ps: mean=  1.078 std=  0.091
+  delta(last-first 50 ps) = +0.220 A
+
+Glucan chain 2 internal
+  total mean =   0.669 A
+  total std  =   0.159 A
+  slope      =   1.033 A/ns
+    0- 50 ps: mean=  0.672 std=  0.139
+   50-100 ps: mean=  0.539 std=  0.097
+  100-150 ps: mean=  0.648 std=  0.100
+  150-200 ps: mean=  0.819 std=  0.148
+  delta(last-first 50 ps) = +0.147 A
+
+Sugar 498 relative to protein
+  total mean =   0.749 A
+  total std  =   0.171 A
+  slope      =  -0.540 A/ns
+    0- 50 ps: mean=  0.751 std=  0.170
+   50-100 ps: mean=  0.746 std=  0.149
+  100-150 ps: mean=  0.865 std=  0.146
+  150-200 ps: mean=  0.636 std=  0.136
+  delta(last-first 50 ps) = -0.116 A
+
+Sugar 499 relative to protein
+  total mean =   0.959 A
+  total std  =   0.171 A
+  slope      =  -0.660 A/ns
+    0- 50 ps: mean=  0.986 std=  0.187
+   50-100 ps: mean=  0.935 std=  0.149
+  100-150 ps: mean=  1.053 std=  0.147
+  150-200 ps: mean=  0.861 std=  0.136
+  delta(last-first 50 ps) = -0.125 A
+
+Sugar 500 relative to protein
+  total mean =   1.315 A
+  total std  =   0.202 A
+  slope      =  -1.040 A/ns
+    0- 50 ps: mean=  1.358 std=  0.190
+   50-100 ps: mean=  1.318 std=  0.156
+  100-150 ps: mean=  1.407 std=  0.198
+  150-200 ps: mean=  1.177 std=  0.185
+  delta(last-first 50 ps) = -0.181 A
+
+Sugar 501 relative to protein
+  total mean =   0.614 A
+  total std  =   0.172 A
+  slope      =  -0.480 A/ns
+    0- 50 ps: mean=  0.603 std=  0.153
+   50-100 ps: mean=  0.601 std=  0.130
+  100-150 ps: mean=  0.746 std=  0.155
+  150-200 ps: mean=  0.506 std=  0.155
+  delta(last-first 50 ps) = -0.096 A
+
+Sugar 502 relative to protein
+  total mean =   0.715 A
+  total std  =   0.181 A
+  slope      =  -1.306 A/ns
+    0- 50 ps: mean=  0.776 std=  0.175
+   50-100 ps: mean=  0.712 std=  0.131
+  100-150 ps: mean=  0.814 std=  0.144
+  150-200 ps: mean=  0.560 std=  0.157
+  delta(last-first 50 ps) = -0.215 A
+
+Sugar 503 relative to protein
+  total mean =   0.809 A
+  total std  =   0.207 A
+  slope      =  -0.937 A/ns
+    0- 50 ps: mean=  0.850 std=  0.201
+   50-100 ps: mean=  0.777 std=  0.124
+  100-150 ps: mean=  0.946 std=  0.185
+  150-200 ps: mean=  0.663 std=  0.197
+  delta(last-first 50 ps) = -0.187 A
+
+Sugar 498 internal
+  total mean =   0.122 A
+  total std  =   0.032 A
+  slope      =  -0.107 A/ns
+    0- 50 ps: mean=  0.128 std=  0.033
+   50-100 ps: mean=  0.126 std=  0.033
+  100-150 ps: mean=  0.121 std=  0.033
+  150-200 ps: mean=  0.113 std=  0.029
+  delta(last-first 50 ps) = -0.015 A
+
+Sugar 499 internal
+  total mean =   0.565 A
+  total std  =   0.041 A
+  slope      =  -0.071 A/ns
+    0- 50 ps: mean=  0.571 std=  0.043
+   50-100 ps: mean=  0.570 std=  0.039
+  100-150 ps: mean=  0.556 std=  0.041
+  150-200 ps: mean=  0.563 std=  0.039
+  delta(last-first 50 ps) = -0.007 A
+
+Sugar 500 internal
+  total mean =   0.479 A
+  total std  =   0.132 A
+  slope      =   1.309 A/ns
+    0- 50 ps: mean=  0.335 std=  0.189
+   50-100 ps: mean=  0.527 std=  0.043
+  100-150 ps: mean=  0.513 std=  0.039
+  150-200 ps: mean=  0.542 std=  0.049
+  delta(last-first 50 ps) = +0.207 A
+
+Sugar 501 internal
+  total mean =   0.123 A
+  total std  =   0.034 A
+  slope      =   0.017 A/ns
+    0- 50 ps: mean=  0.122 std=  0.032
+   50-100 ps: mean=  0.120 std=  0.031
+  100-150 ps: mean=  0.125 std=  0.036
+  150-200 ps: mean=  0.123 std=  0.036
+  delta(last-first 50 ps) = +0.001 A
+
+Sugar 502 internal
+  total mean =   0.149 A
+  total std  =   0.048 A
+  slope      =  -0.083 A/ns
+    0- 50 ps: mean=  0.161 std=  0.055
+   50-100 ps: mean=  0.143 std=  0.044
+  100-150 ps: mean=  0.146 std=  0.045
+  150-200 ps: mean=  0.146 std=  0.047
+  delta(last-first 50 ps) = -0.015 A
+
+Sugar 503 internal
+  total mean =   0.119 A
+  total std  =   0.037 A
+  slope      =  -0.115 A/ns
+    0- 50 ps: mean=  0.134 std=  0.045
+   50-100 ps: mean=  0.116 std=  0.034
+  100-150 ps: mean=  0.113 std=  0.034
+  150-200 ps: mean=  0.112 std=  0.030
+  delta(last-first 50 ps) = -0.021 A

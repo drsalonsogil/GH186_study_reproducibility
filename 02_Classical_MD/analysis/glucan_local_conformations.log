@@ -1,0 +1,366 @@
+
+CPPTRAJ: Trajectory Analysis. V6.24.0 (AmberTools)
+    ___  ___  ___  ___
+     | \/ | \/ | \/ | 
+    _|_/\_|_/\_|_/\_|_
+
+| Date/time: 09/24/26 12:09:45
+| Available memory: 172.912 GB
+
+INPUT: Reading input from 'analysis/glucan_local_conformations.in'
+  [parm topology/PeOpgD_min04_TIP3P_oct10_v2.prmtop]
+	Reading 'topology/PeOpgD_min04_TIP3P_oct10_v2.prmtop' as Amber Topology
+	Radius Set: modified Bondi radii (mbondi)
+  [reference minimization/solvent/min06_unrestrained.rst7 [MIN]]
+	Reading 'minimization/solvent/min06_unrestrained.rst7' as Amber NC Restart
+	Setting active reference for distance-based masks: 'min06_unrestrained.rst7'
+  [trajin equilibration/heat01b_10to300_relay.nc]
+	Reading 'equilibration/heat01b_10to300_relay.nc' as Amber NetCDF
+  [trajin equilibration/npt01_300K_relay5.nc]
+	Reading 'equilibration/npt01_300K_relay5.nc' as Amber NetCDF
+  [trajin equilibration/npt03_300K_relay_flat.nc]
+	Reading 'equilibration/npt03_300K_relay_flat.nc' as Amber NetCDF
+  [trajin equilibration/npt04_300K_relay_distang.nc]
+	Reading 'equilibration/npt04_300K_relay_distang.nc' as Amber NetCDF
+  [autoimage anchor :1-493]
+    AUTOIMAGE: To box center based on center of mass, anchor mask is [:1-493]
+  [rms ProtFit ref [MIN] :1-493@C,CA,N]
+    RMSD: (:1-493@C,CA,N), reference is "default_name" (:1-493@C,CA,N).
+	Best-fit RMSD will be calculated, coords will be rotated and translated.
+  [rms R498_rel ref [MIN] :498@C1,C2,C3,C4,C5,O5 nofit out analysis/rmsd_ring_498_503_protfit.dat]
+    RMSD: (:498@C1,C2,C3,C4,C5,O5), reference is "default_name" (:498@C1,C2,C3,C4,C5,O5).
+	No fitting will be performed.
+  [rms R499_rel ref [MIN] :499@C1,C2,C3,C4,C5,O5 nofit out analysis/rmsd_ring_498_503_protfit.dat]
+    RMSD: (:499@C1,C2,C3,C4,C5,O5), reference is "default_name" (:499@C1,C2,C3,C4,C5,O5).
+	No fitting will be performed.
+  [rms R500_rel ref [MIN] :500@C1,C2,C3,C4,C5,O5 nofit out analysis/rmsd_ring_498_503_protfit.dat]
+    RMSD: (:500@C1,C2,C3,C4,C5,O5), reference is "default_name" (:500@C1,C2,C3,C4,C5,O5).
+	No fitting will be performed.
+  [rms R501_rel ref [MIN] :501@C1,C2,C3,C4,C5,O5 nofit out analysis/rmsd_ring_498_503_protfit.dat]
+    RMSD: (:501@C1,C2,C3,C4,C5,O5), reference is "default_name" (:501@C1,C2,C3,C4,C5,O5).
+	No fitting will be performed.
+  [rms R502_rel ref [MIN] :502@C1,C2,C3,C4,C5,O5 nofit out analysis/rmsd_ring_498_503_protfit.dat]
+    RMSD: (:502@C1,C2,C3,C4,C5,O5), reference is "default_name" (:502@C1,C2,C3,C4,C5,O5).
+	No fitting will be performed.
+  [rms R503_rel ref [MIN] :503@C1,C2,C3,C4,C5,O5 nofit out analysis/rmsd_ring_498_503_protfit.dat]
+    RMSD: (:503@C1,C2,C3,C4,C5,O5), reference is "default_name" (:503@C1,C2,C3,C4,C5,O5).
+	No fitting will be performed.
+  [rms R498_self ref [MIN] :498@C1,C2,C3,C4,C5,O5 nomod out analysis/rmsd_ring_498_503_self.dat]
+    RMSD: (:498@C1,C2,C3,C4,C5,O5), reference is "default_name" (:498@C1,C2,C3,C4,C5,O5).
+	Best-fit RMSD will be calculated, coords will not be modified.
+  [rms R499_self ref [MIN] :499@C1,C2,C3,C4,C5,O5 nomod out analysis/rmsd_ring_498_503_self.dat]
+    RMSD: (:499@C1,C2,C3,C4,C5,O5), reference is "default_name" (:499@C1,C2,C3,C4,C5,O5).
+	Best-fit RMSD will be calculated, coords will not be modified.
+  [rms R500_self ref [MIN] :500@C1,C2,C3,C4,C5,O5 nomod out analysis/rmsd_ring_498_503_self.dat]
+    RMSD: (:500@C1,C2,C3,C4,C5,O5), reference is "default_name" (:500@C1,C2,C3,C4,C5,O5).
+	Best-fit RMSD will be calculated, coords will not be modified.
+  [rms R501_self ref [MIN] :501@C1,C2,C3,C4,C5,O5 nomod out analysis/rmsd_ring_498_503_self.dat]
+    RMSD: (:501@C1,C2,C3,C4,C5,O5), reference is "default_name" (:501@C1,C2,C3,C4,C5,O5).
+	Best-fit RMSD will be calculated, coords will not be modified.
+  [rms R502_self ref [MIN] :502@C1,C2,C3,C4,C5,O5 nomod out analysis/rmsd_ring_498_503_self.dat]
+    RMSD: (:502@C1,C2,C3,C4,C5,O5), reference is "default_name" (:502@C1,C2,C3,C4,C5,O5).
+	Best-fit RMSD will be calculated, coords will not be modified.
+  [rms R503_self ref [MIN] :503@C1,C2,C3,C4,C5,O5 nomod out analysis/rmsd_ring_498_503_self.dat]
+    RMSD: (:503@C1,C2,C3,C4,C5,O5), reference is "default_name" (:503@C1,C2,C3,C4,C5,O5).
+	Best-fit RMSD will be calculated, coords will not be modified.
+  [dihedral phi_498_499 :499@O5 :499@C1 :498@O2 :498@C2 out analysis/glyco_phi_psi_498_503.dat]
+    DIHEDRAL: [:499@O5]-[:499@C1]-[:498@O2]-[:498@C2]
+              Output range is -180 to 180 degrees.
+  [dihedral psi_498_499 :499@C1 :498@O2 :498@C2 :498@C1 out analysis/glyco_phi_psi_498_503.dat]
+    DIHEDRAL: [:499@C1]-[:498@O2]-[:498@C2]-[:498@C1]
+              Output range is -180 to 180 degrees.
+  [dihedral phi_499_500 :500@O5 :500@C1 :499@O2 :499@C2 out analysis/glyco_phi_psi_498_503.dat]
+    DIHEDRAL: [:500@O5]-[:500@C1]-[:499@O2]-[:499@C2]
+              Output range is -180 to 180 degrees.
+  [dihedral psi_499_500 :500@C1 :499@O2 :499@C2 :499@C1 out analysis/glyco_phi_psi_498_503.dat]
+    DIHEDRAL: [:500@C1]-[:499@O2]-[:499@C2]-[:499@C1]
+              Output range is -180 to 180 degrees.
+  [dihedral phi_500_501 :501@O5 :501@C1 :500@O2 :500@C2 out analysis/glyco_phi_psi_498_503.dat]
+    DIHEDRAL: [:501@O5]-[:501@C1]-[:500@O2]-[:500@C2]
+              Output range is -180 to 180 degrees.
+  [dihedral psi_500_501 :501@C1 :500@O2 :500@C2 :500@C1 out analysis/glyco_phi_psi_498_503.dat]
+    DIHEDRAL: [:501@C1]-[:500@O2]-[:500@C2]-[:500@C1]
+              Output range is -180 to 180 degrees.
+  [dihedral phi_501_502 :502@O5 :502@C1 :501@O2 :501@C2 out analysis/glyco_phi_psi_498_503.dat]
+    DIHEDRAL: [:502@O5]-[:502@C1]-[:501@O2]-[:501@C2]
+              Output range is -180 to 180 degrees.
+  [dihedral psi_501_502 :502@C1 :501@O2 :501@C2 :501@C1 out analysis/glyco_phi_psi_498_503.dat]
+    DIHEDRAL: [:502@C1]-[:501@O2]-[:501@C2]-[:501@C1]
+              Output range is -180 to 180 degrees.
+  [dihedral phi_502_503 :503@O5 :503@C1 :502@O2 :502@C2 out analysis/glyco_phi_psi_498_503.dat]
+    DIHEDRAL: [:503@O5]-[:503@C1]-[:502@O2]-[:502@C2]
+              Output range is -180 to 180 degrees.
+  [dihedral psi_502_503 :503@C1 :502@O2 :502@C2 :502@C1 out analysis/glyco_phi_psi_498_503.dat]
+    DIHEDRAL: [:503@C1]-[:502@O2]-[:502@C2]-[:502@C1]
+              Output range is -180 to 180 degrees.
+  [pucker puck498 :498@O5 :498@C1 :498@C2 :498@C3 :498@C4 :498@C5 cremer amplitude theta range360 out analysis/pucker_498_503.dat]
+    PUCKER: [:498@O5]-[:498@C1]-[:498@C2]-[:498@C3]-[:498@C4]-[:498@C5]
+	Using Cremer & Pople method.
+	Data will be written to pucker_498_503.dat
+	Amplitudes (in degrees) will be stored.
+	Thetas (in degrees) will be stored.
+	Output range is 0 to 360 degrees.
+  [pucker puck499 :499@O5 :499@C1 :499@C2 :499@C3 :499@C4 :499@C5 cremer amplitude theta range360 out analysis/pucker_498_503.dat]
+    PUCKER: [:499@O5]-[:499@C1]-[:499@C2]-[:499@C3]-[:499@C4]-[:499@C5]
+	Using Cremer & Pople method.
+	Data will be written to pucker_498_503.dat
+	Amplitudes (in degrees) will be stored.
+	Thetas (in degrees) will be stored.
+	Output range is 0 to 360 degrees.
+  [pucker puck500 :500@O5 :500@C1 :500@C2 :500@C3 :500@C4 :500@C5 cremer amplitude theta range360 out analysis/pucker_498_503.dat]
+    PUCKER: [:500@O5]-[:500@C1]-[:500@C2]-[:500@C3]-[:500@C4]-[:500@C5]
+	Using Cremer & Pople method.
+	Data will be written to pucker_498_503.dat
+	Amplitudes (in degrees) will be stored.
+	Thetas (in degrees) will be stored.
+	Output range is 0 to 360 degrees.
+  [pucker puck501 :501@O5 :501@C1 :501@C2 :501@C3 :501@C4 :501@C5 cremer amplitude theta range360 out analysis/pucker_498_503.dat]
+    PUCKER: [:501@O5]-[:501@C1]-[:501@C2]-[:501@C3]-[:501@C4]-[:501@C5]
+	Using Cremer & Pople method.
+	Data will be written to pucker_498_503.dat
+	Amplitudes (in degrees) will be stored.
+	Thetas (in degrees) will be stored.
+	Output range is 0 to 360 degrees.
+  [pucker puck502 :502@O5 :502@C1 :502@C2 :502@C3 :502@C4 :502@C5 cremer amplitude theta range360 out analysis/pucker_498_503.dat]
+    PUCKER: [:502@O5]-[:502@C1]-[:502@C2]-[:502@C3]-[:502@C4]-[:502@C5]
+	Using Cremer & Pople method.
+	Data will be written to pucker_498_503.dat
+	Amplitudes (in degrees) will be stored.
+	Thetas (in degrees) will be stored.
+	Output range is 0 to 360 degrees.
+  [pucker puck503 :503@O5 :503@C1 :503@C2 :503@C3 :503@C4 :503@C5 cremer amplitude theta range360 out analysis/pucker_498_503.dat]
+    PUCKER: [:503@O5]-[:503@C1]-[:503@C2]-[:503@C3]-[:503@C4]-[:503@C5]
+	Using Cremer & Pople method.
+	Data will be written to pucker_498_503.dat
+	Amplitudes (in degrees) will be stored.
+	Thetas (in degrees) will be stored.
+	Output range is 0 to 360 degrees.
+  [dihedral omega6_498 :498@O5 :498@C5 :498@C6 :498@O6 out analysis/omega6_498_503.dat]
+    DIHEDRAL: [:498@O5]-[:498@C5]-[:498@C6]-[:498@O6]
+              Output range is -180 to 180 degrees.
+  [dihedral omega6_499 :499@O5 :499@C5 :499@C6 :499@O6 out analysis/omega6_498_503.dat]
+    DIHEDRAL: [:499@O5]-[:499@C5]-[:499@C6]-[:499@O6]
+              Output range is -180 to 180 degrees.
+  [dihedral omega6_500 :500@O5 :500@C5 :500@C6 :500@O6 out analysis/omega6_498_503.dat]
+    DIHEDRAL: [:500@O5]-[:500@C5]-[:500@C6]-[:500@O6]
+              Output range is -180 to 180 degrees.
+  [dihedral omega6_501 :501@O5 :501@C5 :501@C6 :501@O6 out analysis/omega6_498_503.dat]
+    DIHEDRAL: [:501@O5]-[:501@C5]-[:501@C6]-[:501@O6]
+              Output range is -180 to 180 degrees.
+  [dihedral omega6_502 :502@O5 :502@C5 :502@C6 :502@O6 out analysis/omega6_498_503.dat]
+    DIHEDRAL: [:502@O5]-[:502@C5]-[:502@C6]-[:502@O6]
+              Output range is -180 to 180 degrees.
+  [dihedral omega6_503 :503@O5 :503@C5 :503@C6 :503@O6 out analysis/omega6_498_503.dat]
+    DIHEDRAL: [:503@O5]-[:503@C5]-[:503@C6]-[:503@O6]
+              Output range is -180 to 180 degrees.
+  [run]
+---------- RUN BEGIN -------------------------------------------------
+
+PARAMETER FILES (1 total):
+ 0: PeOpgD_min04_TIP3P_oct10_v2.prmtop, 69475 atoms, 20844 res, box: Truncated octahedron, 20318 mol, 20302 solvent
+
+INPUT TRAJECTORIES (4 total):
+ 0: 'heat01b_10to300_relay.nc' is a NetCDF (NetCDF3) AMBER trajectory with coordinates, time, box, Parm PeOpgD_min04_TIP3P_oct10_v2.prmtop (Truncated octahedron box) (reading 500 of 500)
+ 1: 'npt01_300K_relay5.nc' is a NetCDF (NetCDF3) AMBER trajectory with coordinates, time, box, Parm PeOpgD_min04_TIP3P_oct10_v2.prmtop (Truncated octahedron box) (reading 500 of 500)
+ 2: 'npt03_300K_relay_flat.nc' is a NetCDF (NetCDF3) AMBER trajectory with coordinates, time, box, Parm PeOpgD_min04_TIP3P_oct10_v2.prmtop (Truncated octahedron box) (reading 1000 of 1000)
+ 3: 'npt04_300K_relay_distang.nc' is a NetCDF (NetCDF3) AMBER trajectory with coordinates, time, box, Parm PeOpgD_min04_TIP3P_oct10_v2.prmtop (Truncated octahedron box) (reading 1000 of 1000)
+  Coordinate processing will occur on 3000 frames.
+
+REFERENCE FRAMES (1 total):
+    0: [MIN]:1
+	Active reference frame for distance-based masks is 'default_name'
+
+BEGIN TRAJECTORY PROCESSING:
+.....................................................
+ACTION SETUP FOR PARM 'PeOpgD_min04_TIP3P_oct10_v2.prmtop' (36 actions):
+  0: [autoimage anchor :1-493]
+	Original box is truncated octahedron, turning on 'familiar'.
+	Anchoring on atoms selected by mask ':1-493'
+	Mask [:1-493] corresponds to 7836 atoms.
+	Mask [:1-493] corresponds to molecule 1
+	2 molecules are fixed to anchor: 2 3
+	20315 molecules are mobile.
+  1: [rms ProtFit ref [MIN] :1-493@C,CA,N]
+	Target mask: [:1-493@C,CA,N](1479)
+	Reference topology: PeOpgD_min04_TIP3P_oct10_v2.prmtop
+	Reference mask: [:1-493@C,CA,N](1479)
+  2: [rms R498_rel ref [MIN] :498@C1,C2,C3,C4,C5,O5 nofit out analysis/rmsd_ring_498_503_protfit.dat]
+	Target mask: [:498@C1,C2,C3,C4,C5,O5](6)
+	Reference topology: PeOpgD_min04_TIP3P_oct10_v2.prmtop
+	Reference mask: [:498@C1,C2,C3,C4,C5,O5](6)
+  3: [rms R499_rel ref [MIN] :499@C1,C2,C3,C4,C5,O5 nofit out analysis/rmsd_ring_498_503_protfit.dat]
+	Target mask: [:499@C1,C2,C3,C4,C5,O5](6)
+	Reference topology: PeOpgD_min04_TIP3P_oct10_v2.prmtop
+	Reference mask: [:499@C1,C2,C3,C4,C5,O5](6)
+  4: [rms R500_rel ref [MIN] :500@C1,C2,C3,C4,C5,O5 nofit out analysis/rmsd_ring_498_503_protfit.dat]
+	Target mask: [:500@C1,C2,C3,C4,C5,O5](6)
+	Reference topology: PeOpgD_min04_TIP3P_oct10_v2.prmtop
+	Reference mask: [:500@C1,C2,C3,C4,C5,O5](6)
+  5: [rms R501_rel ref [MIN] :501@C1,C2,C3,C4,C5,O5 nofit out analysis/rmsd_ring_498_503_protfit.dat]
+	Target mask: [:501@C1,C2,C3,C4,C5,O5](6)
+	Reference topology: PeOpgD_min04_TIP3P_oct10_v2.prmtop
+	Reference mask: [:501@C1,C2,C3,C4,C5,O5](6)
+  6: [rms R502_rel ref [MIN] :502@C1,C2,C3,C4,C5,O5 nofit out analysis/rmsd_ring_498_503_protfit.dat]
+	Target mask: [:502@C1,C2,C3,C4,C5,O5](6)
+	Reference topology: PeOpgD_min04_TIP3P_oct10_v2.prmtop
+	Reference mask: [:502@C1,C2,C3,C4,C5,O5](6)
+  7: [rms R503_rel ref [MIN] :503@C1,C2,C3,C4,C5,O5 nofit out analysis/rmsd_ring_498_503_protfit.dat]
+	Target mask: [:503@C1,C2,C3,C4,C5,O5](6)
+	Reference topology: PeOpgD_min04_TIP3P_oct10_v2.prmtop
+	Reference mask: [:503@C1,C2,C3,C4,C5,O5](6)
+  8: [rms R498_self ref [MIN] :498@C1,C2,C3,C4,C5,O5 nomod out analysis/rmsd_ring_498_503_self.dat]
+	Target mask: [:498@C1,C2,C3,C4,C5,O5](6)
+	Reference topology: PeOpgD_min04_TIP3P_oct10_v2.prmtop
+	Reference mask: [:498@C1,C2,C3,C4,C5,O5](6)
+  9: [rms R499_self ref [MIN] :499@C1,C2,C3,C4,C5,O5 nomod out analysis/rmsd_ring_498_503_self.dat]
+	Target mask: [:499@C1,C2,C3,C4,C5,O5](6)
+	Reference topology: PeOpgD_min04_TIP3P_oct10_v2.prmtop
+	Reference mask: [:499@C1,C2,C3,C4,C5,O5](6)
+  10: [rms R500_self ref [MIN] :500@C1,C2,C3,C4,C5,O5 nomod out analysis/rmsd_ring_498_503_self.dat]
+	Target mask: [:500@C1,C2,C3,C4,C5,O5](6)
+	Reference topology: PeOpgD_min04_TIP3P_oct10_v2.prmtop
+	Reference mask: [:500@C1,C2,C3,C4,C5,O5](6)
+  11: [rms R501_self ref [MIN] :501@C1,C2,C3,C4,C5,O5 nomod out analysis/rmsd_ring_498_503_self.dat]
+	Target mask: [:501@C1,C2,C3,C4,C5,O5](6)
+	Reference topology: PeOpgD_min04_TIP3P_oct10_v2.prmtop
+	Reference mask: [:501@C1,C2,C3,C4,C5,O5](6)
+  12: [rms R502_self ref [MIN] :502@C1,C2,C3,C4,C5,O5 nomod out analysis/rmsd_ring_498_503_self.dat]
+	Target mask: [:502@C1,C2,C3,C4,C5,O5](6)
+	Reference topology: PeOpgD_min04_TIP3P_oct10_v2.prmtop
+	Reference mask: [:502@C1,C2,C3,C4,C5,O5](6)
+  13: [rms R503_self ref [MIN] :503@C1,C2,C3,C4,C5,O5 nomod out analysis/rmsd_ring_498_503_self.dat]
+	Target mask: [:503@C1,C2,C3,C4,C5,O5](6)
+	Reference topology: PeOpgD_min04_TIP3P_oct10_v2.prmtop
+	Reference mask: [:503@C1,C2,C3,C4,C5,O5](6)
+  14: [dihedral phi_498_499 :499@O5 :499@C1 :498@O2 :498@C2 out analysis/glyco_phi_psi_498_503.dat]
+	 [:499@O5](1) [:499@C1](1) [:498@O2](1) [:498@C2](1)
+  15: [dihedral psi_498_499 :499@C1 :498@O2 :498@C2 :498@C1 out analysis/glyco_phi_psi_498_503.dat]
+	 [:499@C1](1) [:498@O2](1) [:498@C2](1) [:498@C1](1)
+  16: [dihedral phi_499_500 :500@O5 :500@C1 :499@O2 :499@C2 out analysis/glyco_phi_psi_498_503.dat]
+	 [:500@O5](1) [:500@C1](1) [:499@O2](1) [:499@C2](1)
+  17: [dihedral psi_499_500 :500@C1 :499@O2 :499@C2 :499@C1 out analysis/glyco_phi_psi_498_503.dat]
+	 [:500@C1](1) [:499@O2](1) [:499@C2](1) [:499@C1](1)
+  18: [dihedral phi_500_501 :501@O5 :501@C1 :500@O2 :500@C2 out analysis/glyco_phi_psi_498_503.dat]
+	 [:501@O5](1) [:501@C1](1) [:500@O2](1) [:500@C2](1)
+  19: [dihedral psi_500_501 :501@C1 :500@O2 :500@C2 :500@C1 out analysis/glyco_phi_psi_498_503.dat]
+	 [:501@C1](1) [:500@O2](1) [:500@C2](1) [:500@C1](1)
+  20: [dihedral phi_501_502 :502@O5 :502@C1 :501@O2 :501@C2 out analysis/glyco_phi_psi_498_503.dat]
+	 [:502@O5](1) [:502@C1](1) [:501@O2](1) [:501@C2](1)
+  21: [dihedral psi_501_502 :502@C1 :501@O2 :501@C2 :501@C1 out analysis/glyco_phi_psi_498_503.dat]
+	 [:502@C1](1) [:501@O2](1) [:501@C2](1) [:501@C1](1)
+  22: [dihedral phi_502_503 :503@O5 :503@C1 :502@O2 :502@C2 out analysis/glyco_phi_psi_498_503.dat]
+	 [:503@O5](1) [:503@C1](1) [:502@O2](1) [:502@C2](1)
+  23: [dihedral psi_502_503 :503@C1 :502@O2 :502@C2 :502@C1 out analysis/glyco_phi_psi_498_503.dat]
+	 [:503@C1](1) [:502@O2](1) [:502@C2](1) [:502@C1](1)
+  24: [pucker puck498 :498@O5 :498@C1 :498@C2 :498@C3 :498@C4 :498@C5 cremer amplitude theta range360 out analysis/pucker_498_503.dat]
+	 [:498@O5](1) [:498@C1](1) [:498@C2](1) [:498@C3](1) [:498@C4](1) [:498@C5](1)
+  25: [pucker puck499 :499@O5 :499@C1 :499@C2 :499@C3 :499@C4 :499@C5 cremer amplitude theta range360 out analysis/pucker_498_503.dat]
+	 [:499@O5](1) [:499@C1](1) [:499@C2](1) [:499@C3](1) [:499@C4](1) [:499@C5](1)
+  26: [pucker puck500 :500@O5 :500@C1 :500@C2 :500@C3 :500@C4 :500@C5 cremer amplitude theta range360 out analysis/pucker_498_503.dat]
+	 [:500@O5](1) [:500@C1](1) [:500@C2](1) [:500@C3](1) [:500@C4](1) [:500@C5](1)
+  27: [pucker puck501 :501@O5 :501@C1 :501@C2 :501@C3 :501@C4 :501@C5 cremer amplitude theta range360 out analysis/pucker_498_503.dat]
+	 [:501@O5](1) [:501@C1](1) [:501@C2](1) [:501@C3](1) [:501@C4](1) [:501@C5](1)
+  28: [pucker puck502 :502@O5 :502@C1 :502@C2 :502@C3 :502@C4 :502@C5 cremer amplitude theta range360 out analysis/pucker_498_503.dat]
+	 [:502@O5](1) [:502@C1](1) [:502@C2](1) [:502@C3](1) [:502@C4](1) [:502@C5](1)
+  29: [pucker puck503 :503@O5 :503@C1 :503@C2 :503@C3 :503@C4 :503@C5 cremer amplitude theta range360 out analysis/pucker_498_503.dat]
+	 [:503@O5](1) [:503@C1](1) [:503@C2](1) [:503@C3](1) [:503@C4](1) [:503@C5](1)
+  30: [dihedral omega6_498 :498@O5 :498@C5 :498@C6 :498@O6 out analysis/omega6_498_503.dat]
+	 [:498@O5](1) [:498@C5](1) [:498@C6](1) [:498@O6](1)
+  31: [dihedral omega6_499 :499@O5 :499@C5 :499@C6 :499@O6 out analysis/omega6_498_503.dat]
+	 [:499@O5](1) [:499@C5](1) [:499@C6](1) [:499@O6](1)
+  32: [dihedral omega6_500 :500@O5 :500@C5 :500@C6 :500@O6 out analysis/omega6_498_503.dat]
+	 [:500@O5](1) [:500@C5](1) [:500@C6](1) [:500@O6](1)
+  33: [dihedral omega6_501 :501@O5 :501@C5 :501@C6 :501@O6 out analysis/omega6_498_503.dat]
+	 [:501@O5](1) [:501@C5](1) [:501@C6](1) [:501@O6](1)
+  34: [dihedral omega6_502 :502@O5 :502@C5 :502@C6 :502@O6 out analysis/omega6_498_503.dat]
+	 [:502@O5](1) [:502@C5](1) [:502@C6](1) [:502@O6](1)
+  35: [dihedral omega6_503 :503@O5 :503@C5 :503@C6 :503@O6 out analysis/omega6_498_503.dat]
+	 [:503@O5](1) [:503@C5](1) [:503@C6](1) [:503@O6](1)
+----- heat01b_10to300_relay.nc (1-500, 1) -----
+ 0% 10% 
+----- npt01_300K_relay5.nc (1-500, 1) -----
+20% 30% 
+----- npt03_300K_relay_flat.nc (1-1000, 1) -----
+40% 50% 60% 
+----- npt04_300K_relay_distang.nc (1-1000, 1) -----
+70% 80% 90% 100% Complete.
+
+Read 3000 frames and processed 3000 frames.
+TIME: Avg. throughput= 312.0394 frames / second.
+
+ACTION OUTPUT:
+TIME: Analyses took 0.0000 seconds.
+
+DATASETS (47 total):
+	ProtFit "ProtFit" (double, rms), size is 3000 (24.000 kB)
+	R498_rel "R498_rel" (double, rms), size is 3000 (24.000 kB)
+	R499_rel "R499_rel" (double, rms), size is 3000 (24.000 kB)
+	R500_rel "R500_rel" (double, rms), size is 3000 (24.000 kB)
+	R501_rel "R501_rel" (double, rms), size is 3000 (24.000 kB)
+	R502_rel "R502_rel" (double, rms), size is 3000 (24.000 kB)
+	R503_rel "R503_rel" (double, rms), size is 3000 (24.000 kB)
+	R498_self "R498_self" (double, rms), size is 3000 (24.000 kB)
+	R499_self "R499_self" (double, rms), size is 3000 (24.000 kB)
+	R500_self "R500_self" (double, rms), size is 3000 (24.000 kB)
+	R501_self "R501_self" (double, rms), size is 3000 (24.000 kB)
+	R502_self "R502_self" (double, rms), size is 3000 (24.000 kB)
+	R503_self "R503_self" (double, rms), size is 3000 (24.000 kB)
+	phi_498_499 "phi_498_499" (double, torsion), size is 3000 (24.000 kB)
+	psi_498_499 "psi_498_499" (double, torsion), size is 3000 (24.000 kB)
+	phi_499_500 "phi_499_500" (double, torsion), size is 3000 (24.000 kB)
+	psi_499_500 "psi_499_500" (double, torsion), size is 3000 (24.000 kB)
+	phi_500_501 "phi_500_501" (double, torsion), size is 3000 (24.000 kB)
+	psi_500_501 "psi_500_501" (double, torsion), size is 3000 (24.000 kB)
+	phi_501_502 "phi_501_502" (double, torsion), size is 3000 (24.000 kB)
+	psi_501_502 "psi_501_502" (double, torsion), size is 3000 (24.000 kB)
+	phi_502_503 "phi_502_503" (double, torsion), size is 3000 (24.000 kB)
+	psi_502_503 "psi_502_503" (double, torsion), size is 3000 (24.000 kB)
+	puck498 "puck498" (double, pucker(pucker)), size is 3000 (24.000 kB)
+	puck498[Amp] "puck498[Amp]" (double), size is 3000 (24.000 kB)
+	puck498[Theta] "puck498[Theta]" (double), size is 3000 (24.000 kB)
+	puck499 "puck499" (double, pucker(pucker)), size is 3000 (24.000 kB)
+	puck499[Amp] "puck499[Amp]" (double), size is 3000 (24.000 kB)
+	puck499[Theta] "puck499[Theta]" (double), size is 3000 (24.000 kB)
+	puck500 "puck500" (double, pucker(pucker)), size is 3000 (24.000 kB)
+	puck500[Amp] "puck500[Amp]" (double), size is 3000 (24.000 kB)
+	puck500[Theta] "puck500[Theta]" (double), size is 3000 (24.000 kB)
+	puck501 "puck501" (double, pucker(pucker)), size is 3000 (24.000 kB)
+	puck501[Amp] "puck501[Amp]" (double), size is 3000 (24.000 kB)
+	puck501[Theta] "puck501[Theta]" (double), size is 3000 (24.000 kB)
+	puck502 "puck502" (double, pucker(pucker)), size is 3000 (24.000 kB)
+	puck502[Amp] "puck502[Amp]" (double), size is 3000 (24.000 kB)
+	puck502[Theta] "puck502[Theta]" (double), size is 3000 (24.000 kB)
+	puck503 "puck503" (double, pucker(pucker)), size is 3000 (24.000 kB)
+	puck503[Amp] "puck503[Amp]" (double), size is 3000 (24.000 kB)
+	puck503[Theta] "puck503[Theta]" (double), size is 3000 (24.000 kB)
+	omega6_498 "omega6_498" (double, torsion), size is 3000 (24.000 kB)
+	omega6_499 "omega6_499" (double, torsion), size is 3000 (24.000 kB)
+	omega6_500 "omega6_500" (double, torsion), size is 3000 (24.000 kB)
+	omega6_501 "omega6_501" (double, torsion), size is 3000 (24.000 kB)
+	omega6_502 "omega6_502" (double, torsion), size is 3000 (24.000 kB)
+	omega6_503 "omega6_503" (double, torsion), size is 3000 (24.000 kB)
+    Total data set memory usage is at least 1.128 MB
+
+DATAFILES (5 total):
+  rmsd_ring_498_503_protfit.dat (Standard Data File):  R498_rel R499_rel R500_rel R501_rel R502_rel R503_rel
+  rmsd_ring_498_503_self.dat (Standard Data File):  R498_self R499_self R500_self R501_self R502_self R503_self
+  glyco_phi_psi_498_503.dat (Standard Data File):  phi_498_499 psi_498_499 phi_499_500 psi_499_500 phi_500_501 psi_500_501 phi_501_502 psi_501_502 phi_502_503 psi_502_503
+  pucker_498_503.dat (Standard Data File):  puck498 puck498[Amp] puck498[Theta] puck499 ... puck502[Theta] puck503 puck503[Amp] puck503[Theta]
+  omega6_498_503.dat (Standard Data File):  omega6_498 omega6_499 omega6_500 omega6_501 omega6_502 omega6_503
+
+RUN TIMING:
+TIME:		Init               : 0.0001 s (  0.00%)
+TIME:		Trajectory Process : 9.6142 s ( 95.90%)
+TIME:		Action Post        : 0.0000 s (  0.00%)
+TIME:		Analysis           : 0.0000 s (  0.00%)
+TIME:		Data File Write    : 0.4103 s (  4.09%)
+TIME:		Other              : 0.0003 s (  0.00%)
+TIME:	Run Total 10.0248 s
+---------- RUN END ---------------------------------------------------
+TIME: Total execution time: 10.1081 seconds.
+--------------------------------------------------------------------------------
+To cite CPPTRAJ use:
+Daniel R. Roe and Thomas E. Cheatham, III, "PTRAJ and CPPTRAJ: Software for
+  Processing and Analysis of Molecular Dynamics Trajectory Data". J. Chem.
+  Theory Comput., 2013, 9 (7), pp 3084-3095.
+

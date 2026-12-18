@@ -1,0 +1,60 @@
+PROTONATION PIPELINE — STAGE 5
+=======================================
+Environment-aware scoring
+-------------------------
+Sites                 : 468
+Fixed acceptors       : 744
+Fixed donor H         : 771
+Formal charge centers : 123
+
+Environment-aware graph
+-----------------------
+Edges              : 555
+Components         : 118
+Largest component  : 179
+Isolated sites     : 69
+
+Optimization
+------------
+Exact components   : 101
+Beam components    : 17
+Beam width         : 500
+Global polar stride: 3
+Heuristic E before repair: -464.3666
+Heuristic E after repair : -434.3389
+
+Iterative hard-clash repair
+---------------------------
+Initial hard clashes : 71
+Initial severity     : 2.501131
+Initial soft overlaps: 29  severity=8.024108
+Final hard clashes   : 0
+Final severity       : 0.000000
+Final soft overlaps  : 37  severity=8.792683
+Iterations           : 2
+Sites changed        : 101
+Repair methods       : coarse_rank2=36, coarse_top3=15, fine_beam=9, fine_exact=6
+Converged clash-free : YES
+
+Forced catalytic H-bonds
+--------------------------
+catalytic_relay_terminal_glucan_to_WAT1056: C:0GB29:O6 -> A:WAT1056:O  state=rot_11  H...A=1.736 A  D-H...A=177.5 deg  PASS
+catalytic_relay_WAT1056_to_WAT985: A:WAT1056:O -> A:WAT985:O  state=wat_009  H...A=1.842 A  D-H...A=135.7 deg  PASS
+catalytic_relay_WAT985_to_glucan_O4: A:WAT985:O -> C:2GB9:O4  state=wat_002  H...A=2.077 A  D-H...A=147.7 deg  PASS
+
+Selected catalytic/priority sites
+---------------------------------
+A:ASH392        OD1,OD2    carboxylic_acid    -> ASH_OD2_syn      unary=  -0.312
+C:2GB9          O4         glycan_oh          -> rot_00           unary=  -1.519
+C:0GB29         O6         glycan_oh          -> rot_11           unary=   1.200
+A:WAT985        O          special_water      -> wat_002          unary=   1.800
+A:WAT1056       O          special_water      -> wat_009          unary=   1.800
+
+Best model
+----------
+PDB     : work/PeOpgD_stage5_best.pdb
+JSON    : reports/PeOpgD_stage5_scored.json
+GraphML : reports/PeOpgD_stage5_network.graphml
+H added : 736  atoms 8527 -> 9263
+
+NOTE: Stage-5 energies are heuristic ranking scores, not physical free energies.

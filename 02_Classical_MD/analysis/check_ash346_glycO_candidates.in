@@ -1,0 +1,23 @@
+parm topology/PeOpgD_min04_TIP3P_oct10_v2.prmtop
+trajin equilibration/npt03_300K_relay_flat.nc
+
+# HD2...O distances
+distance d499 :346@HD2 :499@O2 out analysis/ash346_O2_candidates.dat
+distance d500 :346@HD2 :500@O2 out analysis/ash346_O2_candidates.dat
+distance d501 :346@HD2 :501@O2 out analysis/ash346_O2_candidates.dat
+
+# OD2...O heavy-atom distances
+distance D499 :346@OD2 :499@O2 out analysis/ash346_O2_DA.dat
+distance D500 :346@OD2 :500@O2 out analysis/ash346_O2_DA.dat
+distance D501 :346@OD2 :501@O2 out analysis/ash346_O2_DA.dat
+
+# Proton-donation angles
+angle a499 :346@OD2 :346@HD2 :499@O2 out analysis/ash346_O2_angles.dat
+angle a500 :346@OD2 :346@HD2 :500@O2 out analysis/ash346_O2_angles.dat
+angle a501 :346@OD2 :346@HD2 :501@O2 out analysis/ash346_O2_angles.dat
+
+# Internal O-C-O-H dihedral
+dihedral ash_syn :346@OD1 :346@CG :346@OD2 :346@HD2 \
+  out analysis/ash346_OCOH.dat
+
+run

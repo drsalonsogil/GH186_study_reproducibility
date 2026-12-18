@@ -1,0 +1,15 @@
+parm topology/PeOpgD_min04_TIP3P_oct10_v2.prmtop
+
+trajin coordinates/PeOpgD_min04_TIP3P_oct10_v2.rst7
+trajin minimization/solvent/min06_unrestrained.rst7
+
+dihedral om105_106 :105@CA :105@C :106@N :106@CA out analysis/loop_omega_min06.dat
+dihedral om106_107 :106@CA :106@C :107@N :107@CA out analysis/loop_omega_min06.dat
+dihedral om107_108 :107@CA :107@C :108@N :108@CA out analysis/loop_omega_min06.dat
+dihedral om108_109 :108@CA :108@C :109@N :109@CA out analysis/loop_omega_min06.dat
+dihedral om109_110 :109@CA :109@C :110@N :110@CA out analysis/loop_omega_min06.dat
+dihedral om110_111 :110@CA :110@C :111@N :111@CA out analysis/loop_omega_min06.dat
+dihedral om111_112 :111@CA :111@C :112@N :112@CA out analysis/loop_omega_min06.dat
+dihedral om112_113 :112@CA :112@C :113@N :113@CA out analysis/loop_omega_min06.dat
+
+run

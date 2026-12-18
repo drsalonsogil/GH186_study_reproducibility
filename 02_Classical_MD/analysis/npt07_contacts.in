@@ -1,0 +1,21 @@
+parm topology/PeOpgD_min04_TIP3P_oct10_v2.prmtop
+trajin equilibration/npt07_reactive_hbond_20ns.nc
+autoimage anchor :1-493
+
+nativecontacts name C498 :498&!@H= :1-493&!@H= distance 4.0 mindist out analysis/npt07_contact_498.dat
+nativecontacts name C499 :499&!@H= :1-493&!@H= distance 4.0 mindist out analysis/npt07_contact_499.dat
+nativecontacts name C500 :500&!@H= :1-493&!@H= distance 4.0 mindist out analysis/npt07_contact_500.dat
+nativecontacts name C501 :501&!@H= :1-493&!@H= distance 4.0 mindist out analysis/npt07_contact_501.dat
+nativecontacts name C502 :502&!@H= :1-493&!@H= distance 4.0 mindist out analysis/npt07_contact_502.dat
+nativecontacts name C503 :503&!@H= :1-493&!@H= distance 4.0 mindist out analysis/npt07_contact_503.dat
+nativecontacts name C510 :510&!@H= :1-493&!@H= distance 4.0 mindist out analysis/npt07_contact_510.dat
+nativecontacts name C511 :511&!@H= :1-493&!@H= distance 4.0 mindist out analysis/npt07_contact_511.dat
+nativecontacts name C512 :512&!@H= :1-493&!@H= distance 4.0 mindist out analysis/npt07_contact_512.dat
+nativecontacts name C513 :513&!@H= :1-493&!@H= distance 4.0 mindist out analysis/npt07_contact_513.dat
+nativecontacts name C514 :514&!@H= :1-493&!@H= distance 4.0 mindist out analysis/npt07_contact_514.dat
+nativecontacts name C515 :515&!@H= :1-493&!@H= distance 4.0 mindist out analysis/npt07_contact_515.dat
+nativecontacts name C516 :516&!@H= :1-493&!@H= distance 4.0 mindist out analysis/npt07_contact_516.dat
+nativecontacts name C517 :517&!@H= :1-493&!@H= distance 4.0 mindist out analysis/npt07_contact_517.dat
+nativecontacts name C518 :518&!@H= :1-493&!@H= distance 4.0 mindist out analysis/npt07_contact_518.dat
+
+run

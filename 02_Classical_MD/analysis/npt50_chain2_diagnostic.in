@@ -1,0 +1,52 @@
+parm topology/PeOpgD_min04_TIP3P_oct10_v2.prmtop
+reference equilibration/npt04_300K_relay_distang.rst7 [REF]
+
+trajin equilibration/npt07_reactive_hbond_20ns.nc
+trajin equilibration/npt08_reactive_hbond_30ns.nc
+
+autoimage anchor :1-493
+
+# Fit everything to the protein.
+rms FITPROT ref [REF] :1-493@CA,C,N,O
+
+# Individual residue RMSD relative to the protein-fixed reference.
+rms C2_523_rel ref [REF] :523&!@H= nofit out analysis/npt50_chain2_res_relative.dat
+rms C2_524_rel ref [REF] :524&!@H= nofit out analysis/npt50_chain2_res_relative.dat
+rms C2_525_rel ref [REF] :525&!@H= nofit out analysis/npt50_chain2_res_relative.dat
+rms C2_526_rel ref [REF] :526&!@H= nofit out analysis/npt50_chain2_res_relative.dat
+rms C2_527_rel ref [REF] :527&!@H= nofit out analysis/npt50_chain2_res_relative.dat
+rms C2_528_rel ref [REF] :528&!@H= nofit out analysis/npt50_chain2_res_relative.dat
+rms C2_529_rel ref [REF] :529&!@H= nofit out analysis/npt50_chain2_res_relative.dat
+
+# Protein contacts for each chain-2 residue.
+nativecontacts name C523 :523&!@H= :1-493&!@H= distance 4.0 mindist out analysis/npt50_chain2_contact_523.dat
+nativecontacts name C524 :524&!@H= :1-493&!@H= distance 4.0 mindist out analysis/npt50_chain2_contact_524.dat
+nativecontacts name C525 :525&!@H= :1-493&!@H= distance 4.0 mindist out analysis/npt50_chain2_contact_525.dat
+nativecontacts name C526 :526&!@H= :1-493&!@H= distance 4.0 mindist out analysis/npt50_chain2_contact_526.dat
+nativecontacts name C527 :527&!@H= :1-493&!@H= distance 4.0 mindist out analysis/npt50_chain2_contact_527.dat
+nativecontacts name C528 :528&!@H= :1-493&!@H= distance 4.0 mindist out analysis/npt50_chain2_contact_528.dat
+nativecontacts name C529 :529&!@H= :1-493&!@H= distance 4.0 mindist out analysis/npt50_chain2_contact_529.dat
+
+# Minimum distance from chain 2 to the catalytic region.
+nativecontacts name C2CAT \
+    :523-529&!@H= :346,498-503,715,786&!@H= \
+    distance 6.0 mindist \
+    out analysis/npt50_chain2_to_catalytic.dat
+
+# beta-(1->2) glycosidic torsions.
+dihedral phi_524_525 :525@O5 :525@C1 :524@O2 :524@C2 out analysis/npt50_chain2_glyco.dat
+dihedral psi_524_525 :525@C1 :524@O2 :524@C2 :524@C1 out analysis/npt50_chain2_glyco.dat
+
+dihedral phi_525_526 :526@O5 :526@C1 :525@O2 :525@C2 out analysis/npt50_chain2_glyco.dat
+dihedral psi_525_526 :526@C1 :525@O2 :525@C2 :525@C1 out analysis/npt50_chain2_glyco.dat
+
+dihedral phi_526_527 :527@O5 :527@C1 :526@O2 :526@C2 out analysis/npt50_chain2_glyco.dat
+dihedral psi_526_527 :527@C1 :526@O2 :526@C2 :526@C1 out analysis/npt50_chain2_glyco.dat
+
+dihedral phi_527_528 :528@O5 :528@C1 :527@O2 :527@C2 out analysis/npt50_chain2_glyco.dat
+dihedral psi_527_528 :528@C1 :527@O2 :527@C2 :527@C1 out analysis/npt50_chain2_glyco.dat
+
+dihedral phi_528_529 :529@O5 :529@C1 :528@O2 :528@C2 out analysis/npt50_chain2_glyco.dat
+dihedral psi_528_529 :529@C1 :528@O2 :528@C2 :528@C1 out analysis/npt50_chain2_glyco.dat
+
+run

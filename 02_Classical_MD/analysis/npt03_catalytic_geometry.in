@@ -1,0 +1,42 @@
+parm topology/PeOpgD_min04_TIP3P_oct10_v2.prmtop
+trajin equilibration/npt03_300K_relay_flat.nc
+
+# --- Catalytic acid ASH346 ---
+dihedral ash_OCOH \
+    :346@OD1 :346@CG :346@OD2 :346@HD2 \
+    out analysis/npt03_ash_OCOH.dat
+
+distance acid_HA \
+    :346@HD2 :501@O2 \
+    out analysis/npt03_acid_HA.dat
+
+distance acid_DA \
+    :346@OD2 :501@O2 \
+    out analysis/npt03_acid_DA.dat
+
+angle acid_ang \
+    :346@OD2 :346@HD2 :501@O2 \
+    out analysis/npt03_acid_ang.dat
+
+# --- Scissile glycosidic bond ---
+distance glyco_CO \
+    :502@C1 :501@O2 \
+    out analysis/npt03_glyco_CO.dat
+
+# --- Proton wire ---
+distance r1_HA :522@H6O :786@O \
+    out analysis/npt03_r1_HA.dat
+angle r1_ang :522@O6 :522@H6O :786@O \
+    out analysis/npt03_r1_ang.dat
+
+distance r2_HA :786@H1 :715@O \
+    out analysis/npt03_r2_HA.dat
+angle r2_ang :786@O :786@H1 :715@O \
+    out analysis/npt03_r2_ang.dat
+
+distance r3_HA :715@H2 :502@O4 \
+    out analysis/npt03_r3_HA.dat
+angle r3_ang :715@O :715@H2 :502@O4 \
+    out analysis/npt03_r3_ang.dat
+
+run

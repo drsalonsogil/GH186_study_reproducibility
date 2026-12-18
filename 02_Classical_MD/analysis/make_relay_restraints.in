@@ -1,0 +1,19 @@
+parm topology/PeOpgD_min04_TIP3P_oct10_v2.prmtop
+
+# Flat region: H...A = 1.5--2.3 A
+# Soft walls outside; 5 kcal/mol/A2
+
+rst :522@H6O :786@O \
+    r1 1.3 r2 1.5 r3 2.3 r4 2.6 \
+    rk2 5.0 rk3 5.0 \
+    out equilibration/relay1.RST
+
+rst :786@H1 :715@O \
+    r1 1.3 r2 1.5 r3 2.3 r4 2.6 \
+    rk2 5.0 rk3 5.0 \
+    out equilibration/relay2.RST
+
+rst :715@H2 :502@O4 \
+    r1 1.3 r2 1.5 r3 2.3 r4 2.6 \
+    rk2 5.0 rk3 5.0 \
+    out equilibration/relay3.RST

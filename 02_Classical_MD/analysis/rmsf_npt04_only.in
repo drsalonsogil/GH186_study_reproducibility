@@ -1,0 +1,25 @@
+parm topology/PeOpgD_min04_TIP3P_oct10_v2.prmtop
+reference minimization/solvent/min06_unrestrained.rst7 [MIN]
+
+trajin equilibration/npt04_300K_relay_distang.nc
+
+autoimage anchor :1-493
+rms ProtFit ref [MIN] :1-493@C,CA,N
+
+atomicfluct Prot \
+    :1-493&!@H= byres \
+    out analysis/rmsf_npt04_protein.dat
+
+atomicfluct Sugars \
+    :494-529&!@H= byres \
+    out analysis/rmsf_npt04_sugars.dat
+
+atomicfluct Relay \
+    :715,786@O byres \
+    out analysis/rmsf_npt04_relay_waters.dat
+
+atomicfluct Ca \
+    :530 byatom \
+    out analysis/rmsf_npt04_Ca.dat
+
+run

@@ -1,0 +1,21 @@
+PeOpgD reconstructed loop: initial clash-removal minimization
+&cntrl
+  imin=1,
+  ntmin=1,
+
+  maxcyc=5000,
+  ncyc=3000,
+  drms=0.05,
+
+  ntb=0,
+  igb=0,
+  cut=12.0,
+
+  ntr=1,
+  restraint_wt=1000.0,
+  restraintmask='!:106-112',
+
+  ntpr=50,
+  ntwx=0,
+  ntwr=5000,
+/

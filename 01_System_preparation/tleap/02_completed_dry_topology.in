@@ -1,0 +1,13 @@
+source leaprc.protein.ff19SB
+source leaprc.GLYCAM_06j-1
+source leaprc.water.tip3p
+
+sys = loadPdb loop_model/PeOpgD_stage5_plus_loop_raw.pdb
+
+charge sys
+check sys
+
+saveAmberParm sys topology/PeOpgD_completed_dry.prmtop coordinates/PeOpgD_completed_dry.rst7
+savePdb sys coordinates/PeOpgD_completed_dry_leap.pdb
+
+quit

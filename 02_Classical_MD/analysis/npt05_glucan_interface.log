@@ -1,0 +1,2677 @@
+
+CPPTRAJ: Trajectory Analysis. V6.24.0 (AmberTools)
+    ___  ___  ___  ___
+     | \/ | \/ | \/ | 
+    _|_/\_|_/\_|_/\_|_
+
+| Date/time: 09/24/26 15:39:29
+| Available memory: 161.992 GB
+
+INPUT: Reading input from 'analysis/npt05_glucan_interface.in'
+  [parm topology/PeOpgD_min04_TIP3P_oct10_v2.prmtop]
+	Reading 'topology/PeOpgD_min04_TIP3P_oct10_v2.prmtop' as Amber Topology
+	Radius Set: modified Bondi radii (mbondi)
+  [trajin equilibration/npt05_300K_relay_distang_1ns.nc]
+	Reading 'equilibration/npt05_300K_relay_distang_1ns.nc' as Amber NetCDF
+  [autoimage anchor :1-493]
+    AUTOIMAGE: To box center based on center of mass, anchor mask is [:1-493]
+  [nativecontacts name MD494 :494&!@H= :1-493&!@H= distance 4.0 mindist out analysis/interface/MD494.dat]
+Warning: No reference structure specified. Defaulting to first.
+    NATIVECONTACTS: Mask1=':494&!@H*' Mask2=':1-493&!@H*', native contacts set up based on first frame.
+	Distance cutoff is 4 Angstroms, imaging is on.
+	Mask selection will not include solvent.
+	Data set name: MD494
+	Saving minimum observed distances in set 'MD494[mindist]'
+	Output to 'analysis/interface/MD494.dat'
+	Contact stats will be written to 'STDOUT'
+	Contact res pairs will be written to 'STDOUT'
+  [surf SASA494 :494 solutemask :1-530 out analysis/interface/SASA494.dat]
+    SURF: Calculating LCPO surface area for atoms in mask ':494'
+	Solute will be atoms selected by mask ':1-530'
+	van der Waals offset is 1.4 Ang.
+	Cutoff for determining whether atoms have neighbors is 2.5 Ang.
+	Output to 'analysis/interface/SASA494.dat'
+#Citation: Weiser, J.; Shenkin, P. S.; Still, W. C.; "Approximate atomic
+#          surfaces from linear combinations of pairwise overlaps (LCPO)."
+#          J. Comp. Chem. (1999), V.20, pp.217-230.
+  [nativecontacts name MD495 :495&!@H= :1-493&!@H= distance 4.0 mindist out analysis/interface/MD495.dat]
+Warning: No reference structure specified. Defaulting to first.
+    NATIVECONTACTS: Mask1=':495&!@H*' Mask2=':1-493&!@H*', native contacts set up based on first frame.
+	Distance cutoff is 4 Angstroms, imaging is on.
+	Mask selection will not include solvent.
+	Data set name: MD495
+	Saving minimum observed distances in set 'MD495[mindist]'
+	Output to 'analysis/interface/MD495.dat'
+	Contact stats will be written to 'STDOUT'
+	Contact res pairs will be written to 'STDOUT'
+  [surf SASA495 :495 solutemask :1-530 out analysis/interface/SASA495.dat]
+    SURF: Calculating LCPO surface area for atoms in mask ':495'
+	Solute will be atoms selected by mask ':1-530'
+	van der Waals offset is 1.4 Ang.
+	Cutoff for determining whether atoms have neighbors is 2.5 Ang.
+	Output to 'analysis/interface/SASA495.dat'
+#Citation: Weiser, J.; Shenkin, P. S.; Still, W. C.; "Approximate atomic
+#          surfaces from linear combinations of pairwise overlaps (LCPO)."
+#          J. Comp. Chem. (1999), V.20, pp.217-230.
+  [nativecontacts name MD496 :496&!@H= :1-493&!@H= distance 4.0 mindist out analysis/interface/MD496.dat]
+Warning: No reference structure specified. Defaulting to first.
+    NATIVECONTACTS: Mask1=':496&!@H*' Mask2=':1-493&!@H*', native contacts set up based on first frame.
+	Distance cutoff is 4 Angstroms, imaging is on.
+	Mask selection will not include solvent.
+	Data set name: MD496
+	Saving minimum observed distances in set 'MD496[mindist]'
+	Output to 'analysis/interface/MD496.dat'
+	Contact stats will be written to 'STDOUT'
+	Contact res pairs will be written to 'STDOUT'
+  [surf SASA496 :496 solutemask :1-530 out analysis/interface/SASA496.dat]
+    SURF: Calculating LCPO surface area for atoms in mask ':496'
+	Solute will be atoms selected by mask ':1-530'
+	van der Waals offset is 1.4 Ang.
+	Cutoff for determining whether atoms have neighbors is 2.5 Ang.
+	Output to 'analysis/interface/SASA496.dat'
+#Citation: Weiser, J.; Shenkin, P. S.; Still, W. C.; "Approximate atomic
+#          surfaces from linear combinations of pairwise overlaps (LCPO)."
+#          J. Comp. Chem. (1999), V.20, pp.217-230.
+  [nativecontacts name MD497 :497&!@H= :1-493&!@H= distance 4.0 mindist out analysis/interface/MD497.dat]
+Warning: No reference structure specified. Defaulting to first.
+    NATIVECONTACTS: Mask1=':497&!@H*' Mask2=':1-493&!@H*', native contacts set up based on first frame.
+	Distance cutoff is 4 Angstroms, imaging is on.
+	Mask selection will not include solvent.
+	Data set name: MD497
+	Saving minimum observed distances in set 'MD497[mindist]'
+	Output to 'analysis/interface/MD497.dat'
+	Contact stats will be written to 'STDOUT'
+	Contact res pairs will be written to 'STDOUT'
+  [surf SASA497 :497 solutemask :1-530 out analysis/interface/SASA497.dat]
+    SURF: Calculating LCPO surface area for atoms in mask ':497'
+	Solute will be atoms selected by mask ':1-530'
+	van der Waals offset is 1.4 Ang.
+	Cutoff for determining whether atoms have neighbors is 2.5 Ang.
+	Output to 'analysis/interface/SASA497.dat'
+#Citation: Weiser, J.; Shenkin, P. S.; Still, W. C.; "Approximate atomic
+#          surfaces from linear combinations of pairwise overlaps (LCPO)."
+#          J. Comp. Chem. (1999), V.20, pp.217-230.
+  [nativecontacts name MD498 :498&!@H= :1-493&!@H= distance 4.0 mindist out analysis/interface/MD498.dat]
+Warning: No reference structure specified. Defaulting to first.
+    NATIVECONTACTS: Mask1=':498&!@H*' Mask2=':1-493&!@H*', native contacts set up based on first frame.
+	Distance cutoff is 4 Angstroms, imaging is on.
+	Mask selection will not include solvent.
+	Data set name: MD498
+	Saving minimum observed distances in set 'MD498[mindist]'
+	Output to 'analysis/interface/MD498.dat'
+	Contact stats will be written to 'STDOUT'
+	Contact res pairs will be written to 'STDOUT'
+  [surf SASA498 :498 solutemask :1-530 out analysis/interface/SASA498.dat]
+    SURF: Calculating LCPO surface area for atoms in mask ':498'
+	Solute will be atoms selected by mask ':1-530'
+	van der Waals offset is 1.4 Ang.
+	Cutoff for determining whether atoms have neighbors is 2.5 Ang.
+	Output to 'analysis/interface/SASA498.dat'
+#Citation: Weiser, J.; Shenkin, P. S.; Still, W. C.; "Approximate atomic
+#          surfaces from linear combinations of pairwise overlaps (LCPO)."
+#          J. Comp. Chem. (1999), V.20, pp.217-230.
+  [nativecontacts name MD499 :499&!@H= :1-493&!@H= distance 4.0 mindist out analysis/interface/MD499.dat]
+Warning: No reference structure specified. Defaulting to first.
+    NATIVECONTACTS: Mask1=':499&!@H*' Mask2=':1-493&!@H*', native contacts set up based on first frame.
+	Distance cutoff is 4 Angstroms, imaging is on.
+	Mask selection will not include solvent.
+	Data set name: MD499
+	Saving minimum observed distances in set 'MD499[mindist]'
+	Output to 'analysis/interface/MD499.dat'
+	Contact stats will be written to 'STDOUT'
+	Contact res pairs will be written to 'STDOUT'
+  [surf SASA499 :499 solutemask :1-530 out analysis/interface/SASA499.dat]
+    SURF: Calculating LCPO surface area for atoms in mask ':499'
+	Solute will be atoms selected by mask ':1-530'
+	van der Waals offset is 1.4 Ang.
+	Cutoff for determining whether atoms have neighbors is 2.5 Ang.
+	Output to 'analysis/interface/SASA499.dat'
+#Citation: Weiser, J.; Shenkin, P. S.; Still, W. C.; "Approximate atomic
+#          surfaces from linear combinations of pairwise overlaps (LCPO)."
+#          J. Comp. Chem. (1999), V.20, pp.217-230.
+  [nativecontacts name MD500 :500&!@H= :1-493&!@H= distance 4.0 mindist out analysis/interface/MD500.dat]
+Warning: No reference structure specified. Defaulting to first.
+    NATIVECONTACTS: Mask1=':500&!@H*' Mask2=':1-493&!@H*', native contacts set up based on first frame.
+	Distance cutoff is 4 Angstroms, imaging is on.
+	Mask selection will not include solvent.
+	Data set name: MD500
+	Saving minimum observed distances in set 'MD500[mindist]'
+	Output to 'analysis/interface/MD500.dat'
+	Contact stats will be written to 'STDOUT'
+	Contact res pairs will be written to 'STDOUT'
+  [surf SASA500 :500 solutemask :1-530 out analysis/interface/SASA500.dat]
+    SURF: Calculating LCPO surface area for atoms in mask ':500'
+	Solute will be atoms selected by mask ':1-530'
+	van der Waals offset is 1.4 Ang.
+	Cutoff for determining whether atoms have neighbors is 2.5 Ang.
+	Output to 'analysis/interface/SASA500.dat'
+#Citation: Weiser, J.; Shenkin, P. S.; Still, W. C.; "Approximate atomic
+#          surfaces from linear combinations of pairwise overlaps (LCPO)."
+#          J. Comp. Chem. (1999), V.20, pp.217-230.
+  [nativecontacts name MD501 :501&!@H= :1-493&!@H= distance 4.0 mindist out analysis/interface/MD501.dat]
+Warning: No reference structure specified. Defaulting to first.
+    NATIVECONTACTS: Mask1=':501&!@H*' Mask2=':1-493&!@H*', native contacts set up based on first frame.
+	Distance cutoff is 4 Angstroms, imaging is on.
+	Mask selection will not include solvent.
+	Data set name: MD501
+	Saving minimum observed distances in set 'MD501[mindist]'
+	Output to 'analysis/interface/MD501.dat'
+	Contact stats will be written to 'STDOUT'
+	Contact res pairs will be written to 'STDOUT'
+  [surf SASA501 :501 solutemask :1-530 out analysis/interface/SASA501.dat]
+    SURF: Calculating LCPO surface area for atoms in mask ':501'
+	Solute will be atoms selected by mask ':1-530'
+	van der Waals offset is 1.4 Ang.
+	Cutoff for determining whether atoms have neighbors is 2.5 Ang.
+	Output to 'analysis/interface/SASA501.dat'
+#Citation: Weiser, J.; Shenkin, P. S.; Still, W. C.; "Approximate atomic
+#          surfaces from linear combinations of pairwise overlaps (LCPO)."
+#          J. Comp. Chem. (1999), V.20, pp.217-230.
+  [nativecontacts name MD502 :502&!@H= :1-493&!@H= distance 4.0 mindist out analysis/interface/MD502.dat]
+Warning: No reference structure specified. Defaulting to first.
+    NATIVECONTACTS: Mask1=':502&!@H*' Mask2=':1-493&!@H*', native contacts set up based on first frame.
+	Distance cutoff is 4 Angstroms, imaging is on.
+	Mask selection will not include solvent.
+	Data set name: MD502
+	Saving minimum observed distances in set 'MD502[mindist]'
+	Output to 'analysis/interface/MD502.dat'
+	Contact stats will be written to 'STDOUT'
+	Contact res pairs will be written to 'STDOUT'
+  [surf SASA502 :502 solutemask :1-530 out analysis/interface/SASA502.dat]
+    SURF: Calculating LCPO surface area for atoms in mask ':502'
+	Solute will be atoms selected by mask ':1-530'
+	van der Waals offset is 1.4 Ang.
+	Cutoff for determining whether atoms have neighbors is 2.5 Ang.
+	Output to 'analysis/interface/SASA502.dat'
+#Citation: Weiser, J.; Shenkin, P. S.; Still, W. C.; "Approximate atomic
+#          surfaces from linear combinations of pairwise overlaps (LCPO)."
+#          J. Comp. Chem. (1999), V.20, pp.217-230.
+  [nativecontacts name MD503 :503&!@H= :1-493&!@H= distance 4.0 mindist out analysis/interface/MD503.dat]
+Warning: No reference structure specified. Defaulting to first.
+    NATIVECONTACTS: Mask1=':503&!@H*' Mask2=':1-493&!@H*', native contacts set up based on first frame.
+	Distance cutoff is 4 Angstroms, imaging is on.
+	Mask selection will not include solvent.
+	Data set name: MD503
+	Saving minimum observed distances in set 'MD503[mindist]'
+	Output to 'analysis/interface/MD503.dat'
+	Contact stats will be written to 'STDOUT'
+	Contact res pairs will be written to 'STDOUT'
+  [surf SASA503 :503 solutemask :1-530 out analysis/interface/SASA503.dat]
+    SURF: Calculating LCPO surface area for atoms in mask ':503'
+	Solute will be atoms selected by mask ':1-530'
+	van der Waals offset is 1.4 Ang.
+	Cutoff for determining whether atoms have neighbors is 2.5 Ang.
+	Output to 'analysis/interface/SASA503.dat'
+#Citation: Weiser, J.; Shenkin, P. S.; Still, W. C.; "Approximate atomic
+#          surfaces from linear combinations of pairwise overlaps (LCPO)."
+#          J. Comp. Chem. (1999), V.20, pp.217-230.
+  [nativecontacts name MD504 :504&!@H= :1-493&!@H= distance 4.0 mindist out analysis/interface/MD504.dat]
+Warning: No reference structure specified. Defaulting to first.
+    NATIVECONTACTS: Mask1=':504&!@H*' Mask2=':1-493&!@H*', native contacts set up based on first frame.
+	Distance cutoff is 4 Angstroms, imaging is on.
+	Mask selection will not include solvent.
+	Data set name: MD504
+	Saving minimum observed distances in set 'MD504[mindist]'
+	Output to 'analysis/interface/MD504.dat'
+	Contact stats will be written to 'STDOUT'
+	Contact res pairs will be written to 'STDOUT'
+  [surf SASA504 :504 solutemask :1-530 out analysis/interface/SASA504.dat]
+    SURF: Calculating LCPO surface area for atoms in mask ':504'
+	Solute will be atoms selected by mask ':1-530'
+	van der Waals offset is 1.4 Ang.
+	Cutoff for determining whether atoms have neighbors is 2.5 Ang.
+	Output to 'analysis/interface/SASA504.dat'
+#Citation: Weiser, J.; Shenkin, P. S.; Still, W. C.; "Approximate atomic
+#          surfaces from linear combinations of pairwise overlaps (LCPO)."
+#          J. Comp. Chem. (1999), V.20, pp.217-230.
+  [nativecontacts name MD505 :505&!@H= :1-493&!@H= distance 4.0 mindist out analysis/interface/MD505.dat]
+Warning: No reference structure specified. Defaulting to first.
+    NATIVECONTACTS: Mask1=':505&!@H*' Mask2=':1-493&!@H*', native contacts set up based on first frame.
+	Distance cutoff is 4 Angstroms, imaging is on.
+	Mask selection will not include solvent.
+	Data set name: MD505
+	Saving minimum observed distances in set 'MD505[mindist]'
+	Output to 'analysis/interface/MD505.dat'
+	Contact stats will be written to 'STDOUT'
+	Contact res pairs will be written to 'STDOUT'
+  [surf SASA505 :505 solutemask :1-530 out analysis/interface/SASA505.dat]
+    SURF: Calculating LCPO surface area for atoms in mask ':505'
+	Solute will be atoms selected by mask ':1-530'
+	van der Waals offset is 1.4 Ang.
+	Cutoff for determining whether atoms have neighbors is 2.5 Ang.
+	Output to 'analysis/interface/SASA505.dat'
+#Citation: Weiser, J.; Shenkin, P. S.; Still, W. C.; "Approximate atomic
+#          surfaces from linear combinations of pairwise overlaps (LCPO)."
+#          J. Comp. Chem. (1999), V.20, pp.217-230.
+  [nativecontacts name MD506 :506&!@H= :1-493&!@H= distance 4.0 mindist out analysis/interface/MD506.dat]
+Warning: No reference structure specified. Defaulting to first.
+    NATIVECONTACTS: Mask1=':506&!@H*' Mask2=':1-493&!@H*', native contacts set up based on first frame.
+	Distance cutoff is 4 Angstroms, imaging is on.
+	Mask selection will not include solvent.
+	Data set name: MD506
+	Saving minimum observed distances in set 'MD506[mindist]'
+	Output to 'analysis/interface/MD506.dat'
+	Contact stats will be written to 'STDOUT'
+	Contact res pairs will be written to 'STDOUT'
+  [surf SASA506 :506 solutemask :1-530 out analysis/interface/SASA506.dat]
+    SURF: Calculating LCPO surface area for atoms in mask ':506'
+	Solute will be atoms selected by mask ':1-530'
+	van der Waals offset is 1.4 Ang.
+	Cutoff for determining whether atoms have neighbors is 2.5 Ang.
+	Output to 'analysis/interface/SASA506.dat'
+#Citation: Weiser, J.; Shenkin, P. S.; Still, W. C.; "Approximate atomic
+#          surfaces from linear combinations of pairwise overlaps (LCPO)."
+#          J. Comp. Chem. (1999), V.20, pp.217-230.
+  [nativecontacts name MD507 :507&!@H= :1-493&!@H= distance 4.0 mindist out analysis/interface/MD507.dat]
+Warning: No reference structure specified. Defaulting to first.
+    NATIVECONTACTS: Mask1=':507&!@H*' Mask2=':1-493&!@H*', native contacts set up based on first frame.
+	Distance cutoff is 4 Angstroms, imaging is on.
+	Mask selection will not include solvent.
+	Data set name: MD507
+	Saving minimum observed distances in set 'MD507[mindist]'
+	Output to 'analysis/interface/MD507.dat'
+	Contact stats will be written to 'STDOUT'
+	Contact res pairs will be written to 'STDOUT'
+  [surf SASA507 :507 solutemask :1-530 out analysis/interface/SASA507.dat]
+    SURF: Calculating LCPO surface area for atoms in mask ':507'
+	Solute will be atoms selected by mask ':1-530'
+	van der Waals offset is 1.4 Ang.
+	Cutoff for determining whether atoms have neighbors is 2.5 Ang.
+	Output to 'analysis/interface/SASA507.dat'
+#Citation: Weiser, J.; Shenkin, P. S.; Still, W. C.; "Approximate atomic
+#          surfaces from linear combinations of pairwise overlaps (LCPO)."
+#          J. Comp. Chem. (1999), V.20, pp.217-230.
+  [nativecontacts name MD508 :508&!@H= :1-493&!@H= distance 4.0 mindist out analysis/interface/MD508.dat]
+Warning: No reference structure specified. Defaulting to first.
+    NATIVECONTACTS: Mask1=':508&!@H*' Mask2=':1-493&!@H*', native contacts set up based on first frame.
+	Distance cutoff is 4 Angstroms, imaging is on.
+	Mask selection will not include solvent.
+	Data set name: MD508
+	Saving minimum observed distances in set 'MD508[mindist]'
+	Output to 'analysis/interface/MD508.dat'
+	Contact stats will be written to 'STDOUT'
+	Contact res pairs will be written to 'STDOUT'
+  [surf SASA508 :508 solutemask :1-530 out analysis/interface/SASA508.dat]
+    SURF: Calculating LCPO surface area for atoms in mask ':508'
+	Solute will be atoms selected by mask ':1-530'
+	van der Waals offset is 1.4 Ang.
+	Cutoff for determining whether atoms have neighbors is 2.5 Ang.
+	Output to 'analysis/interface/SASA508.dat'
+#Citation: Weiser, J.; Shenkin, P. S.; Still, W. C.; "Approximate atomic
+#          surfaces from linear combinations of pairwise overlaps (LCPO)."
+#          J. Comp. Chem. (1999), V.20, pp.217-230.
+  [nativecontacts name MD509 :509&!@H= :1-493&!@H= distance 4.0 mindist out analysis/interface/MD509.dat]
+Warning: No reference structure specified. Defaulting to first.
+    NATIVECONTACTS: Mask1=':509&!@H*' Mask2=':1-493&!@H*', native contacts set up based on first frame.
+	Distance cutoff is 4 Angstroms, imaging is on.
+	Mask selection will not include solvent.
+	Data set name: MD509
+	Saving minimum observed distances in set 'MD509[mindist]'
+	Output to 'analysis/interface/MD509.dat'
+	Contact stats will be written to 'STDOUT'
+	Contact res pairs will be written to 'STDOUT'
+  [surf SASA509 :509 solutemask :1-530 out analysis/interface/SASA509.dat]
+    SURF: Calculating LCPO surface area for atoms in mask ':509'
+	Solute will be atoms selected by mask ':1-530'
+	van der Waals offset is 1.4 Ang.
+	Cutoff for determining whether atoms have neighbors is 2.5 Ang.
+	Output to 'analysis/interface/SASA509.dat'
+#Citation: Weiser, J.; Shenkin, P. S.; Still, W. C.; "Approximate atomic
+#          surfaces from linear combinations of pairwise overlaps (LCPO)."
+#          J. Comp. Chem. (1999), V.20, pp.217-230.
+  [nativecontacts name MD510 :510&!@H= :1-493&!@H= distance 4.0 mindist out analysis/interface/MD510.dat]
+Warning: No reference structure specified. Defaulting to first.
+    NATIVECONTACTS: Mask1=':510&!@H*' Mask2=':1-493&!@H*', native contacts set up based on first frame.
+	Distance cutoff is 4 Angstroms, imaging is on.
+	Mask selection will not include solvent.
+	Data set name: MD510
+	Saving minimum observed distances in set 'MD510[mindist]'
+	Output to 'analysis/interface/MD510.dat'
+	Contact stats will be written to 'STDOUT'
+	Contact res pairs will be written to 'STDOUT'
+  [surf SASA510 :510 solutemask :1-530 out analysis/interface/SASA510.dat]
+    SURF: Calculating LCPO surface area for atoms in mask ':510'
+	Solute will be atoms selected by mask ':1-530'
+	van der Waals offset is 1.4 Ang.
+	Cutoff for determining whether atoms have neighbors is 2.5 Ang.
+	Output to 'analysis/interface/SASA510.dat'
+#Citation: Weiser, J.; Shenkin, P. S.; Still, W. C.; "Approximate atomic
+#          surfaces from linear combinations of pairwise overlaps (LCPO)."
+#          J. Comp. Chem. (1999), V.20, pp.217-230.
+  [nativecontacts name MD511 :511&!@H= :1-493&!@H= distance 4.0 mindist out analysis/interface/MD511.dat]
+Warning: No reference structure specified. Defaulting to first.
+    NATIVECONTACTS: Mask1=':511&!@H*' Mask2=':1-493&!@H*', native contacts set up based on first frame.
+	Distance cutoff is 4 Angstroms, imaging is on.
+	Mask selection will not include solvent.
+	Data set name: MD511
+	Saving minimum observed distances in set 'MD511[mindist]'
+	Output to 'analysis/interface/MD511.dat'
+	Contact stats will be written to 'STDOUT'
+	Contact res pairs will be written to 'STDOUT'
+  [surf SASA511 :511 solutemask :1-530 out analysis/interface/SASA511.dat]
+    SURF: Calculating LCPO surface area for atoms in mask ':511'
+	Solute will be atoms selected by mask ':1-530'
+	van der Waals offset is 1.4 Ang.
+	Cutoff for determining whether atoms have neighbors is 2.5 Ang.
+	Output to 'analysis/interface/SASA511.dat'
+#Citation: Weiser, J.; Shenkin, P. S.; Still, W. C.; "Approximate atomic
+#          surfaces from linear combinations of pairwise overlaps (LCPO)."
+#          J. Comp. Chem. (1999), V.20, pp.217-230.
+  [nativecontacts name MD512 :512&!@H= :1-493&!@H= distance 4.0 mindist out analysis/interface/MD512.dat]
+Warning: No reference structure specified. Defaulting to first.
+    NATIVECONTACTS: Mask1=':512&!@H*' Mask2=':1-493&!@H*', native contacts set up based on first frame.
+	Distance cutoff is 4 Angstroms, imaging is on.
+	Mask selection will not include solvent.
+	Data set name: MD512
+	Saving minimum observed distances in set 'MD512[mindist]'
+	Output to 'analysis/interface/MD512.dat'
+	Contact stats will be written to 'STDOUT'
+	Contact res pairs will be written to 'STDOUT'
+  [surf SASA512 :512 solutemask :1-530 out analysis/interface/SASA512.dat]
+    SURF: Calculating LCPO surface area for atoms in mask ':512'
+	Solute will be atoms selected by mask ':1-530'
+	van der Waals offset is 1.4 Ang.
+	Cutoff for determining whether atoms have neighbors is 2.5 Ang.
+	Output to 'analysis/interface/SASA512.dat'
+#Citation: Weiser, J.; Shenkin, P. S.; Still, W. C.; "Approximate atomic
+#          surfaces from linear combinations of pairwise overlaps (LCPO)."
+#          J. Comp. Chem. (1999), V.20, pp.217-230.
+  [nativecontacts name MD513 :513&!@H= :1-493&!@H= distance 4.0 mindist out analysis/interface/MD513.dat]
+Warning: No reference structure specified. Defaulting to first.
+    NATIVECONTACTS: Mask1=':513&!@H*' Mask2=':1-493&!@H*', native contacts set up based on first frame.
+	Distance cutoff is 4 Angstroms, imaging is on.
+	Mask selection will not include solvent.
+	Data set name: MD513
+	Saving minimum observed distances in set 'MD513[mindist]'
+	Output to 'analysis/interface/MD513.dat'
+	Contact stats will be written to 'STDOUT'
+	Contact res pairs will be written to 'STDOUT'
+  [surf SASA513 :513 solutemask :1-530 out analysis/interface/SASA513.dat]
+    SURF: Calculating LCPO surface area for atoms in mask ':513'
+	Solute will be atoms selected by mask ':1-530'
+	van der Waals offset is 1.4 Ang.
+	Cutoff for determining whether atoms have neighbors is 2.5 Ang.
+	Output to 'analysis/interface/SASA513.dat'
+#Citation: Weiser, J.; Shenkin, P. S.; Still, W. C.; "Approximate atomic
+#          surfaces from linear combinations of pairwise overlaps (LCPO)."
+#          J. Comp. Chem. (1999), V.20, pp.217-230.
+  [nativecontacts name MD514 :514&!@H= :1-493&!@H= distance 4.0 mindist out analysis/interface/MD514.dat]
+Warning: No reference structure specified. Defaulting to first.
+    NATIVECONTACTS: Mask1=':514&!@H*' Mask2=':1-493&!@H*', native contacts set up based on first frame.
+	Distance cutoff is 4 Angstroms, imaging is on.
+	Mask selection will not include solvent.
+	Data set name: MD514
+	Saving minimum observed distances in set 'MD514[mindist]'
+	Output to 'analysis/interface/MD514.dat'
+	Contact stats will be written to 'STDOUT'
+	Contact res pairs will be written to 'STDOUT'
+  [surf SASA514 :514 solutemask :1-530 out analysis/interface/SASA514.dat]
+    SURF: Calculating LCPO surface area for atoms in mask ':514'
+	Solute will be atoms selected by mask ':1-530'
+	van der Waals offset is 1.4 Ang.
+	Cutoff for determining whether atoms have neighbors is 2.5 Ang.
+	Output to 'analysis/interface/SASA514.dat'
+#Citation: Weiser, J.; Shenkin, P. S.; Still, W. C.; "Approximate atomic
+#          surfaces from linear combinations of pairwise overlaps (LCPO)."
+#          J. Comp. Chem. (1999), V.20, pp.217-230.
+  [nativecontacts name MD515 :515&!@H= :1-493&!@H= distance 4.0 mindist out analysis/interface/MD515.dat]
+Warning: No reference structure specified. Defaulting to first.
+    NATIVECONTACTS: Mask1=':515&!@H*' Mask2=':1-493&!@H*', native contacts set up based on first frame.
+	Distance cutoff is 4 Angstroms, imaging is on.
+	Mask selection will not include solvent.
+	Data set name: MD515
+	Saving minimum observed distances in set 'MD515[mindist]'
+	Output to 'analysis/interface/MD515.dat'
+	Contact stats will be written to 'STDOUT'
+	Contact res pairs will be written to 'STDOUT'
+  [surf SASA515 :515 solutemask :1-530 out analysis/interface/SASA515.dat]
+    SURF: Calculating LCPO surface area for atoms in mask ':515'
+	Solute will be atoms selected by mask ':1-530'
+	van der Waals offset is 1.4 Ang.
+	Cutoff for determining whether atoms have neighbors is 2.5 Ang.
+	Output to 'analysis/interface/SASA515.dat'
+#Citation: Weiser, J.; Shenkin, P. S.; Still, W. C.; "Approximate atomic
+#          surfaces from linear combinations of pairwise overlaps (LCPO)."
+#          J. Comp. Chem. (1999), V.20, pp.217-230.
+  [nativecontacts name MD516 :516&!@H= :1-493&!@H= distance 4.0 mindist out analysis/interface/MD516.dat]
+Warning: No reference structure specified. Defaulting to first.
+    NATIVECONTACTS: Mask1=':516&!@H*' Mask2=':1-493&!@H*', native contacts set up based on first frame.
+	Distance cutoff is 4 Angstroms, imaging is on.
+	Mask selection will not include solvent.
+	Data set name: MD516
+	Saving minimum observed distances in set 'MD516[mindist]'
+	Output to 'analysis/interface/MD516.dat'
+	Contact stats will be written to 'STDOUT'
+	Contact res pairs will be written to 'STDOUT'
+  [surf SASA516 :516 solutemask :1-530 out analysis/interface/SASA516.dat]
+    SURF: Calculating LCPO surface area for atoms in mask ':516'
+	Solute will be atoms selected by mask ':1-530'
+	van der Waals offset is 1.4 Ang.
+	Cutoff for determining whether atoms have neighbors is 2.5 Ang.
+	Output to 'analysis/interface/SASA516.dat'
+#Citation: Weiser, J.; Shenkin, P. S.; Still, W. C.; "Approximate atomic
+#          surfaces from linear combinations of pairwise overlaps (LCPO)."
+#          J. Comp. Chem. (1999), V.20, pp.217-230.
+  [nativecontacts name MD517 :517&!@H= :1-493&!@H= distance 4.0 mindist out analysis/interface/MD517.dat]
+Warning: No reference structure specified. Defaulting to first.
+    NATIVECONTACTS: Mask1=':517&!@H*' Mask2=':1-493&!@H*', native contacts set up based on first frame.
+	Distance cutoff is 4 Angstroms, imaging is on.
+	Mask selection will not include solvent.
+	Data set name: MD517
+	Saving minimum observed distances in set 'MD517[mindist]'
+	Output to 'analysis/interface/MD517.dat'
+	Contact stats will be written to 'STDOUT'
+	Contact res pairs will be written to 'STDOUT'
+  [surf SASA517 :517 solutemask :1-530 out analysis/interface/SASA517.dat]
+    SURF: Calculating LCPO surface area for atoms in mask ':517'
+	Solute will be atoms selected by mask ':1-530'
+	van der Waals offset is 1.4 Ang.
+	Cutoff for determining whether atoms have neighbors is 2.5 Ang.
+	Output to 'analysis/interface/SASA517.dat'
+#Citation: Weiser, J.; Shenkin, P. S.; Still, W. C.; "Approximate atomic
+#          surfaces from linear combinations of pairwise overlaps (LCPO)."
+#          J. Comp. Chem. (1999), V.20, pp.217-230.
+  [nativecontacts name MD518 :518&!@H= :1-493&!@H= distance 4.0 mindist out analysis/interface/MD518.dat]
+Warning: No reference structure specified. Defaulting to first.
+    NATIVECONTACTS: Mask1=':518&!@H*' Mask2=':1-493&!@H*', native contacts set up based on first frame.
+	Distance cutoff is 4 Angstroms, imaging is on.
+	Mask selection will not include solvent.
+	Data set name: MD518
+	Saving minimum observed distances in set 'MD518[mindist]'
+	Output to 'analysis/interface/MD518.dat'
+	Contact stats will be written to 'STDOUT'
+	Contact res pairs will be written to 'STDOUT'
+  [surf SASA518 :518 solutemask :1-530 out analysis/interface/SASA518.dat]
+    SURF: Calculating LCPO surface area for atoms in mask ':518'
+	Solute will be atoms selected by mask ':1-530'
+	van der Waals offset is 1.4 Ang.
+	Cutoff for determining whether atoms have neighbors is 2.5 Ang.
+	Output to 'analysis/interface/SASA518.dat'
+#Citation: Weiser, J.; Shenkin, P. S.; Still, W. C.; "Approximate atomic
+#          surfaces from linear combinations of pairwise overlaps (LCPO)."
+#          J. Comp. Chem. (1999), V.20, pp.217-230.
+  [nativecontacts name MD519 :519&!@H= :1-493&!@H= distance 4.0 mindist out analysis/interface/MD519.dat]
+Warning: No reference structure specified. Defaulting to first.
+    NATIVECONTACTS: Mask1=':519&!@H*' Mask2=':1-493&!@H*', native contacts set up based on first frame.
+	Distance cutoff is 4 Angstroms, imaging is on.
+	Mask selection will not include solvent.
+	Data set name: MD519
+	Saving minimum observed distances in set 'MD519[mindist]'
+	Output to 'analysis/interface/MD519.dat'
+	Contact stats will be written to 'STDOUT'
+	Contact res pairs will be written to 'STDOUT'
+  [surf SASA519 :519 solutemask :1-530 out analysis/interface/SASA519.dat]
+    SURF: Calculating LCPO surface area for atoms in mask ':519'
+	Solute will be atoms selected by mask ':1-530'
+	van der Waals offset is 1.4 Ang.
+	Cutoff for determining whether atoms have neighbors is 2.5 Ang.
+	Output to 'analysis/interface/SASA519.dat'
+#Citation: Weiser, J.; Shenkin, P. S.; Still, W. C.; "Approximate atomic
+#          surfaces from linear combinations of pairwise overlaps (LCPO)."
+#          J. Comp. Chem. (1999), V.20, pp.217-230.
+  [nativecontacts name MD520 :520&!@H= :1-493&!@H= distance 4.0 mindist out analysis/interface/MD520.dat]
+Warning: No reference structure specified. Defaulting to first.
+    NATIVECONTACTS: Mask1=':520&!@H*' Mask2=':1-493&!@H*', native contacts set up based on first frame.
+	Distance cutoff is 4 Angstroms, imaging is on.
+	Mask selection will not include solvent.
+	Data set name: MD520
+	Saving minimum observed distances in set 'MD520[mindist]'
+	Output to 'analysis/interface/MD520.dat'
+	Contact stats will be written to 'STDOUT'
+	Contact res pairs will be written to 'STDOUT'
+  [surf SASA520 :520 solutemask :1-530 out analysis/interface/SASA520.dat]
+    SURF: Calculating LCPO surface area for atoms in mask ':520'
+	Solute will be atoms selected by mask ':1-530'
+	van der Waals offset is 1.4 Ang.
+	Cutoff for determining whether atoms have neighbors is 2.5 Ang.
+	Output to 'analysis/interface/SASA520.dat'
+#Citation: Weiser, J.; Shenkin, P. S.; Still, W. C.; "Approximate atomic
+#          surfaces from linear combinations of pairwise overlaps (LCPO)."
+#          J. Comp. Chem. (1999), V.20, pp.217-230.
+  [nativecontacts name MD521 :521&!@H= :1-493&!@H= distance 4.0 mindist out analysis/interface/MD521.dat]
+Warning: No reference structure specified. Defaulting to first.
+    NATIVECONTACTS: Mask1=':521&!@H*' Mask2=':1-493&!@H*', native contacts set up based on first frame.
+	Distance cutoff is 4 Angstroms, imaging is on.
+	Mask selection will not include solvent.
+	Data set name: MD521
+	Saving minimum observed distances in set 'MD521[mindist]'
+	Output to 'analysis/interface/MD521.dat'
+	Contact stats will be written to 'STDOUT'
+	Contact res pairs will be written to 'STDOUT'
+  [surf SASA521 :521 solutemask :1-530 out analysis/interface/SASA521.dat]
+    SURF: Calculating LCPO surface area for atoms in mask ':521'
+	Solute will be atoms selected by mask ':1-530'
+	van der Waals offset is 1.4 Ang.
+	Cutoff for determining whether atoms have neighbors is 2.5 Ang.
+	Output to 'analysis/interface/SASA521.dat'
+#Citation: Weiser, J.; Shenkin, P. S.; Still, W. C.; "Approximate atomic
+#          surfaces from linear combinations of pairwise overlaps (LCPO)."
+#          J. Comp. Chem. (1999), V.20, pp.217-230.
+  [nativecontacts name MD522 :522&!@H= :1-493&!@H= distance 4.0 mindist out analysis/interface/MD522.dat]
+Warning: No reference structure specified. Defaulting to first.
+    NATIVECONTACTS: Mask1=':522&!@H*' Mask2=':1-493&!@H*', native contacts set up based on first frame.
+	Distance cutoff is 4 Angstroms, imaging is on.
+	Mask selection will not include solvent.
+	Data set name: MD522
+	Saving minimum observed distances in set 'MD522[mindist]'
+	Output to 'analysis/interface/MD522.dat'
+	Contact stats will be written to 'STDOUT'
+	Contact res pairs will be written to 'STDOUT'
+  [surf SASA522 :522 solutemask :1-530 out analysis/interface/SASA522.dat]
+    SURF: Calculating LCPO surface area for atoms in mask ':522'
+	Solute will be atoms selected by mask ':1-530'
+	van der Waals offset is 1.4 Ang.
+	Cutoff for determining whether atoms have neighbors is 2.5 Ang.
+	Output to 'analysis/interface/SASA522.dat'
+#Citation: Weiser, J.; Shenkin, P. S.; Still, W. C.; "Approximate atomic
+#          surfaces from linear combinations of pairwise overlaps (LCPO)."
+#          J. Comp. Chem. (1999), V.20, pp.217-230.
+  [nativecontacts name MD523 :523&!@H= :1-493&!@H= distance 4.0 mindist out analysis/interface/MD523.dat]
+Warning: No reference structure specified. Defaulting to first.
+    NATIVECONTACTS: Mask1=':523&!@H*' Mask2=':1-493&!@H*', native contacts set up based on first frame.
+	Distance cutoff is 4 Angstroms, imaging is on.
+	Mask selection will not include solvent.
+	Data set name: MD523
+	Saving minimum observed distances in set 'MD523[mindist]'
+	Output to 'analysis/interface/MD523.dat'
+	Contact stats will be written to 'STDOUT'
+	Contact res pairs will be written to 'STDOUT'
+  [surf SASA523 :523 solutemask :1-530 out analysis/interface/SASA523.dat]
+    SURF: Calculating LCPO surface area for atoms in mask ':523'
+	Solute will be atoms selected by mask ':1-530'
+	van der Waals offset is 1.4 Ang.
+	Cutoff for determining whether atoms have neighbors is 2.5 Ang.
+	Output to 'analysis/interface/SASA523.dat'
+#Citation: Weiser, J.; Shenkin, P. S.; Still, W. C.; "Approximate atomic
+#          surfaces from linear combinations of pairwise overlaps (LCPO)."
+#          J. Comp. Chem. (1999), V.20, pp.217-230.
+  [nativecontacts name MD524 :524&!@H= :1-493&!@H= distance 4.0 mindist out analysis/interface/MD524.dat]
+Warning: No reference structure specified. Defaulting to first.
+    NATIVECONTACTS: Mask1=':524&!@H*' Mask2=':1-493&!@H*', native contacts set up based on first frame.
+	Distance cutoff is 4 Angstroms, imaging is on.
+	Mask selection will not include solvent.
+	Data set name: MD524
+	Saving minimum observed distances in set 'MD524[mindist]'
+	Output to 'analysis/interface/MD524.dat'
+	Contact stats will be written to 'STDOUT'
+	Contact res pairs will be written to 'STDOUT'
+  [surf SASA524 :524 solutemask :1-530 out analysis/interface/SASA524.dat]
+    SURF: Calculating LCPO surface area for atoms in mask ':524'
+	Solute will be atoms selected by mask ':1-530'
+	van der Waals offset is 1.4 Ang.
+	Cutoff for determining whether atoms have neighbors is 2.5 Ang.
+	Output to 'analysis/interface/SASA524.dat'
+#Citation: Weiser, J.; Shenkin, P. S.; Still, W. C.; "Approximate atomic
+#          surfaces from linear combinations of pairwise overlaps (LCPO)."
+#          J. Comp. Chem. (1999), V.20, pp.217-230.
+  [nativecontacts name MD525 :525&!@H= :1-493&!@H= distance 4.0 mindist out analysis/interface/MD525.dat]
+Warning: No reference structure specified. Defaulting to first.
+    NATIVECONTACTS: Mask1=':525&!@H*' Mask2=':1-493&!@H*', native contacts set up based on first frame.
+	Distance cutoff is 4 Angstroms, imaging is on.
+	Mask selection will not include solvent.
+	Data set name: MD525
+	Saving minimum observed distances in set 'MD525[mindist]'
+	Output to 'analysis/interface/MD525.dat'
+	Contact stats will be written to 'STDOUT'
+	Contact res pairs will be written to 'STDOUT'
+  [surf SASA525 :525 solutemask :1-530 out analysis/interface/SASA525.dat]
+    SURF: Calculating LCPO surface area for atoms in mask ':525'
+	Solute will be atoms selected by mask ':1-530'
+	van der Waals offset is 1.4 Ang.
+	Cutoff for determining whether atoms have neighbors is 2.5 Ang.
+	Output to 'analysis/interface/SASA525.dat'
+#Citation: Weiser, J.; Shenkin, P. S.; Still, W. C.; "Approximate atomic
+#          surfaces from linear combinations of pairwise overlaps (LCPO)."
+#          J. Comp. Chem. (1999), V.20, pp.217-230.
+  [nativecontacts name MD526 :526&!@H= :1-493&!@H= distance 4.0 mindist out analysis/interface/MD526.dat]
+Warning: No reference structure specified. Defaulting to first.
+    NATIVECONTACTS: Mask1=':526&!@H*' Mask2=':1-493&!@H*', native contacts set up based on first frame.
+	Distance cutoff is 4 Angstroms, imaging is on.
+	Mask selection will not include solvent.
+	Data set name: MD526
+	Saving minimum observed distances in set 'MD526[mindist]'
+	Output to 'analysis/interface/MD526.dat'
+	Contact stats will be written to 'STDOUT'
+	Contact res pairs will be written to 'STDOUT'
+  [surf SASA526 :526 solutemask :1-530 out analysis/interface/SASA526.dat]
+    SURF: Calculating LCPO surface area for atoms in mask ':526'
+	Solute will be atoms selected by mask ':1-530'
+	van der Waals offset is 1.4 Ang.
+	Cutoff for determining whether atoms have neighbors is 2.5 Ang.
+	Output to 'analysis/interface/SASA526.dat'
+#Citation: Weiser, J.; Shenkin, P. S.; Still, W. C.; "Approximate atomic
+#          surfaces from linear combinations of pairwise overlaps (LCPO)."
+#          J. Comp. Chem. (1999), V.20, pp.217-230.
+  [nativecontacts name MD527 :527&!@H= :1-493&!@H= distance 4.0 mindist out analysis/interface/MD527.dat]
+Warning: No reference structure specified. Defaulting to first.
+    NATIVECONTACTS: Mask1=':527&!@H*' Mask2=':1-493&!@H*', native contacts set up based on first frame.
+	Distance cutoff is 4 Angstroms, imaging is on.
+	Mask selection will not include solvent.
+	Data set name: MD527
+	Saving minimum observed distances in set 'MD527[mindist]'
+	Output to 'analysis/interface/MD527.dat'
+	Contact stats will be written to 'STDOUT'
+	Contact res pairs will be written to 'STDOUT'
+  [surf SASA527 :527 solutemask :1-530 out analysis/interface/SASA527.dat]
+    SURF: Calculating LCPO surface area for atoms in mask ':527'
+	Solute will be atoms selected by mask ':1-530'
+	van der Waals offset is 1.4 Ang.
+	Cutoff for determining whether atoms have neighbors is 2.5 Ang.
+	Output to 'analysis/interface/SASA527.dat'
+#Citation: Weiser, J.; Shenkin, P. S.; Still, W. C.; "Approximate atomic
+#          surfaces from linear combinations of pairwise overlaps (LCPO)."
+#          J. Comp. Chem. (1999), V.20, pp.217-230.
+  [nativecontacts name MD528 :528&!@H= :1-493&!@H= distance 4.0 mindist out analysis/interface/MD528.dat]
+Warning: No reference structure specified. Defaulting to first.
+    NATIVECONTACTS: Mask1=':528&!@H*' Mask2=':1-493&!@H*', native contacts set up based on first frame.
+	Distance cutoff is 4 Angstroms, imaging is on.
+	Mask selection will not include solvent.
+	Data set name: MD528
+	Saving minimum observed distances in set 'MD528[mindist]'
+	Output to 'analysis/interface/MD528.dat'
+	Contact stats will be written to 'STDOUT'
+	Contact res pairs will be written to 'STDOUT'
+  [surf SASA528 :528 solutemask :1-530 out analysis/interface/SASA528.dat]
+    SURF: Calculating LCPO surface area for atoms in mask ':528'
+	Solute will be atoms selected by mask ':1-530'
+	van der Waals offset is 1.4 Ang.
+	Cutoff for determining whether atoms have neighbors is 2.5 Ang.
+	Output to 'analysis/interface/SASA528.dat'
+#Citation: Weiser, J.; Shenkin, P. S.; Still, W. C.; "Approximate atomic
+#          surfaces from linear combinations of pairwise overlaps (LCPO)."
+#          J. Comp. Chem. (1999), V.20, pp.217-230.
+  [nativecontacts name MD529 :529&!@H= :1-493&!@H= distance 4.0 mindist out analysis/interface/MD529.dat]
+Warning: No reference structure specified. Defaulting to first.
+    NATIVECONTACTS: Mask1=':529&!@H*' Mask2=':1-493&!@H*', native contacts set up based on first frame.
+	Distance cutoff is 4 Angstroms, imaging is on.
+	Mask selection will not include solvent.
+	Data set name: MD529
+	Saving minimum observed distances in set 'MD529[mindist]'
+	Output to 'analysis/interface/MD529.dat'
+	Contact stats will be written to 'STDOUT'
+	Contact res pairs will be written to 'STDOUT'
+  [surf SASA529 :529 solutemask :1-530 out analysis/interface/SASA529.dat]
+    SURF: Calculating LCPO surface area for atoms in mask ':529'
+	Solute will be atoms selected by mask ':1-530'
+	van der Waals offset is 1.4 Ang.
+	Cutoff for determining whether atoms have neighbors is 2.5 Ang.
+	Output to 'analysis/interface/SASA529.dat'
+#Citation: Weiser, J.; Shenkin, P. S.; Still, W. C.; "Approximate atomic
+#          surfaces from linear combinations of pairwise overlaps (LCPO)."
+#          J. Comp. Chem. (1999), V.20, pp.217-230.
+  [run]
+---------- RUN BEGIN -------------------------------------------------
+
+PARAMETER FILES (1 total):
+ 0: PeOpgD_min04_TIP3P_oct10_v2.prmtop, 69475 atoms, 20844 res, box: Truncated octahedron, 20318 mol, 20302 solvent
+
+INPUT TRAJECTORIES (1 total):
+ 0: 'npt05_300K_relay_distang_1ns.nc' is a NetCDF (NetCDF3) AMBER trajectory with coordinates, time, box, Parm PeOpgD_min04_TIP3P_oct10_v2.prmtop (Truncated octahedron box) (reading 2000 of 2000)
+  Coordinate processing will occur on 2000 frames.
+
+BEGIN TRAJECTORY PROCESSING:
+.....................................................
+ACTION SETUP FOR PARM 'PeOpgD_min04_TIP3P_oct10_v2.prmtop' (73 actions):
+  0: [autoimage anchor :1-493]
+	Original box is truncated octahedron, turning on 'familiar'.
+	Anchoring on atoms selected by mask ':1-493'
+	Mask [:1-493] corresponds to 7836 atoms.
+	Mask [:1-493] corresponds to molecule 1
+	2 molecules are fixed to anchor: 2 3
+	20315 molecules are mobile.
+  1: [nativecontacts name MD494 :494&!@H= :1-493&!@H= distance 4.0 mindist out analysis/interface/MD494.dat]
+	Mask [:494&!@H*] corresponds to 1 atoms.
+	Mask [:1-493&!@H*] corresponds to 3983 atoms.
+	1 potential contact sites for ':494&!@H*'
+	3983 potential contact sites for ':1-493&!@H*'
+	Imaging enabled.
+  2: [surf SASA494 :494 solutemask :1-530 out analysis/interface/SASA494.dat]
+	Mask [:494] corresponds to 2 atoms.
+	Mask [:1-530] corresponds to 8557 atoms.
+	8557 solute atoms. Calculating LCPO surface area for 2 atoms.
+Warning: Using carbon SA parms for unknown atom 8557 type Ca2+
+	4360 atoms with neighbors.
+	Calculating SA for 1 atoms with neighbors.
+	Contribution from atoms with no neighbors is 0
+  3: [nativecontacts name MD495 :495&!@H= :1-493&!@H= distance 4.0 mindist out analysis/interface/MD495.dat]
+	Mask [:495&!@H*] corresponds to 11 atoms.
+	Mask [:1-493&!@H*] corresponds to 3983 atoms.
+	11 potential contact sites for ':495&!@H*'
+	3983 potential contact sites for ':1-493&!@H*'
+	Imaging enabled.
+  4: [surf SASA495 :495 solutemask :1-530 out analysis/interface/SASA495.dat]
+	Mask [:495] corresponds to 21 atoms.
+	Mask [:1-530] corresponds to 8557 atoms.
+	8557 solute atoms. Calculating LCPO surface area for 21 atoms.
+Warning: Using carbon SA parms for unknown atom 8557 type Ca2+
+	4360 atoms with neighbors.
+	Calculating SA for 11 atoms with neighbors.
+	Contribution from atoms with no neighbors is 0
+  5: [nativecontacts name MD496 :496&!@H= :1-493&!@H= distance 4.0 mindist out analysis/interface/MD496.dat]
+	Mask [:496&!@H*] corresponds to 11 atoms.
+	Mask [:1-493&!@H*] corresponds to 3983 atoms.
+	11 potential contact sites for ':496&!@H*'
+	3983 potential contact sites for ':1-493&!@H*'
+	Imaging enabled.
+  6: [surf SASA496 :496 solutemask :1-530 out analysis/interface/SASA496.dat]
+	Mask [:496] corresponds to 21 atoms.
+	Mask [:1-530] corresponds to 8557 atoms.
+	8557 solute atoms. Calculating LCPO surface area for 21 atoms.
+Warning: Using carbon SA parms for unknown atom 8557 type Ca2+
+	4360 atoms with neighbors.
+	Calculating SA for 11 atoms with neighbors.
+	Contribution from atoms with no neighbors is 0
+  7: [nativecontacts name MD497 :497&!@H= :1-493&!@H= distance 4.0 mindist out analysis/interface/MD497.dat]
+	Mask [:497&!@H*] corresponds to 11 atoms.
+	Mask [:1-493&!@H*] corresponds to 3983 atoms.
+	11 potential contact sites for ':497&!@H*'
+	3983 potential contact sites for ':1-493&!@H*'
+	Imaging enabled.
+  8: [surf SASA497 :497 solutemask :1-530 out analysis/interface/SASA497.dat]
+	Mask [:497] corresponds to 21 atoms.
+	Mask [:1-530] corresponds to 8557 atoms.
+	8557 solute atoms. Calculating LCPO surface area for 21 atoms.
+Warning: Using carbon SA parms for unknown atom 8557 type Ca2+
+	4360 atoms with neighbors.
+	Calculating SA for 11 atoms with neighbors.
+	Contribution from atoms with no neighbors is 0
+  9: [nativecontacts name MD498 :498&!@H= :1-493&!@H= distance 4.0 mindist out analysis/interface/MD498.dat]
+	Mask [:498&!@H*] corresponds to 11 atoms.
+	Mask [:1-493&!@H*] corresponds to 3983 atoms.
+	11 potential contact sites for ':498&!@H*'
+	3983 potential contact sites for ':1-493&!@H*'
+	Imaging enabled.
+  10: [surf SASA498 :498 solutemask :1-530 out analysis/interface/SASA498.dat]
+	Mask [:498] corresponds to 21 atoms.
+	Mask [:1-530] corresponds to 8557 atoms.
+	8557 solute atoms. Calculating LCPO surface area for 21 atoms.
+Warning: Using carbon SA parms for unknown atom 8557 type Ca2+
+	4360 atoms with neighbors.
+	Calculating SA for 11 atoms with neighbors.
+	Contribution from atoms with no neighbors is 0
+  11: [nativecontacts name MD499 :499&!@H= :1-493&!@H= distance 4.0 mindist out analysis/interface/MD499.dat]
+	Mask [:499&!@H*] corresponds to 11 atoms.
+	Mask [:1-493&!@H*] corresponds to 3983 atoms.
+	11 potential contact sites for ':499&!@H*'
+	3983 potential contact sites for ':1-493&!@H*'
+	Imaging enabled.
+  12: [surf SASA499 :499 solutemask :1-530 out analysis/interface/SASA499.dat]
+	Mask [:499] corresponds to 21 atoms.
+	Mask [:1-530] corresponds to 8557 atoms.
+	8557 solute atoms. Calculating LCPO surface area for 21 atoms.
+Warning: Using carbon SA parms for unknown atom 8557 type Ca2+
+	4360 atoms with neighbors.
+	Calculating SA for 11 atoms with neighbors.
+	Contribution from atoms with no neighbors is 0
+  13: [nativecontacts name MD500 :500&!@H= :1-493&!@H= distance 4.0 mindist out analysis/interface/MD500.dat]
+	Mask [:500&!@H*] corresponds to 11 atoms.
+	Mask [:1-493&!@H*] corresponds to 3983 atoms.
+	11 potential contact sites for ':500&!@H*'
+	3983 potential contact sites for ':1-493&!@H*'
+	Imaging enabled.
+  14: [surf SASA500 :500 solutemask :1-530 out analysis/interface/SASA500.dat]
+	Mask [:500] corresponds to 21 atoms.
+	Mask [:1-530] corresponds to 8557 atoms.
+	8557 solute atoms. Calculating LCPO surface area for 21 atoms.
+Warning: Using carbon SA parms for unknown atom 8557 type Ca2+
+	4360 atoms with neighbors.
+	Calculating SA for 11 atoms with neighbors.
+	Contribution from atoms with no neighbors is 0
+  15: [nativecontacts name MD501 :501&!@H= :1-493&!@H= distance 4.0 mindist out analysis/interface/MD501.dat]
+	Mask [:501&!@H*] corresponds to 11 atoms.
+	Mask [:1-493&!@H*] corresponds to 3983 atoms.
+	11 potential contact sites for ':501&!@H*'
+	3983 potential contact sites for ':1-493&!@H*'
+	Imaging enabled.
+  16: [surf SASA501 :501 solutemask :1-530 out analysis/interface/SASA501.dat]
+	Mask [:501] corresponds to 21 atoms.
+	Mask [:1-530] corresponds to 8557 atoms.
+	8557 solute atoms. Calculating LCPO surface area for 21 atoms.
+Warning: Using carbon SA parms for unknown atom 8557 type Ca2+
+	4360 atoms with neighbors.
+	Calculating SA for 11 atoms with neighbors.
+	Contribution from atoms with no neighbors is 0
+  17: [nativecontacts name MD502 :502&!@H= :1-493&!@H= distance 4.0 mindist out analysis/interface/MD502.dat]
+	Mask [:502&!@H*] corresponds to 11 atoms.
+	Mask [:1-493&!@H*] corresponds to 3983 atoms.
+	11 potential contact sites for ':502&!@H*'
+	3983 potential contact sites for ':1-493&!@H*'
+	Imaging enabled.
+  18: [surf SASA502 :502 solutemask :1-530 out analysis/interface/SASA502.dat]
+	Mask [:502] corresponds to 21 atoms.
+	Mask [:1-530] corresponds to 8557 atoms.
+	8557 solute atoms. Calculating LCPO surface area for 21 atoms.
+Warning: Using carbon SA parms for unknown atom 8557 type Ca2+
+	4360 atoms with neighbors.
+	Calculating SA for 11 atoms with neighbors.
+	Contribution from atoms with no neighbors is 0
+  19: [nativecontacts name MD503 :503&!@H= :1-493&!@H= distance 4.0 mindist out analysis/interface/MD503.dat]
+	Mask [:503&!@H*] corresponds to 11 atoms.
+	Mask [:1-493&!@H*] corresponds to 3983 atoms.
+	11 potential contact sites for ':503&!@H*'
+	3983 potential contact sites for ':1-493&!@H*'
+	Imaging enabled.
+  20: [surf SASA503 :503 solutemask :1-530 out analysis/interface/SASA503.dat]
+	Mask [:503] corresponds to 21 atoms.
+	Mask [:1-530] corresponds to 8557 atoms.
+	8557 solute atoms. Calculating LCPO surface area for 21 atoms.
+Warning: Using carbon SA parms for unknown atom 8557 type Ca2+
+	4360 atoms with neighbors.
+	Calculating SA for 11 atoms with neighbors.
+	Contribution from atoms with no neighbors is 0
+  21: [nativecontacts name MD504 :504&!@H= :1-493&!@H= distance 4.0 mindist out analysis/interface/MD504.dat]
+	Mask [:504&!@H*] corresponds to 11 atoms.
+	Mask [:1-493&!@H*] corresponds to 3983 atoms.
+	11 potential contact sites for ':504&!@H*'
+	3983 potential contact sites for ':1-493&!@H*'
+	Imaging enabled.
+  22: [surf SASA504 :504 solutemask :1-530 out analysis/interface/SASA504.dat]
+	Mask [:504] corresponds to 21 atoms.
+	Mask [:1-530] corresponds to 8557 atoms.
+	8557 solute atoms. Calculating LCPO surface area for 21 atoms.
+Warning: Using carbon SA parms for unknown atom 8557 type Ca2+
+	4360 atoms with neighbors.
+	Calculating SA for 11 atoms with neighbors.
+	Contribution from atoms with no neighbors is 0
+  23: [nativecontacts name MD505 :505&!@H= :1-493&!@H= distance 4.0 mindist out analysis/interface/MD505.dat]
+	Mask [:505&!@H*] corresponds to 11 atoms.
+	Mask [:1-493&!@H*] corresponds to 3983 atoms.
+	11 potential contact sites for ':505&!@H*'
+	3983 potential contact sites for ':1-493&!@H*'
+	Imaging enabled.
+  24: [surf SASA505 :505 solutemask :1-530 out analysis/interface/SASA505.dat]
+	Mask [:505] corresponds to 21 atoms.
+	Mask [:1-530] corresponds to 8557 atoms.
+	8557 solute atoms. Calculating LCPO surface area for 21 atoms.
+Warning: Using carbon SA parms for unknown atom 8557 type Ca2+
+	4360 atoms with neighbors.
+	Calculating SA for 11 atoms with neighbors.
+	Contribution from atoms with no neighbors is 0
+  25: [nativecontacts name MD506 :506&!@H= :1-493&!@H= distance 4.0 mindist out analysis/interface/MD506.dat]
+	Mask [:506&!@H*] corresponds to 11 atoms.
+	Mask [:1-493&!@H*] corresponds to 3983 atoms.
+	11 potential contact sites for ':506&!@H*'
+	3983 potential contact sites for ':1-493&!@H*'
+	Imaging enabled.
+  26: [surf SASA506 :506 solutemask :1-530 out analysis/interface/SASA506.dat]
+	Mask [:506] corresponds to 21 atoms.
+	Mask [:1-530] corresponds to 8557 atoms.
+	8557 solute atoms. Calculating LCPO surface area for 21 atoms.
+Warning: Using carbon SA parms for unknown atom 8557 type Ca2+
+	4360 atoms with neighbors.
+	Calculating SA for 11 atoms with neighbors.
+	Contribution from atoms with no neighbors is 0
+  27: [nativecontacts name MD507 :507&!@H= :1-493&!@H= distance 4.0 mindist out analysis/interface/MD507.dat]
+	Mask [:507&!@H*] corresponds to 11 atoms.
+	Mask [:1-493&!@H*] corresponds to 3983 atoms.
+	11 potential contact sites for ':507&!@H*'
+	3983 potential contact sites for ':1-493&!@H*'
+	Imaging enabled.
+  28: [surf SASA507 :507 solutemask :1-530 out analysis/interface/SASA507.dat]
+	Mask [:507] corresponds to 21 atoms.
+	Mask [:1-530] corresponds to 8557 atoms.
+	8557 solute atoms. Calculating LCPO surface area for 21 atoms.
+Warning: Using carbon SA parms for unknown atom 8557 type Ca2+
+	4360 atoms with neighbors.
+	Calculating SA for 11 atoms with neighbors.
+	Contribution from atoms with no neighbors is 0
+  29: [nativecontacts name MD508 :508&!@H= :1-493&!@H= distance 4.0 mindist out analysis/interface/MD508.dat]
+	Mask [:508&!@H*] corresponds to 11 atoms.
+	Mask [:1-493&!@H*] corresponds to 3983 atoms.
+	11 potential contact sites for ':508&!@H*'
+	3983 potential contact sites for ':1-493&!@H*'
+	Imaging enabled.
+  30: [surf SASA508 :508 solutemask :1-530 out analysis/interface/SASA508.dat]
+	Mask [:508] corresponds to 21 atoms.
+	Mask [:1-530] corresponds to 8557 atoms.
+	8557 solute atoms. Calculating LCPO surface area for 21 atoms.
+Warning: Using carbon SA parms for unknown atom 8557 type Ca2+
+	4360 atoms with neighbors.
+	Calculating SA for 11 atoms with neighbors.
+	Contribution from atoms with no neighbors is 0
+  31: [nativecontacts name MD509 :509&!@H= :1-493&!@H= distance 4.0 mindist out analysis/interface/MD509.dat]
+	Mask [:509&!@H*] corresponds to 11 atoms.
+	Mask [:1-493&!@H*] corresponds to 3983 atoms.
+	11 potential contact sites for ':509&!@H*'
+	3983 potential contact sites for ':1-493&!@H*'
+	Imaging enabled.
+  32: [surf SASA509 :509 solutemask :1-530 out analysis/interface/SASA509.dat]
+	Mask [:509] corresponds to 21 atoms.
+	Mask [:1-530] corresponds to 8557 atoms.
+	8557 solute atoms. Calculating LCPO surface area for 21 atoms.
+Warning: Using carbon SA parms for unknown atom 8557 type Ca2+
+	4360 atoms with neighbors.
+	Calculating SA for 11 atoms with neighbors.
+	Contribution from atoms with no neighbors is 0
+  33: [nativecontacts name MD510 :510&!@H= :1-493&!@H= distance 4.0 mindist out analysis/interface/MD510.dat]
+	Mask [:510&!@H*] corresponds to 11 atoms.
+	Mask [:1-493&!@H*] corresponds to 3983 atoms.
+	11 potential contact sites for ':510&!@H*'
+	3983 potential contact sites for ':1-493&!@H*'
+	Imaging enabled.
+  34: [surf SASA510 :510 solutemask :1-530 out analysis/interface/SASA510.dat]
+	Mask [:510] corresponds to 21 atoms.
+	Mask [:1-530] corresponds to 8557 atoms.
+	8557 solute atoms. Calculating LCPO surface area for 21 atoms.
+Warning: Using carbon SA parms for unknown atom 8557 type Ca2+
+	4360 atoms with neighbors.
+	Calculating SA for 11 atoms with neighbors.
+	Contribution from atoms with no neighbors is 0
+  35: [nativecontacts name MD511 :511&!@H= :1-493&!@H= distance 4.0 mindist out analysis/interface/MD511.dat]
+	Mask [:511&!@H*] corresponds to 11 atoms.
+	Mask [:1-493&!@H*] corresponds to 3983 atoms.
+	11 potential contact sites for ':511&!@H*'
+	3983 potential contact sites for ':1-493&!@H*'
+	Imaging enabled.
+  36: [surf SASA511 :511 solutemask :1-530 out analysis/interface/SASA511.dat]
+	Mask [:511] corresponds to 21 atoms.
+	Mask [:1-530] corresponds to 8557 atoms.
+	8557 solute atoms. Calculating LCPO surface area for 21 atoms.
+Warning: Using carbon SA parms for unknown atom 8557 type Ca2+
+	4360 atoms with neighbors.
+	Calculating SA for 11 atoms with neighbors.
+	Contribution from atoms with no neighbors is 0
+  37: [nativecontacts name MD512 :512&!@H= :1-493&!@H= distance 4.0 mindist out analysis/interface/MD512.dat]
+	Mask [:512&!@H*] corresponds to 11 atoms.
+	Mask [:1-493&!@H*] corresponds to 3983 atoms.
+	11 potential contact sites for ':512&!@H*'
+	3983 potential contact sites for ':1-493&!@H*'
+	Imaging enabled.
+  38: [surf SASA512 :512 solutemask :1-530 out analysis/interface/SASA512.dat]
+	Mask [:512] corresponds to 21 atoms.
+	Mask [:1-530] corresponds to 8557 atoms.
+	8557 solute atoms. Calculating LCPO surface area for 21 atoms.
+Warning: Using carbon SA parms for unknown atom 8557 type Ca2+
+	4360 atoms with neighbors.
+	Calculating SA for 11 atoms with neighbors.
+	Contribution from atoms with no neighbors is 0
+  39: [nativecontacts name MD513 :513&!@H= :1-493&!@H= distance 4.0 mindist out analysis/interface/MD513.dat]
+	Mask [:513&!@H*] corresponds to 11 atoms.
+	Mask [:1-493&!@H*] corresponds to 3983 atoms.
+	11 potential contact sites for ':513&!@H*'
+	3983 potential contact sites for ':1-493&!@H*'
+	Imaging enabled.
+  40: [surf SASA513 :513 solutemask :1-530 out analysis/interface/SASA513.dat]
+	Mask [:513] corresponds to 21 atoms.
+	Mask [:1-530] corresponds to 8557 atoms.
+	8557 solute atoms. Calculating LCPO surface area for 21 atoms.
+Warning: Using carbon SA parms for unknown atom 8557 type Ca2+
+	4360 atoms with neighbors.
+	Calculating SA for 11 atoms with neighbors.
+	Contribution from atoms with no neighbors is 0
+  41: [nativecontacts name MD514 :514&!@H= :1-493&!@H= distance 4.0 mindist out analysis/interface/MD514.dat]
+	Mask [:514&!@H*] corresponds to 11 atoms.
+	Mask [:1-493&!@H*] corresponds to 3983 atoms.
+	11 potential contact sites for ':514&!@H*'
+	3983 potential contact sites for ':1-493&!@H*'
+	Imaging enabled.
+  42: [surf SASA514 :514 solutemask :1-530 out analysis/interface/SASA514.dat]
+	Mask [:514] corresponds to 21 atoms.
+	Mask [:1-530] corresponds to 8557 atoms.
+	8557 solute atoms. Calculating LCPO surface area for 21 atoms.
+Warning: Using carbon SA parms for unknown atom 8557 type Ca2+
+	4360 atoms with neighbors.
+	Calculating SA for 11 atoms with neighbors.
+	Contribution from atoms with no neighbors is 0
+  43: [nativecontacts name MD515 :515&!@H= :1-493&!@H= distance 4.0 mindist out analysis/interface/MD515.dat]
+	Mask [:515&!@H*] corresponds to 11 atoms.
+	Mask [:1-493&!@H*] corresponds to 3983 atoms.
+	11 potential contact sites for ':515&!@H*'
+	3983 potential contact sites for ':1-493&!@H*'
+	Imaging enabled.
+  44: [surf SASA515 :515 solutemask :1-530 out analysis/interface/SASA515.dat]
+	Mask [:515] corresponds to 21 atoms.
+	Mask [:1-530] corresponds to 8557 atoms.
+	8557 solute atoms. Calculating LCPO surface area for 21 atoms.
+Warning: Using carbon SA parms for unknown atom 8557 type Ca2+
+	4360 atoms with neighbors.
+	Calculating SA for 11 atoms with neighbors.
+	Contribution from atoms with no neighbors is 0
+  45: [nativecontacts name MD516 :516&!@H= :1-493&!@H= distance 4.0 mindist out analysis/interface/MD516.dat]
+	Mask [:516&!@H*] corresponds to 11 atoms.
+	Mask [:1-493&!@H*] corresponds to 3983 atoms.
+	11 potential contact sites for ':516&!@H*'
+	3983 potential contact sites for ':1-493&!@H*'
+	Imaging enabled.
+  46: [surf SASA516 :516 solutemask :1-530 out analysis/interface/SASA516.dat]
+	Mask [:516] corresponds to 21 atoms.
+	Mask [:1-530] corresponds to 8557 atoms.
+	8557 solute atoms. Calculating LCPO surface area for 21 atoms.
+Warning: Using carbon SA parms for unknown atom 8557 type Ca2+
+	4360 atoms with neighbors.
+	Calculating SA for 11 atoms with neighbors.
+	Contribution from atoms with no neighbors is 0
+  47: [nativecontacts name MD517 :517&!@H= :1-493&!@H= distance 4.0 mindist out analysis/interface/MD517.dat]
+	Mask [:517&!@H*] corresponds to 11 atoms.
+	Mask [:1-493&!@H*] corresponds to 3983 atoms.
+	11 potential contact sites for ':517&!@H*'
+	3983 potential contact sites for ':1-493&!@H*'
+	Imaging enabled.
+  48: [surf SASA517 :517 solutemask :1-530 out analysis/interface/SASA517.dat]
+	Mask [:517] corresponds to 21 atoms.
+	Mask [:1-530] corresponds to 8557 atoms.
+	8557 solute atoms. Calculating LCPO surface area for 21 atoms.
+Warning: Using carbon SA parms for unknown atom 8557 type Ca2+
+	4360 atoms with neighbors.
+	Calculating SA for 11 atoms with neighbors.
+	Contribution from atoms with no neighbors is 0
+  49: [nativecontacts name MD518 :518&!@H= :1-493&!@H= distance 4.0 mindist out analysis/interface/MD518.dat]
+	Mask [:518&!@H*] corresponds to 11 atoms.
+	Mask [:1-493&!@H*] corresponds to 3983 atoms.
+	11 potential contact sites for ':518&!@H*'
+	3983 potential contact sites for ':1-493&!@H*'
+	Imaging enabled.
+  50: [surf SASA518 :518 solutemask :1-530 out analysis/interface/SASA518.dat]
+	Mask [:518] corresponds to 21 atoms.
+	Mask [:1-530] corresponds to 8557 atoms.
+	8557 solute atoms. Calculating LCPO surface area for 21 atoms.
+Warning: Using carbon SA parms for unknown atom 8557 type Ca2+
+	4360 atoms with neighbors.
+	Calculating SA for 11 atoms with neighbors.
+	Contribution from atoms with no neighbors is 0
+  51: [nativecontacts name MD519 :519&!@H= :1-493&!@H= distance 4.0 mindist out analysis/interface/MD519.dat]
+	Mask [:519&!@H*] corresponds to 11 atoms.
+	Mask [:1-493&!@H*] corresponds to 3983 atoms.
+	11 potential contact sites for ':519&!@H*'
+	3983 potential contact sites for ':1-493&!@H*'
+	Imaging enabled.
+  52: [surf SASA519 :519 solutemask :1-530 out analysis/interface/SASA519.dat]
+	Mask [:519] corresponds to 21 atoms.
+	Mask [:1-530] corresponds to 8557 atoms.
+	8557 solute atoms. Calculating LCPO surface area for 21 atoms.
+Warning: Using carbon SA parms for unknown atom 8557 type Ca2+
+	4360 atoms with neighbors.
+	Calculating SA for 11 atoms with neighbors.
+	Contribution from atoms with no neighbors is 0
+  53: [nativecontacts name MD520 :520&!@H= :1-493&!@H= distance 4.0 mindist out analysis/interface/MD520.dat]
+	Mask [:520&!@H*] corresponds to 11 atoms.
+	Mask [:1-493&!@H*] corresponds to 3983 atoms.
+	11 potential contact sites for ':520&!@H*'
+	3983 potential contact sites for ':1-493&!@H*'
+	Imaging enabled.
+  54: [surf SASA520 :520 solutemask :1-530 out analysis/interface/SASA520.dat]
+	Mask [:520] corresponds to 21 atoms.
+	Mask [:1-530] corresponds to 8557 atoms.
+	8557 solute atoms. Calculating LCPO surface area for 21 atoms.
+Warning: Using carbon SA parms for unknown atom 8557 type Ca2+
+	4360 atoms with neighbors.
+	Calculating SA for 11 atoms with neighbors.
+	Contribution from atoms with no neighbors is 0
+  55: [nativecontacts name MD521 :521&!@H= :1-493&!@H= distance 4.0 mindist out analysis/interface/MD521.dat]
+	Mask [:521&!@H*] corresponds to 11 atoms.
+	Mask [:1-493&!@H*] corresponds to 3983 atoms.
+	11 potential contact sites for ':521&!@H*'
+	3983 potential contact sites for ':1-493&!@H*'
+	Imaging enabled.
+  56: [surf SASA521 :521 solutemask :1-530 out analysis/interface/SASA521.dat]
+	Mask [:521] corresponds to 21 atoms.
+	Mask [:1-530] corresponds to 8557 atoms.
+	8557 solute atoms. Calculating LCPO surface area for 21 atoms.
+Warning: Using carbon SA parms for unknown atom 8557 type Ca2+
+	4360 atoms with neighbors.
+	Calculating SA for 11 atoms with neighbors.
+	Contribution from atoms with no neighbors is 0
+  57: [nativecontacts name MD522 :522&!@H= :1-493&!@H= distance 4.0 mindist out analysis/interface/MD522.dat]
+	Mask [:522&!@H*] corresponds to 11 atoms.
+	Mask [:1-493&!@H*] corresponds to 3983 atoms.
+	11 potential contact sites for ':522&!@H*'
+	3983 potential contact sites for ':1-493&!@H*'
+	Imaging enabled.
+  58: [surf SASA522 :522 solutemask :1-530 out analysis/interface/SASA522.dat]
+	Mask [:522] corresponds to 22 atoms.
+	Mask [:1-530] corresponds to 8557 atoms.
+	8557 solute atoms. Calculating LCPO surface area for 22 atoms.
+Warning: Using carbon SA parms for unknown atom 8557 type Ca2+
+	4360 atoms with neighbors.
+	Calculating SA for 11 atoms with neighbors.
+	Contribution from atoms with no neighbors is 0
+  59: [nativecontacts name MD523 :523&!@H= :1-493&!@H= distance 4.0 mindist out analysis/interface/MD523.dat]
+	Mask [:523&!@H*] corresponds to 1 atoms.
+	Mask [:1-493&!@H*] corresponds to 3983 atoms.
+	1 potential contact sites for ':523&!@H*'
+	3983 potential contact sites for ':1-493&!@H*'
+	Imaging enabled.
+  60: [surf SASA523 :523 solutemask :1-530 out analysis/interface/SASA523.dat]
+	Mask [:523] corresponds to 2 atoms.
+	Mask [:1-530] corresponds to 8557 atoms.
+	8557 solute atoms. Calculating LCPO surface area for 2 atoms.
+Warning: Using carbon SA parms for unknown atom 8557 type Ca2+
+	4360 atoms with neighbors.
+	Calculating SA for 1 atoms with neighbors.
+	Contribution from atoms with no neighbors is 0
+  61: [nativecontacts name MD524 :524&!@H= :1-493&!@H= distance 4.0 mindist out analysis/interface/MD524.dat]
+	Mask [:524&!@H*] corresponds to 11 atoms.
+	Mask [:1-493&!@H*] corresponds to 3983 atoms.
+	11 potential contact sites for ':524&!@H*'
+	3983 potential contact sites for ':1-493&!@H*'
+	Imaging enabled.
+  62: [surf SASA524 :524 solutemask :1-530 out analysis/interface/SASA524.dat]
+	Mask [:524] corresponds to 21 atoms.
+	Mask [:1-530] corresponds to 8557 atoms.
+	8557 solute atoms. Calculating LCPO surface area for 21 atoms.
+Warning: Using carbon SA parms for unknown atom 8557 type Ca2+
+	4360 atoms with neighbors.
+	Calculating SA for 11 atoms with neighbors.
+	Contribution from atoms with no neighbors is 0
+  63: [nativecontacts name MD525 :525&!@H= :1-493&!@H= distance 4.0 mindist out analysis/interface/MD525.dat]
+	Mask [:525&!@H*] corresponds to 11 atoms.
+	Mask [:1-493&!@H*] corresponds to 3983 atoms.
+	11 potential contact sites for ':525&!@H*'
+	3983 potential contact sites for ':1-493&!@H*'
+	Imaging enabled.
+  64: [surf SASA525 :525 solutemask :1-530 out analysis/interface/SASA525.dat]
+	Mask [:525] corresponds to 21 atoms.
+	Mask [:1-530] corresponds to 8557 atoms.
+	8557 solute atoms. Calculating LCPO surface area for 21 atoms.
+Warning: Using carbon SA parms for unknown atom 8557 type Ca2+
+	4360 atoms with neighbors.
+	Calculating SA for 11 atoms with neighbors.
+	Contribution from atoms with no neighbors is 0
+  65: [nativecontacts name MD526 :526&!@H= :1-493&!@H= distance 4.0 mindist out analysis/interface/MD526.dat]
+	Mask [:526&!@H*] corresponds to 11 atoms.
+	Mask [:1-493&!@H*] corresponds to 3983 atoms.
+	11 potential contact sites for ':526&!@H*'
+	3983 potential contact sites for ':1-493&!@H*'
+	Imaging enabled.
+  66: [surf SASA526 :526 solutemask :1-530 out analysis/interface/SASA526.dat]
+	Mask [:526] corresponds to 21 atoms.
+	Mask [:1-530] corresponds to 8557 atoms.
+	8557 solute atoms. Calculating LCPO surface area for 21 atoms.
+Warning: Using carbon SA parms for unknown atom 8557 type Ca2+
+	4360 atoms with neighbors.
+	Calculating SA for 11 atoms with neighbors.
+	Contribution from atoms with no neighbors is 0
+  67: [nativecontacts name MD527 :527&!@H= :1-493&!@H= distance 4.0 mindist out analysis/interface/MD527.dat]
+	Mask [:527&!@H*] corresponds to 11 atoms.
+	Mask [:1-493&!@H*] corresponds to 3983 atoms.
+	11 potential contact sites for ':527&!@H*'
+	3983 potential contact sites for ':1-493&!@H*'
+	Imaging enabled.
+  68: [surf SASA527 :527 solutemask :1-530 out analysis/interface/SASA527.dat]
+	Mask [:527] corresponds to 21 atoms.
+	Mask [:1-530] corresponds to 8557 atoms.
+	8557 solute atoms. Calculating LCPO surface area for 21 atoms.
+Warning: Using carbon SA parms for unknown atom 8557 type Ca2+
+	4360 atoms with neighbors.
+	Calculating SA for 11 atoms with neighbors.
+	Contribution from atoms with no neighbors is 0
+  69: [nativecontacts name MD528 :528&!@H= :1-493&!@H= distance 4.0 mindist out analysis/interface/MD528.dat]
+	Mask [:528&!@H*] corresponds to 11 atoms.
+	Mask [:1-493&!@H*] corresponds to 3983 atoms.
+	11 potential contact sites for ':528&!@H*'
+	3983 potential contact sites for ':1-493&!@H*'
+	Imaging enabled.
+  70: [surf SASA528 :528 solutemask :1-530 out analysis/interface/SASA528.dat]
+	Mask [:528] corresponds to 21 atoms.
+	Mask [:1-530] corresponds to 8557 atoms.
+	8557 solute atoms. Calculating LCPO surface area for 21 atoms.
+Warning: Using carbon SA parms for unknown atom 8557 type Ca2+
+	4360 atoms with neighbors.
+	Calculating SA for 11 atoms with neighbors.
+	Contribution from atoms with no neighbors is 0
+  71: [nativecontacts name MD529 :529&!@H= :1-493&!@H= distance 4.0 mindist out analysis/interface/MD529.dat]
+	Mask [:529&!@H*] corresponds to 11 atoms.
+	Mask [:1-493&!@H*] corresponds to 3983 atoms.
+	11 potential contact sites for ':529&!@H*'
+	3983 potential contact sites for ':1-493&!@H*'
+	Imaging enabled.
+  72: [surf SASA529 :529 solutemask :1-530 out analysis/interface/SASA529.dat]
+	Mask [:529] corresponds to 22 atoms.
+	Mask [:1-530] corresponds to 8557 atoms.
+	8557 solute atoms. Calculating LCPO surface area for 22 atoms.
+Warning: Using carbon SA parms for unknown atom 8557 type Ca2+
+	4360 atoms with neighbors.
+	Calculating SA for 11 atoms with neighbors.
+	Contribution from atoms with no neighbors is 0
+----- npt05_300K_relay_distang_1ns.nc (1-2000, 1) -----
+	Using first frame to determine native contacts.
+	Mask [:494&!@H*] corresponds to 1 atoms.
+	Mask [:1-493&!@H*] corresponds to 3983 atoms.
+	Setup 0 native contacts:
+	Using first frame to determine native contacts.
+	Mask [:495&!@H*] corresponds to 11 atoms.
+	Mask [:1-493&!@H*] corresponds to 3983 atoms.
+	Setup 4 native contacts:
+		Atom ':495@C6' to ':345@ND2'
+		Atom ':495@O6' to ':345@ND2'
+		Atom ':495@C4' to ':345@ND2'
+		Atom ':495@O4' to ':345@ND2'
+	Using first frame to determine native contacts.
+	Mask [:496&!@H*] corresponds to 11 atoms.
+	Mask [:1-493&!@H*] corresponds to 3983 atoms.
+	Setup 6 native contacts:
+		Atom ':496@O6' to ':338@CG2'
+		Atom ':496@O4' to ':338@CD1'
+		Atom ':496@C3' to ':168@OE1'
+		Atom ':496@O3' to ':168@CB'
+		Atom ':496@O3' to ':168@CD'
+		Atom ':496@O3' to ':168@OE1'
+	Using first frame to determine native contacts.
+	Mask [:497&!@H*] corresponds to 11 atoms.
+	Mask [:1-493&!@H*] corresponds to 3983 atoms.
+	Setup 4 native contacts:
+		Atom ':497@C2' to ':170@CZ'
+		Atom ':497@O2' to ':170@CE1'
+		Atom ':497@O2' to ':170@CZ'
+		Atom ':497@O2' to ':170@CE2'
+	Using first frame to determine native contacts.
+	Mask [:498&!@H*] corresponds to 11 atoms.
+	Mask [:1-493&!@H*] corresponds to 3983 atoms.
+	Setup 35 native contacts:
+		Atom ':498@O5' to ':168@OE1'
+		Atom ':498@O5' to ':170@CZ'
+		Atom ':498@C5' to ':346@O'
+		Atom ':498@C6' to ':168@OE1'
+		Atom ':498@C6' to ':338@CD1'
+		Atom ':498@C6' to ':349@CG2'
+		Atom ':498@O6' to ':156@CZ'
+		Atom ':498@O6' to ':156@NH1'
+		Atom ':498@O6' to ':156@NH2'
+		Atom ':498@O6' to ':162@CG2'
+		Atom ':498@O6' to ':168@CD'
+		Atom ':498@O6' to ':168@OE1'
+		Atom ':498@O6' to ':168@OE2'
+		Atom ':498@O6' to ':349@CG2'
+		Atom ':498@C4' to ':141@OH'
+		Atom ':498@C4' to ':156@NH2'
+		Atom ':498@C4' to ':346@O'
+		Atom ':498@O4' to ':156@NH2'
+		Atom ':498@O4' to ':236@CG2'
+		Atom ':498@O4' to ':346@CB'
+		Atom ':498@O4' to ':346@C'
+		Atom ':498@O4' to ':346@O'
+		Atom ':498@O4' to ':349@CG2'
+		Atom ':498@C3' to ':141@OH'
+		Atom ':498@C3' to ':346@CB'
+		Atom ':498@C3' to ':346@O'
+		Atom ':498@O3' to ':141@CZ'
+		Atom ':498@O3' to ':141@OH'
+		Atom ':498@O3' to ':141@CE2'
+		Atom ':498@O3' to ':236@CG2'
+		Atom ':498@O3' to ':346@CB'
+		Atom ':498@O3' to ':346@CG'
+		Atom ':498@O3' to ':346@OD1'
+		Atom ':498@C2' to ':141@OH'
+		Atom ':498@O2' to ':141@OH'
+	Using first frame to determine native contacts.
+	Mask [:499&!@H*] corresponds to 11 atoms.
+	Mask [:1-493&!@H*] corresponds to 3983 atoms.
+	Setup 16 native contacts:
+		Atom ':499@C1' to ':141@OH'
+		Atom ':499@O5' to ':141@CZ'
+		Atom ':499@O5' to ':141@OH'
+		Atom ':499@C5' to ':141@CE1'
+		Atom ':499@C5' to ':141@CZ'
+		Atom ':499@C5' to ':141@OH'
+		Atom ':499@C6' to ':139@CB'
+		Atom ':499@C6' to ':170@CD1'
+		Atom ':499@O4' to ':66@CE1'
+		Atom ':499@O4' to ':138@CA'
+		Atom ':499@O4' to ':138@C'
+		Atom ':499@O4' to ':138@O'
+		Atom ':499@O3' to ':65@CD1'
+		Atom ':499@O3' to ':65@CD2'
+		Atom ':499@O3' to ':66@CE1'
+		Atom ':499@O3' to ':66@OH'
+	Using first frame to determine native contacts.
+	Mask [:500&!@H*] corresponds to 11 atoms.
+	Mask [:1-493&!@H*] corresponds to 3983 atoms.
+	Setup 17 native contacts:
+		Atom ':500@C1' to ':65@CD1'
+		Atom ':500@C6' to ':345@OD1'
+		Atom ':500@O6' to ':345@CB'
+		Atom ':500@O6' to ':345@CG'
+		Atom ':500@O6' to ':345@OD1'
+		Atom ':500@O6' to ':345@ND2'
+		Atom ':500@C4' to ':344@O'
+		Atom ':500@C4' to ':345@OD1'
+		Atom ':500@O4' to ':344@CB'
+		Atom ':500@O4' to ':344@O'
+		Atom ':500@O4' to ':345@OD1'
+		Atom ':500@C3' to ':65@CD1'
+		Atom ':500@C3' to ':344@O'
+		Atom ':500@O3' to ':344@C'
+		Atom ':500@O3' to ':344@O'
+		Atom ':500@C2' to ':344@O'
+		Atom ':500@C2' to ':346@OD2'
+	Using first frame to determine native contacts.
+	Mask [:501&!@H*] corresponds to 11 atoms.
+	Mask [:1-493&!@H*] corresponds to 3983 atoms.
+	Setup 34 native contacts:
+		Atom ':501@C1' to ':346@CG'
+		Atom ':501@C1' to ':346@OD1'
+		Atom ':501@C1' to ':346@OD2'
+		Atom ':501@O5' to ':66@OH'
+		Atom ':501@C5' to ':141@CD2'
+		Atom ':501@C6' to ':66@OH'
+		Atom ':501@C6' to ':137@O'
+		Atom ':501@C6' to ':141@CB'
+		Atom ':501@C6' to ':141@CG'
+		Atom ':501@C6' to ':141@CD2'
+		Atom ':501@O6' to ':66@CE1'
+		Atom ':501@O6' to ':66@CZ'
+		Atom ':501@O6' to ':66@OH'
+		Atom ':501@O6' to ':137@C'
+		Atom ':501@O6' to ':137@O'
+		Atom ':501@O6' to ':138@CA'
+		Atom ':501@C4' to ':154@OG'
+		Atom ':501@O4' to ':141@CB'
+		Atom ':501@O4' to ':141@CD2'
+		Atom ':501@O4' to ':154@CB'
+		Atom ':501@O4' to ':154@OG'
+		Atom ':501@C3' to ':154@OG'
+		Atom ':501@C3' to ':346@OD1'
+		Atom ':501@O3' to ':143@CD'
+		Atom ':501@O3' to ':143@NE'
+		Atom ':501@O3' to ':143@CZ'
+		Atom ':501@O3' to ':143@NH1'
+		Atom ':501@O3' to ':143@NH2'
+		Atom ':501@O3' to ':154@OG'
+		Atom ':501@C2' to ':346@OD1'
+		Atom ':501@C2' to ':346@OD2'
+		Atom ':501@O2' to ':346@CG'
+		Atom ':501@O2' to ':346@OD1'
+		Atom ':501@O2' to ':346@OD2'
+	Using first frame to determine native contacts.
+	Mask [:502&!@H*] corresponds to 11 atoms.
+	Mask [:1-493&!@H*] corresponds to 3983 atoms.
+	Setup 37 native contacts:
+		Atom ':502@C1' to ':346@OD2'
+		Atom ':502@O5' to ':343@O'
+		Atom ':502@O5' to ':344@C'
+		Atom ':502@O5' to ':344@O'
+		Atom ':502@O5' to ':346@OD2'
+		Atom ':502@C5' to ':258@OD2'
+		Atom ':502@C5' to ':343@O'
+		Atom ':502@C5' to ':346@OD2'
+		Atom ':502@C6' to ':238@CB'
+		Atom ':502@C6' to ':258@OD2'
+		Atom ':502@C6' to ':343@O'
+		Atom ':502@C6' to ':346@CG'
+		Atom ':502@C6' to ':346@OD2'
+		Atom ':502@O6' to ':238@CB'
+		Atom ':502@O6' to ':238@CG'
+		Atom ':502@O6' to ':343@C'
+		Atom ':502@O6' to ':343@O'
+		Atom ':502@O6' to ':344@CA'
+		Atom ':502@O6' to ':344@C'
+		Atom ':502@O6' to ':344@O'
+		Atom ':502@O6' to ':345@N'
+		Atom ':502@O6' to ':345@C'
+		Atom ':502@O6' to ':346@N'
+		Atom ':502@O6' to ':346@CA'
+		Atom ':502@O6' to ':346@CG'
+		Atom ':502@O6' to ':346@OD2'
+		Atom ':502@C4' to ':258@OD2'
+		Atom ':502@C4' to ':317@NH1'
+		Atom ':502@O4' to ':258@CG'
+		Atom ':502@O4' to ':258@OD1'
+		Atom ':502@O4' to ':258@OD2'
+		Atom ':502@O4' to ':317@NH1'
+		Atom ':502@C3' to ':143@NH2'
+		Atom ':502@O3' to ':143@CZ'
+		Atom ':502@O3' to ':143@NH2'
+		Atom ':502@O3' to ':317@NH1'
+		Atom ':502@C2' to ':143@NH2'
+	Using first frame to determine native contacts.
+	Mask [:503&!@H*] corresponds to 11 atoms.
+	Mask [:1-493&!@H*] corresponds to 3983 atoms.
+	Setup 15 native contacts:
+		Atom ':503@C1' to ':143@NH1'
+		Atom ':503@C5' to ':66@OH'
+		Atom ':503@C6' to ':65@CD1'
+		Atom ':503@C6' to ':66@CZ'
+		Atom ':503@C6' to ':66@OH'
+		Atom ':503@O6' to ':34@CD1'
+		Atom ':503@O6' to ':34@CE1'
+		Atom ':503@O6' to ':64@CE2'
+		Atom ':503@O6' to ':65@CD1'
+		Atom ':503@O4' to ':66@OH'
+		Atom ':503@O4' to ':66@CE2'
+		Atom ':503@O4' to ':137@OE1'
+		Atom ':503@C3' to ':143@NH1'
+		Atom ':503@C2' to ':143@NH1'
+		Atom ':503@O2' to ':143@NH1'
+	Using first frame to determine native contacts.
+	Mask [:504&!@H*] corresponds to 11 atoms.
+	Mask [:1-493&!@H*] corresponds to 3983 atoms.
+	Setup 10 native contacts:
+		Atom ':504@C1' to ':34@OH'
+		Atom ':504@C5' to ':34@OH'
+		Atom ':504@C6' to ':312@CB'
+		Atom ':504@O6' to ':312@CB'
+		Atom ':504@O6' to ':317@CZ'
+		Atom ':504@O6' to ':317@NH1'
+		Atom ':504@O6' to ':317@NH2'
+		Atom ':504@O4' to ':311@O'
+		Atom ':504@O4' to ':312@CA'
+		Atom ':504@O4' to ':312@CB'
+	Using first frame to determine native contacts.
+	Mask [:505&!@H*] corresponds to 11 atoms.
+	Mask [:1-493&!@H*] corresponds to 3983 atoms.
+	Setup 26 native contacts:
+		Atom ':505@C1' to ':151@CD2'
+		Atom ':505@O5' to ':143@NH1'
+		Atom ':505@C5' to ':143@NH1'
+		Atom ':505@C5' to ':151@CD2'
+		Atom ':505@C6' to ':135@CG1'
+		Atom ':505@O6' to ':135@CG1'
+		Atom ':505@O6' to ':143@CD'
+		Atom ':505@O6' to ':143@CZ'
+		Atom ':505@O6' to ':143@NH1'
+		Atom ':505@C4' to ':132@OE1'
+		Atom ':505@C4' to ':151@CE2'
+		Atom ':505@O4' to ':132@CD'
+		Atom ':505@O4' to ':132@OE1'
+		Atom ':505@O4' to ':135@CG2'
+		Atom ':505@O4' to ':151@CE2'
+		Atom ':505@C3' to ':132@CD'
+		Atom ':505@C3' to ':132@OE1'
+		Atom ':505@C3' to ':132@OE2'
+		Atom ':505@C3' to ':151@CE2'
+		Atom ':505@C3' to ':151@CD2'
+		Atom ':505@O3' to ':38@NH1'
+		Atom ':505@O3' to ':119@NH1'
+		Atom ':505@O3' to ':132@CD'
+		Atom ':505@O3' to ':132@OE1'
+		Atom ':505@O3' to ':132@OE2'
+		Atom ':505@C2' to ':38@NH1'
+	Using first frame to determine native contacts.
+	Mask [:506&!@H*] corresponds to 11 atoms.
+	Mask [:1-493&!@H*] corresponds to 3983 atoms.
+	Setup 8 native contacts:
+		Atom ':506@C1' to ':38@NH2'
+		Atom ':506@O5' to ':38@NH2'
+		Atom ':506@C5' to ':38@NH2'
+		Atom ':506@C6' to ':311@OE2'
+		Atom ':506@O6' to ':311@CD'
+		Atom ':506@O6' to ':311@OE2'
+		Atom ':506@O6' to ':311@O'
+		Atom ':506@O2' to ':132@OE2'
+	Using first frame to determine native contacts.
+	Mask [:507&!@H*] corresponds to 11 atoms.
+	Mask [:1-493&!@H*] corresponds to 3983 atoms.
+	Setup 27 native contacts:
+		Atom ':507@C1' to ':132@OE2'
+		Atom ':507@O5' to ':132@OE2'
+		Atom ':507@C6' to ':151@CE2'
+		Atom ':507@C6' to ':151@CD2'
+		Atom ':507@O6' to ':150@CA'
+		Atom ':507@O6' to ':150@CB'
+		Atom ':507@O6' to ':150@CG1'
+		Atom ':507@O6' to ':150@C'
+		Atom ':507@O6' to ':151@N'
+		Atom ':507@O6' to ':151@CB'
+		Atom ':507@O6' to ':151@CG'
+		Atom ':507@O6' to ':151@CD2'
+		Atom ':507@C4' to ':131@OD1'
+		Atom ':507@C4' to ':132@CG'
+		Atom ':507@O4' to ':131@CG'
+		Atom ':507@O4' to ':131@OD1'
+		Atom ':507@C3' to ':131@OD1'
+		Atom ':507@O3' to ':129@CE2'
+		Atom ':507@O3' to ':131@CA'
+		Atom ':507@O3' to ':131@CB'
+		Atom ':507@O3' to ':131@CG'
+		Atom ':507@O3' to ':131@OD1'
+		Atom ':507@O3' to ':132@N'
+		Atom ':507@O3' to ':132@CG'
+		Atom ':507@C2' to ':132@OE2'
+		Atom ':507@O2' to ':129@OH'
+		Atom ':507@O2' to ':132@OE2'
+	Using first frame to determine native contacts.
+	Mask [:508&!@H*] corresponds to 11 atoms.
+	Mask [:1-493&!@H*] corresponds to 3983 atoms.
+	Setup 18 native contacts:
+		Atom ':508@C1' to ':129@OH'
+		Atom ':508@O5' to ':129@CZ'
+		Atom ':508@O5' to ':129@OH'
+		Atom ':508@O5' to ':129@CE2'
+		Atom ':508@O5' to ':131@OD1'
+		Atom ':508@C5' to ':129@OH'
+		Atom ':508@C6' to ':129@CZ'
+		Atom ':508@C6' to ':129@CE2'
+		Atom ':508@C6' to ':129@CD2'
+		Atom ':508@C6' to ':131@OD1'
+		Atom ':508@O6' to ':129@CE2'
+		Atom ':508@O6' to ':129@CD2'
+		Atom ':508@O6' to ':131@CG'
+		Atom ':508@O6' to ':131@OD1'
+		Atom ':508@O6' to ':131@OD2'
+		Atom ':508@C4' to ':129@OH'
+		Atom ':508@C3' to ':129@OH'
+		Atom ':508@C2' to ':129@OH'
+	Using first frame to determine native contacts.
+	Mask [:509&!@H*] corresponds to 11 atoms.
+	Mask [:1-493&!@H*] corresponds to 3983 atoms.
+	Setup 8 native contacts:
+		Atom ':509@O6' to ':38@CZ'
+		Atom ':509@O6' to ':38@NH1'
+		Atom ':509@O6' to ':38@NH2'
+		Atom ':509@C4' to ':41@NH2'
+		Atom ':509@O4' to ':41@NE'
+		Atom ':509@O4' to ':41@CZ'
+		Atom ':509@O4' to ':41@NH2'
+		Atom ':509@O3' to ':41@NH2'
+	Using first frame to determine native contacts.
+	Mask [:510&!@H*] corresponds to 11 atoms.
+	Mask [:1-493&!@H*] corresponds to 3983 atoms.
+	Setup 0 native contacts:
+	Using first frame to determine native contacts.
+	Mask [:511&!@H*] corresponds to 11 atoms.
+	Mask [:1-493&!@H*] corresponds to 3983 atoms.
+	Setup 0 native contacts:
+	Using first frame to determine native contacts.
+	Mask [:512&!@H*] corresponds to 11 atoms.
+	Mask [:1-493&!@H*] corresponds to 3983 atoms.
+	Setup 2 native contacts:
+		Atom ':512@O6' to ':38@NH2'
+		Atom ':512@O4' to ':35@OE1'
+	Using first frame to determine native contacts.
+	Mask [:513&!@H*] corresponds to 11 atoms.
+	Mask [:1-493&!@H*] corresponds to 3983 atoms.
+	Setup 0 native contacts:
+	Using first frame to determine native contacts.
+	Mask [:514&!@H*] corresponds to 11 atoms.
+	Mask [:1-493&!@H*] corresponds to 3983 atoms.
+	Setup 2 native contacts:
+		Atom ':514@C6' to ':35@CD'
+		Atom ':514@C6' to ':35@NE2'
+	Using first frame to determine native contacts.
+	Mask [:515&!@H*] corresponds to 11 atoms.
+	Mask [:1-493&!@H*] corresponds to 3983 atoms.
+	Setup 0 native contacts:
+	Using first frame to determine native contacts.
+	Mask [:516&!@H*] corresponds to 11 atoms.
+	Mask [:1-493&!@H*] corresponds to 3983 atoms.
+	Setup 0 native contacts:
+	Using first frame to determine native contacts.
+	Mask [:517&!@H*] corresponds to 11 atoms.
+	Mask [:1-493&!@H*] corresponds to 3983 atoms.
+	Setup 8 native contacts:
+		Atom ':517@C4' to ':311@OE1'
+		Atom ':517@O4' to ':311@CD'
+		Atom ':517@O4' to ':311@OE1'
+		Atom ':517@C3' to ':311@OE1'
+		Atom ':517@O3' to ':311@CB'
+		Atom ':517@O3' to ':311@CG'
+		Atom ':517@O3' to ':311@CD'
+		Atom ':517@O3' to ':311@OE1'
+	Using first frame to determine native contacts.
+	Mask [:518&!@H*] corresponds to 11 atoms.
+	Mask [:1-493&!@H*] corresponds to 3983 atoms.
+	Setup 2 native contacts:
+		Atom ':518@O4' to ':252@OH'
+		Atom ':518@O2' to ':311@CG'
+	Using first frame to determine native contacts.
+	Mask [:519&!@H*] corresponds to 11 atoms.
+	Mask [:1-493&!@H*] corresponds to 3983 atoms.
+	Setup 7 native contacts:
+		Atom ':519@C4' to ':35@NE2'
+		Atom ':519@O4' to ':35@CD'
+		Atom ':519@O4' to ':35@OE1'
+		Atom ':519@O4' to ':35@NE2'
+		Atom ':519@C3' to ':35@NE2'
+		Atom ':519@O3' to ':34@CE2'
+		Atom ':519@O3' to ':35@NE2'
+	Using first frame to determine native contacts.
+	Mask [:520&!@H*] corresponds to 11 atoms.
+	Mask [:1-493&!@H*] corresponds to 3983 atoms.
+	Setup 18 native contacts:
+		Atom ':520@C5' to ':312@CB'
+		Atom ':520@C5' to ':343@OE1'
+		Atom ':520@C6' to ':253@NH1'
+		Atom ':520@C6' to ':309@OD2'
+		Atom ':520@C6' to ':312@CB'
+		Atom ':520@C6' to ':343@OE1'
+		Atom ':520@O6' to ':309@CG'
+		Atom ':520@O6' to ':309@OD1'
+		Atom ':520@O6' to ':309@OD2'
+		Atom ':520@O6' to ':311@CB'
+		Atom ':520@O6' to ':312@N'
+		Atom ':520@O6' to ':312@CB'
+		Atom ':520@C4' to ':343@OE1'
+		Atom ':520@O4' to ':314@OH'
+		Atom ':520@O4' to ':343@CG'
+		Atom ':520@O4' to ':343@CD'
+		Atom ':520@O4' to ':343@OE1'
+		Atom ':520@O3' to ':344@CG2'
+	Using first frame to determine native contacts.
+	Mask [:521&!@H*] corresponds to 11 atoms.
+	Mask [:1-493&!@H*] corresponds to 3983 atoms.
+	Setup 4 native contacts:
+		Atom ':521@O5' to ':35@NE2'
+		Atom ':521@O6' to ':35@CG'
+		Atom ':521@O6' to ':35@CD'
+		Atom ':521@O6' to ':35@NE2'
+	Using first frame to determine native contacts.
+	Mask [:522&!@H*] corresponds to 11 atoms.
+	Mask [:1-493&!@H*] corresponds to 3983 atoms.
+	Setup 16 native contacts:
+		Atom ':522@C1' to ':34@CB'
+		Atom ':522@C1' to ':34@CG'
+		Atom ':522@C1' to ':34@CD2'
+		Atom ':522@O5' to ':34@CE2'
+		Atom ':522@O5' to ':34@CD2'
+		Atom ':522@C5' to ':34@CD1'
+		Atom ':522@C5' to ':34@CE1'
+		Atom ':522@C5' to ':34@CZ'
+		Atom ':522@C5' to ':34@CE2'
+		Atom ':522@O6' to ':344@CA'
+		Atom ':522@O6' to ':344@CG2'
+		Atom ':522@C3' to ':34@CB'
+		Atom ':522@C3' to ':34@CG'
+		Atom ':522@C3' to ':34@CD1'
+		Atom ':522@C2' to ':34@CB'
+		Atom ':522@O2' to ':34@CB'
+	Using first frame to determine native contacts.
+	Mask [:523&!@H*] corresponds to 1 atoms.
+	Mask [:1-493&!@H*] corresponds to 3983 atoms.
+	Setup 0 native contacts:
+	Using first frame to determine native contacts.
+	Mask [:524&!@H*] corresponds to 11 atoms.
+	Mask [:1-493&!@H*] corresponds to 3983 atoms.
+	Setup 12 native contacts:
+		Atom ':524@C4' to ':288@O'
+		Atom ':524@O4' to ':288@C'
+		Atom ':524@O4' to ':288@O'
+		Atom ':524@O4' to ':289@CD1'
+		Atom ':524@O4' to ':289@CE1'
+		Atom ':524@O4' to ':289@CZ'
+		Atom ':524@O3' to ':287@CA'
+		Atom ':524@O3' to ':288@N'
+		Atom ':524@O3' to ':288@CA'
+		Atom ':524@O3' to ':288@CB'
+		Atom ':524@O3' to ':288@OG'
+		Atom ':524@O3' to ':288@O'
+	Using first frame to determine native contacts.
+	Mask [:525&!@H*] corresponds to 11 atoms.
+	Mask [:1-493&!@H*] corresponds to 3983 atoms.
+	Setup 0 native contacts:
+	Using first frame to determine native contacts.
+	Mask [:526&!@H*] corresponds to 11 atoms.
+	Mask [:1-493&!@H*] corresponds to 3983 atoms.
+	Setup 33 native contacts:
+		Atom ':526@C1' to ':467@OD2'
+		Atom ':526@O5' to ':286@O'
+		Atom ':526@O5' to ':467@OD2'
+		Atom ':526@C5' to ':286@O'
+		Atom ':526@C5' to ':467@CG'
+		Atom ':526@C5' to ':467@OD1'
+		Atom ':526@C5' to ':467@OD2'
+		Atom ':526@C6' to ':287@CE2'
+		Atom ':526@C6' to ':287@CD2'
+		Atom ':526@C6' to ':484@OG'
+		Atom ':526@O6' to ':469@CD'
+		Atom ':526@O6' to ':469@CZ'
+		Atom ':526@O6' to ':469@NH1'
+		Atom ':526@O6' to ':484@OG'
+		Atom ':526@C4' to ':285@CG2'
+		Atom ':526@C4' to ':286@O'
+		Atom ':526@C4' to ':467@CG'
+		Atom ':526@C4' to ':467@OD1'
+		Atom ':526@C4' to ':467@OD2'
+		Atom ':526@O4' to ':285@CG2'
+		Atom ':526@O4' to ':467@CG'
+		Atom ':526@O4' to ':467@OD1'
+		Atom ':526@O4' to ':467@OD2'
+		Atom ':526@O4' to ':486@CG2'
+		Atom ':526@C3' to ':286@O'
+		Atom ':526@C3' to ':467@CG'
+		Atom ':526@C3' to ':467@OD1'
+		Atom ':526@C3' to ':467@OD2'
+		Atom ':526@O3' to ':285@CA'
+		Atom ':526@O3' to ':285@CG2'
+		Atom ':526@O3' to ':286@N'
+		Atom ':526@C2' to ':286@O'
+		Atom ':526@C2' to ':467@OD2'
+	Using first frame to determine native contacts.
+	Mask [:527&!@H*] corresponds to 11 atoms.
+	Mask [:1-493&!@H*] corresponds to 3983 atoms.
+	Setup 1 native contacts:
+		Atom ':527@C1' to ':286@OG'
+	Using first frame to determine native contacts.
+	Mask [:528&!@H*] corresponds to 11 atoms.
+	Mask [:1-493&!@H*] corresponds to 3983 atoms.
+	Setup 18 native contacts:
+		Atom ':528@C6' to ':467@CB'
+		Atom ':528@C6' to ':467@CG'
+		Atom ':528@C6' to ':467@OD2'
+		Atom ':528@O6' to ':467@CB'
+		Atom ':528@O6' to ':467@CG'
+		Atom ':528@O6' to ':467@OD2'
+		Atom ':528@C4' to ':284@O'
+		Atom ':528@O4' to ':465@CG'
+		Atom ':528@O4' to ':465@CB'
+		Atom ':528@O4' to ':486@CG1'
+		Atom ':528@O4' to ':488@CE1'
+		Atom ':528@O4' to ':488@CZ'
+		Atom ':528@O4' to ':488@OH'
+		Atom ':528@C3' to ':284@O'
+		Atom ':528@O3' to ':284@C'
+		Atom ':528@O3' to ':284@O'
+		Atom ':528@O3' to ':488@OH'
+		Atom ':528@C2' to ':284@O'
+	Using first frame to determine native contacts.
+	Mask [:529&!@H*] corresponds to 11 atoms.
+	Mask [:1-493&!@H*] corresponds to 3983 atoms.
+	Setup 9 native contacts:
+		Atom ':529@C1' to ':284@O'
+		Atom ':529@C5' to ':284@CB'
+		Atom ':529@C5' to ':284@CG1'
+		Atom ':529@C6' to ':332@NE'
+		Atom ':529@C6' to ':334@OE2'
+		Atom ':529@O4' to ':229@NZ'
+		Atom ':529@O4' to ':284@CB'
+		Atom ':529@O4' to ':284@CG1'
+		Atom ':529@O4' to ':334@OE1'
+ 0% 10% 20% 30% 40% 50% 60% 70% 80% 90% 100% Complete.
+
+Read 2000 frames and processed 2000 frames.
+TIME: Avg. throughput= 8.2942 frames / second.
+
+ACTION OUTPUT:
+    CONTACTS: MD494
+    CONTACTS: MD495
+#Res1       #Res2  TotalFrac   Contacts
+495           345     2.0235          4
+#                     Contact  Nframes    Frac.      Avg    Stdev
+       1     :495@O6_:345@ND2     1973    0.987     3.08    0.234
+       2     :495@C4_:345@ND2     1165    0.583     3.78    0.158
+       3     :495@C6_:345@ND2      880     0.44     3.89   0.0872
+       4     :495@O4_:345@ND2       29   0.0145     3.64    0.273
+    CONTACTS: MD496
+#Res1       #Res2  TotalFrac   Contacts
+496           338      1.152          2
+496           168     0.0575          4
+#                     Contact  Nframes    Frac.      Avg    Stdev
+       1     :496@O6_:338@CG2     1449    0.725     3.53     0.25
+       2     :496@O4_:338@CD1      855    0.427     3.76     0.18
+       3     :496@O3_:168@OE1       92    0.046     3.45    0.376
+       4      :496@O3_:168@CB       10    0.005     3.88   0.0699
+       5     :496@C3_:168@OE1        8    0.004     3.84    0.103
+       6      :496@O3_:168@CD        5   0.0025     3.87   0.0571
+    CONTACTS: MD497
+#Res1       #Res2  TotalFrac   Contacts
+497           170     0.6845          4
+#                     Contact  Nframes    Frac.      Avg    Stdev
+       1      :497@O2_:170@CZ     1143    0.572     3.75    0.203
+       2     :497@O2_:170@CE1      160     0.08     3.84     0.17
+       3     :497@O2_:170@CE2       53   0.0265     3.82    0.137
+       4      :497@C2_:170@CZ       13   0.0065     3.84    0.133
+    CONTACTS: MD498
+#Res1       #Res2  TotalFrac   Contacts
+498           346      7.285         10
+498           141     6.0225          7
+498           156      4.847          5
+498           168     4.0505          5
+498           236      1.968          2
+498           349     1.8105          3
+498           170     0.9075          1
+498           338     0.7065          1
+498           162      0.298          1
+#                     Contact  Nframes    Frac.      Avg    Stdev
+       1     :498@O6_:168@OE1     2000        1     2.68    0.102
+       2       :498@O4_:346@O     2000        1     2.72     0.11
+       3      :498@O3_:141@OH     2000        1     2.74    0.118
+       4     :498@O6_:156@NH2     2000        1     2.92    0.119
+       5     :498@O6_:168@OE2     2000        1     3.09    0.177
+       6      :498@O6_:168@CD     2000        1     3.23    0.112
+       7      :498@O3_:141@CZ     2000        1     3.44    0.121
+       8      :498@C3_:141@OH     2000        1     3.48     0.13
+       9     :498@O3_:141@CE2     1999        1     3.39    0.157
+      10     :498@C6_:168@OE1     1999        1     3.42    0.144
+      11     :498@C4_:156@NH2     1998    0.999     3.43    0.153
+      12       :498@C4_:346@O     1998    0.999     3.56    0.137
+      13     :498@O4_:156@NH2     1983    0.992     3.33    0.236
+      14     :498@O4_:236@CG2     1982    0.991     3.38    0.201
+      15      :498@C4_:141@OH     1965    0.983     3.61    0.166
+      16     :498@O3_:236@CG2     1954    0.977     3.56    0.189
+      17     :498@O4_:349@CG2     1944    0.972     3.46    0.223
+      18      :498@C2_:141@OH     1936    0.968     3.62    0.168
+      19      :498@O6_:156@CZ     1887    0.944     3.74    0.126
+      20       :498@C3_:346@O     1866    0.933     3.65     0.18
+      21     :498@O6_:156@NH1     1826    0.913     3.67    0.186
+      22      :498@O5_:170@CZ     1815    0.907     3.59      0.2
+      23       :498@O4_:346@C     1744    0.872     3.82    0.108
+      24      :498@O3_:346@CG     1729    0.865     3.58    0.159
+      25     :498@O3_:346@OD1     1602    0.801     2.69    0.147
+      26      :498@O3_:346@CB     1536    0.768     3.66    0.192
+      27     :498@C6_:338@CD1     1413    0.707     3.75    0.155
+      28       :498@C5_:346@O     1077    0.538     3.83    0.121
+      29     :498@O6_:349@CG2      972    0.486     3.81     0.14
+      30     :498@C6_:349@CG2      705    0.352     3.86    0.107
+      31      :498@C3_:346@CB      637    0.319     3.86   0.0968
+      32     :498@O6_:162@CG2      596    0.298     3.78    0.169
+      33      :498@O4_:346@CB      381    0.191     3.81    0.143
+      34      :498@O2_:141@OH      145   0.0725     3.92   0.0736
+      35     :498@O5_:168@OE1      102    0.051     3.86    0.122
+    CONTACTS: MD499
+#Res1       #Res2  TotalFrac   Contacts
+499           141     3.9595          6
+499           138      1.259          3
+499            66       1.24          3
+499           139      0.769          1
+499            65      0.628          2
+499           170      0.502          1
+#                     Contact  Nframes    Frac.      Avg    Stdev
+       1     :499@C5_:141@CE1     1660     0.83      3.7    0.163
+       2      :499@O5_:141@OH     1613    0.806     3.67    0.194
+       3      :499@C6_:139@CB     1538    0.769     3.73    0.156
+       4      :499@C1_:141@OH     1448    0.724     3.76    0.162
+       5      :499@O4_:138@CA     1441    0.721     3.62    0.234
+       6      :499@C5_:141@CZ     1413    0.707     3.75    0.157
+       7      :499@O3_:65@CD1     1109    0.554     3.72    0.191
+       8       :499@O3_:66@OH     1082    0.541     3.42    0.381
+       9     :499@C6_:170@CD1     1004    0.502     3.78    0.148
+      10      :499@O5_:141@CZ      937    0.469     3.82    0.128
+      11       :499@O4_:138@C      929    0.465     3.79    0.165
+      12      :499@C5_:141@OH      848    0.424     3.81    0.138
+      13      :499@O3_:66@CE1      790    0.395     3.65    0.227
+      14      :499@O4_:66@CE1      608    0.304     3.72    0.181
+      15       :499@O4_:138@O      148    0.074     3.77    0.176
+      16      :499@O3_:65@CD2      147   0.0735     3.79     0.14
+    CONTACTS: MD500
+#Res1       #Res2  TotalFrac   Contacts
+500           344     5.4695          7
+500           345       1.83          7
+500           346     0.9865          1
+500            65      0.458          2
+#                     Contact  Nframes    Frac.      Avg    Stdev
+       1       :500@O3_:344@O     2000        1     2.75    0.125
+       2       :500@C4_:344@O     1999        1      3.3    0.145
+       3       :500@C3_:344@O     1998    0.999      3.4    0.121
+       4     :500@C2_:346@OD2     1973    0.987     3.54    0.145
+       5     :500@O6_:345@OD1     1961    0.981     3.13    0.325
+       6       :500@O3_:344@C     1956    0.978     3.68    0.136
+       7       :500@C2_:344@O     1647    0.824     3.73    0.149
+       8       :500@O4_:344@O      925    0.463     3.76     0.19
+       9      :500@O6_:345@CG      806    0.403     3.75    0.175
+      10     :500@C6_:345@OD1      614    0.307     3.77    0.156
+      11      :500@C1_:65@CD1      540     0.27     3.86    0.113
+      12      :500@O4_:344@CB      414    0.207     3.81    0.145
+      13      :500@C3_:65@CD1      376    0.188     3.87   0.0948
+      14      :500@O6_:345@CB      213    0.106     3.85    0.115
+      15     :500@O4_:345@OD1       29   0.0145     3.69    0.292
+      16     :500@C4_:345@OD1       24    0.012     3.68    0.236
+      17     :500@O6_:345@ND2       13   0.0065      3.7    0.208
+    CONTACTS: MD501
+#Res1       #Res2  TotalFrac   Contacts
+501           346      5.172          9
+501           154      4.943          5
+501           143      4.619          5
+501            66     4.4525          5
+501           137     2.7715          3
+501           141      2.516          6
+501           138      0.224          1
+#                     Contact  Nframes    Frac.      Avg    Stdev
+       1      :501@O4_:154@OG     2000        1     2.78    0.117
+       2     :501@O2_:346@OD2     2000        1     3.01    0.168
+       3      :501@O3_:143@NE     2000        1     3.18    0.182
+       4      :501@O3_:143@CZ     1999        1     3.29    0.172
+       5       :501@C6_:137@O     1995    0.998     3.33    0.187
+       6      :501@O3_:154@OG     1992    0.996     3.18    0.209
+       7      :501@C3_:154@OG     1989    0.995     3.46    0.184
+       8      :501@C4_:154@OG     1966    0.983     3.66    0.126
+       9       :501@O6_:137@O     1954    0.977     2.91    0.337
+      10     :501@C1_:346@OD2     1940     0.97      3.6    0.173
+      11      :501@O4_:154@CB     1939     0.97     3.61    0.183
+      12     :501@O3_:143@NH2     1919     0.96     3.56    0.213
+      13      :501@O3_:143@CD     1847    0.923     3.57    0.207
+      14       :501@C6_:66@OH     1838    0.919     3.59    0.227
+      15       :501@O6_:66@OH     1821     0.91     2.87    0.225
+      16      :501@O6_:66@CE1     1796    0.898     3.43    0.186
+      17       :501@O6_:66@CZ     1762    0.881     3.51    0.157
+      18     :501@C2_:346@OD2     1727    0.864     3.76    0.136
+      19       :501@O5_:66@OH     1688    0.844     3.47    0.266
+      20       :501@O6_:137@C     1594    0.797     3.69    0.156
+      21      :501@O2_:346@CG     1540     0.77     3.76     0.18
+      22     :501@O4_:141@CD2     1533    0.766     3.66    0.179
+      23     :501@O3_:143@NH1     1473    0.737     3.72     0.18
+      24     :501@C1_:346@OD1     1384    0.692     3.69    0.163
+      25     :501@C5_:141@CD2      853    0.426     3.82    0.124
+      26      :501@C6_:141@CB      852    0.426     3.81    0.122
+      27     :501@C6_:141@CD2      729    0.364     3.77    0.166
+      28     :501@O2_:346@OD1      619    0.309     3.52    0.336
+      29      :501@O4_:141@CB      591    0.295     3.83    0.131
+      30      :501@C6_:141@CG      474    0.237     3.84    0.123
+      31      :501@C1_:346@CG      457    0.229     3.91   0.0663
+      32      :501@O6_:138@CA      448    0.224     3.78    0.161
+      33     :501@C3_:346@OD1      424    0.212     3.78    0.177
+      34     :501@C2_:346@OD1      253    0.127     3.85    0.131
+    CONTACTS: MD502
+#Res1       #Res2  TotalFrac   Contacts
+502           346      7.825          9
+502           258      5.247          6
+502           343     4.0385          5
+502           344     3.6115          5
+502           143     3.1955          4
+502           238      2.765          3
+502           317     2.6245          3
+502           345     1.8415          2
+#                     Contact  Nframes    Frac.      Avg    Stdev
+       1     :502@O4_:258@OD2     2000        1      2.7    0.118
+       2     :502@O4_:317@NH1     2000        1     2.92    0.132
+       3       :502@O6_:345@C     2000        1     3.16    0.153
+       4       :502@O6_:346@N     2000        1     3.21    0.159
+       5     :502@C4_:258@OD2     2000        1     3.42     0.13
+       6      :502@O4_:258@CG     2000        1     3.45    0.128
+       7       :502@O6_:343@O     1997    0.999     2.88    0.212
+       8     :502@O6_:346@OD2     1992    0.996     2.86     0.27
+       9       :502@C5_:343@O     1992    0.996     3.48    0.166
+      10     :502@O4_:258@OD1     1988    0.994     3.43    0.217
+      11      :502@O6_:346@CA     1984    0.992     3.37    0.199
+      12     :502@O3_:143@NH2     1982    0.991     2.95    0.179
+      13       :502@O6_:344@C     1980     0.99     3.44    0.197
+      14     :502@C6_:346@OD2     1978    0.989     3.29    0.193
+      15       :502@O6_:344@O     1975    0.988     3.34    0.244
+      16       :502@C6_:343@O     1970    0.985     3.47    0.176
+      17      :502@O6_:346@CG     1966    0.983     3.59    0.159
+      18     :502@O5_:346@OD2     1956    0.978     3.51    0.247
+      19     :502@O3_:317@NH1     1939     0.97     3.38    0.261
+      20      :502@O6_:238@CB     1873    0.936     3.65    0.178
+      21      :502@C6_:238@CB     1871    0.935     3.69    0.149
+      22     :502@C6_:258@OD2     1864    0.932     3.63    0.185
+      23       :502@O5_:344@O     1862    0.931     3.56    0.213
+      24      :502@O6_:238@CG     1786    0.893     3.67    0.183
+      25       :502@O6_:345@N     1683    0.842     3.68    0.207
+      26      :502@O3_:143@CZ     1669    0.835     3.75    0.138
+      27     :502@C1_:346@OD2     1652    0.826     3.77    0.146
+      28     :502@C3_:143@NH2     1592    0.796     3.78    0.125
+      29       :502@O6_:343@C     1333    0.666     3.82    0.126
+      30     :502@C4_:317@NH1     1310    0.655     3.86   0.0984
+      31     :502@C2_:143@NH2     1148    0.574     3.83    0.124
+      32      :502@C6_:346@CG     1123    0.561      3.8    0.162
+      33     :502@C5_:346@OD2      999    0.499     3.87   0.0947
+      34      :502@O6_:344@CA      893    0.447     3.82     0.15
+      35       :502@O5_:343@O      785    0.393     3.85    0.121
+      36     :502@C5_:258@OD2      642    0.321      3.9   0.0796
+      37       :502@O5_:344@C      513    0.257     3.89   0.0884
+    CONTACTS: MD503
+#Res1       #Res2  TotalFrac   Contacts
+503            66      2.935          5
+503           143      2.142          4
+503            34     1.3575          2
+503            64      0.966          1
+503            65       0.89          2
+503           137      0.788          1
+#                     Contact  Nframes    Frac.      Avg    Stdev
+       1       :503@C6_:66@OH     1987    0.994     3.28    0.197
+       2     :503@O2_:143@NH1     1985    0.993     3.31    0.218
+       3      :503@O6_:64@CE2     1932    0.966     3.53    0.185
+       4      :503@O6_:34@CD1     1715    0.858      3.6    0.208
+       5       :503@C5_:66@OH     1638    0.819     3.59    0.215
+       6     :503@O4_:137@OE1     1576    0.788     3.55    0.276
+       7     :503@C1_:143@NH1     1406    0.703     3.76    0.152
+       8       :503@O4_:66@OH     1071    0.535      3.5    0.335
+       9      :503@C6_:65@CD1     1008    0.504      3.7     0.19
+      10      :503@O6_:34@CE1     1000      0.5      3.7    0.206
+      11     :503@C2_:143@NH1      814    0.407     3.85    0.112
+      12      :503@O6_:65@CD1      772    0.386     3.76     0.18
+      13      :503@O4_:66@CE2      655    0.328     3.77    0.153
+      14       :503@C6_:66@CZ      519     0.26      3.9   0.0754
+      15     :503@C3_:143@NH1       79   0.0395     3.91    0.073
+    CONTACTS: MD504
+#Res1       #Res2  TotalFrac   Contacts
+504           317      2.849          3
+504           312     1.7095          4
+504            34      0.965          2
+504           311     0.9165          1
+#                     Contact  Nframes    Frac.      Avg    Stdev
+       1     :504@O6_:317@NH2     2000        1     2.88    0.119
+       2      :504@O6_:317@CZ     1910    0.955      3.7    0.142
+       3       :504@O4_:311@O     1833    0.916      3.3    0.339
+       4     :504@O6_:317@NH1     1788    0.894     3.64    0.212
+       5      :504@O6_:312@CB     1538    0.769     3.62    0.211
+       6       :504@C1_:34@OH     1482    0.741     3.66    0.182
+       7      :504@O4_:312@CA     1391    0.696     3.72    0.174
+       8       :504@C5_:34@OH      448    0.224     3.81    0.144
+       9      :504@C6_:312@CB      361     0.18     3.87      0.1
+      10      :504@O4_:312@CB      129   0.0645     3.83     0.14
+    CONTACTS: MD505
+#Res1       #Res2  TotalFrac   Contacts
+505           132     6.8755          9
+505           143     3.8135          5
+505           135      1.394          3
+505           151     0.8835          6
+505            38      0.466          2
+505           119     0.2305          1
+#                     Contact  Nframes    Frac.      Avg    Stdev
+       1     :505@O3_:132@OE1     2000        1     2.68    0.171
+       2     :505@O4_:132@OE1     2000        1     2.68    0.112
+       3     :505@O6_:143@NH1     2000        1      2.9     0.13
+       4     :505@C4_:132@OE1     2000        1     3.44    0.117
+       5     :505@C3_:132@OE1     1998    0.999      3.3    0.142
+       6      :505@O3_:132@CD     1996    0.998     3.45    0.175
+       7      :505@O6_:143@CD     1971    0.986     3.43    0.208
+       8      :505@O4_:132@CD     1934    0.967     3.69    0.153
+       9     :505@O4_:135@CG2     1849    0.924     3.59    0.202
+      10      :505@O6_:143@CZ     1738    0.869     3.81    0.103
+      11     :505@O5_:143@NH1     1269    0.634     3.79    0.152
+      12     :505@O3_:132@OE2     1261     0.63     3.59    0.375
+      13     :505@O4_:151@CE2     1013    0.506     3.63    0.234
+      14     :505@C5_:143@NH1      649    0.325     3.86    0.114
+      15      :505@C2_:38@NH1      645    0.323     3.82    0.128
+      16     :505@O6_:135@CG1      500     0.25     3.83    0.132
+      17     :505@O3_:119@NH1      461    0.231     3.73    0.198
+      18     :505@C5_:151@CD2      447    0.224     3.84    0.112
+      19     :505@C6_:135@CG1      439     0.22      3.9   0.0817
+      20      :505@C3_:132@CD      416    0.208     3.86    0.113
+      21      :505@O3_:38@NH1      287    0.143     3.79    0.183
+      22     :505@C3_:132@OE2      146    0.073     3.65    0.214
+      23     :505@C3_:151@CE2      128    0.064     3.88    0.103
+      24     :505@C3_:151@CD2      117   0.0585     3.89   0.0816
+      25     :505@C4_:151@CE2       56    0.028     3.91   0.0772
+      26     :505@C1_:151@CD2        6    0.003     3.91   0.0342
+    CONTACTS: MD506
+#Res1       #Res2  TotalFrac   Contacts
+506           311      3.414          4
+506            38     1.6175          3
+506           132      0.023          1
+#                     Contact  Nframes    Frac.      Avg    Stdev
+       1     :506@O6_:311@OE2     1995    0.998     2.71    0.154
+       2     :506@C6_:311@OE2     1965    0.983      3.4    0.168
+       3      :506@O6_:311@CD     1902    0.951     3.67    0.162
+       4      :506@C5_:38@NH2     1158    0.579     3.75     0.16
+       5      :506@O5_:38@NH2     1108    0.554     3.73    0.183
+       6      :506@C1_:38@NH2      969    0.484     3.77    0.154
+       7       :506@O6_:311@O      966    0.483     3.72    0.197
+       8     :506@O2_:132@OE2       46    0.023     3.79    0.155
+    CONTACTS: MD507
+#Res1       #Res2  TotalFrac   Contacts
+507           131     7.3335          8
+507           151      3.522          6
+507           150     3.1985          4
+507           132     1.8885          7
+507           129      1.596          2
+#                     Contact  Nframes    Frac.      Avg    Stdev
+       1     :507@O3_:131@OD1     2000        1     2.67    0.127
+       2     :507@O4_:131@OD1     1989    0.995     3.05    0.398
+       3     :507@C3_:131@OD1     1988    0.994     3.39    0.159
+       4      :507@O3_:131@CG     1968    0.984     3.54     0.14
+       5      :507@O6_:150@CA     1939     0.97     3.43      0.2
+       6      :507@O3_:131@CA     1866    0.933     3.54    0.196
+       7      :507@O6_:150@CB     1762    0.881     3.48    0.193
+       8     :507@C6_:151@CD2     1757    0.878     3.66    0.164
+       9       :507@O6_:151@N     1742    0.871     3.31    0.258
+      10      :507@O4_:131@CG     1705    0.853     3.62     0.19
+      11     :507@O3_:129@CE2     1680     0.84     3.61      0.2
+      12     :507@O6_:151@CD2     1677    0.839      3.5    0.223
+      13      :507@O3_:131@CB     1639     0.82     3.62    0.214
+      14      :507@O2_:129@OH     1512    0.756     3.49    0.303
+      15     :507@C4_:131@OD1     1512    0.756     3.59    0.224
+      16     :507@C6_:151@CE2     1397    0.699     3.75    0.153
+      17       :507@O6_:150@C     1365    0.682     3.75    0.145
+      18       :507@O3_:132@N     1349    0.674     3.61    0.246
+      19     :507@O6_:150@CG1     1331    0.665     3.68    0.197
+      20     :507@C2_:132@OE2     1327    0.663      3.7    0.174
+      21      :507@O3_:132@CG      433    0.216     3.82    0.124
+      22     :507@O2_:132@OE2      398    0.199     3.85    0.113
+      23      :507@O6_:151@CG      327    0.164     3.83     0.13
+      24      :507@C4_:132@CG      242    0.121     3.86      0.1
+      25      :507@O6_:151@CB      144    0.072     3.88    0.104
+      26     :507@O5_:132@OE2       15   0.0075     3.91   0.0575
+      27     :507@C1_:132@OE2       13   0.0065     3.89   0.0716
+    CONTACTS: MD508
+#Res1       #Res2  TotalFrac   Contacts
+508           129     7.6205         13
+508           131      2.273          5
+#                     Contact  Nframes    Frac.      Avg    Stdev
+       1      :508@O5_:129@OH     1777    0.888     3.28    0.331
+       2     :508@O5_:129@CE2     1720     0.86     3.56    0.221
+       3     :508@C6_:129@CE2     1656    0.828     3.64    0.182
+       4      :508@O5_:129@CZ     1624    0.812     3.61    0.198
+       5      :508@C2_:129@OH     1469    0.735      3.6    0.207
+       6      :508@C1_:129@OH     1408    0.704      3.6    0.218
+       7     :508@O6_:131@OD1     1275    0.637     2.91    0.355
+       8     :508@C6_:129@CD2     1161    0.581     3.71    0.167
+       9      :508@C4_:129@OH     1021     0.51     3.72    0.191
+      10      :508@O6_:131@CG      970    0.485     3.69    0.154
+      11     :508@C6_:131@OD1      906    0.453     3.68    0.181
+      12      :508@C6_:129@CZ      839    0.419     3.78    0.154
+      13     :508@O6_:129@CE2      774    0.387     3.72    0.205
+      14      :508@C5_:129@OH      773    0.387     3.79     0.15
+      15     :508@O5_:131@OD1      748    0.374     3.78    0.145
+      16     :508@O6_:129@CD2      652    0.326     3.71    0.222
+      17     :508@O6_:131@OD2      647    0.324     3.78    0.158
+      18      :508@C3_:129@OH      367    0.183     3.84    0.122
+    CONTACTS: MD509
+#Res1       #Res2  TotalFrac   Contacts
+509            41      3.369          5
+509            38     2.7195          3
+#                     Contact  Nframes    Frac.      Avg    Stdev
+       1      :509@O6_:38@NH2     1997    0.999     2.95    0.166
+       2       :509@O4_:41@NE     1944    0.972     3.03    0.248
+       3       :509@O6_:38@CZ     1768    0.884     3.59    0.191
+       4      :509@O3_:41@NH2     1691    0.846     3.18    0.284
+       5      :509@O6_:38@NH1     1674    0.837      3.3    0.347
+       6       :509@O4_:41@CZ     1455    0.728     3.59    0.208
+       7      :509@O4_:41@NH2     1340     0.67     3.36    0.334
+       8      :509@C4_:41@NH2      308    0.154      3.9   0.0786
+    CONTACTS: MD510
+    CONTACTS: MD511
+    CONTACTS: MD512
+#Res1       #Res2  TotalFrac   Contacts
+512            38      0.691          1
+512            35      0.344          1
+#                     Contact  Nframes    Frac.      Avg    Stdev
+       1      :512@O6_:38@NH2     1382    0.691     3.09    0.248
+       2      :512@O4_:35@OE1      688    0.344     3.38     0.36
+    CONTACTS: MD513
+    CONTACTS: MD514
+#Res1       #Res2  TotalFrac   Contacts
+514            35      0.983          2
+#                     Contact  Nframes    Frac.      Avg    Stdev
+       1       :514@C6_:35@CD     1035    0.517     3.63    0.201
+       2      :514@C6_:35@NE2      931    0.466     3.61    0.217
+    CONTACTS: MD515
+    CONTACTS: MD516
+    CONTACTS: MD517
+#Res1       #Res2  TotalFrac   Contacts
+517           311      7.321          8
+#                     Contact  Nframes    Frac.      Avg    Stdev
+       1     :517@O3_:311@OE1     1963    0.982     2.71    0.167
+       2     :517@C3_:311@OE1     1940     0.97     3.28    0.158
+       3      :517@O3_:311@CD     1936    0.968     3.52    0.162
+       4     :517@O4_:311@OE1     1921    0.961     2.79    0.311
+       5      :517@O3_:311@CB     1877    0.939     3.58    0.187
+       6     :517@C4_:311@OE1     1775    0.887     3.47    0.146
+       7      :517@O3_:311@CG     1646    0.823     3.71    0.176
+       8      :517@O4_:311@CD     1584    0.792     3.67     0.19
+    CONTACTS: MD518
+#Res1       #Res2  TotalFrac   Contacts
+518           311      0.402          1
+518           252      0.315          1
+#                     Contact  Nframes    Frac.      Avg    Stdev
+       1      :518@O2_:311@CG      804    0.402     3.63    0.188
+       2      :518@O4_:252@OH      630    0.315     3.35    0.433
+    CONTACTS: MD519
+#Res1       #Res2  TotalFrac   Contacts
+519            35     4.7225          6
+519            34     0.4175          1
+#                     Contact  Nframes    Frac.      Avg    Stdev
+       1      :519@O4_:35@NE2     1953    0.977     2.98    0.217
+       2       :519@O4_:35@CD     1740     0.87     3.72    0.161
+       3      :519@C4_:35@NE2     1515    0.757      3.8    0.122
+       4      :519@O4_:35@OE1     1514    0.757     3.66    0.218
+       5      :519@C3_:35@NE2     1466    0.733     3.66    0.183
+       6      :519@O3_:35@NE2     1257    0.628     3.35    0.334
+       7      :519@O3_:34@CE2      835    0.417     3.76    0.179
+    CONTACTS: MD520
+#Res1       #Res2  TotalFrac   Contacts
+520           343       4.74          6
+520           309     3.9895          4
+520           312      2.065          4
+520           253     0.9185          1
+520           344     0.7965          1
+520           311     0.7305          1
+520           314      0.719          1
+#                     Contact  Nframes    Frac.      Avg    Stdev
+       1     :520@O6_:309@OD2     2000        1     2.78    0.155
+       2      :520@O6_:309@CG     1999        1      3.3    0.145
+       3     :520@C6_:309@OD2     1999        1      3.3    0.146
+       4     :520@O6_:309@OD1     1981    0.991     3.06    0.302
+       5     :520@O4_:343@OE1     1849    0.924     2.86    0.334
+       6     :520@C6_:253@NH1     1837    0.918     3.58    0.208
+       7      :520@O4_:343@CD     1800      0.9      3.4    0.203
+       8      :520@O4_:343@CG     1788    0.894     3.64    0.187
+       9     :520@C4_:343@OE1     1729    0.865     3.43    0.202
+      10     :520@C6_:343@OE1     1622    0.811     3.49    0.237
+      11     :520@O3_:344@CG2     1593    0.796     3.65    0.208
+      12      :520@O6_:312@CB     1590    0.795     3.56     0.24
+      13       :520@O6_:312@N     1523    0.761     3.49    0.281
+      14      :520@O6_:311@CB     1461    0.731     3.65     0.17
+      15      :520@O4_:314@OH     1438    0.719     3.63    0.238
+      16      :520@C6_:312@CB      957    0.478     3.79    0.135
+      17     :520@C5_:343@OE1      692    0.346     3.87   0.0953
+      18      :520@C5_:312@CB       60     0.03     3.91   0.0673
+    CONTACTS: MD521
+#Res1       #Res2  TotalFrac   Contacts
+521            35     2.0885          4
+#                     Contact  Nframes    Frac.      Avg    Stdev
+       1      :521@O6_:35@NE2     1840     0.92     2.98    0.219
+       2       :521@O6_:35@CD     1129    0.565     3.81    0.135
+       3      :521@O5_:35@NE2      722    0.361     3.75    0.187
+       4       :521@O6_:35@CG      486    0.243     3.78    0.166
+    CONTACTS: MD522
+#Res1       #Res2  TotalFrac   Contacts
+522            34      5.793         14
+522           344     0.5355          2
+#                     Contact  Nframes    Frac.      Avg    Stdev
+       1      :522@C5_:34@CE1     1562    0.781     3.73    0.155
+       2      :522@C1_:34@CD2     1551    0.775     3.73    0.157
+       3      :522@C5_:34@CD1     1528    0.764     3.74    0.151
+       4       :522@C1_:34@CG     1478    0.739      3.8    0.127
+       5      :522@O5_:34@CD2     1042    0.521     3.73    0.186
+       6       :522@C1_:34@CB     1000      0.5     3.82    0.119
+       7       :522@C5_:34@CZ      966    0.483     3.81     0.13
+       8       :522@O2_:34@CB      794    0.397     3.63    0.233
+       9     :522@O6_:344@CG2      783    0.392     3.63    0.209
+      10      :522@O5_:34@CE2      718    0.359     3.79     0.16
+      11      :522@C5_:34@CE2      390    0.195     3.83    0.137
+      12      :522@O6_:344@CA      288    0.144     3.74     0.18
+      13      :522@C3_:34@CD1      258    0.129      3.8    0.127
+      14       :522@C3_:34@CG      138    0.069     3.88   0.0941
+      15       :522@C3_:34@CB       93   0.0465     3.91    0.073
+      16       :522@C2_:34@CB       68    0.034     3.93   0.0632
+    CONTACTS: MD523
+    CONTACTS: MD524
+#Res1       #Res2  TotalFrac   Contacts
+524           288      6.538          8
+524           289      1.571          3
+524           287      0.506          1
+#                     Contact  Nframes    Frac.      Avg    Stdev
+       1       :524@O4_:288@O     2000        1      2.8    0.164
+       2       :524@O3_:288@N     1996    0.998     3.18    0.239
+       3       :524@C4_:288@O     1986    0.993     3.36    0.223
+       4       :524@O4_:288@C     1806    0.903     3.73    0.128
+       5      :524@O3_:288@CB     1711    0.856     3.57    0.218
+       6      :524@O3_:288@CA     1361     0.68     3.77    0.137
+       7     :524@O4_:289@CE1     1344    0.672     3.63    0.239
+       8      :524@O3_:288@OG     1254    0.627     3.65    0.228
+       9      :524@O4_:289@CZ     1176    0.588     3.77    0.166
+      10      :524@O3_:287@CA     1012    0.506     3.67    0.172
+      11       :524@O3_:288@O      962    0.481     3.66    0.214
+      12     :524@O4_:289@CD1      622    0.311     3.78    0.158
+    CONTACTS: MD525
+    CONTACTS: MD526
+#Res1       #Res2  TotalFrac   Contacts
+526           467      8.844         15
+526           286     5.5605          6
+526           285      3.329          4
+526           469     2.2935          3
+526           287      1.807          2
+526           486      0.803          1
+526           484     0.6925          2
+#                     Contact  Nframes    Frac.      Avg    Stdev
+       1       :526@O3_:286@N     1998    0.999     3.15    0.199
+       2      :526@O4_:467@CG     1990    0.995     3.39    0.174
+       3       :526@C2_:286@O     1990    0.995     3.44    0.173
+       4      :526@O3_:285@CA     1982    0.991     3.58    0.153
+       5       :526@C4_:286@O     1980     0.99      3.4    0.188
+       6     :526@O4_:467@OD1     1942    0.971     3.06    0.349
+       7     :526@C3_:467@OD2     1925    0.963     3.42    0.175
+       8     :526@C5_:467@OD2     1919     0.96     3.54    0.192
+       9       :526@C3_:286@O     1904    0.952     3.66    0.164
+      10     :526@O4_:467@OD2     1898    0.949     3.08    0.417
+      11     :526@C6_:287@CE2     1878    0.939     3.53    0.208
+      12     :526@C4_:467@OD2     1872    0.936     3.49    0.213
+      13      :526@O6_:469@CD     1860     0.93     3.53    0.189
+      14     :526@O4_:285@CG2     1818    0.909     3.57    0.215
+      15     :526@C6_:287@CD2     1736    0.868     3.67    0.168
+      16       :526@O5_:286@O     1679     0.84     3.46    0.227
+      17     :526@O4_:486@CG2     1606    0.803      3.6    0.222
+      18     :526@O3_:285@CG2     1579    0.789     3.64    0.209
+      19       :526@C5_:286@O     1570    0.785     3.72    0.168
+      20     :526@O6_:469@NH1     1548    0.774     2.98     0.19
+      21     :526@C5_:467@OD1     1524    0.762     3.65    0.208
+      22     :526@C4_:285@CG2     1279    0.639      3.8    0.131
+      23      :526@O6_:469@CZ     1179     0.59     3.83    0.107
+      24     :526@C4_:467@OD1     1042    0.521     3.65    0.193
+      25     :526@C1_:467@OD2      933    0.467     3.67    0.203
+      26      :526@C6_:484@OG      770    0.385     3.77    0.157
+      27      :526@C5_:467@CG      655    0.328     3.88   0.0883
+      28      :526@O6_:484@OG      615    0.307     3.65    0.235
+      29     :526@O5_:467@OD2      536    0.268     3.52    0.368
+      30      :526@C4_:467@CG      479    0.239     3.91   0.0676
+      31     :526@C2_:467@OD2      425    0.212     3.87    0.104
+      32      :526@C3_:467@CG      275    0.138     3.89   0.0814
+      33     :526@C3_:467@OD1      273    0.137     3.83    0.124
+    CONTACTS: MD527
+#Res1       #Res2  TotalFrac   Contacts
+527           286     0.7675          1
+#                     Contact  Nframes    Frac.      Avg    Stdev
+       1      :527@C1_:286@OG     1535    0.767     3.65     0.19
+    CONTACTS: MD528
+#Res1       #Res2  TotalFrac   Contacts
+528           284     4.8445          5
+528           467     4.2875          6
+528           488      2.258          4
+528           465      0.936          2
+528           486     0.2385          1
+#                     Contact  Nframes    Frac.      Avg    Stdev
+       1       :528@O3_:284@O     1999        1     2.74    0.194
+       2       :528@C3_:284@O     1996    0.998     3.33    0.144
+       3       :528@C2_:284@O     1988    0.994     3.39    0.173
+       4      :528@O6_:467@CB     1929    0.965     3.51    0.203
+       5       :528@C4_:284@O     1858    0.929     3.49    0.214
+       6       :528@O3_:284@C     1848    0.924      3.7    0.142
+       7     :528@O6_:467@OD2     1796    0.898     2.77     0.32
+       8      :528@O6_:467@CG     1755    0.877     3.47    0.173
+       9     :528@C6_:467@OD2     1660     0.83     3.46    0.179
+      10      :528@O4_:488@OH     1615    0.807     3.08    0.297
+      11      :528@O4_:465@CG     1267    0.633     3.61    0.234
+      12      :528@O4_:488@CZ     1179     0.59     3.66    0.194
+      13      :528@O3_:488@OH     1047    0.523     3.53     0.28
+      14      :528@C6_:467@CB      755    0.378     3.81    0.142
+      15      :528@C6_:467@CG      680     0.34     3.83    0.122
+      16     :528@O4_:488@CE1      675    0.338     3.67    0.212
+      17      :528@O4_:465@CB      605    0.302     3.73    0.195
+      18     :528@O4_:486@CG1      477    0.238     3.76    0.168
+    CONTACTS: MD529
+#Res1       #Res2  TotalFrac   Contacts
+529           334      1.074          2
+529           284       0.98          5
+529           332     0.6355          1
+529           229     0.3265          1
+#                     Contact  Nframes    Frac.      Avg    Stdev
+       1     :529@C6_:334@OE2     1639     0.82     3.53    0.234
+       2     :529@C5_:284@CG1     1319    0.659     3.79    0.132
+       3      :529@C6_:332@NE     1271    0.635     3.69    0.184
+       4      :529@O4_:229@NZ      653    0.327     3.22    0.324
+       5     :529@O4_:334@OE1      509    0.255     3.51    0.303
+       6       :529@C1_:284@O      281    0.141     3.75    0.184
+       7     :529@O4_:284@CG1      234    0.117     3.74    0.176
+       8      :529@C5_:284@CB       81   0.0405     3.88   0.0769
+       9      :529@O4_:284@CB       45   0.0225     3.81    0.142
+TIME: Analyses took 0.0000 seconds.
+
+DATASETS (144 total):
+	MD494[native] "MD494[native]" (integer), size is 2000 (8.000 kB)
+	MD494[nonnative] "MD494[nonnative]" (integer), size is 2000 (8.000 kB)
+	MD494[mindist] "MD494[mindist]" (double), size is 2000 (16.000 kB)
+	SASA494 "SASA494" (double), size is 2000 (16.000 kB)
+	MD495[native] "MD495[native]" (integer), size is 2000 (8.000 kB)
+	MD495[nonnative] "MD495[nonnative]" (integer), size is 2000 (8.000 kB)
+	MD495[mindist] "MD495[mindist]" (double), size is 2000 (16.000 kB)
+	SASA495 "SASA495" (double), size is 2000 (16.000 kB)
+	MD496[native] "MD496[native]" (integer), size is 2000 (8.000 kB)
+	MD496[nonnative] "MD496[nonnative]" (integer), size is 2000 (8.000 kB)
+	MD496[mindist] "MD496[mindist]" (double), size is 2000 (16.000 kB)
+	SASA496 "SASA496" (double), size is 2000 (16.000 kB)
+	MD497[native] "MD497[native]" (integer), size is 2000 (8.000 kB)
+	MD497[nonnative] "MD497[nonnative]" (integer), size is 2000 (8.000 kB)
+	MD497[mindist] "MD497[mindist]" (double), size is 2000 (16.000 kB)
+	SASA497 "SASA497" (double), size is 2000 (16.000 kB)
+	MD498[native] "MD498[native]" (integer), size is 2000 (8.000 kB)
+	MD498[nonnative] "MD498[nonnative]" (integer), size is 2000 (8.000 kB)
+	MD498[mindist] "MD498[mindist]" (double), size is 2000 (16.000 kB)
+	SASA498 "SASA498" (double), size is 2000 (16.000 kB)
+	MD499[native] "MD499[native]" (integer), size is 2000 (8.000 kB)
+	MD499[nonnative] "MD499[nonnative]" (integer), size is 2000 (8.000 kB)
+	MD499[mindist] "MD499[mindist]" (double), size is 2000 (16.000 kB)
+	SASA499 "SASA499" (double), size is 2000 (16.000 kB)
+	MD500[native] "MD500[native]" (integer), size is 2000 (8.000 kB)
+	MD500[nonnative] "MD500[nonnative]" (integer), size is 2000 (8.000 kB)
+	MD500[mindist] "MD500[mindist]" (double), size is 2000 (16.000 kB)
+	SASA500 "SASA500" (double), size is 2000 (16.000 kB)
+	MD501[native] "MD501[native]" (integer), size is 2000 (8.000 kB)
+	MD501[nonnative] "MD501[nonnative]" (integer), size is 2000 (8.000 kB)
+	MD501[mindist] "MD501[mindist]" (double), size is 2000 (16.000 kB)
+	SASA501 "SASA501" (double), size is 2000 (16.000 kB)
+	MD502[native] "MD502[native]" (integer), size is 2000 (8.000 kB)
+	MD502[nonnative] "MD502[nonnative]" (integer), size is 2000 (8.000 kB)
+	MD502[mindist] "MD502[mindist]" (double), size is 2000 (16.000 kB)
+	SASA502 "SASA502" (double), size is 2000 (16.000 kB)
+	MD503[native] "MD503[native]" (integer), size is 2000 (8.000 kB)
+	MD503[nonnative] "MD503[nonnative]" (integer), size is 2000 (8.000 kB)
+	MD503[mindist] "MD503[mindist]" (double), size is 2000 (16.000 kB)
+	SASA503 "SASA503" (double), size is 2000 (16.000 kB)
+	MD504[native] "MD504[native]" (integer), size is 2000 (8.000 kB)
+	MD504[nonnative] "MD504[nonnative]" (integer), size is 2000 (8.000 kB)
+	MD504[mindist] "MD504[mindist]" (double), size is 2000 (16.000 kB)
+	SASA504 "SASA504" (double), size is 2000 (16.000 kB)
+	MD505[native] "MD505[native]" (integer), size is 2000 (8.000 kB)
+	MD505[nonnative] "MD505[nonnative]" (integer), size is 2000 (8.000 kB)
+	MD505[mindist] "MD505[mindist]" (double), size is 2000 (16.000 kB)
+	SASA505 "SASA505" (double), size is 2000 (16.000 kB)
+	MD506[native] "MD506[native]" (integer), size is 2000 (8.000 kB)
+	MD506[nonnative] "MD506[nonnative]" (integer), size is 2000 (8.000 kB)
+	MD506[mindist] "MD506[mindist]" (double), size is 2000 (16.000 kB)
+	SASA506 "SASA506" (double), size is 2000 (16.000 kB)
+	MD507[native] "MD507[native]" (integer), size is 2000 (8.000 kB)
+	MD507[nonnative] "MD507[nonnative]" (integer), size is 2000 (8.000 kB)
+	MD507[mindist] "MD507[mindist]" (double), size is 2000 (16.000 kB)
+	SASA507 "SASA507" (double), size is 2000 (16.000 kB)
+	MD508[native] "MD508[native]" (integer), size is 2000 (8.000 kB)
+	MD508[nonnative] "MD508[nonnative]" (integer), size is 2000 (8.000 kB)
+	MD508[mindist] "MD508[mindist]" (double), size is 2000 (16.000 kB)
+	SASA508 "SASA508" (double), size is 2000 (16.000 kB)
+	MD509[native] "MD509[native]" (integer), size is 2000 (8.000 kB)
+	MD509[nonnative] "MD509[nonnative]" (integer), size is 2000 (8.000 kB)
+	MD509[mindist] "MD509[mindist]" (double), size is 2000 (16.000 kB)
+	SASA509 "SASA509" (double), size is 2000 (16.000 kB)
+	MD510[native] "MD510[native]" (integer), size is 2000 (8.000 kB)
+	MD510[nonnative] "MD510[nonnative]" (integer), size is 2000 (8.000 kB)
+	MD510[mindist] "MD510[mindist]" (double), size is 2000 (16.000 kB)
+	SASA510 "SASA510" (double), size is 2000 (16.000 kB)
+	MD511[native] "MD511[native]" (integer), size is 2000 (8.000 kB)
+	MD511[nonnative] "MD511[nonnative]" (integer), size is 2000 (8.000 kB)
+	MD511[mindist] "MD511[mindist]" (double), size is 2000 (16.000 kB)
+	SASA511 "SASA511" (double), size is 2000 (16.000 kB)
+	MD512[native] "MD512[native]" (integer), size is 2000 (8.000 kB)
+	MD512[nonnative] "MD512[nonnative]" (integer), size is 2000 (8.000 kB)
+	MD512[mindist] "MD512[mindist]" (double), size is 2000 (16.000 kB)
+	SASA512 "SASA512" (double), size is 2000 (16.000 kB)
+	MD513[native] "MD513[native]" (integer), size is 2000 (8.000 kB)
+	MD513[nonnative] "MD513[nonnative]" (integer), size is 2000 (8.000 kB)
+	MD513[mindist] "MD513[mindist]" (double), size is 2000 (16.000 kB)
+	SASA513 "SASA513" (double), size is 2000 (16.000 kB)
+	MD514[native] "MD514[native]" (integer), size is 2000 (8.000 kB)
+	MD514[nonnative] "MD514[nonnative]" (integer), size is 2000 (8.000 kB)
+	MD514[mindist] "MD514[mindist]" (double), size is 2000 (16.000 kB)
+	SASA514 "SASA514" (double), size is 2000 (16.000 kB)
+	MD515[native] "MD515[native]" (integer), size is 2000 (8.000 kB)
+	MD515[nonnative] "MD515[nonnative]" (integer), size is 2000 (8.000 kB)
+	MD515[mindist] "MD515[mindist]" (double), size is 2000 (16.000 kB)
+	SASA515 "SASA515" (double), size is 2000 (16.000 kB)
+	MD516[native] "MD516[native]" (integer), size is 2000 (8.000 kB)
+	MD516[nonnative] "MD516[nonnative]" (integer), size is 2000 (8.000 kB)
+	MD516[mindist] "MD516[mindist]" (double), size is 2000 (16.000 kB)
+	SASA516 "SASA516" (double), size is 2000 (16.000 kB)
+	MD517[native] "MD517[native]" (integer), size is 2000 (8.000 kB)
+	MD517[nonnative] "MD517[nonnative]" (integer), size is 2000 (8.000 kB)
+	MD517[mindist] "MD517[mindist]" (double), size is 2000 (16.000 kB)
+	SASA517 "SASA517" (double), size is 2000 (16.000 kB)
+	MD518[native] "MD518[native]" (integer), size is 2000 (8.000 kB)
+	MD518[nonnative] "MD518[nonnative]" (integer), size is 2000 (8.000 kB)
+	MD518[mindist] "MD518[mindist]" (double), size is 2000 (16.000 kB)
+	SASA518 "SASA518" (double), size is 2000 (16.000 kB)
+	MD519[native] "MD519[native]" (integer), size is 2000 (8.000 kB)
+	MD519[nonnative] "MD519[nonnative]" (integer), size is 2000 (8.000 kB)
+	MD519[mindist] "MD519[mindist]" (double), size is 2000 (16.000 kB)
+	SASA519 "SASA519" (double), size is 2000 (16.000 kB)
+	MD520[native] "MD520[native]" (integer), size is 2000 (8.000 kB)
+	MD520[nonnative] "MD520[nonnative]" (integer), size is 2000 (8.000 kB)
+	MD520[mindist] "MD520[mindist]" (double), size is 2000 (16.000 kB)
+	SASA520 "SASA520" (double), size is 2000 (16.000 kB)
+	MD521[native] "MD521[native]" (integer), size is 2000 (8.000 kB)
+	MD521[nonnative] "MD521[nonnative]" (integer), size is 2000 (8.000 kB)
+	MD521[mindist] "MD521[mindist]" (double), size is 2000 (16.000 kB)
+	SASA521 "SASA521" (double), size is 2000 (16.000 kB)
+	MD522[native] "MD522[native]" (integer), size is 2000 (8.000 kB)
+	MD522[nonnative] "MD522[nonnative]" (integer), size is 2000 (8.000 kB)
+	MD522[mindist] "MD522[mindist]" (double), size is 2000 (16.000 kB)
+	SASA522 "SASA522" (double), size is 2000 (16.000 kB)
+	MD523[native] "MD523[native]" (integer), size is 2000 (8.000 kB)
+	MD523[nonnative] "MD523[nonnative]" (integer), size is 2000 (8.000 kB)
+	MD523[mindist] "MD523[mindist]" (double), size is 2000 (16.000 kB)
+	SASA523 "SASA523" (double), size is 2000 (16.000 kB)
+	MD524[native] "MD524[native]" (integer), size is 2000 (8.000 kB)
+	MD524[nonnative] "MD524[nonnative]" (integer), size is 2000 (8.000 kB)
+	MD524[mindist] "MD524[mindist]" (double), size is 2000 (16.000 kB)
+	SASA524 "SASA524" (double), size is 2000 (16.000 kB)
+	MD525[native] "MD525[native]" (integer), size is 2000 (8.000 kB)
+	MD525[nonnative] "MD525[nonnative]" (integer), size is 2000 (8.000 kB)
+	MD525[mindist] "MD525[mindist]" (double), size is 2000 (16.000 kB)
+	SASA525 "SASA525" (double), size is 2000 (16.000 kB)
+	MD526[native] "MD526[native]" (integer), size is 2000 (8.000 kB)
+	MD526[nonnative] "MD526[nonnative]" (integer), size is 2000 (8.000 kB)
+	MD526[mindist] "MD526[mindist]" (double), size is 2000 (16.000 kB)
+	SASA526 "SASA526" (double), size is 2000 (16.000 kB)
+	MD527[native] "MD527[native]" (integer), size is 2000 (8.000 kB)
+	MD527[nonnative] "MD527[nonnative]" (integer), size is 2000 (8.000 kB)
+	MD527[mindist] "MD527[mindist]" (double), size is 2000 (16.000 kB)
+	SASA527 "SASA527" (double), size is 2000 (16.000 kB)
+	MD528[native] "MD528[native]" (integer), size is 2000 (8.000 kB)
+	MD528[nonnative] "MD528[nonnative]" (integer), size is 2000 (8.000 kB)
+	MD528[mindist] "MD528[mindist]" (double), size is 2000 (16.000 kB)
+	SASA528 "SASA528" (double), size is 2000 (16.000 kB)
+	MD529[native] "MD529[native]" (integer), size is 2000 (8.000 kB)
+	MD529[nonnative] "MD529[nonnative]" (integer), size is 2000 (8.000 kB)
+	MD529[mindist] "MD529[mindist]" (double), size is 2000 (16.000 kB)
+	SASA529 "SASA529" (double), size is 2000 (16.000 kB)
+    Total data set memory usage is at least 1.728 MB
+
+DATAFILES (144 total):
+  MD494.dat (Standard Data File):  MD494[native] MD494[nonnative] MD494[mindist]
+  SASA494.dat (Standard Data File):  SASA494
+  MD495.dat (Standard Data File):  MD495[native] MD495[nonnative] MD495[mindist]
+  SASA495.dat (Standard Data File):  SASA495
+  MD496.dat (Standard Data File):  MD496[native] MD496[nonnative] MD496[mindist]
+  SASA496.dat (Standard Data File):  SASA496
+  MD497.dat (Standard Data File):  MD497[native] MD497[nonnative] MD497[mindist]
+  SASA497.dat (Standard Data File):  SASA497
+  MD498.dat (Standard Data File):  MD498[native] MD498[nonnative] MD498[mindist]
+  SASA498.dat (Standard Data File):  SASA498
+  MD499.dat (Standard Data File):  MD499[native] MD499[nonnative] MD499[mindist]
+  SASA499.dat (Standard Data File):  SASA499
+  MD500.dat (Standard Data File):  MD500[native] MD500[nonnative] MD500[mindist]
+  SASA500.dat (Standard Data File):  SASA500
+  MD501.dat (Standard Data File):  MD501[native] MD501[nonnative] MD501[mindist]
+  SASA501.dat (Standard Data File):  SASA501
+  MD502.dat (Standard Data File):  MD502[native] MD502[nonnative] MD502[mindist]
+  SASA502.dat (Standard Data File):  SASA502
+  MD503.dat (Standard Data File):  MD503[native] MD503[nonnative] MD503[mindist]
+  SASA503.dat (Standard Data File):  SASA503
+  MD504.dat (Standard Data File):  MD504[native] MD504[nonnative] MD504[mindist]
+  SASA504.dat (Standard Data File):  SASA504
+  MD505.dat (Standard Data File):  MD505[native] MD505[nonnative] MD505[mindist]
+  SASA505.dat (Standard Data File):  SASA505
+  MD506.dat (Standard Data File):  MD506[native] MD506[nonnative] MD506[mindist]
+  SASA506.dat (Standard Data File):  SASA506
+  MD507.dat (Standard Data File):  MD507[native] MD507[nonnative] MD507[mindist]
+  SASA507.dat (Standard Data File):  SASA507
+  MD508.dat (Standard Data File):  MD508[native] MD508[nonnative] MD508[mindist]
+  SASA508.dat (Standard Data File):  SASA508
+  MD509.dat (Standard Data File):  MD509[native] MD509[nonnative] MD509[mindist]
+  SASA509.dat (Standard Data File):  SASA509
+  MD510.dat (Standard Data File):  MD510[native] MD510[nonnative] MD510[mindist]
+  SASA510.dat (Standard Data File):  SASA510
+  MD511.dat (Standard Data File):  MD511[native] MD511[nonnative] MD511[mindist]
+  SASA511.dat (Standard Data File):  SASA511
+  MD512.dat (Standard Data File):  MD512[native] MD512[nonnative] MD512[mindist]
+  SASA512.dat (Standard Data File):  SASA512
+  MD513.dat (Standard Data File):  MD513[native] MD513[nonnative] MD513[mindist]
+  SASA513.dat (Standard Data File):  SASA513
+  MD514.dat (Standard Data File):  MD514[native] MD514[nonnative] MD514[mindist]
+  SASA514.dat (Standard Data File):  SASA514
+  MD515.dat (Standard Data File):  MD515[native] MD515[nonnative] MD515[mindist]
+  SASA515.dat (Standard Data File):  SASA515
+  MD516.dat (Standard Data File):  MD516[native] MD516[nonnative] MD516[mindist]
+  SASA516.dat (Standard Data File):  SASA516
+  MD517.dat (Standard Data File):  MD517[native] MD517[nonnative] MD517[mindist]
+  SASA517.dat (Standard Data File):  SASA517
+  MD518.dat (Standard Data File):  MD518[native] MD518[nonnative] MD518[mindist]
+  SASA518.dat (Standard Data File):  SASA518
+  MD519.dat (Standard Data File):  MD519[native] MD519[nonnative] MD519[mindist]
+  SASA519.dat (Standard Data File):  SASA519
+  MD520.dat (Standard Data File):  MD520[native] MD520[nonnative] MD520[mindist]
+  SASA520.dat (Standard Data File):  SASA520
+  MD521.dat (Standard Data File):  MD521[native] MD521[nonnative] MD521[mindist]
+  SASA521.dat (Standard Data File):  SASA521
+  MD522.dat (Standard Data File):  MD522[native] MD522[nonnative] MD522[mindist]
+  SASA522.dat (Standard Data File):  SASA522
+  MD523.dat (Standard Data File):  MD523[native] MD523[nonnative] MD523[mindist]
+  SASA523.dat (Standard Data File):  SASA523
+  MD524.dat (Standard Data File):  MD524[native] MD524[nonnative] MD524[mindist]
+  SASA524.dat (Standard Data File):  SASA524
+  MD525.dat (Standard Data File):  MD525[native] MD525[nonnative] MD525[mindist]
+  SASA525.dat (Standard Data File):  SASA525
+  MD526.dat (Standard Data File):  MD526[native] MD526[nonnative] MD526[mindist]
+  SASA526.dat (Standard Data File):  SASA526
+  MD527.dat (Standard Data File):  MD527[native] MD527[nonnative] MD527[mindist]
+  SASA527.dat (Standard Data File):  SASA527
+  MD528.dat (Standard Data File):  MD528[native] MD528[nonnative] MD528[mindist]
+  SASA528.dat (Standard Data File):  SASA528
+  MD529.dat (Standard Data File):  MD529[native] MD529[nonnative] MD529[mindist]
+  SASA529.dat (Standard Data File):  SASA529
+  STDOUT (Native Contacts)
+  STDOUT (Contact Res Pairs)
+  STDOUT (Native Contacts)
+  STDOUT (Contact Res Pairs)
+  STDOUT (Native Contacts)
+  STDOUT (Contact Res Pairs)
+  STDOUT (Native Contacts)
+  STDOUT (Contact Res Pairs)
+  STDOUT (Native Contacts)
+  STDOUT (Contact Res Pairs)
+  STDOUT (Native Contacts)
+  STDOUT (Contact Res Pairs)
+  STDOUT (Native Contacts)
+  STDOUT (Contact Res Pairs)
+  STDOUT (Native Contacts)
+  STDOUT (Contact Res Pairs)
+  STDOUT (Native Contacts)
+  STDOUT (Contact Res Pairs)
+  STDOUT (Native Contacts)
+  STDOUT (Contact Res Pairs)
+  STDOUT (Native Contacts)
+  STDOUT (Contact Res Pairs)
+  STDOUT (Native Contacts)
+  STDOUT (Contact Res Pairs)
+  STDOUT (Native Contacts)
+  STDOUT (Contact Res Pairs)
+  STDOUT (Native Contacts)
+  STDOUT (Contact Res Pairs)
+  STDOUT (Native Contacts)
+  STDOUT (Contact Res Pairs)
+  STDOUT (Native Contacts)
+  STDOUT (Contact Res Pairs)
+  STDOUT (Native Contacts)
+  STDOUT (Contact Res Pairs)
+  STDOUT (Native Contacts)
+  STDOUT (Contact Res Pairs)
+  STDOUT (Native Contacts)
+  STDOUT (Contact Res Pairs)
+  STDOUT (Native Contacts)
+  STDOUT (Contact Res Pairs)
+  STDOUT (Native Contacts)
+  STDOUT (Contact Res Pairs)
+  STDOUT (Native Contacts)
+  STDOUT (Contact Res Pairs)
+  STDOUT (Native Contacts)
+  STDOUT (Contact Res Pairs)
+  STDOUT (Native Contacts)
+  STDOUT (Contact Res Pairs)
+  STDOUT (Native Contacts)
+  STDOUT (Contact Res Pairs)
+  STDOUT (Native Contacts)
+  STDOUT (Contact Res Pairs)
+  STDOUT (Native Contacts)
+  STDOUT (Contact Res Pairs)
+  STDOUT (Native Contacts)
+  STDOUT (Contact Res Pairs)
+  STDOUT (Native Contacts)
+  STDOUT (Contact Res Pairs)
+  STDOUT (Native Contacts)
+  STDOUT (Contact Res Pairs)
+  STDOUT (Native Contacts)
+  STDOUT (Contact Res Pairs)
+  STDOUT (Native Contacts)
+  STDOUT (Contact Res Pairs)
+  STDOUT (Native Contacts)
+  STDOUT (Contact Res Pairs)
+  STDOUT (Native Contacts)
+  STDOUT (Contact Res Pairs)
+  STDOUT (Native Contacts)
+  STDOUT (Contact Res Pairs)
+  STDOUT (Native Contacts)
+  STDOUT (Contact Res Pairs)
+
+RUN TIMING:
+TIME:		Init               : 0.0001 s (  0.00%)
+TIME:		Trajectory Process : 241.1333 s ( 99.75%)
+TIME:		Action Post        : 0.0007 s (  0.00%)
+TIME:		Analysis           : 0.0000 s (  0.00%)
+TIME:		Data File Write    : 0.6087 s (  0.25%)
+TIME:		Other              : 0.0003 s (  0.00%)
+TIME:	Run Total 241.7432 s
+---------- RUN END ---------------------------------------------------
+TIME: Total execution time: 241.8111 seconds.
+--------------------------------------------------------------------------------
+To cite CPPTRAJ use:
+Daniel R. Roe and Thomas E. Cheatham, III, "PTRAJ and CPPTRAJ: Software for
+  Processing and Analysis of Molecular Dynamics Trajectory Data". J. Chem.
+  Theory Comput., 2013, 9 (7), pp 3084-3095.
+

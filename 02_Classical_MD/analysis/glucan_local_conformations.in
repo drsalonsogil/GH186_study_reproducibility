@@ -1,0 +1,124 @@
+parm topology/PeOpgD_min04_TIP3P_oct10_v2.prmtop
+reference minimization/solvent/min06_unrestrained.rst7 [MIN]
+
+trajin equilibration/heat01b_10to300_relay.nc
+trajin equilibration/npt01_300K_relay5.nc
+trajin equilibration/npt03_300K_relay_flat.nc
+trajin equilibration/npt04_300K_relay_distang.nc
+
+autoimage anchor :1-493
+
+# Align everything to protein
+rms ProtFit ref [MIN] :1-493@C,CA,N
+
+# ============================================================
+# Ring-only RMSD.
+# "_rel" = ring position/orientation relative to protein
+# "_self" = ring internal deformation only
+# ============================================================
+
+rms R498_rel ref [MIN] :498@C1,C2,C3,C4,C5,O5 nofit \
+    out analysis/rmsd_ring_498_503_protfit.dat
+rms R499_rel ref [MIN] :499@C1,C2,C3,C4,C5,O5 nofit \
+    out analysis/rmsd_ring_498_503_protfit.dat
+rms R500_rel ref [MIN] :500@C1,C2,C3,C4,C5,O5 nofit \
+    out analysis/rmsd_ring_498_503_protfit.dat
+rms R501_rel ref [MIN] :501@C1,C2,C3,C4,C5,O5 nofit \
+    out analysis/rmsd_ring_498_503_protfit.dat
+rms R502_rel ref [MIN] :502@C1,C2,C3,C4,C5,O5 nofit \
+    out analysis/rmsd_ring_498_503_protfit.dat
+rms R503_rel ref [MIN] :503@C1,C2,C3,C4,C5,O5 nofit \
+    out analysis/rmsd_ring_498_503_protfit.dat
+
+rms R498_self ref [MIN] :498@C1,C2,C3,C4,C5,O5 nomod \
+    out analysis/rmsd_ring_498_503_self.dat
+rms R499_self ref [MIN] :499@C1,C2,C3,C4,C5,O5 nomod \
+    out analysis/rmsd_ring_498_503_self.dat
+rms R500_self ref [MIN] :500@C1,C2,C3,C4,C5,O5 nomod \
+    out analysis/rmsd_ring_498_503_self.dat
+rms R501_self ref [MIN] :501@C1,C2,C3,C4,C5,O5 nomod \
+    out analysis/rmsd_ring_498_503_self.dat
+rms R502_self ref [MIN] :502@C1,C2,C3,C4,C5,O5 nomod \
+    out analysis/rmsd_ring_498_503_self.dat
+rms R503_self ref [MIN] :503@C1,C2,C3,C4,C5,O5 nomod \
+    out analysis/rmsd_ring_498_503_self.dat
+
+# ============================================================
+# beta-(1->2) glycosidic phi / psi
+# Each line i-j corresponds to O2(i)--C1(j)
+# ============================================================
+
+dihedral phi_498_499 \
+    :499@O5 :499@C1 :498@O2 :498@C2 \
+    out analysis/glyco_phi_psi_498_503.dat
+dihedral psi_498_499 \
+    :499@C1 :498@O2 :498@C2 :498@C1 \
+    out analysis/glyco_phi_psi_498_503.dat
+
+dihedral phi_499_500 \
+    :500@O5 :500@C1 :499@O2 :499@C2 \
+    out analysis/glyco_phi_psi_498_503.dat
+dihedral psi_499_500 \
+    :500@C1 :499@O2 :499@C2 :499@C1 \
+    out analysis/glyco_phi_psi_498_503.dat
+
+dihedral phi_500_501 \
+    :501@O5 :501@C1 :500@O2 :500@C2 \
+    out analysis/glyco_phi_psi_498_503.dat
+dihedral psi_500_501 \
+    :501@C1 :500@O2 :500@C2 :500@C1 \
+    out analysis/glyco_phi_psi_498_503.dat
+
+# Scissile bond
+dihedral phi_501_502 \
+    :502@O5 :502@C1 :501@O2 :501@C2 \
+    out analysis/glyco_phi_psi_498_503.dat
+dihedral psi_501_502 \
+    :502@C1 :501@O2 :501@C2 :501@C1 \
+    out analysis/glyco_phi_psi_498_503.dat
+
+dihedral phi_502_503 \
+    :503@O5 :503@C1 :502@O2 :502@C2 \
+    out analysis/glyco_phi_psi_498_503.dat
+dihedral psi_502_503 \
+    :503@C1 :502@O2 :502@C2 :502@C1 \
+    out analysis/glyco_phi_psi_498_503.dat
+
+# ============================================================
+# Cremer-Pople six-membered-ring puckering
+# O5-C1-C2-C3-C4-C5
+# Outputs phi, amplitude Q and theta
+# ============================================================
+
+pucker puck498 :498@O5 :498@C1 :498@C2 :498@C3 :498@C4 :498@C5 \
+    cremer amplitude theta range360 out analysis/pucker_498_503.dat
+pucker puck499 :499@O5 :499@C1 :499@C2 :499@C3 :499@C4 :499@C5 \
+    cremer amplitude theta range360 out analysis/pucker_498_503.dat
+pucker puck500 :500@O5 :500@C1 :500@C2 :500@C3 :500@C4 :500@C5 \
+    cremer amplitude theta range360 out analysis/pucker_498_503.dat
+pucker puck501 :501@O5 :501@C1 :501@C2 :501@C3 :501@C4 :501@C5 \
+    cremer amplitude theta range360 out analysis/pucker_498_503.dat
+pucker puck502 :502@O5 :502@C1 :502@C2 :502@C3 :502@C4 :502@C5 \
+    cremer amplitude theta range360 out analysis/pucker_498_503.dat
+pucker puck503 :503@O5 :503@C1 :503@C2 :503@C3 :503@C4 :503@C5 \
+    cremer amplitude theta range360 out analysis/pucker_498_503.dat
+
+# ============================================================
+# Hydroxymethyl C5-C6 rotamer
+# Helps distinguish ring change from O6/C6 rearrangement
+# ============================================================
+
+dihedral omega6_498 :498@O5 :498@C5 :498@C6 :498@O6 \
+    out analysis/omega6_498_503.dat
+dihedral omega6_499 :499@O5 :499@C5 :499@C6 :499@O6 \
+    out analysis/omega6_498_503.dat
+dihedral omega6_500 :500@O5 :500@C5 :500@C6 :500@O6 \
+    out analysis/omega6_498_503.dat
+dihedral omega6_501 :501@O5 :501@C5 :501@C6 :501@O6 \
+    out analysis/omega6_498_503.dat
+dihedral omega6_502 :502@O5 :502@C5 :502@C6 :502@O6 \
+    out analysis/omega6_498_503.dat
+dihedral omega6_503 :503@O5 :503@C5 :503@C6 :503@O6 \
+    out analysis/omega6_498_503.dat
+
+run

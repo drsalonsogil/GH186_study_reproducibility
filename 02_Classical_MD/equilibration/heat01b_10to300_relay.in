@@ -1,0 +1,42 @@
+PeOpgD heating 10 -> 300 K, NVT
+Heavy-atom restraints + complete relay waters
+&cntrl
+  imin=0,
+  irest=0,
+  ntx=1,
+
+  nstlim=50000,
+  dt=0.002,
+
+  ntc=2,
+  ntf=2,
+
+  ntb=1,
+  ntp=0,
+  cut=10.0,
+
+  ntt=3,
+  gamma_ln=2.0,
+  tempi=10.0,
+  temp0=300.0,
+  ig=-1,
+
+  ntr=1,
+  restraint_wt=5.0,
+  restraintmask='(:1-798&!@H=)|:715,786',
+
+  nmropt=1,
+
+  ntpr=500,
+  ntwx=100,
+  ntwr=5000,
+  ioutfm=1,
+/
+&wt
+  TYPE='TEMP0',
+  ISTEP1=0,
+  ISTEP2=50000,
+  VALUE1=10.0,
+  VALUE2=300.0,
+/
+&wt TYPE='END' /

@@ -1,0 +1,449 @@
+
+CPPTRAJ: Trajectory Analysis. V5.1.0
+    ___  ___  ___  ___
+     | \/ | \/ | \/ | 
+    _|_/\_|_/\_|_/\_|_
+
+| Date/time: 09/25/26 13:32:48
+| Available memory: 137.323 GB
+
+INPUT: Reading input from 'analysis/npt50_complete_analysis.in'
+  [parm topology/PeOpgD_min04_TIP3P_oct10_v2.prmtop]
+	Reading 'topology/PeOpgD_min04_TIP3P_oct10_v2.prmtop' as Amber Topology
+	Radius Set: modified Bondi radii (mbondi)
+  [reference equilibration/npt04_300K_relay_distang.rst7 [START]]
+	Reading 'equilibration/npt04_300K_relay_distang.rst7' as Amber NC Restart
+	Setting active reference for distance-based masks: 'npt04_300K_relay_distang.rst7'
+  [trajin equilibration/npt07_reactive_hbond_20ns.nc]
+	Reading 'equilibration/npt07_reactive_hbond_20ns.nc' as Amber NetCDF
+  [trajin equilibration/npt08_reactive_hbond_30ns.nc]
+	Reading 'equilibration/npt08_reactive_hbond_30ns.nc' as Amber NetCDF
+  [autoimage anchor :1-493]
+    AUTOIMAGE: To box center based on center of mass, anchor mask is [:1-493]
+  [rms ProtBB ref [START] :1-493@C,CA,N out analysis/npt50_protein_bb.dat]
+    RMSD: (:1-493@C,CA,N), reference is "default_name" (:1-493@C,CA,N).
+	Best-fit RMSD will be calculated, coords will be rotated and translated.
+  [rms ProtHeavy ref [START] :1-493&!@H= nofit out analysis/npt50_protein_heavy.dat]
+    RMSD: (:1-493&!@H*), reference is "default_name" (:1-493&!@H*).
+	No fitting will be performed.
+  [rms Chain1_rel ref [START] :494-522&!@H= nofit out analysis/npt50_chains_rel.dat]
+    RMSD: (:494-522&!@H*), reference is "default_name" (:494-522&!@H*).
+	No fitting will be performed.
+  [rms Chain2_rel ref [START] :523-529&!@H= nofit out analysis/npt50_chains_rel.dat]
+    RMSD: (:523-529&!@H*), reference is "default_name" (:523-529&!@H*).
+	No fitting will be performed.
+  [rms Chain1_self ref [START] :494-522&!@H= nomod out analysis/npt50_chains_self.dat]
+    RMSD: (:494-522&!@H*), reference is "default_name" (:494-522&!@H*).
+	Best-fit RMSD will be calculated, coords will not be modified.
+  [rms Chain2_self ref [START] :523-529&!@H= nomod out analysis/npt50_chains_self.dat]
+    RMSD: (:523-529&!@H*), reference is "default_name" (:523-529&!@H*).
+	Best-fit RMSD will be calculated, coords will not be modified.
+  [rms Interface494_509_rel ref [START] :494-509&!@H= nofit out analysis/npt50_interface_rmsd.dat]
+    RMSD: (:494-509&!@H*), reference is "default_name" (:494-509&!@H*).
+	No fitting will be performed.
+  [rms Interface494_509_self ref [START] :494-509&!@H= nomod out analysis/npt50_interface_rmsd.dat]
+    RMSD: (:494-509&!@H*), reference is "default_name" (:494-509&!@H*).
+	Best-fit RMSD will be calculated, coords will not be modified.
+  [rms Cat498_503_rel ref [START] :498-503&!@H= nofit out analysis/npt50_catalytic_region_rmsd.dat]
+    RMSD: (:498-503&!@H*), reference is "default_name" (:498-503&!@H*).
+	No fitting will be performed.
+  [rms Cat498_503_self ref [START] :498-503&!@H= nomod out analysis/npt50_catalytic_region_rmsd.dat]
+    RMSD: (:498-503&!@H*), reference is "default_name" (:498-503&!@H*).
+	Best-fit RMSD will be calculated, coords will not be modified.
+  [rms G498_rel ref [START] :498&!@H= nofit out analysis/npt50_sugars_rel.dat]
+    RMSD: (:498&!@H*), reference is "default_name" (:498&!@H*).
+	No fitting will be performed.
+  [rms G499_rel ref [START] :499&!@H= nofit out analysis/npt50_sugars_rel.dat]
+    RMSD: (:499&!@H*), reference is "default_name" (:499&!@H*).
+	No fitting will be performed.
+  [rms G500_rel ref [START] :500&!@H= nofit out analysis/npt50_sugars_rel.dat]
+    RMSD: (:500&!@H*), reference is "default_name" (:500&!@H*).
+	No fitting will be performed.
+  [rms G501_rel ref [START] :501&!@H= nofit out analysis/npt50_sugars_rel.dat]
+    RMSD: (:501&!@H*), reference is "default_name" (:501&!@H*).
+	No fitting will be performed.
+  [rms G502_rel ref [START] :502&!@H= nofit out analysis/npt50_sugars_rel.dat]
+    RMSD: (:502&!@H*), reference is "default_name" (:502&!@H*).
+	No fitting will be performed.
+  [rms G503_rel ref [START] :503&!@H= nofit out analysis/npt50_sugars_rel.dat]
+    RMSD: (:503&!@H*), reference is "default_name" (:503&!@H*).
+	No fitting will be performed.
+  [rms G498_self ref [START] :498&!@H= nomod out analysis/npt50_sugars_self.dat]
+    RMSD: (:498&!@H*), reference is "default_name" (:498&!@H*).
+	Best-fit RMSD will be calculated, coords will not be modified.
+  [rms G499_self ref [START] :499&!@H= nomod out analysis/npt50_sugars_self.dat]
+    RMSD: (:499&!@H*), reference is "default_name" (:499&!@H*).
+	Best-fit RMSD will be calculated, coords will not be modified.
+  [rms G500_self ref [START] :500&!@H= nomod out analysis/npt50_sugars_self.dat]
+    RMSD: (:500&!@H*), reference is "default_name" (:500&!@H*).
+	Best-fit RMSD will be calculated, coords will not be modified.
+  [rms G501_self ref [START] :501&!@H= nomod out analysis/npt50_sugars_self.dat]
+    RMSD: (:501&!@H*), reference is "default_name" (:501&!@H*).
+	Best-fit RMSD will be calculated, coords will not be modified.
+  [rms G502_self ref [START] :502&!@H= nomod out analysis/npt50_sugars_self.dat]
+    RMSD: (:502&!@H*), reference is "default_name" (:502&!@H*).
+	Best-fit RMSD will be calculated, coords will not be modified.
+  [rms G503_self ref [START] :503&!@H= nomod out analysis/npt50_sugars_self.dat]
+    RMSD: (:503&!@H*), reference is "default_name" (:503&!@H*).
+	Best-fit RMSD will be calculated, coords will not be modified.
+  [dihedral ASH346_OCOH :346@OD1 :346@CG :346@OD2 :346@HD2 out analysis/npt50_ash_dihedral.dat]
+    DIHEDRAL: [:346@OD1]-[:346@CG]-[:346@OD2]-[:346@HD2]
+              Output range is -180 to 180 degrees.
+  [distance Acid_HA :346@HD2 :501@O2 out analysis/npt50_acid_HA.dat]
+    DISTANCE: :346@HD2 to :501@O2, center of mass.
+  [distance Acid_DA :346@OD2 :501@O2 out analysis/npt50_acid_DA.dat]
+    DISTANCE: :346@OD2 to :501@O2, center of mass.
+  [angle Acid_angle :346@OD2 :346@HD2 :501@O2 out analysis/npt50_acid_angle.dat]
+    ANGLE: [:346@OD2]-[:346@HD2]-[:501@O2]
+  [distance Scissile :501@O2 :502@C1 out analysis/npt50_scissile.dat]
+    DISTANCE: :501@O2 to :502@C1, center of mass.
+  [distance R1_HA :522@H6O :786@O out analysis/npt50_R1_HA.dat]
+    DISTANCE: :522@H6O to :786@O, center of mass.
+  [angle R1_ang :522@O6 :522@H6O :786@O out analysis/npt50_R1_ang.dat]
+    ANGLE: [:522@O6]-[:522@H6O]-[:786@O]
+  [distance R2_HA :786@H1 :715@O out analysis/npt50_R2_HA.dat]
+    DISTANCE: :786@H1 to :715@O, center of mass.
+  [angle R2_ang :786@O :786@H1 :715@O out analysis/npt50_R2_ang.dat]
+    ANGLE: [:786@O]-[:786@H1]-[:715@O]
+  [distance R3_HA :715@H2 :502@O4 out analysis/npt50_R3_HA.dat]
+    DISTANCE: :715@H2 to :502@O4, center of mass.
+  [angle R3_ang :715@O :715@H2 :502@O4 out analysis/npt50_R3_ang.dat]
+    ANGLE: [:715@O]-[:715@H2]-[:502@O4]
+  [dihedral phi_499_500 :500@O5 :500@C1 :499@O2 :499@C2 out analysis/npt50_glyco_torsions.dat]
+    DIHEDRAL: [:500@O5]-[:500@C1]-[:499@O2]-[:499@C2]
+              Output range is -180 to 180 degrees.
+  [dihedral psi_499_500 :500@C1 :499@O2 :499@C2 :499@C1 out analysis/npt50_glyco_torsions.dat]
+    DIHEDRAL: [:500@C1]-[:499@O2]-[:499@C2]-[:499@C1]
+              Output range is -180 to 180 degrees.
+  [dihedral phi_500_501 :501@O5 :501@C1 :500@O2 :500@C2 out analysis/npt50_glyco_torsions.dat]
+    DIHEDRAL: [:501@O5]-[:501@C1]-[:500@O2]-[:500@C2]
+              Output range is -180 to 180 degrees.
+  [dihedral psi_500_501 :501@C1 :500@O2 :500@C2 :500@C1 out analysis/npt50_glyco_torsions.dat]
+    DIHEDRAL: [:501@C1]-[:500@O2]-[:500@C2]-[:500@C1]
+              Output range is -180 to 180 degrees.
+  [dihedral phi_501_502 :502@O5 :502@C1 :501@O2 :501@C2 out analysis/npt50_glyco_torsions.dat]
+    DIHEDRAL: [:502@O5]-[:502@C1]-[:501@O2]-[:501@C2]
+              Output range is -180 to 180 degrees.
+  [dihedral psi_501_502 :502@C1 :501@O2 :501@C2 :501@C1 out analysis/npt50_glyco_torsions.dat]
+    DIHEDRAL: [:502@C1]-[:501@O2]-[:501@C2]-[:501@C1]
+              Output range is -180 to 180 degrees.
+  [dihedral phi_502_503 :503@O5 :503@C1 :502@O2 :502@C2 out analysis/npt50_glyco_torsions.dat]
+    DIHEDRAL: [:503@O5]-[:503@C1]-[:502@O2]-[:502@C2]
+              Output range is -180 to 180 degrees.
+  [dihedral psi_502_503 :503@C1 :502@O2 :502@C2 :502@C1 out analysis/npt50_glyco_torsions.dat]
+    DIHEDRAL: [:503@C1]-[:502@O2]-[:502@C2]-[:502@C1]
+              Output range is -180 to 180 degrees.
+  [dihedral omega6_499 :499@O5 :499@C5 :499@C6 :499@O6 out analysis/npt50_omega6.dat]
+    DIHEDRAL: [:499@O5]-[:499@C5]-[:499@C6]-[:499@O6]
+              Output range is -180 to 180 degrees.
+  [dihedral omega6_500 :500@O5 :500@C5 :500@C6 :500@O6 out analysis/npt50_omega6.dat]
+    DIHEDRAL: [:500@O5]-[:500@C5]-[:500@C6]-[:500@O6]
+              Output range is -180 to 180 degrees.
+  [pucker puck502 :502@O5 :502@C1 :502@C2 :502@C3 :502@C4 :502@C5 cremer amplitude theta range360 out analysis/npt50_pucker502.dat]
+    PUCKER: [:502@O5]-[:502@C1]-[:502@C2]-[:502@C3]-[:502@C4]-[:502@C5]
+	Using Cremer & Pople method.
+	Data will be written to npt50_pucker502.dat
+	Amplitudes (in degrees) will be stored.
+	Thetas (in degrees) will be stored.
+	Output range is 0 to 360 degrees.
+  [atomicfluct Protein :1-493&!@H= byres out analysis/npt50_rmsf_protein.dat]
+    ATOMICFLUCT: calculating atomic positional fluctuations over residues.
+	Output to file analysis/npt50_rmsf_protein.dat
+	Atom mask: [:1-493&!@H*]
+	Start: 1  Stop: Final frame
+	Data will be saved to set named Protein
+  [atomicfluct Sugars :494-529&!@H= byres out analysis/npt50_rmsf_sugars.dat]
+    ATOMICFLUCT: calculating atomic positional fluctuations over residues.
+	Output to file analysis/npt50_rmsf_sugars.dat
+	Atom mask: [:494-529&!@H*]
+	Start: 1  Stop: Final frame
+	Data will be saved to set named Sugars
+  [atomicfluct Relay :715,786@O byres out analysis/npt50_rmsf_relay.dat]
+    ATOMICFLUCT: calculating atomic positional fluctuations over residues.
+	Output to file analysis/npt50_rmsf_relay.dat
+	Atom mask: [:715,786@O]
+	Start: 1  Stop: Final frame
+	Data will be saved to set named Relay
+  [atomicfluct Ca :530 byatom out analysis/npt50_rmsf_Ca.dat]
+    ATOMICFLUCT: calculating atomic positional fluctuations for atoms.
+	Output to file analysis/npt50_rmsf_Ca.dat
+	Atom mask: [:530]
+	Start: 1  Stop: Final frame
+	Data will be saved to set named Ca
+  [run]
+---------- RUN BEGIN -------------------------------------------------
+
+PARAMETER FILES (1 total):
+ 0: PeOpgD_min04_TIP3P_oct10_v2.prmtop, 69475 atoms, 20844 res, box: Truncated octahedron, 20318 mol, 20302 solvent
+
+INPUT TRAJECTORIES (2 total):
+ 0: 'npt07_reactive_hbond_20ns.nc' is a NetCDF AMBER trajectory with coordinates, time, box, Parm PeOpgD_min04_TIP3P_oct10_v2.prmtop (Truncated octahedron box) (reading 10000 of 10000)
+ 1: 'npt08_reactive_hbond_30ns.nc' is a NetCDF AMBER trajectory with coordinates, time, box, Parm PeOpgD_min04_TIP3P_oct10_v2.prmtop (Truncated octahedron box) (reading 15000 of 15000)
+  Coordinate processing will occur on 25000 frames.
+
+REFERENCE FRAMES (1 total):
+    0: [START]:1
+	Active reference frame for distance-based masks is 'default_name'
+
+BEGIN TRAJECTORY PROCESSING:
+.....................................................
+ACTION SETUP FOR PARM 'PeOpgD_min04_TIP3P_oct10_v2.prmtop' (49 actions):
+  0: [autoimage anchor :1-493]
+	Original box is truncated octahedron, turning on 'familiar'.
+	Anchoring on atoms selected by mask ':1-493'
+	Mask [:1-493] corresponds to 7836 atoms.
+	Mask [:1-493] corresponds to molecule 1
+	2 molecules are fixed to anchor: 2 3
+	20315 molecules are mobile.
+  1: [rms ProtBB ref [START] :1-493@C,CA,N out analysis/npt50_protein_bb.dat]
+	Target mask: [:1-493@C,CA,N](1479)
+	Reference topology: PeOpgD_min04_TIP3P_oct10_v2.prmtop
+	Reference mask: [:1-493@C,CA,N](1479)
+  2: [rms ProtHeavy ref [START] :1-493&!@H= nofit out analysis/npt50_protein_heavy.dat]
+	Target mask: [:1-493&!@H*](3983)
+	Reference topology: PeOpgD_min04_TIP3P_oct10_v2.prmtop
+	Reference mask: [:1-493&!@H*](3983)
+  3: [rms Chain1_rel ref [START] :494-522&!@H= nofit out analysis/npt50_chains_rel.dat]
+	Target mask: [:494-522&!@H*](309)
+	Reference topology: PeOpgD_min04_TIP3P_oct10_v2.prmtop
+	Reference mask: [:494-522&!@H*](309)
+  4: [rms Chain2_rel ref [START] :523-529&!@H= nofit out analysis/npt50_chains_rel.dat]
+	Target mask: [:523-529&!@H*](67)
+	Reference topology: PeOpgD_min04_TIP3P_oct10_v2.prmtop
+	Reference mask: [:523-529&!@H*](67)
+  5: [rms Chain1_self ref [START] :494-522&!@H= nomod out analysis/npt50_chains_self.dat]
+	Target mask: [:494-522&!@H*](309)
+	Reference topology: PeOpgD_min04_TIP3P_oct10_v2.prmtop
+	Reference mask: [:494-522&!@H*](309)
+  6: [rms Chain2_self ref [START] :523-529&!@H= nomod out analysis/npt50_chains_self.dat]
+	Target mask: [:523-529&!@H*](67)
+	Reference topology: PeOpgD_min04_TIP3P_oct10_v2.prmtop
+	Reference mask: [:523-529&!@H*](67)
+  7: [rms Interface494_509_rel ref [START] :494-509&!@H= nofit out analysis/npt50_interface_rmsd.dat]
+	Target mask: [:494-509&!@H*](166)
+	Reference topology: PeOpgD_min04_TIP3P_oct10_v2.prmtop
+	Reference mask: [:494-509&!@H*](166)
+  8: [rms Interface494_509_self ref [START] :494-509&!@H= nomod out analysis/npt50_interface_rmsd.dat]
+	Target mask: [:494-509&!@H*](166)
+	Reference topology: PeOpgD_min04_TIP3P_oct10_v2.prmtop
+	Reference mask: [:494-509&!@H*](166)
+  9: [rms Cat498_503_rel ref [START] :498-503&!@H= nofit out analysis/npt50_catalytic_region_rmsd.dat]
+	Target mask: [:498-503&!@H*](66)
+	Reference topology: PeOpgD_min04_TIP3P_oct10_v2.prmtop
+	Reference mask: [:498-503&!@H*](66)
+  10: [rms Cat498_503_self ref [START] :498-503&!@H= nomod out analysis/npt50_catalytic_region_rmsd.dat]
+	Target mask: [:498-503&!@H*](66)
+	Reference topology: PeOpgD_min04_TIP3P_oct10_v2.prmtop
+	Reference mask: [:498-503&!@H*](66)
+  11: [rms G498_rel ref [START] :498&!@H= nofit out analysis/npt50_sugars_rel.dat]
+	Target mask: [:498&!@H*](11)
+	Reference topology: PeOpgD_min04_TIP3P_oct10_v2.prmtop
+	Reference mask: [:498&!@H*](11)
+  12: [rms G499_rel ref [START] :499&!@H= nofit out analysis/npt50_sugars_rel.dat]
+	Target mask: [:499&!@H*](11)
+	Reference topology: PeOpgD_min04_TIP3P_oct10_v2.prmtop
+	Reference mask: [:499&!@H*](11)
+  13: [rms G500_rel ref [START] :500&!@H= nofit out analysis/npt50_sugars_rel.dat]
+	Target mask: [:500&!@H*](11)
+	Reference topology: PeOpgD_min04_TIP3P_oct10_v2.prmtop
+	Reference mask: [:500&!@H*](11)
+  14: [rms G501_rel ref [START] :501&!@H= nofit out analysis/npt50_sugars_rel.dat]
+	Target mask: [:501&!@H*](11)
+	Reference topology: PeOpgD_min04_TIP3P_oct10_v2.prmtop
+	Reference mask: [:501&!@H*](11)
+  15: [rms G502_rel ref [START] :502&!@H= nofit out analysis/npt50_sugars_rel.dat]
+	Target mask: [:502&!@H*](11)
+	Reference topology: PeOpgD_min04_TIP3P_oct10_v2.prmtop
+	Reference mask: [:502&!@H*](11)
+  16: [rms G503_rel ref [START] :503&!@H= nofit out analysis/npt50_sugars_rel.dat]
+	Target mask: [:503&!@H*](11)
+	Reference topology: PeOpgD_min04_TIP3P_oct10_v2.prmtop
+	Reference mask: [:503&!@H*](11)
+  17: [rms G498_self ref [START] :498&!@H= nomod out analysis/npt50_sugars_self.dat]
+	Target mask: [:498&!@H*](11)
+	Reference topology: PeOpgD_min04_TIP3P_oct10_v2.prmtop
+	Reference mask: [:498&!@H*](11)
+  18: [rms G499_self ref [START] :499&!@H= nomod out analysis/npt50_sugars_self.dat]
+	Target mask: [:499&!@H*](11)
+	Reference topology: PeOpgD_min04_TIP3P_oct10_v2.prmtop
+	Reference mask: [:499&!@H*](11)
+  19: [rms G500_self ref [START] :500&!@H= nomod out analysis/npt50_sugars_self.dat]
+	Target mask: [:500&!@H*](11)
+	Reference topology: PeOpgD_min04_TIP3P_oct10_v2.prmtop
+	Reference mask: [:500&!@H*](11)
+  20: [rms G501_self ref [START] :501&!@H= nomod out analysis/npt50_sugars_self.dat]
+	Target mask: [:501&!@H*](11)
+	Reference topology: PeOpgD_min04_TIP3P_oct10_v2.prmtop
+	Reference mask: [:501&!@H*](11)
+  21: [rms G502_self ref [START] :502&!@H= nomod out analysis/npt50_sugars_self.dat]
+	Target mask: [:502&!@H*](11)
+	Reference topology: PeOpgD_min04_TIP3P_oct10_v2.prmtop
+	Reference mask: [:502&!@H*](11)
+  22: [rms G503_self ref [START] :503&!@H= nomod out analysis/npt50_sugars_self.dat]
+	Target mask: [:503&!@H*](11)
+	Reference topology: PeOpgD_min04_TIP3P_oct10_v2.prmtop
+	Reference mask: [:503&!@H*](11)
+  23: [dihedral ASH346_OCOH :346@OD1 :346@CG :346@OD2 :346@HD2 out analysis/npt50_ash_dihedral.dat]
+	 [:346@OD1](1) [:346@CG](1) [:346@OD2](1) [:346@HD2](1)
+  24: [distance Acid_HA :346@HD2 :501@O2 out analysis/npt50_acid_HA.dat]
+	:346@HD2 (1 atoms) to :501@O2 (1 atoms), imaged.
+  25: [distance Acid_DA :346@OD2 :501@O2 out analysis/npt50_acid_DA.dat]
+	:346@OD2 (1 atoms) to :501@O2 (1 atoms), imaged.
+  26: [angle Acid_angle :346@OD2 :346@HD2 :501@O2 out analysis/npt50_acid_angle.dat]
+	 [:346@OD2](1) [:346@HD2](1) [:501@O2](1)
+  27: [distance Scissile :501@O2 :502@C1 out analysis/npt50_scissile.dat]
+	:501@O2 (1 atoms) to :502@C1 (1 atoms), imaged.
+  28: [distance R1_HA :522@H6O :786@O out analysis/npt50_R1_HA.dat]
+	:522@H6O (1 atoms) to :786@O (1 atoms), imaged.
+  29: [angle R1_ang :522@O6 :522@H6O :786@O out analysis/npt50_R1_ang.dat]
+	 [:522@O6](1) [:522@H6O](1) [:786@O](1)
+  30: [distance R2_HA :786@H1 :715@O out analysis/npt50_R2_HA.dat]
+	:786@H1 (1 atoms) to :715@O (1 atoms), imaged.
+  31: [angle R2_ang :786@O :786@H1 :715@O out analysis/npt50_R2_ang.dat]
+	 [:786@O](1) [:786@H1](1) [:715@O](1)
+  32: [distance R3_HA :715@H2 :502@O4 out analysis/npt50_R3_HA.dat]
+	:715@H2 (1 atoms) to :502@O4 (1 atoms), imaged.
+  33: [angle R3_ang :715@O :715@H2 :502@O4 out analysis/npt50_R3_ang.dat]
+	 [:715@O](1) [:715@H2](1) [:502@O4](1)
+  34: [dihedral phi_499_500 :500@O5 :500@C1 :499@O2 :499@C2 out analysis/npt50_glyco_torsions.dat]
+	 [:500@O5](1) [:500@C1](1) [:499@O2](1) [:499@C2](1)
+  35: [dihedral psi_499_500 :500@C1 :499@O2 :499@C2 :499@C1 out analysis/npt50_glyco_torsions.dat]
+	 [:500@C1](1) [:499@O2](1) [:499@C2](1) [:499@C1](1)
+  36: [dihedral phi_500_501 :501@O5 :501@C1 :500@O2 :500@C2 out analysis/npt50_glyco_torsions.dat]
+	 [:501@O5](1) [:501@C1](1) [:500@O2](1) [:500@C2](1)
+  37: [dihedral psi_500_501 :501@C1 :500@O2 :500@C2 :500@C1 out analysis/npt50_glyco_torsions.dat]
+	 [:501@C1](1) [:500@O2](1) [:500@C2](1) [:500@C1](1)
+  38: [dihedral phi_501_502 :502@O5 :502@C1 :501@O2 :501@C2 out analysis/npt50_glyco_torsions.dat]
+	 [:502@O5](1) [:502@C1](1) [:501@O2](1) [:501@C2](1)
+  39: [dihedral psi_501_502 :502@C1 :501@O2 :501@C2 :501@C1 out analysis/npt50_glyco_torsions.dat]
+	 [:502@C1](1) [:501@O2](1) [:501@C2](1) [:501@C1](1)
+  40: [dihedral phi_502_503 :503@O5 :503@C1 :502@O2 :502@C2 out analysis/npt50_glyco_torsions.dat]
+	 [:503@O5](1) [:503@C1](1) [:502@O2](1) [:502@C2](1)
+  41: [dihedral psi_502_503 :503@C1 :502@O2 :502@C2 :502@C1 out analysis/npt50_glyco_torsions.dat]
+	 [:503@C1](1) [:502@O2](1) [:502@C2](1) [:502@C1](1)
+  42: [dihedral omega6_499 :499@O5 :499@C5 :499@C6 :499@O6 out analysis/npt50_omega6.dat]
+	 [:499@O5](1) [:499@C5](1) [:499@C6](1) [:499@O6](1)
+  43: [dihedral omega6_500 :500@O5 :500@C5 :500@C6 :500@O6 out analysis/npt50_omega6.dat]
+	 [:500@O5](1) [:500@C5](1) [:500@C6](1) [:500@O6](1)
+  44: [pucker puck502 :502@O5 :502@C1 :502@C2 :502@C3 :502@C4 :502@C5 cremer amplitude theta range360 out analysis/npt50_pucker502.dat]
+	 [:502@O5](1) [:502@C1](1) [:502@C2](1) [:502@C3](1) [:502@C4](1) [:502@C5](1)
+  45: [atomicfluct Protein :1-493&!@H= byres out analysis/npt50_rmsf_protein.dat]
+	Mask [:1-493&!@H*] corresponds to 3983 atoms.
+  46: [atomicfluct Sugars :494-529&!@H= byres out analysis/npt50_rmsf_sugars.dat]
+	Mask [:494-529&!@H*] corresponds to 376 atoms.
+  47: [atomicfluct Relay :715,786@O byres out analysis/npt50_rmsf_relay.dat]
+	Mask [:715,786@O] corresponds to 2 atoms.
+  48: [atomicfluct Ca :530 byatom out analysis/npt50_rmsf_Ca.dat]
+	Mask [:530] corresponds to 1 atoms.
+----- npt07_reactive_hbond_20ns.nc (1-10000, 1) -----
+ 0% 10% 20% 30% 
+----- npt08_reactive_hbond_30ns.nc (1-15000, 1) -----
+40% 50% 60% 70% 80% 90% 100% Complete.
+
+Read 25000 frames and processed 25000 frames.
+TIME: Avg. throughput= 127.8576 frames / second.
+
+ACTION OUTPUT:
+    ATOMICFLUCT: Calculating fluctuations for 25000 sets.
+    ATOMICFLUCT: Calculating fluctuations for 25000 sets.
+    ATOMICFLUCT: Calculating fluctuations for 25000 sets.
+    ATOMICFLUCT: Calculating fluctuations for 25000 sets.
+TIME: Analyses took 0.0000 seconds.
+
+DATASETS (50 total):
+	ProtBB "ProtBB" (double, rms), size is 25000 (200.000 kB)
+	ProtHeavy "ProtHeavy" (double, rms), size is 25000 (200.000 kB)
+	Chain1_rel "Chain1_rel" (double, rms), size is 25000 (200.000 kB)
+	Chain2_rel "Chain2_rel" (double, rms), size is 25000 (200.000 kB)
+	Chain1_self "Chain1_self" (double, rms), size is 25000 (200.000 kB)
+	Chain2_self "Chain2_self" (double, rms), size is 25000 (200.000 kB)
+	Interface494_509_rel "Interface494_509_rel" (double, rms), size is 25000 (200.000 kB)
+	Interface494_509_self "Interface494_509_self" (double, rms), size is 25000 (200.000 kB)
+	Cat498_503_rel "Cat498_503_rel" (double, rms), size is 25000 (200.000 kB)
+	Cat498_503_self "Cat498_503_self" (double, rms), size is 25000 (200.000 kB)
+	G498_rel "G498_rel" (double, rms), size is 25000 (200.000 kB)
+	G499_rel "G499_rel" (double, rms), size is 25000 (200.000 kB)
+	G500_rel "G500_rel" (double, rms), size is 25000 (200.000 kB)
+	G501_rel "G501_rel" (double, rms), size is 25000 (200.000 kB)
+	G502_rel "G502_rel" (double, rms), size is 25000 (200.000 kB)
+	G503_rel "G503_rel" (double, rms), size is 25000 (200.000 kB)
+	G498_self "G498_self" (double, rms), size is 25000 (200.000 kB)
+	G499_self "G499_self" (double, rms), size is 25000 (200.000 kB)
+	G500_self "G500_self" (double, rms), size is 25000 (200.000 kB)
+	G501_self "G501_self" (double, rms), size is 25000 (200.000 kB)
+	G502_self "G502_self" (double, rms), size is 25000 (200.000 kB)
+	G503_self "G503_self" (double, rms), size is 25000 (200.000 kB)
+	ASH346_OCOH "ASH346_OCOH" (double, torsion), size is 25000 (200.000 kB)
+	Acid_HA "Acid_HA" (double, distance), size is 25000 (200.000 kB)
+	Acid_DA "Acid_DA" (double, distance), size is 25000 (200.000 kB)
+	Acid_angle "Acid_angle" (double, angle), size is 25000 (200.000 kB)
+	Scissile "Scissile" (double, distance), size is 25000 (200.000 kB)
+	R1_HA "R1_HA" (double, distance), size is 25000 (200.000 kB)
+	R1_ang "R1_ang" (double, angle), size is 25000 (200.000 kB)
+	R2_HA "R2_HA" (double, distance), size is 25000 (200.000 kB)
+	R2_ang "R2_ang" (double, angle), size is 25000 (200.000 kB)
+	R3_HA "R3_HA" (double, distance), size is 25000 (200.000 kB)
+	R3_ang "R3_ang" (double, angle), size is 25000 (200.000 kB)
+	phi_499_500 "phi_499_500" (double, torsion), size is 25000 (200.000 kB)
+	psi_499_500 "psi_499_500" (double, torsion), size is 25000 (200.000 kB)
+	phi_500_501 "phi_500_501" (double, torsion), size is 25000 (200.000 kB)
+	psi_500_501 "psi_500_501" (double, torsion), size is 25000 (200.000 kB)
+	phi_501_502 "phi_501_502" (double, torsion), size is 25000 (200.000 kB)
+	psi_501_502 "psi_501_502" (double, torsion), size is 25000 (200.000 kB)
+	phi_502_503 "phi_502_503" (double, torsion), size is 25000 (200.000 kB)
+	psi_502_503 "psi_502_503" (double, torsion), size is 25000 (200.000 kB)
+	omega6_499 "omega6_499" (double, torsion), size is 25000 (200.000 kB)
+	omega6_500 "omega6_500" (double, torsion), size is 25000 (200.000 kB)
+	puck502 "puck502" (double, pucker(pucker)), size is 25000 (200.000 kB)
+	puck502[Amp] "puck502[Amp]" (double), size is 25000 (200.000 kB)
+	puck502[Theta] "puck502[Theta]" (double), size is 25000 (200.000 kB)
+	Protein "Protein" (X-Y mesh), size is 493 (7.888 kB)
+	Sugars "Sugars" (X-Y mesh), size is 36 (0.576 kB)
+	Relay "Relay" (X-Y mesh), size is 2 (0.032 kB)
+	Ca "Ca" (X-Y mesh), size is 1 (0.016 kB)
+    Total data set memory usage is at least 9.209 MB
+
+DATAFILES (26 total):
+  npt50_protein_bb.dat (Standard Data File):  ProtBB
+  npt50_protein_heavy.dat (Standard Data File):  ProtHeavy
+  npt50_chains_rel.dat (Standard Data File):  Chain1_rel Chain2_rel
+  npt50_chains_self.dat (Standard Data File):  Chain1_self Chain2_self
+  npt50_interface_rmsd.dat (Standard Data File):  Interface494_509_rel Interface494_509_self
+  npt50_catalytic_region_rmsd.dat (Standard Data File):  Cat498_503_rel Cat498_503_self
+  npt50_sugars_rel.dat (Standard Data File):  G498_rel G499_rel G500_rel G501_rel G502_rel G503_rel
+  npt50_sugars_self.dat (Standard Data File):  G498_self G499_self G500_self G501_self G502_self G503_self
+  npt50_ash_dihedral.dat (Standard Data File):  ASH346_OCOH
+  npt50_acid_HA.dat (Standard Data File):  Acid_HA
+  npt50_acid_DA.dat (Standard Data File):  Acid_DA
+  npt50_acid_angle.dat (Standard Data File):  Acid_angle
+  npt50_scissile.dat (Standard Data File):  Scissile
+  npt50_R1_HA.dat (Standard Data File):  R1_HA
+  npt50_R1_ang.dat (Standard Data File):  R1_ang
+  npt50_R2_HA.dat (Standard Data File):  R2_HA
+  npt50_R2_ang.dat (Standard Data File):  R2_ang
+  npt50_R3_HA.dat (Standard Data File):  R3_HA
+  npt50_R3_ang.dat (Standard Data File):  R3_ang
+  npt50_glyco_torsions.dat (Standard Data File):  phi_499_500 psi_499_500 phi_500_501 psi_500_501 phi_501_502 psi_501_502 phi_502_503 psi_502_503
+  npt50_omega6.dat (Standard Data File):  omega6_499 omega6_500
+  npt50_pucker502.dat (Standard Data File):  puck502 puck502[Amp] puck502[Theta]
+  npt50_rmsf_protein.dat (Standard Data File):  Protein
+  npt50_rmsf_sugars.dat (Standard Data File):  Sugars
+  npt50_rmsf_relay.dat (Standard Data File):  Relay
+  npt50_rmsf_Ca.dat (Standard Data File):  Ca
+
+RUN TIMING:
+TIME:		Init               : 0.0001 s (  0.00%)
+TIME:		Trajectory Process : 195.5300 s ( 99.53%)
+TIME:		Action Post        : 0.0010 s (  0.00%)
+TIME:		Analysis           : 0.0000 s (  0.00%)
+TIME:		Data File Write    : 0.9067 s (  0.46%)
+TIME:		Other              : 0.0088 s (  0.00%)
+TIME:	Run Total 196.4464 s
+---------- RUN END ---------------------------------------------------
+TIME: Total execution time: 197.3851 seconds.
+--------------------------------------------------------------------------------
+To cite CPPTRAJ use:
+Daniel R. Roe and Thomas E. Cheatham, III, "PTRAJ and CPPTRAJ: Software for
+  Processing and Analysis of Molecular Dynamics Trajectory Data". J. Chem.
+  Theory Comput., 2013, 9 (7), pp 3084-3095.
+

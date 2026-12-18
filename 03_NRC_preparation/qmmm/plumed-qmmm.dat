@@ -1,0 +1,105 @@
+# ============================================================
+# PeOpgD QM/MM catalytic-coordinate monitoring
+# ============================================================
+
+# Use Angstrom, kcal/mol and fs throughout PLUMED.
+UNITS LENGTH=A ENERGY=kcal/mol TIME=fs
+
+# ------------------------------------------------------------
+# Catalytic acid ASH346
+# ASH346: OD2 = 5475, HD2 = 5476
+# Glycosidic oxygen 2GB501@O2 = 7985
+# Anomeric carbon 2GB502@C1 = 7986
+# ------------------------------------------------------------
+
+# d1: catalytic acid O-H
+d1: DISTANCE ATOMS=5475,5476
+
+# d2: acid proton -> glycosidic oxygen
+d2: DISTANCE ATOMS=5476,7985
+
+# d3: glycosidic oxygen -> anomeric carbon
+d3: DISTANCE ATOMS=7985,7986
+
+
+# ------------------------------------------------------------
+# Nucleophilic/proton-relay arm
+#
+# 0GB522@O6  = 8414
+# 0GB522@H6O = 8415
+#
+# WAT786@O   = 9323
+# WAT786@H1  = 9324
+#
+# WAT715@O   = 9110
+# WAT715@H2  = 9112
+#
+# 2GB502@O4  = 7998
+# 2GB502@H4O = 7999
+#
+# ASP258@OD1 = 4103
+# ------------------------------------------------------------
+
+# d4: anomeric carbon -> O6 of 0GB522
+d4: DISTANCE ATOMS=7986,8414
+
+# d5: O6-H6O of 0GB522
+d5: DISTANCE ATOMS=8414,8415
+
+# d6: H6O(0GB522) -> O(WAT786)
+d6: DISTANCE ATOMS=8415,9323
+
+# d7: O-H1 of WAT786
+d7: DISTANCE ATOMS=9323,9324
+
+# d8: H1(WAT786) -> O(WAT715)
+d8: DISTANCE ATOMS=9324,9110
+
+# d9: O-H2 of WAT715
+d9: DISTANCE ATOMS=9110,9112
+
+# d10: H2(WAT715) -> O4(2GB502)
+d10: DISTANCE ATOMS=9112,7998
+
+# d11: O4-H4O of 2GB502
+d11: DISTANCE ATOMS=7998,7999
+
+# d12: H4O(2GB502) -> OD1(ASP258)
+d12: DISTANCE ATOMS=7999,4103
+
+
+# ------------------------------------------------------------
+# -1 sugar puckering: 2GB502
+#
+# Ring order:
+# O5 - C1 - C2 - C3 - C4 - C5
+#
+# O5 = 7988
+# C1 = 7986
+# C2 = 8004
+# C3 = 8000
+# C4 = 7996
+# C5 = 7989
+# ------------------------------------------------------------
+
+puck: PUCKERING ATOMS=7988,7986,8004,8000,7996,7989
+
+
+# ------------------------------------------------------------
+# Output
+#
+# STRIDE=1:
+#   evaluate/output every MD step = every 1 fs
+#
+# FLUSH STRIDE=25:
+#   keep output buffered and physically flush to disk every
+#   25 MD steps = every 25 fs
+# ------------------------------------------------------------
+
+PRINT ARG=d1,d2,d3,d4,d5,d6,d7,d8,d9,d10,d11,d12 \
+      STRIDE=1 FILE=COLVAR_DISTANCES
+
+PRINT ARG=puck.phi,puck.theta,puck.amplitude \
+      STRIDE=1 FILE=COLVAR_PUCKERING
+
+FLUSH STRIDE=25

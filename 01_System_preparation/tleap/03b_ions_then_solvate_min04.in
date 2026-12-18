@@ -1,0 +1,31 @@
+source leaprc.protein.ff19SB
+source leaprc.GLYCAM_06j-1
+source leaprc.water.tip3p
+
+# Preserve residue ordering in the final topology
+set default reorder_residues off
+
+sys = loadPdb input/PeOpgD_completed_min04_final.pdb
+
+# Dry completed system
+charge sys
+check sys
+
+# Neutralize BEFORE adding bulk solvent.
+# On the dry ~9361-atom system this should be fast.
+addIons2 sys Na+ 0
+
+charge sys
+check sys
+
+# Now add the bulk TIP3P solvent.
+# Existing 268 crystallographic waters cannot be replaced here.
+solvateOct sys TIP3PBOX 10.0
+
+charge sys
+check sys
+
+saveAmberParm sys topology/PeOpgD_min04_TIP3P_oct10_v2.prmtop coordinates/PeOpgD_min04_TIP3P_oct10_v2.rst7
+savePdb sys coordinates/PeOpgD_min04_TIP3P_oct10_v2.pdb
+
+quit

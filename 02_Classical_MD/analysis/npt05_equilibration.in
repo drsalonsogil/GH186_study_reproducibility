@@ -1,0 +1,127 @@
+parm topology/PeOpgD_min04_TIP3P_oct10_v2.prmtop
+reference minimization/solvent/min06_unrestrained.rst7 [MIN]
+
+trajin equilibration/npt05_300K_relay_distang_1ns.nc
+
+autoimage anchor :1-493
+
+# ============================================================
+# Protein alignment and RMSD
+# ============================================================
+
+rms ProtBB ref [MIN] :1-493@C,CA,N \
+    out analysis/npt05_protein_bb.dat
+
+rms ProtHeavy ref [MIN] :1-493&!@H= nofit \
+    out analysis/npt05_protein_heavy.dat
+
+# ============================================================
+# Whole glucan chains
+# ============================================================
+
+rms Chain1_rel ref [MIN] :494-522&!@H= nofit \
+    out analysis/npt05_chains_rel.dat
+rms Chain2_rel ref [MIN] :523-529&!@H= nofit \
+    out analysis/npt05_chains_rel.dat
+
+rms Chain1_self ref [MIN] :494-522&!@H= nomod \
+    out analysis/npt05_chains_self.dat
+rms Chain2_self ref [MIN] :523-529&!@H= nomod \
+    out analysis/npt05_chains_self.dat
+
+# ============================================================
+# Reactive-region individual sugars
+# ============================================================
+
+rms G498_rel ref [MIN] :498&!@H= nofit out analysis/npt05_sugars_rel.dat
+rms G499_rel ref [MIN] :499&!@H= nofit out analysis/npt05_sugars_rel.dat
+rms G500_rel ref [MIN] :500&!@H= nofit out analysis/npt05_sugars_rel.dat
+rms G501_rel ref [MIN] :501&!@H= nofit out analysis/npt05_sugars_rel.dat
+rms G502_rel ref [MIN] :502&!@H= nofit out analysis/npt05_sugars_rel.dat
+rms G503_rel ref [MIN] :503&!@H= nofit out analysis/npt05_sugars_rel.dat
+
+rms G498_self ref [MIN] :498&!@H= nomod out analysis/npt05_sugars_self.dat
+rms G499_self ref [MIN] :499&!@H= nomod out analysis/npt05_sugars_self.dat
+rms G500_self ref [MIN] :500&!@H= nomod out analysis/npt05_sugars_self.dat
+rms G501_self ref [MIN] :501&!@H= nomod out analysis/npt05_sugars_self.dat
+rms G502_self ref [MIN] :502&!@H= nomod out analysis/npt05_sugars_self.dat
+rms G503_self ref [MIN] :503&!@H= nomod out analysis/npt05_sugars_self.dat
+
+# ============================================================
+# Catalytic acid
+# ============================================================
+
+dihedral ash_OCOH \
+    :346@OD1 :346@CG :346@OD2 :346@HD2 \
+    out analysis/npt05_ash_OCOH.dat
+
+distance acid_HA :346@HD2 :501@O2 \
+    out analysis/npt05_acid_HA.dat
+distance acid_DA :346@OD2 :501@O2 \
+    out analysis/npt05_acid_DA.dat
+angle acid_ang :346@OD2 :346@HD2 :501@O2 \
+    out analysis/npt05_acid_ang.dat
+
+distance glyco_CO :502@C1 :501@O2 \
+    out analysis/npt05_glyco_CO.dat
+
+# ============================================================
+# Proton wire
+# ============================================================
+
+distance r1_HA :522@H6O :786@O out analysis/npt05_r1_HA.dat
+angle r1_ang :522@O6 :522@H6O :786@O out analysis/npt05_r1_ang.dat
+
+distance r2_HA :786@H1 :715@O out analysis/npt05_r2_HA.dat
+angle r2_ang :786@O :786@H1 :715@O out analysis/npt05_r2_ang.dat
+
+distance r3_HA :715@H2 :502@O4 out analysis/npt05_r3_HA.dat
+angle r3_ang :715@O :715@H2 :502@O4 out analysis/npt05_r3_ang.dat
+
+# ============================================================
+# Key glycosidic torsions
+# ============================================================
+
+dihedral phi_499_500 :500@O5 :500@C1 :499@O2 :499@C2 \
+    out analysis/npt05_glyco_torsions.dat
+dihedral psi_499_500 :500@C1 :499@O2 :499@C2 :499@C1 \
+    out analysis/npt05_glyco_torsions.dat
+
+dihedral phi_500_501 :501@O5 :501@C1 :500@O2 :500@C2 \
+    out analysis/npt05_glyco_torsions.dat
+dihedral psi_500_501 :501@C1 :500@O2 :500@C2 :500@C1 \
+    out analysis/npt05_glyco_torsions.dat
+
+dihedral phi_501_502 :502@O5 :502@C1 :501@O2 :501@C2 \
+    out analysis/npt05_glyco_torsions.dat
+dihedral psi_501_502 :502@C1 :501@O2 :501@C2 :501@C1 \
+    out analysis/npt05_glyco_torsions.dat
+
+# C6/O6 states that changed previously
+dihedral omega6_499 :499@O5 :499@C5 :499@C6 :499@O6 \
+    out analysis/npt05_omega6.dat
+dihedral omega6_500 :500@O5 :500@C5 :500@C6 :500@O6 \
+    out analysis/npt05_omega6.dat
+
+# Reactive -1 sugar puckering
+pucker puck502 :502@O5 :502@C1 :502@C2 :502@C3 :502@C4 :502@C5 \
+    cremer amplitude theta range360 \
+    out analysis/npt05_pucker502.dat
+
+# ============================================================
+# RMSF during final 1 ns
+# ============================================================
+
+atomicfluct Prot :1-493&!@H= byres \
+    out analysis/npt05_rmsf_protein.dat
+
+atomicfluct Sugars :494-529&!@H= byres \
+    out analysis/npt05_rmsf_sugars.dat
+
+atomicfluct Relay :715,786@O byres \
+    out analysis/npt05_rmsf_relay.dat
+
+atomicfluct Ca :530 byatom \
+    out analysis/npt05_rmsf_Ca.dat
+
+run

@@ -1,0 +1,597 @@
+
+CPPTRAJ: Trajectory Analysis. V5.1.0
+    ___  ___  ___  ___
+     | \/ | \/ | \/ | 
+    _|_/\_|_/\_|_/\_|_
+
+| Date/time: 09/25/26 16:39:33
+| Available memory: 128.244 GB
+
+INPUT: Reading input from 'analysis/npt50_chain2_diagnostic.in'
+  [parm topology/PeOpgD_min04_TIP3P_oct10_v2.prmtop]
+	Reading 'topology/PeOpgD_min04_TIP3P_oct10_v2.prmtop' as Amber Topology
+	Radius Set: modified Bondi radii (mbondi)
+  [reference equilibration/npt04_300K_relay_distang.rst7 [REF]]
+	Reading 'equilibration/npt04_300K_relay_distang.rst7' as Amber NC Restart
+	Setting active reference for distance-based masks: 'npt04_300K_relay_distang.rst7'
+  [trajin equilibration/npt07_reactive_hbond_20ns.nc]
+	Reading 'equilibration/npt07_reactive_hbond_20ns.nc' as Amber NetCDF
+  [trajin equilibration/npt08_reactive_hbond_30ns.nc]
+	Reading 'equilibration/npt08_reactive_hbond_30ns.nc' as Amber NetCDF
+  [autoimage anchor :1-493]
+    AUTOIMAGE: To box center based on center of mass, anchor mask is [:1-493]
+  [rms FITPROT ref [REF] :1-493@CA,C,N,O]
+    RMSD: (:1-493@CA,C,N,O), reference is "default_name" (:1-493@CA,C,N,O).
+	Best-fit RMSD will be calculated, coords will be rotated and translated.
+  [rms C2_523_rel ref [REF] :523&!@H= nofit out analysis/npt50_chain2_res_relative.dat]
+    RMSD: (:523&!@H*), reference is "default_name" (:523&!@H*).
+	No fitting will be performed.
+  [rms C2_524_rel ref [REF] :524&!@H= nofit out analysis/npt50_chain2_res_relative.dat]
+    RMSD: (:524&!@H*), reference is "default_name" (:524&!@H*).
+	No fitting will be performed.
+  [rms C2_525_rel ref [REF] :525&!@H= nofit out analysis/npt50_chain2_res_relative.dat]
+    RMSD: (:525&!@H*), reference is "default_name" (:525&!@H*).
+	No fitting will be performed.
+  [rms C2_526_rel ref [REF] :526&!@H= nofit out analysis/npt50_chain2_res_relative.dat]
+    RMSD: (:526&!@H*), reference is "default_name" (:526&!@H*).
+	No fitting will be performed.
+  [rms C2_527_rel ref [REF] :527&!@H= nofit out analysis/npt50_chain2_res_relative.dat]
+    RMSD: (:527&!@H*), reference is "default_name" (:527&!@H*).
+	No fitting will be performed.
+  [rms C2_528_rel ref [REF] :528&!@H= nofit out analysis/npt50_chain2_res_relative.dat]
+    RMSD: (:528&!@H*), reference is "default_name" (:528&!@H*).
+	No fitting will be performed.
+  [rms C2_529_rel ref [REF] :529&!@H= nofit out analysis/npt50_chain2_res_relative.dat]
+    RMSD: (:529&!@H*), reference is "default_name" (:529&!@H*).
+	No fitting will be performed.
+  [nativecontacts name C523 :523&!@H= :1-493&!@H= distance 4.0 mindist out analysis/npt50_chain2_contact_523.dat]
+Warning: No reference structure specified. Defaulting to first.
+    NATIVECONTACTS: Mask1=':523&!@H*' Mask2=':1-493&!@H*', native contacts set up based on first frame.
+	Distance cutoff is 4 Angstroms, imaging is on.
+	Mask selection will not include solvent.
+	Data set name: C523
+	Saving minimum observed distances in set 'C523[mindist]'
+	Output to 'analysis/npt50_chain2_contact_523.dat'
+	Contact stats will be written to 'STDOUT'
+	Contact res pairs will be written to 'STDOUT'
+  [nativecontacts name C524 :524&!@H= :1-493&!@H= distance 4.0 mindist out analysis/npt50_chain2_contact_524.dat]
+Warning: No reference structure specified. Defaulting to first.
+    NATIVECONTACTS: Mask1=':524&!@H*' Mask2=':1-493&!@H*', native contacts set up based on first frame.
+	Distance cutoff is 4 Angstroms, imaging is on.
+	Mask selection will not include solvent.
+	Data set name: C524
+	Saving minimum observed distances in set 'C524[mindist]'
+	Output to 'analysis/npt50_chain2_contact_524.dat'
+	Contact stats will be written to 'STDOUT'
+	Contact res pairs will be written to 'STDOUT'
+  [nativecontacts name C525 :525&!@H= :1-493&!@H= distance 4.0 mindist out analysis/npt50_chain2_contact_525.dat]
+Warning: No reference structure specified. Defaulting to first.
+    NATIVECONTACTS: Mask1=':525&!@H*' Mask2=':1-493&!@H*', native contacts set up based on first frame.
+	Distance cutoff is 4 Angstroms, imaging is on.
+	Mask selection will not include solvent.
+	Data set name: C525
+	Saving minimum observed distances in set 'C525[mindist]'
+	Output to 'analysis/npt50_chain2_contact_525.dat'
+	Contact stats will be written to 'STDOUT'
+	Contact res pairs will be written to 'STDOUT'
+  [nativecontacts name C526 :526&!@H= :1-493&!@H= distance 4.0 mindist out analysis/npt50_chain2_contact_526.dat]
+Warning: No reference structure specified. Defaulting to first.
+    NATIVECONTACTS: Mask1=':526&!@H*' Mask2=':1-493&!@H*', native contacts set up based on first frame.
+	Distance cutoff is 4 Angstroms, imaging is on.
+	Mask selection will not include solvent.
+	Data set name: C526
+	Saving minimum observed distances in set 'C526[mindist]'
+	Output to 'analysis/npt50_chain2_contact_526.dat'
+	Contact stats will be written to 'STDOUT'
+	Contact res pairs will be written to 'STDOUT'
+  [nativecontacts name C527 :527&!@H= :1-493&!@H= distance 4.0 mindist out analysis/npt50_chain2_contact_527.dat]
+Warning: No reference structure specified. Defaulting to first.
+    NATIVECONTACTS: Mask1=':527&!@H*' Mask2=':1-493&!@H*', native contacts set up based on first frame.
+	Distance cutoff is 4 Angstroms, imaging is on.
+	Mask selection will not include solvent.
+	Data set name: C527
+	Saving minimum observed distances in set 'C527[mindist]'
+	Output to 'analysis/npt50_chain2_contact_527.dat'
+	Contact stats will be written to 'STDOUT'
+	Contact res pairs will be written to 'STDOUT'
+  [nativecontacts name C528 :528&!@H= :1-493&!@H= distance 4.0 mindist out analysis/npt50_chain2_contact_528.dat]
+Warning: No reference structure specified. Defaulting to first.
+    NATIVECONTACTS: Mask1=':528&!@H*' Mask2=':1-493&!@H*', native contacts set up based on first frame.
+	Distance cutoff is 4 Angstroms, imaging is on.
+	Mask selection will not include solvent.
+	Data set name: C528
+	Saving minimum observed distances in set 'C528[mindist]'
+	Output to 'analysis/npt50_chain2_contact_528.dat'
+	Contact stats will be written to 'STDOUT'
+	Contact res pairs will be written to 'STDOUT'
+  [nativecontacts name C529 :529&!@H= :1-493&!@H= distance 4.0 mindist out analysis/npt50_chain2_contact_529.dat]
+Warning: No reference structure specified. Defaulting to first.
+    NATIVECONTACTS: Mask1=':529&!@H*' Mask2=':1-493&!@H*', native contacts set up based on first frame.
+	Distance cutoff is 4 Angstroms, imaging is on.
+	Mask selection will not include solvent.
+	Data set name: C529
+	Saving minimum observed distances in set 'C529[mindist]'
+	Output to 'analysis/npt50_chain2_contact_529.dat'
+	Contact stats will be written to 'STDOUT'
+	Contact res pairs will be written to 'STDOUT'
+  [nativecontacts name C2CAT :523-529&!@H= :346,498-503,715,786&!@H= distance 6.0 mindist out analysis/npt50_chain2_to_catalytic.dat]
+Warning: No reference structure specified. Defaulting to first.
+    NATIVECONTACTS: Mask1=':523-529&!@H*' Mask2=':346,498-503,715,786&!@H*', native contacts set up based on first frame.
+	Distance cutoff is 6 Angstroms, imaging is on.
+	Mask selection will not include solvent.
+	Data set name: C2CAT
+	Saving minimum observed distances in set 'C2CAT[mindist]'
+	Output to 'analysis/npt50_chain2_to_catalytic.dat'
+	Contact stats will be written to 'STDOUT'
+	Contact res pairs will be written to 'STDOUT'
+  [dihedral phi_524_525 :525@O5 :525@C1 :524@O2 :524@C2 out analysis/npt50_chain2_glyco.dat]
+    DIHEDRAL: [:525@O5]-[:525@C1]-[:524@O2]-[:524@C2]
+              Output range is -180 to 180 degrees.
+  [dihedral psi_524_525 :525@C1 :524@O2 :524@C2 :524@C1 out analysis/npt50_chain2_glyco.dat]
+    DIHEDRAL: [:525@C1]-[:524@O2]-[:524@C2]-[:524@C1]
+              Output range is -180 to 180 degrees.
+  [dihedral phi_525_526 :526@O5 :526@C1 :525@O2 :525@C2 out analysis/npt50_chain2_glyco.dat]
+    DIHEDRAL: [:526@O5]-[:526@C1]-[:525@O2]-[:525@C2]
+              Output range is -180 to 180 degrees.
+  [dihedral psi_525_526 :526@C1 :525@O2 :525@C2 :525@C1 out analysis/npt50_chain2_glyco.dat]
+    DIHEDRAL: [:526@C1]-[:525@O2]-[:525@C2]-[:525@C1]
+              Output range is -180 to 180 degrees.
+  [dihedral phi_526_527 :527@O5 :527@C1 :526@O2 :526@C2 out analysis/npt50_chain2_glyco.dat]
+    DIHEDRAL: [:527@O5]-[:527@C1]-[:526@O2]-[:526@C2]
+              Output range is -180 to 180 degrees.
+  [dihedral psi_526_527 :527@C1 :526@O2 :526@C2 :526@C1 out analysis/npt50_chain2_glyco.dat]
+    DIHEDRAL: [:527@C1]-[:526@O2]-[:526@C2]-[:526@C1]
+              Output range is -180 to 180 degrees.
+  [dihedral phi_527_528 :528@O5 :528@C1 :527@O2 :527@C2 out analysis/npt50_chain2_glyco.dat]
+    DIHEDRAL: [:528@O5]-[:528@C1]-[:527@O2]-[:527@C2]
+              Output range is -180 to 180 degrees.
+  [dihedral psi_527_528 :528@C1 :527@O2 :527@C2 :527@C1 out analysis/npt50_chain2_glyco.dat]
+    DIHEDRAL: [:528@C1]-[:527@O2]-[:527@C2]-[:527@C1]
+              Output range is -180 to 180 degrees.
+  [dihedral phi_528_529 :529@O5 :529@C1 :528@O2 :528@C2 out analysis/npt50_chain2_glyco.dat]
+    DIHEDRAL: [:529@O5]-[:529@C1]-[:528@O2]-[:528@C2]
+              Output range is -180 to 180 degrees.
+  [dihedral psi_528_529 :529@C1 :528@O2 :528@C2 :528@C1 out analysis/npt50_chain2_glyco.dat]
+    DIHEDRAL: [:529@C1]-[:528@O2]-[:528@C2]-[:528@C1]
+              Output range is -180 to 180 degrees.
+  [run]
+---------- RUN BEGIN -------------------------------------------------
+
+PARAMETER FILES (1 total):
+ 0: PeOpgD_min04_TIP3P_oct10_v2.prmtop, 69475 atoms, 20844 res, box: Truncated octahedron, 20318 mol, 20302 solvent
+
+INPUT TRAJECTORIES (2 total):
+ 0: 'npt07_reactive_hbond_20ns.nc' is a NetCDF AMBER trajectory with coordinates, time, box, Parm PeOpgD_min04_TIP3P_oct10_v2.prmtop (Truncated octahedron box) (reading 10000 of 10000)
+ 1: 'npt08_reactive_hbond_30ns.nc' is a NetCDF AMBER trajectory with coordinates, time, box, Parm PeOpgD_min04_TIP3P_oct10_v2.prmtop (Truncated octahedron box) (reading 15000 of 15000)
+  Coordinate processing will occur on 25000 frames.
+
+REFERENCE FRAMES (1 total):
+    0: [REF]:1
+	Active reference frame for distance-based masks is 'default_name'
+
+BEGIN TRAJECTORY PROCESSING:
+.....................................................
+ACTION SETUP FOR PARM 'PeOpgD_min04_TIP3P_oct10_v2.prmtop' (27 actions):
+  0: [autoimage anchor :1-493]
+	Original box is truncated octahedron, turning on 'familiar'.
+	Anchoring on atoms selected by mask ':1-493'
+	Mask [:1-493] corresponds to 7836 atoms.
+	Mask [:1-493] corresponds to molecule 1
+	2 molecules are fixed to anchor: 2 3
+	20315 molecules are mobile.
+  1: [rms FITPROT ref [REF] :1-493@CA,C,N,O]
+	Target mask: [:1-493@CA,C,N,O](1972)
+	Reference topology: PeOpgD_min04_TIP3P_oct10_v2.prmtop
+	Reference mask: [:1-493@CA,C,N,O](1972)
+  2: [rms C2_523_rel ref [REF] :523&!@H= nofit out analysis/npt50_chain2_res_relative.dat]
+	Target mask: [:523&!@H*](1)
+	Reference topology: PeOpgD_min04_TIP3P_oct10_v2.prmtop
+	Reference mask: [:523&!@H*](1)
+  3: [rms C2_524_rel ref [REF] :524&!@H= nofit out analysis/npt50_chain2_res_relative.dat]
+	Target mask: [:524&!@H*](11)
+	Reference topology: PeOpgD_min04_TIP3P_oct10_v2.prmtop
+	Reference mask: [:524&!@H*](11)
+  4: [rms C2_525_rel ref [REF] :525&!@H= nofit out analysis/npt50_chain2_res_relative.dat]
+	Target mask: [:525&!@H*](11)
+	Reference topology: PeOpgD_min04_TIP3P_oct10_v2.prmtop
+	Reference mask: [:525&!@H*](11)
+  5: [rms C2_526_rel ref [REF] :526&!@H= nofit out analysis/npt50_chain2_res_relative.dat]
+	Target mask: [:526&!@H*](11)
+	Reference topology: PeOpgD_min04_TIP3P_oct10_v2.prmtop
+	Reference mask: [:526&!@H*](11)
+  6: [rms C2_527_rel ref [REF] :527&!@H= nofit out analysis/npt50_chain2_res_relative.dat]
+	Target mask: [:527&!@H*](11)
+	Reference topology: PeOpgD_min04_TIP3P_oct10_v2.prmtop
+	Reference mask: [:527&!@H*](11)
+  7: [rms C2_528_rel ref [REF] :528&!@H= nofit out analysis/npt50_chain2_res_relative.dat]
+	Target mask: [:528&!@H*](11)
+	Reference topology: PeOpgD_min04_TIP3P_oct10_v2.prmtop
+	Reference mask: [:528&!@H*](11)
+  8: [rms C2_529_rel ref [REF] :529&!@H= nofit out analysis/npt50_chain2_res_relative.dat]
+	Target mask: [:529&!@H*](11)
+	Reference topology: PeOpgD_min04_TIP3P_oct10_v2.prmtop
+	Reference mask: [:529&!@H*](11)
+  9: [nativecontacts name C523 :523&!@H= :1-493&!@H= distance 4.0 mindist out analysis/npt50_chain2_contact_523.dat]
+	Mask [:523&!@H*] corresponds to 1 atoms.
+	Mask [:1-493&!@H*] corresponds to 3983 atoms.
+	1 potential contact sites for ':523&!@H*'
+	3983 potential contact sites for ':1-493&!@H*'
+	Imaging enabled.
+  10: [nativecontacts name C524 :524&!@H= :1-493&!@H= distance 4.0 mindist out analysis/npt50_chain2_contact_524.dat]
+	Mask [:524&!@H*] corresponds to 11 atoms.
+	Mask [:1-493&!@H*] corresponds to 3983 atoms.
+	11 potential contact sites for ':524&!@H*'
+	3983 potential contact sites for ':1-493&!@H*'
+	Imaging enabled.
+  11: [nativecontacts name C525 :525&!@H= :1-493&!@H= distance 4.0 mindist out analysis/npt50_chain2_contact_525.dat]
+	Mask [:525&!@H*] corresponds to 11 atoms.
+	Mask [:1-493&!@H*] corresponds to 3983 atoms.
+	11 potential contact sites for ':525&!@H*'
+	3983 potential contact sites for ':1-493&!@H*'
+	Imaging enabled.
+  12: [nativecontacts name C526 :526&!@H= :1-493&!@H= distance 4.0 mindist out analysis/npt50_chain2_contact_526.dat]
+	Mask [:526&!@H*] corresponds to 11 atoms.
+	Mask [:1-493&!@H*] corresponds to 3983 atoms.
+	11 potential contact sites for ':526&!@H*'
+	3983 potential contact sites for ':1-493&!@H*'
+	Imaging enabled.
+  13: [nativecontacts name C527 :527&!@H= :1-493&!@H= distance 4.0 mindist out analysis/npt50_chain2_contact_527.dat]
+	Mask [:527&!@H*] corresponds to 11 atoms.
+	Mask [:1-493&!@H*] corresponds to 3983 atoms.
+	11 potential contact sites for ':527&!@H*'
+	3983 potential contact sites for ':1-493&!@H*'
+	Imaging enabled.
+  14: [nativecontacts name C528 :528&!@H= :1-493&!@H= distance 4.0 mindist out analysis/npt50_chain2_contact_528.dat]
+	Mask [:528&!@H*] corresponds to 11 atoms.
+	Mask [:1-493&!@H*] corresponds to 3983 atoms.
+	11 potential contact sites for ':528&!@H*'
+	3983 potential contact sites for ':1-493&!@H*'
+	Imaging enabled.
+  15: [nativecontacts name C529 :529&!@H= :1-493&!@H= distance 4.0 mindist out analysis/npt50_chain2_contact_529.dat]
+	Mask [:529&!@H*] corresponds to 11 atoms.
+	Mask [:1-493&!@H*] corresponds to 3983 atoms.
+	11 potential contact sites for ':529&!@H*'
+	3983 potential contact sites for ':1-493&!@H*'
+	Imaging enabled.
+  16: [nativecontacts name C2CAT :523-529&!@H= :346,498-503,715,786&!@H= distance 6.0 mindist out analysis/npt50_chain2_to_catalytic.dat]
+	Mask [:523-529&!@H*] corresponds to 67 atoms.
+	Mask [:346,498-503,715,786&!@H*] corresponds to 74 atoms.
+	67 potential contact sites for ':523-529&!@H*'
+	74 potential contact sites for ':346,498-503,715,786&!@H*'
+	Imaging enabled.
+  17: [dihedral phi_524_525 :525@O5 :525@C1 :524@O2 :524@C2 out analysis/npt50_chain2_glyco.dat]
+	 [:525@O5](1) [:525@C1](1) [:524@O2](1) [:524@C2](1)
+  18: [dihedral psi_524_525 :525@C1 :524@O2 :524@C2 :524@C1 out analysis/npt50_chain2_glyco.dat]
+	 [:525@C1](1) [:524@O2](1) [:524@C2](1) [:524@C1](1)
+  19: [dihedral phi_525_526 :526@O5 :526@C1 :525@O2 :525@C2 out analysis/npt50_chain2_glyco.dat]
+	 [:526@O5](1) [:526@C1](1) [:525@O2](1) [:525@C2](1)
+  20: [dihedral psi_525_526 :526@C1 :525@O2 :525@C2 :525@C1 out analysis/npt50_chain2_glyco.dat]
+	 [:526@C1](1) [:525@O2](1) [:525@C2](1) [:525@C1](1)
+  21: [dihedral phi_526_527 :527@O5 :527@C1 :526@O2 :526@C2 out analysis/npt50_chain2_glyco.dat]
+	 [:527@O5](1) [:527@C1](1) [:526@O2](1) [:526@C2](1)
+  22: [dihedral psi_526_527 :527@C1 :526@O2 :526@C2 :526@C1 out analysis/npt50_chain2_glyco.dat]
+	 [:527@C1](1) [:526@O2](1) [:526@C2](1) [:526@C1](1)
+  23: [dihedral phi_527_528 :528@O5 :528@C1 :527@O2 :527@C2 out analysis/npt50_chain2_glyco.dat]
+	 [:528@O5](1) [:528@C1](1) [:527@O2](1) [:527@C2](1)
+  24: [dihedral psi_527_528 :528@C1 :527@O2 :527@C2 :527@C1 out analysis/npt50_chain2_glyco.dat]
+	 [:528@C1](1) [:527@O2](1) [:527@C2](1) [:527@C1](1)
+  25: [dihedral phi_528_529 :529@O5 :529@C1 :528@O2 :528@C2 out analysis/npt50_chain2_glyco.dat]
+	 [:529@O5](1) [:529@C1](1) [:528@O2](1) [:528@C2](1)
+  26: [dihedral psi_528_529 :529@C1 :528@O2 :528@C2 :528@C1 out analysis/npt50_chain2_glyco.dat]
+	 [:529@C1](1) [:528@O2](1) [:528@C2](1) [:528@C1](1)
+----- npt07_reactive_hbond_20ns.nc (1-10000, 1) -----
+	Using first frame to determine native contacts.
+	Mask [:523&!@H*] corresponds to 1 atoms.
+	Mask [:1-493&!@H*] corresponds to 3983 atoms.
+	Setup 0 native contacts:
+	Using first frame to determine native contacts.
+	Mask [:524&!@H*] corresponds to 11 atoms.
+	Mask [:1-493&!@H*] corresponds to 3983 atoms.
+	Setup 14 native contacts:
+		Atom ':524@C4' to ':288@O'
+		Atom ':524@O4' to ':288@C'
+		Atom ':524@O4' to ':288@O'
+		Atom ':524@O4' to ':289@CD1'
+		Atom ':524@O4' to ':289@CE1'
+		Atom ':524@O4' to ':289@CZ'
+		Atom ':524@O4' to ':289@CE2'
+		Atom ':524@O3' to ':287@CA'
+		Atom ':524@O3' to ':287@C'
+		Atom ':524@O3' to ':288@N'
+		Atom ':524@O3' to ':288@CA'
+		Atom ':524@O3' to ':288@CB'
+		Atom ':524@O3' to ':288@OG'
+		Atom ':524@O3' to ':288@O'
+	Using first frame to determine native contacts.
+	Mask [:525&!@H*] corresponds to 11 atoms.
+	Mask [:1-493&!@H*] corresponds to 3983 atoms.
+	Setup 0 native contacts:
+	Using first frame to determine native contacts.
+	Mask [:526&!@H*] corresponds to 11 atoms.
+	Mask [:1-493&!@H*] corresponds to 3983 atoms.
+	Setup 33 native contacts:
+		Atom ':526@C1' to ':467@OD2'
+		Atom ':526@O5' to ':286@O'
+		Atom ':526@O5' to ':467@OD2'
+		Atom ':526@C5' to ':286@O'
+		Atom ':526@C5' to ':467@CG'
+		Atom ':526@C5' to ':467@OD1'
+		Atom ':526@C5' to ':467@OD2'
+		Atom ':526@C6' to ':287@CE2'
+		Atom ':526@C6' to ':287@CD2'
+		Atom ':526@C6' to ':484@OG'
+		Atom ':526@O6' to ':469@CG'
+		Atom ':526@O6' to ':469@CD'
+		Atom ':526@O6' to ':469@CZ'
+		Atom ':526@O6' to ':469@NH1'
+		Atom ':526@O6' to ':484@OG'
+		Atom ':526@C4' to ':286@O'
+		Atom ':526@C4' to ':467@CG'
+		Atom ':526@C4' to ':467@OD1'
+		Atom ':526@C4' to ':467@OD2'
+		Atom ':526@O4' to ':285@CG2'
+		Atom ':526@O4' to ':467@CG'
+		Atom ':526@O4' to ':467@OD1'
+		Atom ':526@O4' to ':467@OD2'
+		Atom ':526@O4' to ':486@CG2'
+		Atom ':526@C3' to ':286@O'
+		Atom ':526@C3' to ':467@OD2'
+		Atom ':526@O3' to ':285@CA'
+		Atom ':526@O3' to ':285@C'
+		Atom ':526@O3' to ':286@N'
+		Atom ':526@O3' to ':286@OG'
+		Atom ':526@O3' to ':286@O'
+		Atom ':526@C2' to ':286@O'
+		Atom ':526@C2' to ':467@OD2'
+	Using first frame to determine native contacts.
+	Mask [:527&!@H*] corresponds to 11 atoms.
+	Mask [:1-493&!@H*] corresponds to 3983 atoms.
+	Setup 1 native contacts:
+		Atom ':527@C1' to ':286@OG'
+	Using first frame to determine native contacts.
+	Mask [:528&!@H*] corresponds to 11 atoms.
+	Mask [:1-493&!@H*] corresponds to 3983 atoms.
+	Setup 20 native contacts:
+		Atom ':528@C6' to ':467@CB'
+		Atom ':528@C6' to ':467@CG'
+		Atom ':528@C6' to ':467@OD2'
+		Atom ':528@O6' to ':467@CB'
+		Atom ':528@O6' to ':467@CG'
+		Atom ':528@O6' to ':467@OD2'
+		Atom ':528@C4' to ':284@O'
+		Atom ':528@C4' to ':488@OH'
+		Atom ':528@O4' to ':465@CG'
+		Atom ':528@O4' to ':465@CB'
+		Atom ':528@O4' to ':488@CE1'
+		Atom ':528@O4' to ':488@CZ'
+		Atom ':528@O4' to ':488@OH'
+		Atom ':528@C3' to ':284@O'
+		Atom ':528@C3' to ':488@OH'
+		Atom ':528@O3' to ':284@N'
+		Atom ':528@O3' to ':284@C'
+		Atom ':528@O3' to ':284@O'
+		Atom ':528@O3' to ':488@OH'
+		Atom ':528@C2' to ':284@O'
+	Using first frame to determine native contacts.
+	Mask [:529&!@H*] corresponds to 11 atoms.
+	Mask [:1-493&!@H*] corresponds to 3983 atoms.
+	Setup 6 native contacts:
+		Atom ':529@C1' to ':284@O'
+		Atom ':529@C5' to ':284@CB'
+		Atom ':529@C5' to ':284@CG1'
+		Atom ':529@C6' to ':284@CG1'
+		Atom ':529@C6' to ':334@OE2'
+		Atom ':529@O4' to ':164@OE2'
+	Using first frame to determine native contacts.
+	Mask [:523-529&!@H*] corresponds to 67 atoms.
+	Mask [:346,498-503,715,786&!@H*] corresponds to 74 atoms.
+	Setup 0 native contacts:
+ 0% 10% 20% 30% 
+----- npt08_reactive_hbond_30ns.nc (1-15000, 1) -----
+40% 50% 60% 70% 80% 90% 100% Complete.
+
+Read 25000 frames and processed 25000 frames.
+TIME: Avg. throughput= 42.5437 frames / second.
+
+ACTION OUTPUT:
+    CONTACTS: C523
+    CONTACTS: C524
+#Res1       #Res2  TotalFrac   Contacts
+524           288    4.49924          8
+524           289    0.97996          4
+524           287    0.80948          2
+#                     Contact  Nframes    Frac.      Avg    Stdev
+       1       :524@O3_:288@N    20605    0.824     3.19    0.277
+       2      :524@O3_:288@CB    19242     0.77     3.54    0.214
+       3      :524@O3_:288@CA    15081    0.603     3.76    0.141
+       4       :524@O4_:288@O    14766    0.591     2.87    0.239
+       5       :524@C4_:288@O    14574    0.583     3.49    0.215
+       6       :524@O4_:288@C    12856    0.514     3.72    0.139
+       7       :524@O3_:287@C    10453    0.418      3.8    0.126
+       8       :524@O3_:288@O    10402    0.416     3.63    0.245
+       9      :524@O3_:287@CA     9784    0.391     3.69    0.196
+      10     :524@O4_:289@CE1     8800    0.352     3.65    0.237
+      11      :524@O4_:289@CZ     8196    0.328     3.72    0.197
+      12      :524@O3_:288@OG     4955    0.198     3.49    0.397
+      13     :524@O4_:289@CD1     3836    0.153     3.78    0.169
+      14     :524@O4_:289@CE2     3667    0.147      3.8    0.156
+    CONTACTS: C525
+    CONTACTS: C526
+#Res1       #Res2  TotalFrac   Contacts
+526           286    5.39976          8
+526           467     4.8316         13
+526           285    2.42072          3
+526           469    0.92432          4
+526           484     0.2468          2
+526           287      0.128          2
+526           486    0.07012          1
+#                     Contact  Nframes    Frac.      Avg    Stdev
+       1       :526@O3_:286@N    24672    0.987     3.17    0.239
+       2      :526@O3_:285@CA    23289    0.932      3.6    0.176
+       3       :526@C2_:286@O    21542    0.862     3.53    0.205
+       4       :526@C4_:286@O    21505     0.86     3.51    0.223
+       5       :526@O3_:285@C    19725    0.789     3.76    0.136
+       6       :526@O5_:286@O    19596    0.784      3.5     0.26
+       7     :526@O4_:285@CG2    17504      0.7     3.66    0.191
+       8      :526@O4_:467@CG    17500      0.7     3.39    0.218
+       9     :526@O4_:467@OD2    17229    0.689      3.1    0.412
+      10       :526@C3_:286@O    16933    0.677     3.74    0.157
+      11     :526@O4_:467@OD1    16725    0.669     3.08    0.419
+      12     :526@C5_:467@OD1    14626    0.585     3.57    0.213
+      13     :526@C5_:467@OD2    14466    0.579      3.6    0.217
+      14       :526@O3_:286@O    14320    0.573     3.75    0.173
+      15       :526@C5_:286@O    13414    0.537     3.73    0.176
+      16     :526@C4_:467@OD1    11402    0.456     3.51    0.218
+      17      :526@O6_:469@CD    10390    0.416      3.6    0.212
+      18     :526@C4_:467@OD2    10378    0.415     3.56    0.226
+      19     :526@C3_:467@OD2     6286    0.251     3.52    0.223
+      20     :526@O6_:469@NH1     5709    0.228     3.21    0.364
+      21      :526@C5_:467@CG     5490     0.22     3.88   0.0908
+      22      :526@O6_:469@CZ     3543    0.142     3.77    0.171
+      23      :526@O6_:469@CG     3466    0.139     3.72    0.199
+      24      :526@O6_:484@OG     3336    0.133     3.69    0.238
+      25      :526@C4_:467@CG     3277    0.131     3.91   0.0707
+      26      :526@O3_:286@OG     3012     0.12     3.78    0.186
+      27      :526@C6_:484@OG     2834    0.113     3.78    0.165
+      28     :526@O4_:486@CG2     1753   0.0701     3.69     0.21
+      29     :526@C1_:467@OD2     1677   0.0671     3.69    0.221
+      30     :526@C6_:287@CE2     1643   0.0657     3.51    0.207
+      31     :526@C6_:287@CD2     1557   0.0623     3.62    0.184
+      32     :526@O5_:467@OD2     1104   0.0442     3.57    0.388
+      33     :526@C2_:467@OD2      630   0.0252     3.85    0.111
+    CONTACTS: C527
+#Res1       #Res2  TotalFrac   Contacts
+527           286    0.46776          1
+#                     Contact  Nframes    Frac.      Avg    Stdev
+       1      :527@C1_:286@OG    11694    0.468     3.71    0.185
+    CONTACTS: C528
+#Res1       #Res2  TotalFrac   Contacts
+528           284    2.30868          6
+528           467    1.73764          6
+528           488     0.5318          6
+528           465     0.3072          2
+#                     Contact  Nframes    Frac.      Avg    Stdev
+       1       :528@C2_:284@O    14115    0.565     3.54    0.221
+       2      :528@O6_:467@CG    11950    0.478     3.52    0.173
+       3      :528@O6_:467@CB    11720    0.469     3.59     0.21
+       4       :528@O3_:284@O    10869    0.435     3.13    0.482
+       5       :528@C3_:284@O     9158    0.366      3.5    0.236
+       6       :528@C4_:284@O     8450    0.338     3.56    0.224
+       7       :528@O3_:284@N     7727    0.309     3.52     0.35
+       8       :528@O3_:284@C     7398    0.296      3.7    0.157
+       9      :528@O4_:488@OH     5839    0.234     3.33     0.38
+      10      :528@O4_:465@CG     5731    0.229     3.65    0.229
+      11     :528@O6_:467@OD2     5186    0.207     2.82    0.339
+      12      :528@C6_:467@CB     4918    0.197     3.78    0.158
+      13     :528@C6_:467@OD2     4854    0.194     3.41    0.199
+      14      :528@C6_:467@CG     4813    0.193     3.82    0.133
+      15      :528@O4_:488@CZ     2112   0.0845     3.66    0.211
+      16      :528@C4_:488@OH     2005   0.0802     3.68    0.187
+      17      :528@O4_:465@CB     1949    0.078     3.75     0.19
+      18      :528@O3_:488@OH     1935   0.0774     3.61    0.268
+      19     :528@O4_:488@CE1     1145   0.0458     3.66    0.228
+      20      :528@C3_:488@OH      259   0.0104     3.89   0.0891
+    CONTACTS: C529
+#Res1       #Res2  TotalFrac   Contacts
+529           284    0.88528          4
+529           334    0.77696          1
+529           164      0.435          1
+#                     Contact  Nframes    Frac.      Avg    Stdev
+       1     :529@C6_:334@OE2    19424    0.777      3.4     0.21
+       2     :529@O4_:164@OE2    10875    0.435     3.07    0.488
+       3     :529@C5_:284@CG1     9629    0.385     3.81    0.125
+       4     :529@C6_:284@CG1     6596    0.264      3.7    0.196
+       5       :529@C1_:284@O     4235    0.169      3.7      0.2
+       6      :529@C5_:284@CB     1672   0.0669     3.89   0.0832
+    CONTACTS: C2CAT
+TIME: Analyses took 0.0000 seconds.
+
+DATASETS (42 total):
+	FITPROT "FITPROT" (double, rms), size is 25000 (200.000 kB)
+	C2_523_rel "C2_523_rel" (double, rms), size is 25000 (200.000 kB)
+	C2_524_rel "C2_524_rel" (double, rms), size is 25000 (200.000 kB)
+	C2_525_rel "C2_525_rel" (double, rms), size is 25000 (200.000 kB)
+	C2_526_rel "C2_526_rel" (double, rms), size is 25000 (200.000 kB)
+	C2_527_rel "C2_527_rel" (double, rms), size is 25000 (200.000 kB)
+	C2_528_rel "C2_528_rel" (double, rms), size is 25000 (200.000 kB)
+	C2_529_rel "C2_529_rel" (double, rms), size is 25000 (200.000 kB)
+	C523[native] "C523[native]" (integer), size is 25000 (100.000 kB)
+	C523[nonnative] "C523[nonnative]" (integer), size is 25000 (100.000 kB)
+	C523[mindist] "C523[mindist]" (double), size is 25000 (200.000 kB)
+	C524[native] "C524[native]" (integer), size is 25000 (100.000 kB)
+	C524[nonnative] "C524[nonnative]" (integer), size is 25000 (100.000 kB)
+	C524[mindist] "C524[mindist]" (double), size is 25000 (200.000 kB)
+	C525[native] "C525[native]" (integer), size is 25000 (100.000 kB)
+	C525[nonnative] "C525[nonnative]" (integer), size is 25000 (100.000 kB)
+	C525[mindist] "C525[mindist]" (double), size is 25000 (200.000 kB)
+	C526[native] "C526[native]" (integer), size is 25000 (100.000 kB)
+	C526[nonnative] "C526[nonnative]" (integer), size is 25000 (100.000 kB)
+	C526[mindist] "C526[mindist]" (double), size is 25000 (200.000 kB)
+	C527[native] "C527[native]" (integer), size is 25000 (100.000 kB)
+	C527[nonnative] "C527[nonnative]" (integer), size is 25000 (100.000 kB)
+	C527[mindist] "C527[mindist]" (double), size is 25000 (200.000 kB)
+	C528[native] "C528[native]" (integer), size is 25000 (100.000 kB)
+	C528[nonnative] "C528[nonnative]" (integer), size is 25000 (100.000 kB)
+	C528[mindist] "C528[mindist]" (double), size is 25000 (200.000 kB)
+	C529[native] "C529[native]" (integer), size is 25000 (100.000 kB)
+	C529[nonnative] "C529[nonnative]" (integer), size is 25000 (100.000 kB)
+	C529[mindist] "C529[mindist]" (double), size is 25000 (200.000 kB)
+	C2CAT[native] "C2CAT[native]" (integer), size is 25000 (100.000 kB)
+	C2CAT[nonnative] "C2CAT[nonnative]" (integer), size is 25000 (100.000 kB)
+	C2CAT[mindist] "C2CAT[mindist]" (double), size is 25000 (200.000 kB)
+	phi_524_525 "phi_524_525" (double, torsion), size is 25000 (200.000 kB)
+	psi_524_525 "psi_524_525" (double, torsion), size is 25000 (200.000 kB)
+	phi_525_526 "phi_525_526" (double, torsion), size is 25000 (200.000 kB)
+	psi_525_526 "psi_525_526" (double, torsion), size is 25000 (200.000 kB)
+	phi_526_527 "phi_526_527" (double, torsion), size is 25000 (200.000 kB)
+	psi_526_527 "psi_526_527" (double, torsion), size is 25000 (200.000 kB)
+	phi_527_528 "phi_527_528" (double, torsion), size is 25000 (200.000 kB)
+	psi_527_528 "psi_527_528" (double, torsion), size is 25000 (200.000 kB)
+	phi_528_529 "phi_528_529" (double, torsion), size is 25000 (200.000 kB)
+	psi_528_529 "psi_528_529" (double, torsion), size is 25000 (200.000 kB)
+    Total data set memory usage is at least 6.800 MB
+
+DATAFILES (26 total):
+  npt50_chain2_res_relative.dat (Standard Data File):  C2_523_rel C2_524_rel C2_525_rel C2_526_rel C2_527_rel C2_528_rel C2_529_rel
+  npt50_chain2_contact_523.dat (Standard Data File):  C523[native] C523[nonnative] C523[mindist]
+  npt50_chain2_contact_524.dat (Standard Data File):  C524[native] C524[nonnative] C524[mindist]
+  npt50_chain2_contact_525.dat (Standard Data File):  C525[native] C525[nonnative] C525[mindist]
+  npt50_chain2_contact_526.dat (Standard Data File):  C526[native] C526[nonnative] C526[mindist]
+  npt50_chain2_contact_527.dat (Standard Data File):  C527[native] C527[nonnative] C527[mindist]
+  npt50_chain2_contact_528.dat (Standard Data File):  C528[native] C528[nonnative] C528[mindist]
+  npt50_chain2_contact_529.dat (Standard Data File):  C529[native] C529[nonnative] C529[mindist]
+  npt50_chain2_to_catalytic.dat (Standard Data File):  C2CAT[native] C2CAT[nonnative] C2CAT[mindist]
+  npt50_chain2_glyco.dat (Standard Data File):  phi_524_525 psi_524_525 phi_525_526 psi_525_526 phi_526_527 psi_526_527 phi_527_528 psi_527_528 phi_528_529 psi_528_529
+  STDOUT (Native Contacts)
+  STDOUT (Contact Res Pairs)
+  STDOUT (Native Contacts)
+  STDOUT (Contact Res Pairs)
+  STDOUT (Native Contacts)
+  STDOUT (Contact Res Pairs)
+  STDOUT (Native Contacts)
+  STDOUT (Contact Res Pairs)
+  STDOUT (Native Contacts)
+  STDOUT (Contact Res Pairs)
+  STDOUT (Native Contacts)
+  STDOUT (Contact Res Pairs)
+  STDOUT (Native Contacts)
+  STDOUT (Contact Res Pairs)
+  STDOUT (Native Contacts)
+  STDOUT (Contact Res Pairs)
+
+RUN TIMING:
+TIME:		Init               : 0.0001 s (  0.00%)
+TIME:		Trajectory Process : 587.6310 s ( 99.90%)
+TIME:		Action Post        : 0.0002 s (  0.00%)
+TIME:		Analysis           : 0.0000 s (  0.00%)
+TIME:		Data File Write    : 0.5804 s (  0.10%)
+TIME:		Other              : 0.0014 s (  0.00%)
+TIME:	Run Total 588.2131 s
+---------- RUN END ---------------------------------------------------
+TIME: Total execution time: 588.3013 seconds.
+--------------------------------------------------------------------------------
+To cite CPPTRAJ use:
+Daniel R. Roe and Thomas E. Cheatham, III, "PTRAJ and CPPTRAJ: Software for
+  Processing and Analysis of Molecular Dynamics Trajectory Data". J. Chem.
+  Theory Comput., 2013, 9 (7), pp 3084-3095.
+

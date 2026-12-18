@@ -1,0 +1,23 @@
+parm topology/PeOpgD_min04_TIP3P_oct10_v2.prmtop
+trajin equilibration/heat01_10to300.nc
+
+# Relay 1: sugar O6-H6O -> WAT786 O
+distance r1_HA :522@H6O :786@O out analysis/heat01_r1_HA.dat
+distance r1_DA :522@O6  :786@O out analysis/heat01_r1_DA.dat
+angle r1_ang :522@O6 :522@H6O :786@O out analysis/heat01_r1_ang.dat
+
+# Relay 2: WAT786 H1 -> WAT715 O
+distance r2_HA :786@H1 :715@O out analysis/heat01_r2_HA.dat
+distance r2_DA :786@O  :715@O out analysis/heat01_r2_DA.dat
+angle r2_ang :786@O :786@H1 :715@O out analysis/heat01_r2_ang.dat
+
+# Relay 3: WAT715 H2 -> sugar O4
+distance r3_HA :715@H2 :502@O4 out analysis/heat01_r3_HA.dat
+distance r3_DA :715@O  :502@O4 out analysis/heat01_r3_DA.dat
+angle r3_ang :715@O :715@H2 :502@O4 out analysis/heat01_r3_ang.dat
+
+# Catalytic ASH
+dihedral ash_syn :346@OD1 :346@CG :346@OD2 :346@HD2 \
+  out analysis/heat01_ash346_syn.dat
+
+run

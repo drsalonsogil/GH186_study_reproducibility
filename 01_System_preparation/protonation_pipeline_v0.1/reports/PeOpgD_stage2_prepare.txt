@@ -1,0 +1,40 @@
+PROTONATION PIPELINE — STAGE 2
+=======================================
+Selective H stripping
+---------------------
+Input PDB       : input/raw/PeOpgD.pdb
+Output PDB      : work/PeOpgD_selective_stripped.pdb
+
+Input atoms     : 4579
+Output atoms    : 4579
+Heavy atoms     : 4579
+
+Input H         : 0
+Preserved H     : 0
+Removed H       : 0
+
+Removed hydrogens
+-----------------
+protein         : 0
+glycan          : 0
+special_water   : 0
+other           : 0
+
+Preserved solvent
+-----------------
+Bulk waters     : 0
+Bulk-water H    : 0
+H/water distrib : 
+
+Special waters
+--------------
+Crystallographic waters: 268; H 0 -> 0 [rebuild/optimize]
+
+Validation
+----------
+Protein H in output       : 0
+Glycan H in output        : 0
+Special-water H in output : 0
+Heavy atoms preserved     : 4579 / 4579
+
+JSON report     : reports/PeOpgD_stage2_prepare.json

@@ -1,0 +1,2048 @@
+
+          -------------------------------------------------------
+          Amber 24 SANDER                              2024
+          -------------------------------------------------------
+
+| Run on 09/24/2026 at 00:04:39
+
+|   Executable path: sander
+| Working directory: /home/santi/PeOpgD
+|          Hostname: methionine.localdomain
+
+  [-O]verwriting output
+
+File Assignments:
+|  MDIN: minimization/loop/min03_force_trans_omega.in                          
+| MDOUT: minimization/loop/min03_force_trans_omega.out                         
+|INPCRD: minimization/loop/min02_loop_plus_anchors.rst7                        
+|  PARM: topology/PeOpgD_completed_dry.prmtop                                  
+|RESTRT: minimization/loop/min03_force_trans_omega.rst7                        
+|  REFC: coordinates/PeOpgD_completed_dry.rst7                                 
+| MDVEL: mdvel                                                                 
+| MDFRC: mdfrc                                                                 
+|  MDEN: mden                                                                  
+| MDCRD: mdcrd                                                                 
+|MDINFO: mdinfo                                                                
+|  MTMD: mtmd                                                                  
+|INPDIP: inpdip                                                                
+|RSTDIP: rstdip                                                                
+|INPTRA: inptraj                                                               
+
+
+ Here is the input file:
+
+PeOpgD reconstructed loop: enforce trans peptide omega geometry                
+&cntrl                                                                         
+  imin=1,                                                                      
+  ntmin=1,                                                                     
+                                                                               
+  maxcyc=15000,                                                                
+  ncyc=7000,                                                                   
+  drms=0.001,                                                                  
+                                                                               
+  ntb=0,                                                                       
+  igb=0,                                                                       
+  cut=12.0,                                                                    
+                                                                               
+  ntr=1,                                                                       
+  restraint_wt=1000.0,                                                         
+  restraintmask='!:105-113',                                                   
+                                                                               
+  nmropt=1,                                                                    
+                                                                               
+  ntpr=100,                                                                    
+  ntwx=0,                                                                      
+  ntwr=15000,                                                                  
+  ntxo=2,                                                                      
+/                                                                              
+&wt type='END' /                                                               
+DISANG=minimization/loop/min03_omega_trans.RST                                 
+
+--------------------------------------------------------------------------------
+   1.  RESOURCE   USE: 
+--------------------------------------------------------------------------------
+
+| Flags:                                                                        
+|    NONPERIODIC   ntb=0 and igb=0: Setting up nonperiodic simulation
+|Largest sphere to fit in unit cell has radius =    56.481
+| New format PARM file being parsed.
+| Version =    1.000 Date = 09/23/26 Time = 23:35:21
+ NATOM  =    9361 NTYPES =      20 NBONH =    5001 MBONA  =    4497
+ NTHETH =    9567 MTHETA =    6172 NPHIH =   19460 MPHIA  =   18714
+ NHPARM =       0 NPARM  =       0 NNB   =   48823 NRES   =     798
+ NBONA  =    4497 NTHETA =    6172 NPHIA =   18714 NUMBND =      80
+ NUMANG =     189 NPTRA  =     219 NATYP =      41 NPHB   =       1
+ IFBOX  =       0 NMXRS  =      24 IFCAP =       0 NEXTRA =       0
+ NCOPY  =       0
+
+| CMAP information read from topology file: 
+
+|     Memory Use     Allocated
+|     Real             1523568
+|     Hollerith          28883
+|     Integer          2075105
+|     Max Pairs        5391936
+|     nblistReal        112332
+|     nblist Int       3154934
+|       Total            54385 kbytes
+
+| Note: 1-4 EEL scale factors are being read from the topology file.
+
+| Note: 1-4 VDW scale factors are being read from the topology file.
+| Duplicated    0 dihedrals
+| Duplicated    0 dihedrals
+|CMAP: Reticulating splines.
+
+--------------------------------------------------------------------------------
+   2.  CONTROL  DATA  FOR  THE  RUN
+--------------------------------------------------------------------------------
+
+default_name                                                                    
+
+General flags:
+     imin    =       1, nmropt  =       1
+
+Nature and format of input:
+     ntx     =       1, irest   =       0, ntrx    =       1
+
+Nature and format of output:
+     ntxo    =       2, ntpr    =     100, ntrx    =       1, ntwr    =   15000
+     iwrap   =       0, ntwx    =       0, ntwv    =       0, ntwe    =       0
+     ioutfm  =       1, ntwprt  =       0, idecomp =       0, rbornstat=      0
+
+Potential function:
+     ntf     =       1, ntb     =       0, igb     =       0, nsnb    =      25
+     ipol    =       0, gbsa    =       0, iesp    =       0
+     dielc   =   1.00000, cut     =  12.00000, intdiel =   1.00000
+
+Frozen or restrained atoms:
+     ibelly  =       0, ntr     =       1
+     restraint_wt =1000.00000
+
+Energy minimization:
+     maxcyc  =   15000, ncyc    =    7000, ntmin   =       1
+     dx0     =   0.01000, drms    =   0.00100
+
+NMR refinement options:
+     iscale  =       0, noeskp  =       1, ipnlty  =       1, mxsub   =       1
+     scalm   = 100.00000, pencut  =   0.10000, tausw   =   0.10000
+|  INFO: Old style inpcrd file read
+
+
+    LOADING THE CONSTRAINED ATOMS AS GROUPS
+
+
+   5.  REFERENCE ATOM COORDINATES
+
+  defa
+     Mask !:105-113; matches  9234 atoms
+
+--------------------------------------------------------------------------------
+   3.  ATOMIC COORDINATES AND VELOCITIES
+--------------------------------------------------------------------------------
+
+default_name                                                                    
+ begin time read from input coords =     0.000 ps
+
+
+
+           Begin reading energy term weight changes/NMR restraints
+ WEIGHT CHANGES:
+                         ** No weight changes given **
+
+ RESTRAINTS:
+ Requested file redirections:
+  DISANG    = minimization/loop/min03_omega_trans.RST
+ Restraints will be read from file: minimization/loop/min03_omega_trans.RST
+Here are comments from the DISANG input file:
+# omega ALA105-LYS106                                                           
+
+                       Number of restraints read =     8
+
+                  Done reading weight changes/NMR restraints
+
+
+ Number of triangulated 3-point waters found:      268
+
+     Sum of charges from parm topology file = -12.00000018
+
+--------------------------------------------------------------------------------
+   4.  RESULTS
+--------------------------------------------------------------------------------
+
+ ---------------------------------------------------
+
+     eedmeth=4: Setting switch to one everywhere
+
+ ---------------------------------------------------
+| Local SIZE OF NONBOND LIST =    2489218
+| TOTAL SIZE OF NONBOND LIST =    2489218
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+      1      -9.5879E+03     9.2994E-01     4.9763E+01     N        1742
+
+ BOND    =      249.0179  ANGLE   =     1210.4848  DIHED      =     2678.3517
+ VDWAALS =    -3778.5854  EEL     =   -40751.5574  HBOND      =        0.0000
+ 1-4 VDW =     2575.3183  1-4 EEL =    27350.7331  RESTRAINT  =      468.5467
+ CMAP    =      409.7915
+ EAMBER  =   -10056.4455
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =   150.510
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+    100      -9.5019E+03     1.9598E-01     8.4744E+00     H        1721
+
+ BOND    =      248.7803  ANGLE   =     1236.7336  DIHED      =     2676.4449
+ VDWAALS =    -3777.3452  EEL     =   -40614.0917  HBOND      =        0.0000
+ 1-4 VDW =     2576.8667  1-4 EEL =    27350.1336  RESTRAINT  =      389.4911
+ CMAP    =      411.0390
+ EAMBER  =    -9891.4388
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =    71.402
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+    200      -9.6469E+03     2.5019E-01     9.1986E+00     C        1027
+
+ BOND    =      248.8371  ANGLE   =     1237.3335  DIHED      =     2675.9480
+ VDWAALS =    -3777.1847  EEL     =   -40745.3864  HBOND      =        0.0000
+ 1-4 VDW =     2576.2638  1-4 EEL =    27350.9413  RESTRAINT  =      374.7670
+ CMAP    =      411.5769
+ EAMBER  =   -10021.6705
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =    56.594
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+    300      -9.6548E+03     2.1657E-01     8.5465E+00     CZ       4749
+
+ BOND    =      248.6928  ANGLE   =     1236.8983  DIHED      =     2676.0928
+ VDWAALS =    -3776.8024  EEL     =   -40744.7719  HBOND      =        0.0000
+ 1-4 VDW =     2575.8499  1-4 EEL =    27351.5890  RESTRAINT  =      365.8565
+ CMAP    =      411.8417
+ EAMBER  =   -10020.6098
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =    47.701
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+    400      -9.6061E+03     7.4437E-02     2.1925E+00     H        1819
+
+ BOND    =      248.6130  ANGLE   =     1236.6921  DIHED      =     2676.4001
+ VDWAALS =    -3776.4347  EEL     =   -40691.0572  HBOND      =        0.0000
+ 1-4 VDW =     2575.6241  1-4 EEL =    27352.2128  RESTRAINT  =      359.5681
+ CMAP    =      412.2445
+ EAMBER  =    -9965.7053
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =    41.419
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+    500      -9.6399E+03     1.8098E-01     8.1300E+00     CZ       4749
+
+ BOND    =      248.6018  ANGLE   =     1236.7202  DIHED      =     2676.8377
+ VDWAALS =    -3775.9910  EEL     =   -40721.1650  HBOND      =        0.0000
+ 1-4 VDW =     2575.6605  1-4 EEL =    27352.7389  RESTRAINT  =      353.9818
+ CMAP    =      412.6848
+ EAMBER  =    -9993.9123
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =    35.827
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+    600      -9.6370E+03     1.2635E-01     3.9825E+00     CD1      7646
+
+ BOND    =      248.4736  ANGLE   =     1236.8823  DIHED      =     2677.1665
+ VDWAALS =    -3775.5115  EEL     =   -40714.9493  HBOND      =        0.0000
+ 1-4 VDW =     2575.7865  1-4 EEL =    27353.1610  RESTRAINT  =      348.7462
+ CMAP    =      413.2614
+ EAMBER  =    -9985.7296
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =    30.588
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+    700      -9.5877E+03     2.5744E-01     1.3358E+01     ND2       370
+
+ BOND    =      248.4481  ANGLE   =     1237.1453  DIHED      =     2677.0994
+ VDWAALS =    -3775.1331  EEL     =   -40661.3270  HBOND      =        0.0000
+ 1-4 VDW =     2576.0001  1-4 EEL =    27353.3094  RESTRAINT  =      342.6296
+ CMAP    =      414.1752
+ EAMBER  =    -9930.2826
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =    24.361
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+    800      -9.5720E+03     2.1379E-01     8.2710E+00     ND2       370
+
+ BOND    =      248.5348  ANGLE   =     1236.3933  DIHED      =     2675.9514
+ VDWAALS =    -3774.6624  EEL     =   -40638.1156  HBOND      =        0.0000
+ 1-4 VDW =     2576.2909  1-4 EEL =    27353.8661  RESTRAINT  =      334.2971
+ CMAP    =      415.4391
+ EAMBER  =    -9906.3024
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =    16.136
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+    900      -9.6338E+03     1.5078E-01     1.5499E+01     H        1743
+
+ BOND    =      248.6054  ANGLE   =     1234.6517  DIHED      =     2668.2569
+ VDWAALS =    -3774.8789  EEL     =   -40680.5500  HBOND      =        0.0000
+ 1-4 VDW =     2576.6567  1-4 EEL =    27355.4196  RESTRAINT  =      323.1053
+ CMAP    =      414.9493
+ EAMBER  =    -9956.8893
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     4.935
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+   1000      -9.6700E+03     3.9326E-01     1.4835E+01     CD        241
+
+ BOND    =      249.2562  ANGLE   =     1227.6896  DIHED      =     2657.7038
+ VDWAALS =    -3775.8419  EEL     =   -40695.4160  HBOND      =        0.0000
+ 1-4 VDW =     2576.2415  1-4 EEL =    27355.8142  RESTRAINT  =      320.9886
+ CMAP    =      413.5556
+ EAMBER  =    -9990.9968
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     2.691
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+   1100      -9.7060E+03     1.0062E-01     7.1100E+00     H        1743
+
+ BOND    =      248.7562  ANGLE   =     1225.6952  DIHED      =     2653.9396
+ VDWAALS =    -3776.7343  EEL     =   -40722.9165  HBOND      =        0.0000
+ 1-4 VDW =     2576.1298  1-4 EEL =    27355.9436  RESTRAINT  =      320.1758
+ CMAP    =      412.9836
+ EAMBER  =   -10026.2026
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     2.055
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+   1200      -9.6810E+03     1.5272E-01     1.1722E+01     CD        241
+
+ BOND    =      248.5341  ANGLE   =     1224.9300  DIHED      =     2653.3383
+ VDWAALS =    -3777.2185  EEL     =   -40695.5070  HBOND      =        0.0000
+ 1-4 VDW =     2576.1943  1-4 EEL =    27355.9412  RESTRAINT  =      320.0467
+ CMAP    =      412.7626
+ EAMBER  =   -10001.0250
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     1.914
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+   1300      -9.7798E+03     1.1665E-01     4.8562E+00     CZ       4749
+
+ BOND    =      248.4121  ANGLE   =     1224.6260  DIHED      =     2653.2022
+ VDWAALS =    -3777.6751  EEL     =   -40792.9236  HBOND      =        0.0000
+ 1-4 VDW =     2576.2428  1-4 EEL =    27355.6780  RESTRAINT  =      319.9144
+ CMAP    =      412.6911
+ EAMBER  =   -10099.7465
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     1.862
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+   1400      -9.6956E+03     1.1773E-01     4.4243E+00     C        6169
+
+ BOND    =      248.4125  ANGLE   =     1224.2513  DIHED      =     2653.1655
+ VDWAALS =    -3777.9269  EEL     =   -40707.6750  HBOND      =        0.0000
+ 1-4 VDW =     2576.2249  1-4 EEL =    27355.2784  RESTRAINT  =      320.0222
+ CMAP    =      412.6740
+ EAMBER  =   -10015.5952
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     1.850
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+   1500      -9.7128E+03     6.9265E-02     2.5907E+00     C        1708
+
+ BOND    =      248.3588  ANGLE   =     1224.0687  DIHED      =     2653.1236
+ VDWAALS =    -3778.1062  EEL     =   -40723.8078  HBOND      =        0.0000
+ 1-4 VDW =     2576.1991  1-4 EEL =    27354.7405  RESTRAINT  =      319.9281
+ CMAP    =      412.6457
+ EAMBER  =   -10032.7775
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     1.859
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+   1600      -9.6493E+03     5.1668E-02     1.3957E+00     C        1835
+
+ BOND    =      248.3295  ANGLE   =     1223.8498  DIHED      =     2653.0458
+ VDWAALS =    -3778.3118  EEL     =   -40659.2281  HBOND      =        0.0000
+ 1-4 VDW =     2576.1619  1-4 EEL =    27354.2926  RESTRAINT  =      319.9337
+ CMAP    =      412.6486
+ EAMBER  =    -9969.2117
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     1.850
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+   1700      -9.6771E+03     7.6551E-02     5.3706E+00     CD        241
+
+ BOND    =      248.3679  ANGLE   =     1223.5879  DIHED      =     2653.0746
+ VDWAALS =    -3778.4470  EEL     =   -40686.3467  HBOND      =        0.0000
+ 1-4 VDW =     2576.1262  1-4 EEL =    27353.9313  RESTRAINT  =      319.9420
+ CMAP    =      412.6599
+ EAMBER  =    -9997.0458
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     1.850
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+   1800      -9.6806E+03     5.1463E-02     1.2646E+00     OE1      1776
+
+ BOND    =      248.3526  ANGLE   =     1223.3271  DIHED      =     2653.1220
+ VDWAALS =    -3778.5225  EEL     =   -40689.1667  HBOND      =        0.0000
+ 1-4 VDW =     2576.1224  1-4 EEL =    27353.6219  RESTRAINT  =      319.9112
+ CMAP    =      412.6497
+ EAMBER  =   -10000.4934
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     1.844
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+   1900      -9.6911E+03     5.1601E-02     1.2810E+00     NH1      4750
+
+ BOND    =      248.3450  ANGLE   =     1223.1302  DIHED      =     2653.0231
+ VDWAALS =    -3778.6732  EEL     =   -40699.0168  HBOND      =        0.0000
+ 1-4 VDW =     2576.1480  1-4 EEL =    27353.4409  RESTRAINT  =      319.8804
+ CMAP    =      412.6437
+ EAMBER  =   -10010.9591
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     1.825
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+   2000      -9.6590E+03     4.9795E-02     1.3814E+00     OE1      1776
+
+ BOND    =      248.3344  ANGLE   =     1223.0163  DIHED      =     2652.9379
+ VDWAALS =    -3778.8506  EEL     =   -40666.2760  HBOND      =        0.0000
+ 1-4 VDW =     2576.1551  1-4 EEL =    27353.2084  RESTRAINT  =      319.8775
+ CMAP    =      412.6436
+ EAMBER  =    -9978.8309
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     1.806
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+   2100      -9.6992E+03     8.6181E-02     3.0304E+00     C        6169
+
+ BOND    =      248.4037  ANGLE   =     1222.8525  DIHED      =     2652.9093
+ VDWAALS =    -3778.9393  EEL     =   -40706.0232  HBOND      =        0.0000
+ 1-4 VDW =     2576.1441  1-4 EEL =    27352.8592  RESTRAINT  =      319.8905
+ CMAP    =      412.6601
+ EAMBER  =   -10019.1336
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     1.797
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+   2200      -9.6940E+03     7.7306E-02     4.6972E+00     CD        241
+
+ BOND    =      248.2506  ANGLE   =     1222.6068  DIHED      =     2652.8636
+ VDWAALS =    -3778.8978  EEL     =   -40700.1723  HBOND      =        0.0000
+ 1-4 VDW =     2576.1978  1-4 EEL =    27352.6561  RESTRAINT  =      319.8100
+ CMAP    =      412.6721
+ EAMBER  =   -10013.8231
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     1.778
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+   2300      -9.6747E+03     7.4438E-02     2.3302E+00     OD1      1559
+
+ BOND    =      248.2559  ANGLE   =     1222.4022  DIHED      =     2652.8155
+ VDWAALS =    -3778.9528  EEL     =   -40680.4969  HBOND      =        0.0000
+ 1-4 VDW =     2576.2198  1-4 EEL =    27352.4867  RESTRAINT  =      319.8476
+ CMAP    =      412.6845
+ EAMBER  =    -9994.5852
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     1.760
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+   2400      -9.6949E+03     5.8763E-02     1.2846E+00     CD        241
+
+ BOND    =      248.2513  ANGLE   =     1222.1685  DIHED      =     2652.7399
+ VDWAALS =    -3778.9556  EEL     =   -40700.1829  HBOND      =        0.0000
+ 1-4 VDW =     2576.2766  1-4 EEL =    27352.3238  RESTRAINT  =      319.8062
+ CMAP    =      412.6810
+ EAMBER  =   -10014.6974
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     1.749
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+   2500      -9.6968E+03     5.6422E-02     1.5767E+00     NH1      4750
+
+ BOND    =      248.2535  ANGLE   =     1221.9849  DIHED      =     2652.7154
+ VDWAALS =    -3778.9179  EEL     =   -40701.8827  HBOND      =        0.0000
+ 1-4 VDW =     2576.3392  1-4 EEL =    27352.1864  RESTRAINT  =      319.8218
+ CMAP    =      412.6742
+ EAMBER  =   -10016.6471
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     1.740
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+   2600      -9.6741E+03     9.8034E-02     3.0482E+00     C        6169
+
+ BOND    =      248.2449  ANGLE   =     1221.8484  DIHED      =     2652.6737
+ VDWAALS =    -3778.9044  EEL     =   -40678.9518  HBOND      =        0.0000
+ 1-4 VDW =     2576.3738  1-4 EEL =    27352.0821  RESTRAINT  =      319.8238
+ CMAP    =      412.6757
+ EAMBER  =    -9993.9576
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     1.731
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+   2700      -9.6915E+03     5.4421E-02     1.5107E+00     NH1      4750
+
+ BOND    =      248.2175  ANGLE   =     1221.5946  DIHED      =     2652.6236
+ VDWAALS =    -3778.9064  EEL     =   -40695.8706  HBOND      =        0.0000
+ 1-4 VDW =     2576.4094  1-4 EEL =    27352.0162  RESTRAINT  =      319.7836
+ CMAP    =      412.6627
+ EAMBER  =   -10011.2530
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     1.723
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+   2800      -9.7424E+03     6.6883E-02     2.5796E+00     CD        241
+
+ BOND    =      248.1798  ANGLE   =     1221.4086  DIHED      =     2652.5627
+ VDWAALS =    -3778.8870  EEL     =   -40746.5672  HBOND      =        0.0000
+ 1-4 VDW =     2576.4522  1-4 EEL =    27351.9784  RESTRAINT  =      319.7812
+ CMAP    =      412.6510
+ EAMBER  =   -10062.2215
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     1.688
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+   2900      -9.7195E+03     6.8484E-02     2.0362E+00     C        3846
+
+ BOND    =      248.1361  ANGLE   =     1221.1633  DIHED      =     2652.5609
+ VDWAALS =    -3778.8952  EEL     =   -40723.3909  HBOND      =        0.0000
+ 1-4 VDW =     2576.4854  1-4 EEL =    27352.0338  RESTRAINT  =      319.7673
+ CMAP    =      412.6372
+ EAMBER  =   -10039.2693
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     1.674
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+   3000      -9.7113E+03     6.2081E-02     1.7641E+00     CZ       4749
+
+ BOND    =      248.1445  ANGLE   =     1220.9860  DIHED      =     2652.4864
+ VDWAALS =    -3778.8447  EEL     =   -40714.9152  HBOND      =        0.0000
+ 1-4 VDW =     2576.5353  1-4 EEL =    27351.9445  RESTRAINT  =      319.7026
+ CMAP    =      412.6240
+ EAMBER  =   -10031.0392
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     1.654
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+   3100      -9.7756E+03     5.5241E-02     1.3430E+00     C        7461
+
+ BOND    =      248.1270  ANGLE   =     1220.8750  DIHED      =     2652.4673
+ VDWAALS =    -3778.8411  EEL     =   -40779.1350  HBOND      =        0.0000
+ 1-4 VDW =     2576.5973  1-4 EEL =    27352.0396  RESTRAINT  =      319.6866
+ CMAP    =      412.6023
+ EAMBER  =   -10095.2676
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     1.627
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+   3200      -9.7778E+03     4.5711E-02     1.1664E+00     O        8654
+
+ BOND    =      248.0850  ANGLE   =     1220.7807  DIHED      =     2652.4230
+ VDWAALS =    -3778.8531  EEL     =   -40781.2028  HBOND      =        0.0000
+ 1-4 VDW =     2576.6480  1-4 EEL =    27352.0824  RESTRAINT  =      319.6450
+ CMAP    =      412.5933
+ EAMBER  =   -10097.4436
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     1.612
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+   3300      -9.7596E+03     5.1009E-02     1.5026E+00     C        3846
+
+ BOND    =      248.0501  ANGLE   =     1220.5826  DIHED      =     2652.4317
+ VDWAALS =    -3778.8590  EEL     =   -40762.8119  HBOND      =        0.0000
+ 1-4 VDW =     2576.7209  1-4 EEL =    27352.0514  RESTRAINT  =      319.6602
+ CMAP    =      412.5733
+ EAMBER  =   -10079.2608
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     1.611
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+   3400      -9.7686E+03     7.1172E-02     1.8457E+00     C        6169
+
+ BOND    =      248.0371  ANGLE   =     1220.4015  DIHED      =     2652.4683
+ VDWAALS =    -3778.7409  EEL     =   -40771.7237  HBOND      =        0.0000
+ 1-4 VDW =     2576.7588  1-4 EEL =    27352.0362  RESTRAINT  =      319.6430
+ CMAP    =      412.5613
+ EAMBER  =   -10088.2015
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     1.600
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+   3500      -9.8067E+03     6.4019E-02     2.1744E+00     H2       8656
+
+ BOND    =      248.0523  ANGLE   =     1220.2351  DIHED      =     2652.4961
+ VDWAALS =    -3778.6072  EEL     =   -40810.0925  HBOND      =        0.0000
+ 1-4 VDW =     2576.8426  1-4 EEL =    27352.1708  RESTRAINT  =      319.6398
+ CMAP    =      412.5569
+ EAMBER  =   -10126.3459
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     1.579
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+   3600      -9.7780E+03     5.8539E-02     1.8416E+00     CZ       4749
+
+ BOND    =      248.0231  ANGLE   =     1220.0428  DIHED      =     2652.5144
+ VDWAALS =    -3778.5134  EEL     =   -40781.3423  HBOND      =        0.0000
+ 1-4 VDW =     2576.8929  1-4 EEL =    27352.2843  RESTRAINT  =      319.5908
+ CMAP    =      412.5368
+ EAMBER  =   -10097.5614
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     1.564
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+   3700      -9.8298E+03     6.8674E-02     2.3029E+00     NH1      4750
+
+ BOND    =      247.9984  ANGLE   =     1219.8904  DIHED      =     2652.5173
+ VDWAALS =    -3778.5436  EEL     =   -40833.0356  HBOND      =        0.0000
+ 1-4 VDW =     2576.9253  1-4 EEL =    27352.3737  RESTRAINT  =      319.5378
+ CMAP    =      412.5155
+ EAMBER  =   -10149.3586
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     1.545
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+   3800      -9.8058E+03     5.3466E-02     1.6032E+00     NH1      4750
+
+ BOND    =      247.9841  ANGLE   =     1219.7231  DIHED      =     2652.5253
+ VDWAALS =    -3778.5186  EEL     =   -40809.0346  HBOND      =        0.0000
+ 1-4 VDW =     2576.9837  1-4 EEL =    27352.4916  RESTRAINT  =      319.5325
+ CMAP    =      412.4888
+ EAMBER  =   -10125.3568
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     1.528
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+   3900      -9.7772E+03     4.8434E-02     1.2527E+00     NH1      4750
+
+ BOND    =      248.0021  ANGLE   =     1219.5327  DIHED      =     2652.6061
+ VDWAALS =    -3778.5911  EEL     =   -40780.4124  HBOND      =        0.0000
+ 1-4 VDW =     2577.0099  1-4 EEL =    27352.6221  RESTRAINT  =      319.5316
+ CMAP    =      412.4708
+ EAMBER  =   -10096.7597
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     1.515
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+   4000      -9.8021E+03     6.5834E-02     2.7394E+00     CD        241
+
+ BOND    =      247.9746  ANGLE   =     1219.3720  DIHED      =     2652.5726
+ VDWAALS =    -3778.6021  EEL     =   -40805.0781  HBOND      =        0.0000
+ 1-4 VDW =     2577.0414  1-4 EEL =    27352.6810  RESTRAINT  =      319.5065
+ CMAP    =      412.4536
+ EAMBER  =   -10121.5849
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     1.490
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+   4100      -9.7620E+03     7.5880E-02     5.9388E+00     CD        241
+
+ BOND    =      248.0310  ANGLE   =     1219.2319  DIHED      =     2652.5651
+ VDWAALS =    -3778.5958  EEL     =   -40764.8261  HBOND      =        0.0000
+ 1-4 VDW =     2577.0384  1-4 EEL =    27352.6555  RESTRAINT  =      319.4705
+ CMAP    =      412.4357
+ EAMBER  =   -10081.4644
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     1.470
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+   4200      -9.8104E+03     5.5721E-02     1.6337E+00     C        6169
+
+ BOND    =      248.0564  ANGLE   =     1219.1457  DIHED      =     2652.5569
+ VDWAALS =    -3778.6949  EEL     =   -40812.9646  HBOND      =        0.0000
+ 1-4 VDW =     2577.0535  1-4 EEL =    27352.6063  RESTRAINT  =      319.4615
+ CMAP    =      412.4187
+ EAMBER  =   -10129.8219
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     1.459
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+   4300      -9.7475E+03     4.9153E-02     1.2290E+00     CZ       4749
+
+ BOND    =      248.0569  ANGLE   =     1219.0022  DIHED      =     2652.5805
+ VDWAALS =    -3778.6956  EEL     =   -40750.1031  HBOND      =        0.0000
+ 1-4 VDW =     2577.0694  1-4 EEL =    27352.6874  RESTRAINT  =      319.4639
+ CMAP    =      412.4016
+ EAMBER  =   -10067.0009
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     1.442
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+   4400      -9.7611E+03     4.4132E-02     1.1446E+00     O4       8292
+
+ BOND    =      248.0668  ANGLE   =     1218.8624  DIHED      =     2652.6075
+ VDWAALS =    -3778.7247  EEL     =   -40763.5269  HBOND      =        0.0000
+ 1-4 VDW =     2577.0840  1-4 EEL =    27352.6679  RESTRAINT  =      319.4477
+ CMAP    =      412.3868
+ EAMBER  =   -10080.5762
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     1.435
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+   4500      -9.7794E+03     4.6774E-02     1.2570E+00     NH1      4750
+
+ BOND    =      248.0702  ANGLE   =     1218.8087  DIHED      =     2652.6244
+ VDWAALS =    -3778.7519  EEL     =   -40781.6464  HBOND      =        0.0000
+ 1-4 VDW =     2577.0970  1-4 EEL =    27352.6140  RESTRAINT  =      319.4327
+ CMAP    =      412.3798
+ EAMBER  =   -10098.8042
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     1.412
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+   4600      -9.7911E+03     4.8014E-02     1.4456E+00     NH1      4750
+
+ BOND    =      248.0629  ANGLE   =     1218.6483  DIHED      =     2652.6522
+ VDWAALS =    -3778.7420  EEL     =   -40793.3871  HBOND      =        0.0000
+ 1-4 VDW =     2577.1049  1-4 EEL =    27352.7275  RESTRAINT  =      319.4097
+ CMAP    =      412.3775
+ EAMBER  =   -10110.5560
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     1.390
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+   4700      -9.8054E+03     4.5428E-02     1.1872E+00     O        8654
+
+ BOND    =      248.1012  ANGLE   =     1218.5862  DIHED      =     2652.6624
+ VDWAALS =    -3778.6538  EEL     =   -40807.6439  HBOND      =        0.0000
+ 1-4 VDW =     2577.1084  1-4 EEL =    27352.6727  RESTRAINT  =      319.4128
+ CMAP    =      412.3810
+ EAMBER  =   -10124.7860
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     1.382
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+   4800      -9.8167E+03     5.5962E-02     1.7542E+00     C        6169
+
+ BOND    =      248.1265  ANGLE   =     1218.4224  DIHED      =     2652.6968
+ VDWAALS =    -3778.5937  EEL     =   -40818.9627  HBOND      =        0.0000
+ 1-4 VDW =     2577.1337  1-4 EEL =    27352.6515  RESTRAINT  =      319.4364
+ CMAP    =      412.3871
+ EAMBER  =   -10136.1383
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     1.388
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+   4900      -9.8335E+03     6.1922E-02     2.1586E+00     NH1      4750
+
+ BOND    =      248.1108  ANGLE   =     1218.2713  DIHED      =     2652.7297
+ VDWAALS =    -3778.5101  EEL     =   -40835.7311  HBOND      =        0.0000
+ 1-4 VDW =     2577.1477  1-4 EEL =    27352.6414  RESTRAINT  =      319.4102
+ CMAP    =      412.3822
+ EAMBER  =   -10152.9582
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     1.384
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+   5000      -9.7986E+03     5.2770E-02     1.9155E+00     CD        241
+
+ BOND    =      248.1183  ANGLE   =     1218.1164  DIHED      =     2652.7577
+ VDWAALS =    -3778.5015  EEL     =   -40800.6540  HBOND      =        0.0000
+ 1-4 VDW =     2577.1628  1-4 EEL =    27352.5892  RESTRAINT  =      319.4288
+ CMAP    =      412.3743
+ EAMBER  =   -10118.0368
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     1.393
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+   5100      -9.8317E+03     4.8764E-02     1.4752E+00     NH1      4750
+
+ BOND    =      248.0824  ANGLE   =     1217.8997  DIHED      =     2652.7847
+ VDWAALS =    -3778.5506  EEL     =   -40833.6851  HBOND      =        0.0000
+ 1-4 VDW =     2577.2008  1-4 EEL =    27352.7631  RESTRAINT  =      319.4162
+ CMAP    =      412.3612
+ EAMBER  =   -10151.1438
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     1.388
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+   5200      -9.8057E+03     4.9777E-02     1.4822E+00     NH1      4750
+
+ BOND    =      248.0893  ANGLE   =     1217.7723  DIHED      =     2652.8177
+ VDWAALS =    -3778.4817  EEL     =   -40807.7360  HBOND      =        0.0000
+ 1-4 VDW =     2577.2555  1-4 EEL =    27352.8063  RESTRAINT  =      319.4232
+ CMAP    =      412.3487
+ EAMBER  =   -10125.1280
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     1.381
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+   5300      -9.8476E+03     5.7681E-02     3.4831E+00     CD        241
+
+ BOND    =      248.1167  ANGLE   =     1217.5914  DIHED      =     2652.8252
+ VDWAALS =    -3778.5105  EEL     =   -40849.4762  HBOND      =        0.0000
+ 1-4 VDW =     2577.2666  1-4 EEL =    27352.8117  RESTRAINT  =      319.4788
+ CMAP    =      412.3385
+ EAMBER  =   -10167.0367
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     1.406
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+   5400      -9.8442E+03     6.5501E-02     1.9374E+00     CD        241
+
+ BOND    =      248.0940  ANGLE   =     1217.4955  DIHED      =     2652.8613
+ VDWAALS =    -3778.4893  EEL     =   -40845.9857  HBOND      =        0.0000
+ 1-4 VDW =     2577.2738  1-4 EEL =    27352.7893  RESTRAINT  =      319.4435
+ CMAP    =      412.3283
+ EAMBER  =   -10163.6328
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     1.406
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+   5500      -9.8292E+03     6.5418E-02     2.0819E+00     NH1      4750
+
+ BOND    =      248.0862  ANGLE   =     1217.3952  DIHED      =     2652.8609
+ VDWAALS =    -3778.5358  EEL     =   -40830.9562  HBOND      =        0.0000
+ 1-4 VDW =     2577.3041  1-4 EEL =    27352.9148  RESTRAINT  =      319.4575
+ CMAP    =      412.3218
+ EAMBER  =   -10148.6089
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     1.414
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+   5600      -9.8122E+03     4.7538E-02     1.2403E+00     O        8654
+
+ BOND    =      248.0967  ANGLE   =     1217.2801  DIHED      =     2652.9319
+ VDWAALS =    -3778.4933  EEL     =   -40814.1052  HBOND      =        0.0000
+ 1-4 VDW =     2577.3009  1-4 EEL =    27352.9946  RESTRAINT  =      319.4500
+ CMAP    =      412.3100
+ EAMBER  =   -10131.6843
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     1.415
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+   5700      -9.8287E+03     6.3592E-02     3.2456E+00     CG       1558
+
+ BOND    =      248.0707  ANGLE   =     1217.0786  DIHED      =     2652.9592
+ VDWAALS =    -3778.4774  EEL     =   -40830.5021  HBOND      =        0.0000
+ 1-4 VDW =     2577.2812  1-4 EEL =    27353.1488  RESTRAINT  =      319.4300
+ CMAP    =      412.3055
+ EAMBER  =   -10148.1355
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     1.419
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+   5800      -9.8229E+03     6.6498E-02     2.0133E+00     C        2778
+
+ BOND    =      248.0957  ANGLE   =     1216.9330  DIHED      =     2652.9946
+ VDWAALS =    -3778.4847  EEL     =   -40824.6296  HBOND      =        0.0000
+ 1-4 VDW =     2577.2800  1-4 EEL =    27353.1908  RESTRAINT  =      319.4327
+ CMAP    =      412.2988
+ EAMBER  =   -10142.3214
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     1.410
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+   5900      -9.8025E+03     6.1354E-02     1.9132E+00     CZ       4749
+
+ BOND    =      248.1160  ANGLE   =     1216.8396  DIHED      =     2653.0126
+ VDWAALS =    -3778.4522  EEL     =   -40804.1776  HBOND      =        0.0000
+ 1-4 VDW =     2577.2564  1-4 EEL =    27353.2393  RESTRAINT  =      319.3907
+ CMAP    =      412.3011
+ EAMBER  =   -10121.8647
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     1.390
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+   6000      -9.8100E+03     4.4864E-02     1.1443E+00     O4       8292
+
+ BOND    =      248.1083  ANGLE   =     1216.5775  DIHED      =     2653.0769
+ VDWAALS =    -3778.4136  EEL     =   -40811.6579  HBOND      =        0.0000
+ 1-4 VDW =     2577.2438  1-4 EEL =    27353.3568  RESTRAINT  =      319.4125
+ CMAP    =      412.3096
+ EAMBER  =   -10129.3984
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     1.412
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+   6100      -9.8579E+03     4.6931E-02     1.3501E+00     OE1       405
+
+ BOND    =      248.1146  ANGLE   =     1216.3853  DIHED      =     2653.1088
+ VDWAALS =    -3778.4352  EEL     =   -40859.5150  HBOND      =        0.0000
+ 1-4 VDW =     2577.2641  1-4 EEL =    27353.4418  RESTRAINT  =      319.4302
+ CMAP    =      412.3052
+ EAMBER  =   -10177.3305
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     1.415
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+   6200      -9.8788E+03     4.9937E-02     1.3511E+00     OE1       405
+
+ BOND    =      248.1314  ANGLE   =     1216.2677  DIHED      =     2653.1514
+ VDWAALS =    -3778.3976  EEL     =   -40880.3902  HBOND      =        0.0000
+ 1-4 VDW =     2577.2915  1-4 EEL =    27353.4613  RESTRAINT  =      319.4322
+ CMAP    =      412.2973
+ EAMBER  =   -10198.1872
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     1.418
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+   6300      -9.8485E+03     8.1329E-02     3.5090E+00     CD        241
+
+ BOND    =      248.1682  ANGLE   =     1216.1224  DIHED      =     2653.1743
+ VDWAALS =    -3778.4322  EEL     =   -40850.0835  HBOND      =        0.0000
+ 1-4 VDW =     2577.3475  1-4 EEL =    27353.5019  RESTRAINT  =      319.4569
+ CMAP    =      412.2921
+ EAMBER  =   -10167.9093
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     1.422
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+   6400      -9.8605E+03     7.2233E-02     3.9267E+00     CD        241
+
+ BOND    =      248.1642  ANGLE   =     1215.9688  DIHED      =     2653.1852
+ VDWAALS =    -3778.4273  EEL     =   -40862.0631  HBOND      =        0.0000
+ 1-4 VDW =     2577.3666  1-4 EEL =    27353.5848  RESTRAINT  =      319.4583
+ CMAP    =      412.2898
+ EAMBER  =   -10179.9310
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     1.416
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+   6500      -9.8923E+03     6.9207E-02     1.7889E+00     NH1      4750
+
+ BOND    =      248.1664  ANGLE   =     1215.8136  DIHED      =     2653.2472
+ VDWAALS =    -3778.3444  EEL     =   -40893.9378  HBOND      =        0.0000
+ 1-4 VDW =     2577.3967  1-4 EEL =    27353.6018  RESTRAINT  =      319.4397
+ CMAP    =      412.2899
+ EAMBER  =   -10211.7667
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     1.427
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+   6600      -9.8704E+03     5.6821E-02     1.8006E+00     NH1      4750
+
+ BOND    =      248.1817  ANGLE   =     1215.6563  DIHED      =     2653.3248
+ VDWAALS =    -3778.2622  EEL     =   -40871.9961  HBOND      =        0.0000
+ 1-4 VDW =     2577.4009  1-4 EEL =    27353.5537  RESTRAINT  =      319.4440
+ CMAP    =      412.2953
+ EAMBER  =   -10189.8455
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     1.430
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+   6700      -9.8675E+03     5.2817E-02     2.0735E+00     CD        241
+
+ BOND    =      248.1851  ANGLE   =     1215.4622  DIHED      =     2653.3397
+ VDWAALS =    -3778.1415  EEL     =   -40869.1623  HBOND      =        0.0000
+ 1-4 VDW =     2577.3715  1-4 EEL =    27353.6727  RESTRAINT  =      319.4364
+ CMAP    =      412.3020
+ EAMBER  =   -10186.9705
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     1.435
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+   6800      -9.8867E+03     4.9267E-02     1.2836E+00     NH1      4750
+
+ BOND    =      248.1770  ANGLE   =     1215.2201  DIHED      =     2653.3514
+ VDWAALS =    -3778.0490  EEL     =   -40888.4036  HBOND      =        0.0000
+ 1-4 VDW =     2577.4063  1-4 EEL =    27353.8172  RESTRAINT  =      319.4341
+ CMAP    =      412.3279
+ EAMBER  =   -10206.1525
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     1.433
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+   6900      -9.8970E+03     6.8595E-02     5.1130E+00     CD        241
+
+ BOND    =      248.1702  ANGLE   =     1215.0589  DIHED      =     2653.3402
+ VDWAALS =    -3778.0355  EEL     =   -40898.6856  HBOND      =        0.0000
+ 1-4 VDW =     2577.4126  1-4 EEL =    27353.9821  RESTRAINT  =      319.4652
+ CMAP    =      412.3368
+ EAMBER  =   -10216.4203
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     1.431
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+   7000      -9.8839E+03     4.8136E-02     1.3697E+00     NH1      4750
+
+ BOND    =      248.1644  ANGLE   =     1214.9066  DIHED      =     2653.3518
+ VDWAALS =    -3777.9697  EEL     =   -40885.6219  HBOND      =        0.0000
+ 1-4 VDW =     2577.4081  1-4 EEL =    27354.0566  RESTRAINT  =      319.4331
+ CMAP    =      412.3405
+ EAMBER  =   -10203.3635
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     1.440
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+   7100      -9.8131E+03     8.8525E-02     2.3091E+00     C        1799
+
+ BOND    =      248.1839  ANGLE   =     1212.7405  DIHED      =     2653.3471
+ VDWAALS =    -3777.7090  EEL     =   -40814.6706  HBOND      =        0.0000
+ 1-4 VDW =     2577.3767  1-4 EEL =    27355.8622  RESTRAINT  =      319.3901
+ CMAP    =      412.3695
+ EAMBER  =   -10132.4996
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     1.402
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+   7200      -9.8681E+03     6.9291E-02     1.8421E+00     O        8792
+
+ BOND    =      248.1991  ANGLE   =     1212.5379  DIHED      =     2653.3201
+ VDWAALS =    -3777.7250  EEL     =   -40868.8725  HBOND      =        0.0000
+ 1-4 VDW =     2577.3495  1-4 EEL =    27355.3531  RESTRAINT  =      319.3755
+ CMAP    =      412.3647
+ EAMBER  =   -10187.4731
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     1.374
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+   7300      -9.8708E+03     6.4373E-02     1.7391E+00     OE2      1777
+
+ BOND    =      248.1163  ANGLE   =     1212.4652  DIHED      =     2653.1565
+ VDWAALS =    -3777.7498  EEL     =   -40870.8723  HBOND      =        0.0000
+ 1-4 VDW =     2577.2301  1-4 EEL =    27355.1665  RESTRAINT  =      319.3724
+ CMAP    =      412.3179
+ EAMBER  =   -10190.1696
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     1.356
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+   7400      -9.9039E+03     7.0323E-02     1.7597E+00     OD1      4235
+
+ BOND    =      248.0885  ANGLE   =     1212.1926  DIHED      =     2653.0441
+ VDWAALS =    -3777.9447  EEL     =   -40903.4206  HBOND      =        0.0000
+ 1-4 VDW =     2577.2318  1-4 EEL =    27355.2265  RESTRAINT  =      319.3780
+ CMAP    =      412.2549
+ EAMBER  =   -10223.3271
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     1.349
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+   7500      -9.8577E+03     7.3102E-02     1.9457E+00     OE1      1776
+
+ BOND    =      248.0399  ANGLE   =     1212.2552  DIHED      =     2652.8367
+ VDWAALS =    -3777.8174  EEL     =   -40856.9788  HBOND      =        0.0000
+ 1-4 VDW =     2577.2418  1-4 EEL =    27355.2955  RESTRAINT  =      319.2789
+ CMAP    =      412.1801
+ EAMBER  =   -10176.9469
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     1.260
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+   7600      -9.8853E+03     6.6957E-02     2.1043E+00     OE1      1776
+
+ BOND    =      248.0933  ANGLE   =     1212.2283  DIHED      =     2652.8441
+ VDWAALS =    -3777.8994  EEL     =   -40883.8171  HBOND      =        0.0000
+ 1-4 VDW =     2577.0456  1-4 EEL =    27354.7383  RESTRAINT  =      319.3165
+ CMAP    =      412.1155
+ EAMBER  =   -10204.6513
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     1.277
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+   7700      -9.9444E+03     5.9187E-02     1.6997E+00     O        1741
+
+ BOND    =      248.0557  ANGLE   =     1211.9115  DIHED      =     2652.7683
+ VDWAALS =    -3777.8297  EEL     =   -40942.3131  HBOND      =        0.0000
+ 1-4 VDW =     2577.0143  1-4 EEL =    27354.6302  RESTRAINT  =      319.3225
+ CMAP    =      412.0280
+ EAMBER  =   -10263.7347
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     1.285
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+   7800      -9.9306E+03     6.1378E-02     1.9421E+00     CD        241
+
+ BOND    =      248.0137  ANGLE   =     1211.7599  DIHED      =     2652.7658
+ VDWAALS =    -3777.7868  EEL     =   -40928.2543  HBOND      =        0.0000
+ 1-4 VDW =     2577.0104  1-4 EEL =    27354.6559  RESTRAINT  =      319.2580
+ CMAP    =      411.9580
+ EAMBER  =   -10249.8775
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     1.256
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+   7900      -9.9445E+03     6.3304E-02     2.1363E+00     CD        241
+
+ BOND    =      248.0734  ANGLE   =     1211.7258  DIHED      =     2652.6525
+ VDWAALS =    -3777.8062  EEL     =   -40941.7547  HBOND      =        0.0000
+ 1-4 VDW =     2576.9950  1-4 EEL =    27354.5225  RESTRAINT  =      319.2656
+ CMAP    =      411.8179
+ EAMBER  =   -10263.7739
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     1.239
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+   8000      -9.9369E+03     6.1502E-02     1.6999E+00     O        8792
+
+ BOND    =      248.0061  ANGLE   =     1211.8123  DIHED      =     2652.4345
+ VDWAALS =    -3777.7584  EEL     =   -40933.8652  HBOND      =        0.0000
+ 1-4 VDW =     2577.0774  1-4 EEL =    27354.5332  RESTRAINT  =      319.2146
+ CMAP    =      411.6581
+ EAMBER  =   -10256.1018
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     1.207
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+   8100      -9.9136E+03     6.3440E-02     1.6689E+00     O        1741
+
+ BOND    =      247.9580  ANGLE   =     1211.8368  DIHED      =     2652.3733
+ VDWAALS =    -3777.7872  EEL     =   -40910.3982  HBOND      =        0.0000
+ 1-4 VDW =     2577.0974  1-4 EEL =    27354.5150  RESTRAINT  =      319.2040
+ CMAP    =      411.5761
+ EAMBER  =   -10232.8287
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     1.198
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+   8200      -9.9175E+03     6.4563E-02     1.7573E+00     OE2      1777
+
+ BOND    =      247.9786  ANGLE   =     1211.5558  DIHED      =     2651.9864
+ VDWAALS =    -3777.5935  EEL     =   -40914.0753  HBOND      =        0.0000
+ 1-4 VDW =     2577.0947  1-4 EEL =    27354.8857  RESTRAINT  =      319.1109
+ CMAP    =      411.5721
+ EAMBER  =   -10236.5955
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     1.126
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+   8300      -9.8606E+03     5.3907E-02     1.4522E+00     O        1800
+
+ BOND    =      247.9945  ANGLE   =     1211.4074  DIHED      =     2651.8542
+ VDWAALS =    -3777.4248  EEL     =   -40857.0808  HBOND      =        0.0000
+ 1-4 VDW =     2576.9401  1-4 EEL =    27354.9965  RESTRAINT  =      319.0670
+ CMAP    =      411.6172
+ EAMBER  =   -10179.6958
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     1.044
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+   8400      -9.8532E+03     6.2446E-02     2.0120E+00     O        1741
+
+ BOND    =      248.0391  ANGLE   =     1211.2398  DIHED      =     2651.7423
+ VDWAALS =    -3777.5053  EEL     =   -40848.9017  HBOND      =        0.0000
+ 1-4 VDW =     2576.8415  1-4 EEL =    27354.7201  RESTRAINT  =      319.0671
+ CMAP    =      411.5798
+ EAMBER  =   -10172.2443
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     1.051
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+   8500      -9.8417E+03     5.0345E-02     1.6040E+00     O        8654
+
+ BOND    =      248.0037  ANGLE   =     1211.2607  DIHED      =     2651.6642
+ VDWAALS =    -3777.3285  EEL     =   -40837.0949  HBOND      =        0.0000
+ 1-4 VDW =     2576.7751  1-4 EEL =    27354.4085  RESTRAINT  =      319.0526
+ CMAP    =      411.5532
+ EAMBER  =   -10160.7581
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     1.053
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+   8600      -9.8462E+03     5.1828E-02     1.8581E+00     O        1741
+
+ BOND    =      247.9845  ANGLE   =     1211.1448  DIHED      =     2651.6113
+ VDWAALS =    -3777.2212  EEL     =   -40841.3588  HBOND      =        0.0000
+ 1-4 VDW =     2576.7550  1-4 EEL =    27354.3391  RESTRAINT  =      319.0025
+ CMAP    =      411.5446
+ EAMBER  =   -10165.2008
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     1.013
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+   8700      -9.8443E+03     4.2367E-02     1.1541E+00     O        8801
+
+ BOND    =      247.9818  ANGLE   =     1211.0854  DIHED      =     2651.6095
+ VDWAALS =    -3777.1540  EEL     =   -40839.1514  HBOND      =        0.0000
+ 1-4 VDW =     2576.7271  1-4 EEL =    27354.0787  RESTRAINT  =      318.9914
+ CMAP    =      411.5211
+ EAMBER  =   -10163.3018
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     0.991
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+   8800      -9.8386E+03     5.9704E-02     1.9119E+00     O        1741
+
+ BOND    =      248.0516  ANGLE   =     1211.0193  DIHED      =     2651.6121
+ VDWAALS =    -3777.0827  EEL     =   -40833.1372  HBOND      =        0.0000
+ 1-4 VDW =     2576.5295  1-4 EEL =    27353.9684  RESTRAINT  =      318.9651
+ CMAP    =      411.4940
+ EAMBER  =   -10157.5450
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     0.963
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+   8900      -9.9006E+03     4.8426E-02     1.4257E+00     O        8654
+
+ BOND    =      248.1075  ANGLE   =     1210.8373  DIHED      =     2651.6031
+ VDWAALS =    -3777.1117  EEL     =   -40894.7245  HBOND      =        0.0000
+ 1-4 VDW =     2576.4782  1-4 EEL =    27353.7954  RESTRAINT  =      318.9563
+ CMAP    =      411.4905
+ EAMBER  =   -10219.5242
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     0.959
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+   9000      -9.8196E+03     4.6662E-02     1.7623E+00     OE1      1776
+
+ BOND    =      248.0644  ANGLE   =     1210.7516  DIHED      =     2651.5711
+ VDWAALS =    -3777.1933  EEL     =   -40813.4754  HBOND      =        0.0000
+ 1-4 VDW =     2576.4694  1-4 EEL =    27353.7421  RESTRAINT  =      318.9876
+ CMAP    =      411.4854
+ EAMBER  =   -10138.5845
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     0.985
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+   9100      -9.8373E+03     5.0710E-02     1.4608E+00     O        9104
+
+ BOND    =      248.0661  ANGLE   =     1210.7097  DIHED      =     2651.5419
+ VDWAALS =    -3777.2430  EEL     =   -40831.1407  HBOND      =        0.0000
+ 1-4 VDW =     2576.5004  1-4 EEL =    27353.8558  RESTRAINT  =      318.9734
+ CMAP    =      411.4695
+ EAMBER  =   -10156.2404
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     0.979
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+   9200      -9.8087E+03     5.8945E-02     1.5083E+00     CD        241
+
+ BOND    =      247.9886  ANGLE   =     1210.4560  DIHED      =     2651.4157
+ VDWAALS =    -3777.3683  EEL     =   -40802.2052  HBOND      =        0.0000
+ 1-4 VDW =     2576.5335  1-4 EEL =    27354.0987  RESTRAINT  =      318.9119
+ CMAP    =      411.4814
+ EAMBER  =   -10127.5998
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     0.933
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+   9300      -9.8138E+03     5.7996E-02     1.4639E+00     CD        241
+
+ BOND    =      248.0119  ANGLE   =     1210.4591  DIHED      =     2651.4977
+ VDWAALS =    -3777.4652  EEL     =   -40807.5597  HBOND      =        0.0000
+ 1-4 VDW =     2576.5082  1-4 EEL =    27354.3623  RESTRAINT  =      318.9060
+ CMAP    =      411.5074
+ EAMBER  =   -10132.6782
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     0.908
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+   9400      -9.7545E+03     5.5045E-02     1.6886E+00     OD2      1469
+
+ BOND    =      248.0418  ANGLE   =     1210.3051  DIHED      =     2651.5178
+ VDWAALS =    -3777.5980  EEL     =   -40748.2293  HBOND      =        0.0000
+ 1-4 VDW =     2576.5158  1-4 EEL =    27354.5015  RESTRAINT  =      318.9306
+ CMAP    =      411.5082
+ EAMBER  =   -10073.4372
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     0.922
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+   9500      -9.8059E+03     5.6695E-02     1.4059E+00     CD        241
+
+ BOND    =      248.0270  ANGLE   =     1210.2300  DIHED      =     2651.4692
+ VDWAALS =    -3777.6982  EEL     =   -40799.5778  HBOND      =        0.0000
+ 1-4 VDW =     2576.5392  1-4 EEL =    27354.7228  RESTRAINT  =      318.9246
+ CMAP    =      411.4809
+ EAMBER  =   -10124.8069
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     0.902
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+   9600      -9.7933E+03     5.4145E-02     1.3651E+00     NH1      4750
+
+ BOND    =      248.0149  ANGLE   =     1210.1068  DIHED      =     2651.4190
+ VDWAALS =    -3777.6582  EEL     =   -40786.9725  HBOND      =        0.0000
+ 1-4 VDW =     2576.5256  1-4 EEL =    27354.8259  RESTRAINT  =      318.9265
+ CMAP    =      411.5010
+ EAMBER  =   -10112.2375
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     0.908
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+   9700      -9.8248E+03     5.5509E-02     1.6075E+00     NH1      4750
+
+ BOND    =      248.0262  ANGLE   =     1210.0405  DIHED      =     2651.4010
+ VDWAALS =    -3777.7069  EEL     =   -40818.4531  HBOND      =        0.0000
+ 1-4 VDW =     2576.4915  1-4 EEL =    27354.9190  RESTRAINT  =      318.9380
+ CMAP    =      411.5201
+ EAMBER  =   -10143.7617
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     0.902
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+   9800      -9.8285E+03     5.4384E-02     1.3432E+00     O3       8380
+
+ BOND    =      248.0198  ANGLE   =     1209.9581  DIHED      =     2651.4055
+ VDWAALS =    -3777.7401  EEL     =   -40822.0036  HBOND      =        0.0000
+ 1-4 VDW =     2576.5190  1-4 EEL =    27354.9171  RESTRAINT  =      318.9250
+ CMAP    =      411.5233
+ EAMBER  =   -10147.4009
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     0.899
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+   9900      -9.8117E+03     5.5072E-02     1.3674E+00     O        1800
+
+ BOND    =      247.9604  ANGLE   =     1209.8549  DIHED      =     2651.3476
+ VDWAALS =    -3777.7276  EEL     =   -40805.2471  HBOND      =        0.0000
+ 1-4 VDW =     2576.5126  1-4 EEL =    27355.1264  RESTRAINT  =      318.9038
+ CMAP    =      411.5490
+ EAMBER  =   -10130.6238
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     0.887
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+  10000      -9.7877E+03     5.9561E-02     2.0320E+00     CD        241
+
+ BOND    =      247.9791  ANGLE   =     1209.9382  DIHED      =     2651.3676
+ VDWAALS =    -3777.7859  EEL     =   -40781.2099  HBOND      =        0.0000
+ 1-4 VDW =     2576.5001  1-4 EEL =    27355.0849  RESTRAINT  =      318.9134
+ CMAP    =      411.5583
+ EAMBER  =   -10106.5675
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     0.907
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+  10100      -9.8254E+03     6.0032E-02     2.2700E+00     OE1      1812
+
+ BOND    =      247.9823  ANGLE   =     1209.8319  DIHED      =     2651.3427
+ VDWAALS =    -3777.8288  EEL     =   -40819.0213  HBOND      =        0.0000
+ 1-4 VDW =     2576.5043  1-4 EEL =    27355.2778  RESTRAINT  =      318.9534
+ CMAP    =      411.5581
+ EAMBER  =   -10144.3530
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     0.929
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+  10200      -9.8069E+03     6.2868E-02     2.4249E+00     OE1      1812
+
+ BOND    =      247.9621  ANGLE   =     1209.7990  DIHED      =     2651.3495
+ VDWAALS =    -3777.8031  EEL     =   -40800.6674  HBOND      =        0.0000
+ 1-4 VDW =     2576.5240  1-4 EEL =    27355.3838  RESTRAINT  =      318.9572
+ CMAP    =      411.5740
+ EAMBER  =   -10125.8782
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     0.926
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+  10300      -9.8089E+03     6.0333E-02     1.9759E+00     OE1      1812
+
+ BOND    =      248.0019  ANGLE   =     1209.7781  DIHED      =     2651.4212
+ VDWAALS =    -3777.8182  EEL     =   -40802.6217  HBOND      =        0.0000
+ 1-4 VDW =     2576.5216  1-4 EEL =    27355.3213  RESTRAINT  =      318.9433
+ CMAP    =      411.5685
+ EAMBER  =   -10127.8272
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     0.930
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+  10400      -9.7920E+03     6.6076E-02     2.1937E+00     OE1      1812
+
+ BOND    =      248.0100  ANGLE   =     1209.8470  DIHED      =     2651.3910
+ VDWAALS =    -3777.8764  EEL     =   -40785.7750  HBOND      =        0.0000
+ 1-4 VDW =     2576.4859  1-4 EEL =    27355.3447  RESTRAINT  =      318.9792
+ CMAP    =      411.5566
+ EAMBER  =   -10111.0163
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     0.951
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+  10500      -9.8264E+03     5.6860E-02     1.9698E+00     OE1      1812
+
+ BOND    =      247.9923  ANGLE   =     1209.7952  DIHED      =     2651.4352
+ VDWAALS =    -3777.7838  EEL     =   -40820.2806  HBOND      =        0.0000
+ 1-4 VDW =     2576.5286  1-4 EEL =    27355.3547  RESTRAINT  =      318.9661
+ CMAP    =      411.5575
+ EAMBER  =   -10145.4008
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     0.953
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+  10600      -9.8078E+03     5.7736E-02     2.0124E+00     OE1      1812
+
+ BOND    =      248.0294  ANGLE   =     1209.8043  DIHED      =     2651.4361
+ VDWAALS =    -3777.8258  EEL     =   -40801.7295  HBOND      =        0.0000
+ 1-4 VDW =     2576.4821  1-4 EEL =    27355.4178  RESTRAINT  =      318.9897
+ CMAP    =      411.5564
+ EAMBER  =   -10126.8292
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     0.962
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+  10700      -9.8533E+03     6.3358E-02     2.3748E+00     OE1      1812
+
+ BOND    =      248.0040  ANGLE   =     1209.7938  DIHED      =     2651.3967
+ VDWAALS =    -3777.8147  EEL     =   -40847.1583  HBOND      =        0.0000
+ 1-4 VDW =     2576.5061  1-4 EEL =    27355.4548  RESTRAINT  =      318.9801
+ CMAP    =      411.5451
+ EAMBER  =   -10172.2725
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     0.960
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+  10800      -9.8270E+03     6.3936E-02     2.0852E+00     OE1      1812
+
+ BOND    =      247.9906  ANGLE   =     1209.6914  DIHED      =     2651.4017
+ VDWAALS =    -3777.8214  EEL     =   -40820.8396  HBOND      =        0.0000
+ 1-4 VDW =     2576.5098  1-4 EEL =    27355.5204  RESTRAINT  =      318.9900
+ CMAP    =      411.5602
+ EAMBER  =   -10145.9868
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     0.959
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+  10900      -9.8792E+03     5.5022E-02     1.4572E+00     CG       1671
+
+ BOND    =      247.9853  ANGLE   =     1209.7268  DIHED      =     2651.3997
+ VDWAALS =    -3777.7246  EEL     =   -40873.1431  HBOND      =        0.0000
+ 1-4 VDW =     2576.5252  1-4 EEL =    27355.5011  RESTRAINT  =      318.9683
+ CMAP    =      411.5615
+ EAMBER  =   -10198.1681
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     0.957
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+  11000      -9.8609E+03     5.6185E-02     1.7387E+00     OE1      1776
+
+ BOND    =      248.0199  ANGLE   =     1209.8462  DIHED      =     2651.4135
+ VDWAALS =    -3777.7867  EEL     =   -40854.9022  HBOND      =        0.0000
+ 1-4 VDW =     2576.5269  1-4 EEL =    27355.4479  RESTRAINT  =      318.9776
+ CMAP    =      411.5517
+ EAMBER  =   -10179.8828
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     0.958
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+  11100      -9.8328E+03     6.2241E-02     1.7978E+00     OE1      1812
+
+ BOND    =      247.9780  ANGLE   =     1209.8131  DIHED      =     2651.4100
+ VDWAALS =    -3777.7982  EEL     =   -40826.8009  HBOND      =        0.0000
+ 1-4 VDW =     2576.5530  1-4 EEL =    27355.5819  RESTRAINT  =      318.9363
+ CMAP    =      411.5453
+ EAMBER  =   -10151.7179
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     0.937
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+  11200      -9.8565E+03     5.5115E-02     1.9408E+00     OE1      1812
+
+ BOND    =      248.0157  ANGLE   =     1209.7707  DIHED      =     2651.3892
+ VDWAALS =    -3777.7878  EEL     =   -40850.4691  HBOND      =        0.0000
+ 1-4 VDW =     2576.5334  1-4 EEL =    27355.5297  RESTRAINT  =      318.9890
+ CMAP    =      411.5398
+ EAMBER  =   -10175.4784
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     0.958
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+  11300      -9.8430E+03     5.3326E-02     1.6787E+00     OE1      1776
+
+ BOND    =      248.0026  ANGLE   =     1209.8862  DIHED      =     2651.4025
+ VDWAALS =    -3777.7896  EEL     =   -40837.0084  HBOND      =        0.0000
+ 1-4 VDW =     2576.5220  1-4 EEL =    27355.5164  RESTRAINT  =      318.9683
+ CMAP    =      411.5419
+ EAMBER  =   -10161.9264
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     0.948
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+  11400      -9.8235E+03     6.0134E-02     1.8810E+00     OE1      1812
+
+ BOND    =      247.9618  ANGLE   =     1209.8474  DIHED      =     2651.3857
+ VDWAALS =    -3777.8140  EEL     =   -40817.5512  HBOND      =        0.0000
+ 1-4 VDW =     2576.5430  1-4 EEL =    27355.6385  RESTRAINT  =      318.9473
+ CMAP    =      411.5333
+ EAMBER  =   -10142.4555
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     0.940
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+  11500      -9.8430E+03     5.1403E-02     1.9839E+00     OE1      1812
+
+ BOND    =      247.9811  ANGLE   =     1209.8434  DIHED      =     2651.3633
+ VDWAALS =    -3777.7894  EEL     =   -40837.0828  HBOND      =        0.0000
+ 1-4 VDW =     2576.5454  1-4 EEL =    27355.6349  RESTRAINT  =      318.9808
+ CMAP    =      411.5465
+ EAMBER  =   -10161.9577
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     0.957
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+  11600      -9.8380E+03     6.0173E-02     1.9210E+00     OE1      1812
+
+ BOND    =      247.9386  ANGLE   =     1209.8202  DIHED      =     2651.3928
+ VDWAALS =    -3777.7897  EEL     =   -40832.1177  HBOND      =        0.0000
+ 1-4 VDW =     2576.5508  1-4 EEL =    27355.7456  RESTRAINT  =      318.9686
+ CMAP    =      411.5305
+ EAMBER  =   -10156.9289
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     0.962
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+  11700      -9.8738E+03     5.1988E-02     2.0215E+00     OE1      1812
+
+ BOND    =      247.9894  ANGLE   =     1209.8111  DIHED      =     2651.3461
+ VDWAALS =    -3777.7708  EEL     =   -40867.9398  HBOND      =        0.0000
+ 1-4 VDW =     2576.5475  1-4 EEL =    27355.7139  RESTRAINT  =      318.9809
+ CMAP    =      411.5536
+ EAMBER  =   -10192.7490
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     0.950
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+  11800      -9.8705E+03     5.7580E-02     1.4568E+00     OE1      1776
+
+ BOND    =      247.9454  ANGLE   =     1209.8034  DIHED      =     2651.4377
+ VDWAALS =    -3777.6916  EEL     =   -40864.8059  HBOND      =        0.0000
+ 1-4 VDW =     2576.5440  1-4 EEL =    27355.8027  RESTRAINT  =      318.9758
+ CMAP    =      411.5182
+ EAMBER  =   -10189.4461
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     0.952
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+  11900      -9.8641E+03     6.1629E-02     2.3914E+00     CD        241
+
+ BOND    =      247.9583  ANGLE   =     1209.8461  DIHED      =     2651.3313
+ VDWAALS =    -3777.6842  EEL     =   -40858.4237  HBOND      =        0.0000
+ 1-4 VDW =     2576.5460  1-4 EEL =    27355.8744  RESTRAINT  =      318.9483
+ CMAP    =      411.5296
+ EAMBER  =   -10183.0221
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     0.937
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+  12000      -9.8716E+03     5.7254E-02     1.3457E+00     NH1      4750
+
+ BOND    =      247.9608  ANGLE   =     1209.8230  DIHED      =     2651.4079
+ VDWAALS =    -3777.7895  EEL     =   -40865.8331  HBOND      =        0.0000
+ 1-4 VDW =     2576.5486  1-4 EEL =    27355.7346  RESTRAINT  =      318.9805
+ CMAP    =      411.5230
+ EAMBER  =   -10190.6247
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     0.955
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+  12100      -9.8609E+03     5.1130E-02     1.5045E+00     O        9104
+
+ BOND    =      247.9884  ANGLE   =     1209.8942  DIHED      =     2651.4375
+ VDWAALS =    -3777.6601  EEL     =   -40855.3989  HBOND      =        0.0000
+ 1-4 VDW =     2576.5505  1-4 EEL =    27355.7413  RESTRAINT  =      318.9882
+ CMAP    =      411.5318
+ EAMBER  =   -10179.9153
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     0.955
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+  12200      -9.8450E+03     5.6449E-02     2.0341E+00     OE1      1812
+
+ BOND    =      247.9550  ANGLE   =     1209.8789  DIHED      =     2651.3463
+ VDWAALS =    -3777.7041  EEL     =   -40839.2997  HBOND      =        0.0000
+ 1-4 VDW =     2576.5637  1-4 EEL =    27355.7845  RESTRAINT  =      318.9563
+ CMAP    =      411.5214
+ EAMBER  =   -10163.9540
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     0.927
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+  12300      -9.8689E+03     5.5994E-02     1.3297E+00     NH1      4750
+
+ BOND    =      247.9601  ANGLE   =     1209.9239  DIHED      =     2651.4139
+ VDWAALS =    -3777.7946  EEL     =   -40863.1185  HBOND      =        0.0000
+ 1-4 VDW =     2576.5229  1-4 EEL =    27355.6833  RESTRAINT  =      318.9695
+ CMAP    =      411.5118
+ EAMBER  =   -10187.8974
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     0.946
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+  12400      -9.8203E+03     5.7195E-02     2.0695E+00     OE1      1812
+
+ BOND    =      247.9916  ANGLE   =     1209.9399  DIHED      =     2651.3392
+ VDWAALS =    -3777.8146  EEL     =   -40814.2267  HBOND      =        0.0000
+ 1-4 VDW =     2576.4901  1-4 EEL =    27355.4687  RESTRAINT  =      319.0231
+ CMAP    =      411.5190
+ EAMBER  =   -10139.2929
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     0.982
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+  12500      -9.8643E+03     6.1158E-02     2.3489E+00     OE1      1812
+
+ BOND    =      247.9876  ANGLE   =     1209.8607  DIHED      =     2651.2652
+ VDWAALS =    -3777.8816  EEL     =   -40858.0156  HBOND      =        0.0000
+ 1-4 VDW =     2576.5064  1-4 EEL =    27355.4802  RESTRAINT  =      319.0203
+ CMAP    =      411.5124
+ EAMBER  =   -10183.2845
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     0.973
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+  12600      -9.8482E+03     5.8081E-02     1.4353E+00     CD        241
+
+ BOND    =      247.9817  ANGLE   =     1209.9079  DIHED      =     2651.3774
+ VDWAALS =    -3777.7611  EEL     =   -40842.2199  HBOND      =        0.0000
+ 1-4 VDW =     2576.5148  1-4 EEL =    27355.4403  RESTRAINT  =      319.0174
+ CMAP    =      411.5092
+ EAMBER  =   -10167.2495
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     0.971
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+  12700      -9.8429E+03     5.9716E-02     1.8716E+00     O        9104
+
+ BOND    =      248.0121  ANGLE   =     1209.9054  DIHED      =     2651.4258
+ VDWAALS =    -3777.6624  EEL     =   -40837.1328  HBOND      =        0.0000
+ 1-4 VDW =     2576.5112  1-4 EEL =    27355.5204  RESTRAINT  =      319.0285
+ CMAP    =      411.5210
+ EAMBER  =   -10161.8993
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     0.991
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+  12800      -9.8414E+03     5.5149E-02     1.4103E+00     OE1      1776
+
+ BOND    =      247.9839  ANGLE   =     1209.8320  DIHED      =     2651.4304
+ VDWAALS =    -3777.6589  EEL     =   -40835.5263  HBOND      =        0.0000
+ 1-4 VDW =     2576.5155  1-4 EEL =    27355.5079  RESTRAINT  =      319.0385
+ CMAP    =      411.5235
+ EAMBER  =   -10160.3920
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     0.995
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+  12900      -9.8371E+03     5.5572E-02     1.9462E+00     OE1      1812
+
+ BOND    =      248.0160  ANGLE   =     1209.8628  DIHED      =     2651.6095
+ VDWAALS =    -3777.6141  EEL     =   -40831.5993  HBOND      =        0.0000
+ 1-4 VDW =     2576.5202  1-4 EEL =    27355.5029  RESTRAINT  =      319.0333
+ CMAP    =      411.5365
+ EAMBER  =   -10156.1655
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     0.992
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+  13000      -9.8282E+03     5.4016E-02     1.3734E+00     NH1      4750
+
+ BOND    =      248.0210  ANGLE   =     1209.8338  DIHED      =     2651.5423
+ VDWAALS =    -3777.6582  EEL     =   -40822.5215  HBOND      =        0.0000
+ 1-4 VDW =     2576.4996  1-4 EEL =    27355.5621  RESTRAINT  =      319.0296
+ CMAP    =      411.5334
+ EAMBER  =   -10147.1875
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     0.995
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+  13100      -9.8269E+03     5.4738E-02     1.3659E+00     NH1      4750
+
+ BOND    =      248.0093  ANGLE   =     1209.7313  DIHED      =     2651.5010
+ VDWAALS =    -3777.6184  EEL     =   -40821.1711  HBOND      =        0.0000
+ 1-4 VDW =     2576.5002  1-4 EEL =    27355.5778  RESTRAINT  =      319.0211
+ CMAP    =      411.5345
+ EAMBER  =   -10145.9354
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     0.994
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+  13200      -9.8259E+03     5.3683E-02     1.3838E+00     CD        241
+
+ BOND    =      247.9991  ANGLE   =     1209.7212  DIHED      =     2651.4775
+ VDWAALS =    -3777.5814  EEL     =   -40820.2330  HBOND      =        0.0000
+ 1-4 VDW =     2576.5054  1-4 EEL =    27355.6365  RESTRAINT  =      319.0216
+ CMAP    =      411.5448
+ EAMBER  =   -10144.9299
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     0.989
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+  13300      -9.7964E+03     5.4158E-02     1.3506E+00     NH1      4750
+
+ BOND    =      247.9736  ANGLE   =     1209.6911  DIHED      =     2651.4673
+ VDWAALS =    -3777.6148  EEL     =   -40790.6286  HBOND      =        0.0000
+ 1-4 VDW =     2576.5056  1-4 EEL =    27355.7084  RESTRAINT  =      319.0110
+ CMAP    =      411.5234
+ EAMBER  =   -10115.3740
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     0.990
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+  13400      -9.8366E+03     5.3814E-02     1.5977E+00     O        9104
+
+ BOND    =      248.0417  ANGLE   =     1209.8171  DIHED      =     2651.4654
+ VDWAALS =    -3777.6131  EEL     =   -40830.8564  HBOND      =        0.0000
+ 1-4 VDW =     2576.4603  1-4 EEL =    27355.5314  RESTRAINT  =      318.9967
+ CMAP    =      411.5157
+ EAMBER  =   -10155.6379
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     0.976
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+  13500      -9.8289E+03     5.7255E-02     1.3810E+00     NH1      4750
+
+ BOND    =      247.9928  ANGLE   =     1209.6490  DIHED      =     2651.4816
+ VDWAALS =    -3777.5859  EEL     =   -40823.1037  HBOND      =        0.0000
+ 1-4 VDW =     2576.4610  1-4 EEL =    27355.6727  RESTRAINT  =      319.0187
+ CMAP    =      411.5286
+ EAMBER  =   -10147.9040
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     0.991
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+  13600      -9.7953E+03     6.2516E-02     1.6423E+00     OE1      1776
+
+ BOND    =      248.0306  ANGLE   =     1209.7016  DIHED      =     2651.4448
+ VDWAALS =    -3777.4488  EEL     =   -40789.5559  HBOND      =        0.0000
+ 1-4 VDW =     2576.4027  1-4 EEL =    27355.6020  RESTRAINT  =      318.9763
+ CMAP    =      411.5491
+ EAMBER  =   -10114.2740
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     0.969
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+  13700      -9.8369E+03     6.0111E-02     1.7100E+00     O        9104
+
+ BOND    =      248.0388  ANGLE   =     1209.6789  DIHED      =     2651.3245
+ VDWAALS =    -3777.5209  EEL     =   -40830.9439  HBOND      =        0.0000
+ 1-4 VDW =     2576.3288  1-4 EEL =    27355.7027  RESTRAINT  =      318.9391
+ CMAP    =      411.5582
+ EAMBER  =   -10155.8330
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     0.929
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+  13800      -9.8203E+03     6.5210E-02     1.9256E+00     O        9104
+
+ BOND    =      248.0708  ANGLE   =     1209.5988  DIHED      =     2651.1667
+ VDWAALS =    -3777.6954  EEL     =   -40813.8209  HBOND      =        0.0000
+ 1-4 VDW =     2576.2621  1-4 EEL =    27355.6070  RESTRAINT  =      318.8926
+ CMAP    =      411.5696
+ EAMBER  =   -10139.2414
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     0.892
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+  13900      -9.8353E+03     6.2110E-02     1.5379E+00     OG       1442
+
+ BOND    =      248.0304  ANGLE   =     1209.5549  DIHED      =     2651.1159
+ VDWAALS =    -3777.9606  EEL     =   -40828.4048  HBOND      =        0.0000
+ 1-4 VDW =     2576.2039  1-4 EEL =    27355.6755  RESTRAINT  =      318.9103
+ CMAP    =      411.5417
+ EAMBER  =   -10154.2430
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     0.885
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+  14000      -9.8125E+03     6.2861E-02     1.6398E+00     NH1      4750
+
+ BOND    =      248.0078  ANGLE   =     1209.5879  DIHED      =     2651.0472
+ VDWAALS =    -3777.8271  EEL     =   -40805.5371  HBOND      =        0.0000
+ 1-4 VDW =     2576.1961  1-4 EEL =    27355.6033  RESTRAINT  =      318.8431
+ CMAP    =      411.5758
+ EAMBER  =   -10131.3461
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     0.832
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+  14100      -9.8502E+03     7.2693E-02     1.8483E+00     O        9104
+
+ BOND    =      248.2378  ANGLE   =     1209.5078  DIHED      =     2651.0495
+ VDWAALS =    -3777.9208  EEL     =   -40842.8560  HBOND      =        0.0000
+ 1-4 VDW =     2576.0088  1-4 EEL =    27355.3594  RESTRAINT  =      318.8409
+ CMAP    =      411.6083
+ EAMBER  =   -10169.0053
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     0.802
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+  14200      -9.8104E+03     5.6021E-02     1.6412E+00     O        8654
+
+ BOND    =      248.1867  ANGLE   =     1209.4853  DIHED      =     2651.0424
+ VDWAALS =    -3777.7127  EEL     =   -40803.2333  HBOND      =        0.0000
+ 1-4 VDW =     2575.9879  1-4 EEL =    27355.4954  RESTRAINT  =      318.7601
+ CMAP    =      411.6070
+ EAMBER  =   -10129.1413
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     0.747
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+  14300      -9.7709E+03     5.3958E-02     1.5957E+00     O        8654
+
+ BOND    =      248.1654  ANGLE   =     1209.3259  DIHED      =     2650.9492
+ VDWAALS =    -3777.5758  EEL     =   -40763.9080  HBOND      =        0.0000
+ 1-4 VDW =     2576.1207  1-4 EEL =    27355.6360  RESTRAINT  =      318.7143
+ CMAP    =      411.6449
+ EAMBER  =   -10089.6416
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     0.699
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+  14400      -9.7456E+03     5.7427E-02     1.5252E+00     O        1779
+
+ BOND    =      248.2050  ANGLE   =     1209.2527  DIHED      =     2650.8428
+ VDWAALS =    -3777.6201  EEL     =   -40738.5625  HBOND      =        0.0000
+ 1-4 VDW =     2576.0259  1-4 EEL =    27355.8312  RESTRAINT  =      318.6766
+ CMAP    =      411.7379
+ EAMBER  =   -10064.2872
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     0.636
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+  14500      -9.8226E+03     6.6322E-02     2.3977E+00     OE1      1812
+
+ BOND    =      248.2290  ANGLE   =     1208.8233  DIHED      =     2650.8891
+ VDWAALS =    -3777.4106  EEL     =   -40815.3268  HBOND      =        0.0000
+ 1-4 VDW =     2576.1524  1-4 EEL =    27355.6884  RESTRAINT  =      318.6103
+ CMAP    =      411.7570
+ EAMBER  =   -10141.1981
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     0.596
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+  14600      -9.8853E+03     5.7809E-02     1.5198E+00     O        8654
+
+ BOND    =      248.2762  ANGLE   =     1208.9505  DIHED      =     2650.9701
+ VDWAALS =    -3777.4405  EEL     =   -40878.0592  HBOND      =        0.0000
+ 1-4 VDW =     2576.0760  1-4 EEL =    27355.6542  RESTRAINT  =      318.5493
+ CMAP    =      411.7513
+ EAMBER  =   -10203.8215
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     0.551
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+  14700      -9.9162E+03     1.3195E-01     4.8485E+00     NE2      1813
+
+ BOND    =      248.6126  ANGLE   =     1209.6888  DIHED      =     2652.2859
+ VDWAALS =    -3777.1975  EEL     =   -40909.8562  HBOND      =        0.0000
+ 1-4 VDW =     2575.7681  1-4 EEL =    27354.0715  RESTRAINT  =      318.5597
+ CMAP    =      411.8527
+ EAMBER  =   -10234.7742
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     0.511
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+  14800      -9.9660E+03     1.6879E-01     9.2248E+00     NE2      1813
+
+ BOND    =      248.4081  ANGLE   =     1209.7558  DIHED      =     2652.2660
+ VDWAALS =    -3774.6383  EEL     =   -40961.0521  HBOND      =        0.0000
+ 1-4 VDW =     2575.3286  1-4 EEL =    27353.7791  RESTRAINT  =      318.4588
+ CMAP    =      411.7008
+ EAMBER  =   -10284.4520
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     0.409
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+  14900      -9.8738E+03     1.1363E-01     5.1420E+00     NE2      1813
+
+ BOND    =      248.1599  ANGLE   =     1208.6976  DIHED      =     2649.4845
+ VDWAALS =    -3775.3802  EEL     =   -40863.8584  HBOND      =        0.0000
+ 1-4 VDW =     2574.8891  1-4 EEL =    27353.5967  RESTRAINT  =      318.5142
+ CMAP    =      412.0686
+ EAMBER  =   -10192.3421
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     0.490
+===============================================================================
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+  15000      -9.8613E+03     8.6581E-02     3.9190E+00     CD        404
+
+ BOND    =      248.0466  ANGLE   =     1207.8217  DIHED      =     2649.1254
+ VDWAALS =    -3776.6420  EEL     =   -40849.0616  HBOND      =        0.0000
+ 1-4 VDW =     2574.7127  1-4 EEL =    27353.8037  RESTRAINT  =      318.7024
+ CMAP    =      412.2379
+ EAMBER  =   -10179.9556
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     0.672
+===============================================================================
+
+
+  Maximum number of minimization cycles reached.
+
+
+                    FINAL RESULTS
+
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+  15000      -9.8613E+03     8.6581E-02     3.9190E+00     CD        404
+
+ BOND    =      248.0466  ANGLE   =     1207.8217  DIHED      =     2649.1254
+ VDWAALS =    -3776.6420  EEL     =   -40849.0616  HBOND      =        0.0000
+ 1-4 VDW =     2574.7127  1-4 EEL =    27353.8037  RESTRAINT  =      318.7024
+ CMAP    =      412.2379
+ EAMBER  =   -10179.9556
+ NMR restraints: Bond =    0.000   Angle =     0.000   Torsion =     0.672
+===============================================================================
+
+--------------------------------------------------------------------------------
+   5.  TIMINGS
+--------------------------------------------------------------------------------
+
+|                Build the list            31.90 (100.0% of List )
+|                Other                      0.00 ( 0.01% of List )
+|             List time                 31.91 ( 4.84% of Nonbo)
+|                   Short_ene time           618.21 (100.0% of Direc)
+|                   Other                      0.38 ( 0.06% of Direc)
+|                Direct Ewald time        618.59 (98.64% of Ewald)
+|                Other                      8.53 ( 1.36% of Ewald)
+|             Ewald time               627.12 (95.16% of Nonbo)
+|          Nonbond force            659.04 (88.77% of Force)
+|          Bond/Angle/Dihedral       82.87 (11.16% of Force)
+|          Other                      0.54 ( 0.07% of Force)
+|       Force time               742.45 (100.0% of Runmd)
+|    Runmd Time               742.45 (99.49% of Total)
+|    Other                      3.79 ( 0.51% of Total)
+| Total time               746.23 (100.0% of ALL  )
+
+| Number of list builds   :        601
+
+| Highest rstack allocated:       2655
+| Highest istack allocated:        531
+|           Job began  at 00:04:39.279  on 09/24/2026
+|           Setup done at 00:04:39.541  on 09/24/2026
+|           Run   done at 00:17:05.513  on 09/24/2026
+|     wallclock() was called  346235 times
+
+|3D-RISM memory allocation summary
+|Type          Maximum        Current   
+|Integer       0.00000 GB     0.00000 GB
+|Real          0.00000 GB     0.00000 GB
+|Logical       0.00000 GB     0.00000 GB
+|Character     0.00000 GB     0.00000 GB
+|---------------------------------------
+|Total         0.00000 GB     0.00000 GB

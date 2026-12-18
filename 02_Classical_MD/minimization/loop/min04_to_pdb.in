@@ -1,0 +1,4 @@
+parm topology/PeOpgD_completed_dry.prmtop
+trajin minimization/loop/min04_unrestrained_omega.rst7
+trajout minimization/loop/min04_final.pdb pdb
+run

@@ -1,0 +1,177 @@
+parm topology/PeOpgD_min04_TIP3P_oct10_v2.prmtop
+reference equilibration/npt04_300K_relay_distang.rst7 [START]
+
+trajin equilibration/npt07_reactive_hbond_20ns.nc
+trajin equilibration/npt08_reactive_hbond_30ns.nc
+
+autoimage anchor :1-493
+
+# ============================================================
+# Protein fit
+# ============================================================
+
+rms ProtBB ref [START] :1-493@C,CA,N \
+    out analysis/npt50_protein_bb.dat
+
+rms ProtHeavy ref [START] :1-493&!@H= nofit \
+    out analysis/npt50_protein_heavy.dat
+
+# ============================================================
+# Glucan regions
+# ============================================================
+
+# Whole chains - secondary diagnostic
+rms Chain1_rel ref [START] :494-522&!@H= nofit \
+    out analysis/npt50_chains_rel.dat
+rms Chain2_rel ref [START] :523-529&!@H= nofit \
+    out analysis/npt50_chains_rel.dat
+
+rms Chain1_self ref [START] :494-522&!@H= nomod \
+    out analysis/npt50_chains_self.dat
+rms Chain2_self ref [START] :523-529&!@H= nomod \
+    out analysis/npt50_chains_self.dat
+
+# Protein-bound portion of long glucan
+rms Interface494_509_rel ref [START] :494-509&!@H= nofit \
+    out analysis/npt50_interface_rmsd.dat
+rms Interface494_509_self ref [START] :494-509&!@H= nomod \
+    out analysis/npt50_interface_rmsd.dat
+
+# Catalytic glucan region
+rms Cat498_503_rel ref [START] :498-503&!@H= nofit \
+    out analysis/npt50_catalytic_region_rmsd.dat
+rms Cat498_503_self ref [START] :498-503&!@H= nomod \
+    out analysis/npt50_catalytic_region_rmsd.dat
+
+# Individual catalytic sugars
+rms G498_rel ref [START] :498&!@H= nofit out analysis/npt50_sugars_rel.dat
+rms G499_rel ref [START] :499&!@H= nofit out analysis/npt50_sugars_rel.dat
+rms G500_rel ref [START] :500&!@H= nofit out analysis/npt50_sugars_rel.dat
+rms G501_rel ref [START] :501&!@H= nofit out analysis/npt50_sugars_rel.dat
+rms G502_rel ref [START] :502&!@H= nofit out analysis/npt50_sugars_rel.dat
+rms G503_rel ref [START] :503&!@H= nofit out analysis/npt50_sugars_rel.dat
+
+rms G498_self ref [START] :498&!@H= nomod out analysis/npt50_sugars_self.dat
+rms G499_self ref [START] :499&!@H= nomod out analysis/npt50_sugars_self.dat
+rms G500_self ref [START] :500&!@H= nomod out analysis/npt50_sugars_self.dat
+rms G501_self ref [START] :501&!@H= nomod out analysis/npt50_sugars_self.dat
+rms G502_self ref [START] :502&!@H= nomod out analysis/npt50_sugars_self.dat
+rms G503_self ref [START] :503&!@H= nomod out analysis/npt50_sugars_self.dat
+
+# ============================================================
+# ASH346 catalytic acid
+# ============================================================
+
+dihedral ASH346_OCOH \
+    :346@OD1 :346@CG :346@OD2 :346@HD2 \
+    out analysis/npt50_ash_dihedral.dat
+
+distance Acid_HA :346@HD2 :501@O2 \
+    out analysis/npt50_acid_HA.dat
+
+distance Acid_DA :346@OD2 :501@O2 \
+    out analysis/npt50_acid_DA.dat
+
+angle Acid_angle :346@OD2 :346@HD2 :501@O2 \
+    out analysis/npt50_acid_angle.dat
+
+# ============================================================
+# Scissile bond
+# ============================================================
+
+distance Scissile :501@O2 :502@C1 \
+    out analysis/npt50_scissile.dat
+
+# ============================================================
+# Proton wire
+# ============================================================
+
+distance R1_HA :522@H6O :786@O \
+    out analysis/npt50_R1_HA.dat
+angle R1_ang :522@O6 :522@H6O :786@O \
+    out analysis/npt50_R1_ang.dat
+
+distance R2_HA :786@H1 :715@O \
+    out analysis/npt50_R2_HA.dat
+angle R2_ang :786@O :786@H1 :715@O \
+    out analysis/npt50_R2_ang.dat
+
+distance R3_HA :715@H2 :502@O4 \
+    out analysis/npt50_R3_HA.dat
+angle R3_ang :715@O :715@H2 :502@O4 \
+    out analysis/npt50_R3_ang.dat
+
+# ============================================================
+# Glycosidic torsions
+# ============================================================
+
+dihedral phi_499_500 \
+    :500@O5 :500@C1 :499@O2 :499@C2 \
+    out analysis/npt50_glyco_torsions.dat
+
+dihedral psi_499_500 \
+    :500@C1 :499@O2 :499@C2 :499@C1 \
+    out analysis/npt50_glyco_torsions.dat
+
+dihedral phi_500_501 \
+    :501@O5 :501@C1 :500@O2 :500@C2 \
+    out analysis/npt50_glyco_torsions.dat
+
+dihedral psi_500_501 \
+    :501@C1 :500@O2 :500@C2 :500@C1 \
+    out analysis/npt50_glyco_torsions.dat
+
+dihedral phi_501_502 \
+    :502@O5 :502@C1 :501@O2 :501@C2 \
+    out analysis/npt50_glyco_torsions.dat
+
+dihedral psi_501_502 \
+    :502@C1 :501@O2 :501@C2 :501@C1 \
+    out analysis/npt50_glyco_torsions.dat
+
+dihedral phi_502_503 \
+    :503@O5 :503@C1 :502@O2 :502@C2 \
+    out analysis/npt50_glyco_torsions.dat
+
+dihedral psi_502_503 \
+    :503@C1 :502@O2 :502@C2 :502@C1 \
+    out analysis/npt50_glyco_torsions.dat
+
+# ============================================================
+# O6 rotamers that changed previously
+# ============================================================
+
+dihedral omega6_499 \
+    :499@O5 :499@C5 :499@C6 :499@O6 \
+    out analysis/npt50_omega6.dat
+
+dihedral omega6_500 \
+    :500@O5 :500@C5 :500@C6 :500@O6 \
+    out analysis/npt50_omega6.dat
+
+# ============================================================
+# -1 sugar 502 puckering: reactive 1S3
+# ============================================================
+
+pucker puck502 \
+    :502@O5 :502@C1 :502@C2 :502@C3 :502@C4 :502@C5 \
+    cremer amplitude theta range360 \
+    out analysis/npt50_pucker502.dat
+
+# ============================================================
+# RMSF in the current trajectory
+# ============================================================
+
+atomicfluct Protein :1-493&!@H= byres \
+    out analysis/npt50_rmsf_protein.dat
+
+atomicfluct Sugars :494-529&!@H= byres \
+    out analysis/npt50_rmsf_sugars.dat
+
+atomicfluct Relay :715,786@O byres \
+    out analysis/npt50_rmsf_relay.dat
+
+atomicfluct Ca :530 byatom \
+    out analysis/npt50_rmsf_Ca.dat
+
+run

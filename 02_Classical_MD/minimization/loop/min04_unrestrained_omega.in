@@ -1,0 +1,22 @@
+PeOpgD reconstructed loop: unrestrained omega validation
+&cntrl
+  imin=1,
+  ntmin=1,
+
+  maxcyc=10000,
+  ncyc=4000,
+  drms=0.001,
+
+  ntb=0,
+  igb=0,
+  cut=12.0,
+
+  ntr=1,
+  restraint_wt=1000.0,
+  restraintmask='!:105-113',
+
+  ntpr=100,
+  ntwx=0,
+  ntwr=10000,
+  ntxo=2,
+/

@@ -1,0 +1,18 @@
+Fifth minimization: very weak restraints on original system
+&cntrl
+  imin=1,
+  ntmin=1,
+
+  maxcyc=20000,
+  ncyc=2000,
+  drms=0.05,
+
+  ntb=1,
+  cut=10.0,
+
+  ntr=1,
+  restraint_wt=1.0,
+  restraintmask=':1-798',
+
+  ntpr=250,
+/

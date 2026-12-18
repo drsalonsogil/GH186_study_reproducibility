@@ -1,0 +1,195 @@
+--- a/qm_emma/engine.py
++++ b/qm_emma/engine.py
+@@ -160,13 +160,125 @@
+             return 2.0 * self.previous_dm - self.previous_previous_dm, "linear_dm"
+         return self.previous_dm, "previous_dm"
+ 
++    @staticmethod
++    def _clone_scf_array(value):
++        if value is None:
++            return None
++        if isinstance(value, tuple):
++            return tuple(QMEMMAEngine._clone_scf_array(v) for v in value)
++        if isinstance(value, list):
++            return [QMEMMAEngine._clone_scf_array(v) for v in value]
++        if hasattr(value, "copy"):
++            return value.copy()
++        return value
++
++    @staticmethod
++    def _as_float(value):
++        if value is None:
++            return None
++        try:
++            if hasattr(value, "item"):
++                value = value.item()
++            return float(value)
++        except Exception:
++            return None
++
++    @staticmethod
++    def _prefer_candidate(candidate, best):
++        if candidate is None:
++            return best
++        if best is None:
++            return candidate
++
++        # Primary criterion: smallest orbital-gradient norm |g|.
++        # Within 1%, prefer the most stationary energy, then the lower E.
++        cg = candidate["norm_gorb"]
++        bg = best["norm_gorb"]
++        if cg < 0.99 * bg:
++            return candidate
++        if bg < 0.99 * cg:
++            return best
++
++        cde = candidate["delta_e"]
++        bde = best["delta_e"]
++        if cde < bde:
++            return candidate
++        if bde < cde:
++            return best
++
++        return candidate if candidate["energy"] < best["energy"] else best
++
+     def _run_scf(self, mf, dm0=None):
++        best = None
++        previous_callback = getattr(mf, "callback", None)
++
++        def track_best(envs):
++            nonlocal best
++
++            norm_gorb = self._as_float(envs.get("norm_gorb"))
++            energy = self._as_float(envs.get("e_tot"))
++            last_energy = self._as_float(envs.get("last_hf_e"))
++            norm_ddm = self._as_float(envs.get("norm_ddm"))
++
++            if norm_gorb is not None and energy is not None:
++                delta_e = (
++                    abs(energy - last_energy)
++                    if last_energy is not None and np.isfinite(last_energy)
++                    else float("inf")
++                )
++                ddm = norm_ddm if norm_ddm is not None else float("inf")
++
++                if np.isfinite(norm_gorb) and np.isfinite(energy):
++                    cycle = envs.get("cycle", None)
++                    try:
++                        cycle = int(cycle) + 1 if cycle is not None else None
++                    except Exception:
++                        cycle = None
++
++                    candidate = {
++                        "cycle": cycle,
++                        "energy": float(energy),
++                        "delta_e": float(delta_e),
++                        "norm_gorb": float(norm_gorb),
++                        "norm_ddm": float(ddm),
++                    }
++
++                    preferred = self._prefer_candidate(candidate, best)
++                    if preferred is candidate:
++                        candidate["dm"] = self._clone_scf_array(envs.get("dm"))
++                        candidate["mo_energy"] = self._clone_scf_array(envs.get("mo_energy"))
++                        candidate["mo_coeff"] = self._clone_scf_array(envs.get("mo_coeff"))
++                        candidate["mo_occ"] = self._clone_scf_array(envs.get("mo_occ"))
++
++                        if (
++                            candidate["dm"] is not None
++                            and candidate["mo_coeff"] is not None
++                            and candidate["mo_occ"] is not None
++                        ):
++                            best = candidate
++
++            if callable(previous_callback):
++                previous_callback(envs)
++
++        mf.callback = track_best
+         self._sync()
+         t0 = time.perf_counter()
+-        energy = mf.kernel() if dm0 is None else mf.kernel(dm0=dm0)
++        try:
++            energy = mf.kernel() if dm0 is None else mf.kernel(dm0=dm0)
++        finally:
++            mf.callback = previous_callback
+         self._sync()
+         seconds = time.perf_counter() - t0
+-        return energy, bool(mf.converged), self._cycles(mf), float(seconds)
++        return energy, bool(mf.converged), self._cycles(mf), float(seconds), best
++
++    @staticmethod
++    def _restore_best_state(mf, state):
++        mf.e_tot = float(state["energy"])
++        mf.mo_energy = state["mo_energy"]
++        mf.mo_coeff = state["mo_coeff"]
++        mf.mo_occ = state["mo_occ"]
++        # Deliberately leave mf.converged=False: this is a soft acceptance.
++        return state["dm"]
+ 
+     def compute(self, qm_coords, mm_coords, use_previous_density=True):
+         ttotal = time.perf_counter()
+@@ -193,8 +305,10 @@
+         warm_cycles = None
+         cold_s = 0.0
+         cold_cycles = None
++        best_state = None
+ 
+-        energy, converged, cycles, this_s = self._run_scf(mf, dm0=dm0)
++        energy, converged, cycles, this_s, attempt_best = self._run_scf(mf, dm0=dm0)
++        best_state = self._prefer_candidate(attempt_best, best_state)
+         if dm0 is None:
+             cold_s, cold_cycles = this_s, cycles
+         else:
+@@ -208,9 +322,10 @@
+             mf, extra_setup_s = self._build_mf(mol, mm_coords)
+             mol_s += extra_mol_s
+             setup_s += extra_setup_s
+-            energy, converged, cycles, retry_s = self._run_scf(
++            energy, converged, cycles, retry_s, attempt_best = self._run_scf(
+                 mf, dm0=self.previous_dm
+             )
++            best_state = self._prefer_candidate(attempt_best, best_state)
+             warm_s += retry_s
+             warm_cycles = cycles
+             density_guess = "linear_then_previous_dm"
+@@ -223,17 +338,34 @@
+             mf, extra_setup_s = self._build_mf(mol, mm_coords)
+             mol_s += extra_mol_s
+             setup_s += extra_setup_s
+-            energy, converged, cold_cycles, cold_s = self._run_scf(mf, dm0=None)
++            energy, converged, cold_cycles, cold_s, attempt_best = self._run_scf(mf, dm0=None)
++            best_state = self._prefer_candidate(attempt_best, best_state)
+             cycles = cold_cycles
+             density_guess = density_guess + "_then_cold"
+ 
+         if not converged:
+-            raise RuntimeError(
+-                f"SCF did not converge at qm_emma engine step {self.step}; "
+-                f"fallback_used={fallback_used}"
++            if best_state is None:
++                raise RuntimeError(
++                    f"SCF did not converge at qm_emma engine step {self.step} "
++                    "and no finite SCF cycle was available for soft acceptance"
++                )
++
++            dm = self._restore_best_state(mf, best_state)
++            energy = best_state["energy"]
++            cycles = best_state["cycle"]
++            density_guess = density_guess + "_best_cycle_softaccept"
++
++            print(
++                "QM_EMMA_SCF_SOFT_ACCEPT "
++                f"engine_step={self.step} cycle={best_state['cycle']} "
++                f"E={best_state['energy']:.12f} "
++                f"dE={best_state['delta_e']:.3e} "
++                f"|g|={best_state['norm_gorb']:.3e} "
++                f"|ddm|={best_state['norm_ddm']:.3e}",
++                flush=True,
+             )
+-
+-        dm = mf.make_rdm1()
++        else:
++            dm = mf.make_rdm1()
+ 
+         self._sync()
+         t0 = time.perf_counter()

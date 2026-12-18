@@ -1,0 +1,26 @@
+PeOpgD reconstructed loop: enforce trans peptide omega geometry
+&cntrl
+  imin=1,
+  ntmin=1,
+
+  maxcyc=15000,
+  ncyc=7000,
+  drms=0.001,
+
+  ntb=0,
+  igb=0,
+  cut=12.0,
+
+  ntr=1,
+  restraint_wt=1000.0,
+  restraintmask='!:105-113',
+
+  nmropt=1,
+
+  ntpr=100,
+  ntwx=0,
+  ntwr=15000,
+  ntxo=2,
+/
+&wt type='END' /
+DISANG=minimization/loop/min03_omega_trans.RST

@@ -1,0 +1,12 @@
+parm topology/PeOpgD_min04_TIP3P_oct10_v2.prmtop
+
+trajin equilibration/npt07_reactive_hbond_20ns.nc 10000 10000
+trajout qmmm/initial_snapshots/PeOpgD_20ns.pdb pdb onlyframes 1
+
+run
+clear trajin
+
+trajin equilibration/npt08_reactive_hbond_30ns.nc 12500 12500
+trajout qmmm/initial_snapshots/PeOpgD_45ns.pdb pdb onlyframes 1
+
+run

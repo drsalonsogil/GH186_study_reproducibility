@@ -1,0 +1,334 @@
+-I: Adding /software/amber24/amber24/dat/leap/prep to search path.
+-I: Adding /software/amber24/amber24/dat/leap/lib to search path.
+-I: Adding /software/amber24/amber24/dat/leap/parm to search path.
+-I: Adding /software/amber24/amber24/dat/leap/cmd to search path.
+-f: Source /home/santi/protonation_pipeline_v0.1/work/GH92_stage3_tleap.in.
+
+Welcome to LEaP!
+(no leaprc in search path)
+Sourcing: /home/santi/protonation_pipeline_v0.1/work/GH92_stage3_tleap.in
+----- Source: /software/amber24/amber24/dat/leap/cmd/leaprc.protein.ff19SB
+----- Source of /software/amber24/amber24/dat/leap/cmd/leaprc.protein.ff19SB done
+Log file: ./leap.log
+Loading parameters: /software/amber24/amber24/dat/leap/parm/parm19.dat
+Reading title:
+PARM99 + frcmod.ff99SB + frcmod.parmbsc0 + OL3 for RNA + ff19SB
+Loading parameters: /software/amber24/amber24/dat/leap/parm/frcmod.ff19SB
+Reading force field modification type file (frcmod)
+Reading title:
+ff19SB AA-specific backbone CMAPs for protein 07/25/2019
+Loading library: /software/amber24/amber24/dat/leap/lib/amino19.lib
+Loading library: /software/amber24/amber24/dat/leap/lib/aminoct12.lib
+Loading library: /software/amber24/amber24/dat/leap/lib/aminont12.lib
+----- Source: /software/amber24/amber24/dat/leap/cmd/leaprc.GLYCAM_06j-1
+----- Source of /software/amber24/amber24/dat/leap/cmd/leaprc.GLYCAM_06j-1 done
+Loading parameters: /software/amber24/amber24/dat/leap/parm/GLYCAM_06j.dat
+Reading title:
+GLYCAM_06_H PARAMETERS (FOR AMBER 11.0, RESP 0.010), COPYRIGHT CCRC 2011
+Loading Prep file: /software/amber24/amber24/dat/leap/prep/GLYCAM_06j-1.prep
+Loading library: /software/amber24/amber24/dat/leap/lib/GLYCAM_amino_06j_12SB.lib
+Loading library: /software/amber24/amber24/dat/leap/lib/GLYCAM_aminoct_06j_12SB.lib
+Loading library: /software/amber24/amber24/dat/leap/lib/GLYCAM_aminont_06j_12SB.lib
+Substituting map 0HYP -> NHYP  for  0HYP -> NHYP
+Substituting map 1HYP -> CHYP  for  1HYP -> CHYP
+Loading library: /software/amber24/amber24/dat/leap/lib/solvents.lib
+Loading library: /software/amber24/amber24/dat/leap/lib/atomic_ions.lib
+Loading parameters: /software/amber24/amber24/dat/leap/parm/frcmod.ionsjc_tip3p
+Reading force field modification type file (frcmod)
+Reading title:
+Monovalent ion parameters for Ewald and TIP3P water from Joung & Cheatham JPCB (2008)
+----- Source: /software/amber24/amber24/dat/leap/cmd/leaprc.water.tip3p
+----- Source of /software/amber24/amber24/dat/leap/cmd/leaprc.water.tip3p done
+Loading library: /software/amber24/amber24/dat/leap/lib/atomic_ions.lib
+Loading library: /software/amber24/amber24/dat/leap/lib/solvents.lib
+Loading parameters: /software/amber24/amber24/dat/leap/parm/frcmod.tip3p
+Reading force field modification type file (frcmod)
+Reading title:
+This is the additional/replacement parameter set for TIP3P water
+Loading parameters: /software/amber24/amber24/dat/leap/parm/frcmod.ions1lm_126_tip3p
+Reading force field modification type file (frcmod)
+Reading title:
+Li/Merz ion parameters of monovalent ions for TIP3P water model (12-6 normal usage set)
+Loading parameters: /software/amber24/amber24/dat/leap/parm/frcmod.ionsjc_tip3p
+Reading force field modification type file (frcmod)
+Reading title:
+Monovalent ion parameters for Ewald and TIP3P water from Joung & Cheatham JPCB (2008)
+Loading parameters: /software/amber24/amber24/dat/leap/parm/frcmod.ions234lm_126_tip3p
+Reading force field modification type file (frcmod)
+Reading title:
+Li/Merz ion parameters of divalent to tetravalent ions for TIP3P water model (12-6 normal usage set)
+Loading PDB file: /home/santi/protonation_pipeline_v0.1/work/GH92_stage3_tleap_input.pdb
+  total atoms in file: 4579
+  Leap added 4684 missing atoms according to residue templates:
+       4684 H / lone pairs
+Checking 'mol'....
+
+/software/amber24/amber24/bin/teLeap: Warning!
+There is a bond of 12.255 angstroms between C and N atoms:
+-------  .R<ALA 151>.A<C 9> and .R<LEU 152>.A<N 1>
+
+/software/amber24/amber24/bin/teLeap: Warning!
+The unperturbed charge of the unit (-12.000000) is not zero.
+
+/software/amber24/amber24/bin/teLeap: Warning!
+Close contact of 1.176 angstroms between nonbonded atoms H and H2
+-------  .R<TYR 64>.A<H 2> and .R<WAT 724>.A<H2 3>
+
+/software/amber24/amber24/bin/teLeap: Warning!
+Close contact of 1.017 angstroms between nonbonded atoms H and H1
+-------  .R<VAL 65>.A<H 2> and .R<WAT 619>.A<H1 2>
+
+/software/amber24/amber24/bin/teLeap: Warning!
+Close contact of 0.807 angstroms between nonbonded atoms H and H1
+-------  .R<LYS 68>.A<H 2> and .R<WAT 648>.A<H1 2>
+
+/software/amber24/amber24/bin/teLeap: Warning!
+Close contact of 1.286 angstroms between nonbonded atoms H and H2
+-------  .R<TYR 80>.A<H 2> and .R<WAT 782>.A<H2 3>
+
+/software/amber24/amber24/bin/teLeap: Warning!
+Close contact of 1.258 angstroms between nonbonded atoms HE21 and H4O
+-------  .R<GLN 81>.A<HE21 14> and .R<2GB 558>.A<H4O 14>
+
+/software/amber24/amber24/bin/teLeap: Warning!
+Close contact of 1.396 angstroms between nonbonded atoms HH22 and H2
+-------  .R<ARG 87>.A<HH22 22> and .R<WAT 701>.A<H2 3>
+
+/software/amber24/amber24/bin/teLeap: Warning!
+Close contact of 1.374 angstroms between nonbonded atoms H and H2
+-------  .R<GLU 98>.A<H 2> and .R<WAT 696>.A<H2 3>
+
+/software/amber24/amber24/bin/teLeap: Warning!
+Close contact of 1.327 angstroms between nonbonded atoms HE22 and H1
+-------  .R<GLN 104>.A<HE22 15> and .R<WAT 572>.A<H1 2>
+
+/software/amber24/amber24/bin/teLeap: Warning!
+Close contact of 1.443 angstroms between nonbonded atoms H and H1
+-------  .R<ASP 141>.A<H 2> and .R<WAT 778>.A<H1 2>
+
+/software/amber24/amber24/bin/teLeap: Warning!
+Close contact of 1.451 angstroms between nonbonded atoms H and H2
+-------  .R<THR 142>.A<H 2> and .R<WAT 603>.A<H2 3>
+
+/software/amber24/amber24/bin/teLeap: Warning!
+Close contact of 1.467 angstroms between nonbonded atoms HD21 and H2
+-------  .R<ASN 164>.A<HD21 11> and .R<WAT 679>.A<H2 3>
+
+/software/amber24/amber24/bin/teLeap: Warning!
+Close contact of 1.191 angstroms between nonbonded atoms HZ2 and H1
+-------  .R<LYS 169>.A<HZ2 19> and .R<WAT 699>.A<H1 2>
+
+/software/amber24/amber24/bin/teLeap: Warning!
+Close contact of 1.432 angstroms between nonbonded atoms HB3 and H2
+-------  .R<ASP 170>.A<HB3 7> and .R<WAT 681>.A<H2 3>
+
+/software/amber24/amber24/bin/teLeap: Warning!
+Close contact of 1.441 angstroms between nonbonded atoms H and H2
+-------  .R<SER 179>.A<H 2> and .R<WAT 618>.A<H2 3>
+
+/software/amber24/amber24/bin/teLeap: Warning!
+Close contact of 1.217 angstroms between nonbonded atoms H and H2
+-------  .R<VAL 183>.A<H 2> and .R<WAT 712>.A<H2 3>
+
+/software/amber24/amber24/bin/teLeap: Warning!
+Close contact of 1.275 angstroms between nonbonded atoms HH22 and H6O
+-------  .R<ARG 195>.A<HH22 22> and .R<2GB 537>.A<H6O 10>
+
+/software/amber24/amber24/bin/teLeap: Warning!
+Close contact of 1.099 angstroms between nonbonded atoms HE and HG1
+-------  .R<ARG 195>.A<HE 15> and .R<THR 275>.A<HG1 12>
+
+/software/amber24/amber24/bin/teLeap: Warning!
+Close contact of 1.364 angstroms between nonbonded atoms HZ1 and H2
+-------  .R<LYS 213>.A<HZ1 18> and .R<WAT 650>.A<H2 3>
+
+/software/amber24/amber24/bin/teLeap: Warning!
+Close contact of 1.020 angstroms between nonbonded atoms H and H1
+-------  .R<THR 225>.A<H 2> and .R<WAT 658>.A<H1 2>
+
+/software/amber24/amber24/bin/teLeap: Warning!
+Close contact of 1.350 angstroms between nonbonded atoms H and H1
+-------  .R<THR 228>.A<H 2> and .R<WAT 645>.A<H1 2>
+
+/software/amber24/amber24/bin/teLeap: Warning!
+Close contact of 1.344 angstroms between nonbonded atoms HG1 and H2
+-------  .R<THR 250>.A<HG1 12> and .R<WAT 689>.A<H2 3>
+
+/software/amber24/amber24/bin/teLeap: Warning!
+Close contact of 0.801 angstroms between nonbonded atoms HE22 and H2
+-------  .R<GLN 259>.A<HE22 15> and .R<WAT 643>.A<H2 3>
+
+/software/amber24/amber24/bin/teLeap: Warning!
+Close contact of 0.908 angstroms between nonbonded atoms HD1 and H2
+-------  .R<HID 280>.A<HD1 10> and .R<WAT 647>.A<H2 3>
+
+/software/amber24/amber24/bin/teLeap: Warning!
+Close contact of 1.460 angstroms between nonbonded atoms H and H2
+-------  .R<PHE 287>.A<H 2> and .R<WAT 764>.A<H2 3>
+
+/software/amber24/amber24/bin/teLeap: Warning!
+Close contact of 1.139 angstroms between nonbonded atoms H and H1
+-------  .R<PHE 288>.A<H 2> and .R<WAT 596>.A<H1 2>
+
+/software/amber24/amber24/bin/teLeap: Warning!
+Close contact of 0.982 angstroms between nonbonded atoms HD1 and HE21
+-------  .R<HID 296>.A<HD1 10> and .R<GLN 338>.A<HE21 14>
+
+/software/amber24/amber24/bin/teLeap: Warning!
+Close contact of 1.246 angstroms between nonbonded atoms HE21 and H1
+-------  .R<GLN 304>.A<HE21 14> and .R<WAT 789>.A<H1 2>
+
+/software/amber24/amber24/bin/teLeap: Warning!
+Close contact of 1.205 angstroms between nonbonded atoms HG and H2
+-------  .R<SER 305>.A<HG 9> and .R<WAT 683>.A<H2 3>
+
+/software/amber24/amber24/bin/teLeap: Warning!
+Close contact of 1.100 angstroms between nonbonded atoms HH22 and H6O
+-------  .R<ARG 356>.A<HH22 22> and .R<2GB 543>.A<H6O 10>
+
+/software/amber24/amber24/bin/teLeap: Warning!
+Close contact of 1.492 angstroms between nonbonded atoms HH12 and H4O
+-------  .R<ARG 356>.A<HH12 19> and .R<2GB 541>.A<H4O 14>
+
+/software/amber24/amber24/bin/teLeap: Warning!
+Close contact of 0.942 angstroms between nonbonded atoms HD21 and H6O
+-------  .R<ASN 384>.A<HD21 11> and .R<2GB 534>.A<H6O 10>
+
+/software/amber24/amber24/bin/teLeap: Warning!
+Close contact of 1.078 angstroms between nonbonded atoms H and H1
+-------  .R<LYS 395>.A<H 2> and .R<WAT 756>.A<H1 2>
+
+/software/amber24/amber24/bin/teLeap: Warning!
+Close contact of 1.201 angstroms between nonbonded atoms H and H2
+-------  .R<LYS 404>.A<H 2> and .R<WAT 610>.A<H2 3>
+
+/software/amber24/amber24/bin/teLeap: Warning!
+Close contact of 1.369 angstroms between nonbonded atoms H and H2
+-------  .R<SER 406>.A<H 2> and .R<WAT 612>.A<H2 3>
+
+/software/amber24/amber24/bin/teLeap: Warning!
+Close contact of 1.466 angstroms between nonbonded atoms H and H2
+-------  .R<ASN 413>.A<H 2> and .R<WAT 678>.A<H2 3>
+
+/software/amber24/amber24/bin/teLeap: Warning!
+Close contact of 1.364 angstroms between nonbonded atoms H and H1
+-------  .R<ASN 413>.A<H 2> and .R<WAT 678>.A<H1 2>
+
+/software/amber24/amber24/bin/teLeap: Warning!
+Close contact of 1.309 angstroms between nonbonded atoms HG2 and H2
+-------  .R<ARG 426>.A<HG2 9> and .R<WAT 602>.A<H2 3>
+
+/software/amber24/amber24/bin/teLeap: Warning!
+Close contact of 1.252 angstroms between nonbonded atoms HG1 and HE1
+-------  .R<THR 427>.A<HG1 12> and .R<TRP 522>.A<HE1 12>
+
+/software/amber24/amber24/bin/teLeap: Warning!
+Close contact of 1.332 angstroms between nonbonded atoms HH11 and H1
+-------  .R<ARG 428>.A<HH11 18> and .R<WAT 796>.A<H1 2>
+
+/software/amber24/amber24/bin/teLeap: Warning!
+Close contact of 1.064 angstroms between nonbonded atoms HD1 and HH22
+-------  .R<HID 445>.A<HD1 10> and .R<ARG 478>.A<HH22 22>
+
+/software/amber24/amber24/bin/teLeap: Warning!
+Close contact of 1.180 angstroms between nonbonded atoms HE21 and H2
+-------  .R<GLN 447>.A<HE21 14> and .R<WAT 731>.A<H2 3>
+
+/software/amber24/amber24/bin/teLeap: Warning!
+Close contact of 1.406 angstroms between nonbonded atoms HD21 and HZ1
+-------  .R<ASN 467>.A<HD21 11> and .R<LYS 512>.A<HZ1 18>
+
+/software/amber24/amber24/bin/teLeap: Warning!
+Close contact of 1.428 angstroms between nonbonded atoms H and H2
+-------  .R<ILE 470>.A<H 2> and .R<WAT 801>.A<H2 3>
+
+/software/amber24/amber24/bin/teLeap: Warning!
+Close contact of 1.177 angstroms between nonbonded atoms H and H2
+-------  .R<LEU 472>.A<H 2> and .R<WAT 755>.A<H2 3>
+
+/software/amber24/amber24/bin/teLeap: Warning!
+Close contact of 1.144 angstroms between nonbonded atoms H and H2
+-------  .R<ASP 479>.A<H 2> and .R<WAT 792>.A<H2 3>
+
+/software/amber24/amber24/bin/teLeap: Warning!
+Close contact of 1.199 angstroms between nonbonded atoms H and H2
+-------  .R<VAL 480>.A<H 2> and .R<WAT 767>.A<H2 3>
+
+/software/amber24/amber24/bin/teLeap: Warning!
+Close contact of 1.240 angstroms between nonbonded atoms H and H2
+-------  .R<VAL 482>.A<H 2> and .R<WAT 802>.A<H2 3>
+
+/software/amber24/amber24/bin/teLeap: Warning!
+Close contact of 1.050 angstroms between nonbonded atoms H and H2
+-------  .R<LYS 484>.A<H 2> and .R<WAT 713>.A<H2 3>
+
+/software/amber24/amber24/bin/teLeap: Warning!
+Close contact of 1.463 angstroms between nonbonded atoms HE22 and H2
+-------  .R<GLN 500>.A<HE22 15> and .R<WAT 641>.A<H2 3>
+
+/software/amber24/amber24/bin/teLeap: Warning!
+Close contact of 1.276 angstroms between nonbonded atoms HE1 and H2
+-------  .R<TRP 526>.A<HE1 12> and .R<WAT 627>.A<H2 3>
+
+/software/amber24/amber24/bin/teLeap: Warning!
+Close contact of 1.002 angstroms between nonbonded atoms H4O and H1
+-------  .R<2GB 543>.A<H4O 14> and .R<WAT 744>.A<H1 2>
+
+/software/amber24/amber24/bin/teLeap: Warning!
+Close contact of 1.294 angstroms between nonbonded atoms H3O and H2O
+-------  .R<2GB 560>.A<H3O 18> and .R<0GB 561>.A<H2O 22>
+
+/software/amber24/amber24/bin/teLeap: Warning!
+Close contact of 1.167 angstroms between nonbonded atoms H2 and H1
+-------  .R<WAT 597>.A<H2 3> and .R<WAT 674>.A<H1 2>
+
+/software/amber24/amber24/bin/teLeap: Warning!
+Close contact of 1.471 angstroms between nonbonded atoms H2 and H1
+-------  .R<WAT 661>.A<H2 3> and .R<WAT 721>.A<H1 2>
+
+/software/amber24/amber24/bin/teLeap: Warning!
+Close contact of 1.479 angstroms between nonbonded atoms H2 and H1
+-------  .R<WAT 677>.A<H2 3> and .R<WAT 807>.A<H1 2>
+
+/software/amber24/amber24/bin/teLeap: Warning!
+Close contact of 1.451 angstroms between nonbonded atoms H1 and H2
+-------  .R<WAT 698>.A<H1 2> and .R<WAT 760>.A<H2 3>
+
+/software/amber24/amber24/bin/teLeap: Warning!
+Close contact of 1.443 angstroms between nonbonded atoms H1 and H2
+-------  .R<WAT 732>.A<H1 2> and .R<WAT 814>.A<H2 3>
+
+/software/amber24/amber24/bin/teLeap: Warning!
+Close contact of 1.143 angstroms between nonbonded atoms H2 and H1
+-------  .R<WAT 740>.A<H2 3> and .R<WAT 828>.A<H1 2>
+
+/software/amber24/amber24/bin/teLeap: Warning!
+Close contact of 1.422 angstroms between nonbonded atoms H2 and H1
+-------  .R<WAT 744>.A<H2 3> and .R<WAT 833>.A<H1 2>
+
+/software/amber24/amber24/bin/teLeap: Warning!
+Close contact of 1.437 angstroms between nonbonded atoms H2 and H1
+-------  .R<WAT 749>.A<H2 3> and .R<WAT 788>.A<H1 2>
+
+/software/amber24/amber24/bin/teLeap: Warning!
+Close contact of 1.301 angstroms between nonbonded atoms H2 and H1
+-------  .R<WAT 776>.A<H2 3> and .R<WAT 806>.A<H1 2>
+
+/software/amber24/amber24/bin/teLeap: Warning!
+Close contact of 1.424 angstroms between nonbonded atoms H2 and H1
+-------  .R<WAT 833>.A<H2 3> and .R<WAT 834>.A<H1 2>
+Checking parameters for unit 'mol'.
+Checking for bond parameters.
+Checking for angle parameters.
+check:  Warnings: 64
+Unit is OK.
+Writing pdb file: /home/santi/protonation_pipeline_v0.1/work/GH92_stage3_tleap_built.pdb
+
+/software/amber24/amber24/bin/teLeap: Warning!
+ Converting N-terminal residue name to PDB format: NSER -> SER
+
+/software/amber24/amber24/bin/teLeap: Warning!
+ Converting C-terminal residue name to PDB format: CLYS -> LYS
+	Quit
+
+Exiting LEaP: Errors = 0; Warnings = 66; Notes = 0.

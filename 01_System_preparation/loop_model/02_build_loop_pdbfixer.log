@@ -1,0 +1,74 @@
+============================================================================
+PDBFIXER PeOpgD LOOP BUILDER
+============================================================================
+
+Input : loop_model/PeOpgD_modeller_template.pdb
+Chain : 'A'
+Resolved residues before insertion : 486
+
+Left endpoint  : index 104 -> ALA 151
+Right endpoint : index 105 -> LEU 159
+
+Original heavy atoms recorded : 3934
+
+Manual missing-residue definition:
+  chain index 0, insert before resolved residue index 105
+  residues: 152-158 = LYS-GLY-VAL-GLU-GLY-THR-GLN
+
+PDBFixer diagnostic before suppression:
+  missing heavy atoms in existing residues : 0
+  terminal atoms proposed                  : 0
+
+Building residues 152-158...
+Loop construction completed.
+
+Residues after insertion : 493
+
+Inserted loop:
+  152  LYS   9 heavy atoms  N CA CB CG CD CE NZ C O
+  153  GLY   4 heavy atoms  N CA C O
+  154  VAL   7 heavy atoms  N CA CB CG1 CG2 C O
+  155  GLU   9 heavy atoms  N CA CB CG CD OE1 OE2 C O
+  156  GLY   4 heavy atoms  N CA C O
+  157  THR   7 heavy atoms  N CA CB CG2 OG1 C O
+  158  GLN   9 heavy atoms  N CA CB CG CD OE1 NE2 C O
+
+Original-coordinate preservation:
+  maximum displacement = 0.00000000 Å
+
+Peptide C-N distances:
+----------------------------------------
+  ALA151 C -- LYS152 N :   1.342 Å
+  LYS152 C -- GLY153 N :   1.364 Å
+  GLY153 C -- VAL154 N :   1.393 Å
+  VAL154 C -- GLU155 N :   1.333 Å
+  GLU155 C -- GLY156 N :   1.348 Å
+  GLY156 C -- THR157 N :   1.352 Å
+  THR157 C -- GLN158 N :   1.416 Å
+  GLN158 C -- LEU159 N :   1.290 Å
+
+New-loop / resolved-protein heavy-atom contacts < 1.80 Å:
+------------------------------------------------------------------------
+   1.160 Å   LYS152:N     --  ALA151:CA  
+   1.223 Å   LYS152:CD    --  ALA151:O   
+   1.382 Å   LYS152:CA    --  ALA151:O   
+   1.458 Å   GLN158:CA    --  LEU159:N   
+   1.516 Å   LYS152:N     --  ALA151:O   
+   1.664 Å   LYS152:CD    --  ALA151:C   
+   1.671 Å   LYS152:CG    --  ALA151:O   
+
+============================================================================
+RESULT
+============================================================================
+Output : loop_model/PeOpgD_pdbfixer_loop_raw.pdb
+Protein residues : 493
+Inserted residues: 152-158 = KGVEGTQ
+Max displacement of original atoms: 0.00000000 Å
+Hard contacts (<1.80 Å): 7
+
+IMPORTANT:
+  This is ONLY a raw loop proposal.
+  The canonical Stage-5 PDB has NOT been modified.
+  Do NOT use this file for production MD yet.
+
+OK

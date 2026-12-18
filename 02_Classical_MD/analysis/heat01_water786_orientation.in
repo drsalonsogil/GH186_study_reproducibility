@@ -1,0 +1,31 @@
+parm topology/PeOpgD_min04_TIP3P_oct10_v2.prmtop
+trajin equilibration/heat01_10to300.nc
+
+# O-O separation
+distance OO_786_715 :786@O :715@O \
+  out analysis/heat01_786_715_OO.dat
+
+# WAT786 donating through H1
+distance H1A :786@H1 :715@O \
+  out analysis/heat01_786_H1_715O.dat
+angle H1ang :786@O :786@H1 :715@O \
+  out analysis/heat01_786_H1_715O_ang.dat
+
+# WAT786 donating through H2
+distance H2A :786@H2 :715@O \
+  out analysis/heat01_786_H2_715O.dat
+angle H2ang :786@O :786@H2 :715@O \
+  out analysis/heat01_786_H2_715O_ang.dat
+
+# Also test reverse orientation: WAT715 donating toward WAT786
+distance revH1 :715@H1 :786@O \
+  out analysis/heat01_715_H1_786O.dat
+angle revH1ang :715@O :715@H1 :786@O \
+  out analysis/heat01_715_H1_786O_ang.dat
+
+distance revH2 :715@H2 :786@O \
+  out analysis/heat01_715_H2_786O.dat
+angle revH2ang :715@O :715@H2 :786@O \
+  out analysis/heat01_715_H2_786O_ang.dat
+
+run

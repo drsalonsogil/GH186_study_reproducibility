@@ -1,0 +1,72 @@
+parm topology/PeOpgD_min04_TIP3P_oct10_v2.prmtop
+reference equilibration/npt04_300K_relay_distang.rst7 [START]
+trajin equilibration/npt07_reactive_hbond_20ns.nc
+pucker P495 :495@O5 :495@C1 :495@C2 :495@C3 :495@C4 :495@C5 cremer amplitude theta range360 out analysis/npt07_all_puckers.dat
+rms Ring495_self ref [START] :495@O5,C1,C2,C3,C4,C5 nomod out analysis/npt07_ring_rmsd.dat
+pucker P496 :496@O5 :496@C1 :496@C2 :496@C3 :496@C4 :496@C5 cremer amplitude theta range360 out analysis/npt07_all_puckers.dat
+rms Ring496_self ref [START] :496@O5,C1,C2,C3,C4,C5 nomod out analysis/npt07_ring_rmsd.dat
+pucker P497 :497@O5 :497@C1 :497@C2 :497@C3 :497@C4 :497@C5 cremer amplitude theta range360 out analysis/npt07_all_puckers.dat
+rms Ring497_self ref [START] :497@O5,C1,C2,C3,C4,C5 nomod out analysis/npt07_ring_rmsd.dat
+pucker P498 :498@O5 :498@C1 :498@C2 :498@C3 :498@C4 :498@C5 cremer amplitude theta range360 out analysis/npt07_all_puckers.dat
+rms Ring498_self ref [START] :498@O5,C1,C2,C3,C4,C5 nomod out analysis/npt07_ring_rmsd.dat
+pucker P499 :499@O5 :499@C1 :499@C2 :499@C3 :499@C4 :499@C5 cremer amplitude theta range360 out analysis/npt07_all_puckers.dat
+rms Ring499_self ref [START] :499@O5,C1,C2,C3,C4,C5 nomod out analysis/npt07_ring_rmsd.dat
+pucker P500 :500@O5 :500@C1 :500@C2 :500@C3 :500@C4 :500@C5 cremer amplitude theta range360 out analysis/npt07_all_puckers.dat
+rms Ring500_self ref [START] :500@O5,C1,C2,C3,C4,C5 nomod out analysis/npt07_ring_rmsd.dat
+pucker P501 :501@O5 :501@C1 :501@C2 :501@C3 :501@C4 :501@C5 cremer amplitude theta range360 out analysis/npt07_all_puckers.dat
+rms Ring501_self ref [START] :501@O5,C1,C2,C3,C4,C5 nomod out analysis/npt07_ring_rmsd.dat
+pucker P502 :502@O5 :502@C1 :502@C2 :502@C3 :502@C4 :502@C5 cremer amplitude theta range360 out analysis/npt07_all_puckers.dat
+rms Ring502_self ref [START] :502@O5,C1,C2,C3,C4,C5 nomod out analysis/npt07_ring_rmsd.dat
+pucker P503 :503@O5 :503@C1 :503@C2 :503@C3 :503@C4 :503@C5 cremer amplitude theta range360 out analysis/npt07_all_puckers.dat
+rms Ring503_self ref [START] :503@O5,C1,C2,C3,C4,C5 nomod out analysis/npt07_ring_rmsd.dat
+pucker P504 :504@O5 :504@C1 :504@C2 :504@C3 :504@C4 :504@C5 cremer amplitude theta range360 out analysis/npt07_all_puckers.dat
+rms Ring504_self ref [START] :504@O5,C1,C2,C3,C4,C5 nomod out analysis/npt07_ring_rmsd.dat
+pucker P505 :505@O5 :505@C1 :505@C2 :505@C3 :505@C4 :505@C5 cremer amplitude theta range360 out analysis/npt07_all_puckers.dat
+rms Ring505_self ref [START] :505@O5,C1,C2,C3,C4,C5 nomod out analysis/npt07_ring_rmsd.dat
+pucker P506 :506@O5 :506@C1 :506@C2 :506@C3 :506@C4 :506@C5 cremer amplitude theta range360 out analysis/npt07_all_puckers.dat
+rms Ring506_self ref [START] :506@O5,C1,C2,C3,C4,C5 nomod out analysis/npt07_ring_rmsd.dat
+pucker P507 :507@O5 :507@C1 :507@C2 :507@C3 :507@C4 :507@C5 cremer amplitude theta range360 out analysis/npt07_all_puckers.dat
+rms Ring507_self ref [START] :507@O5,C1,C2,C3,C4,C5 nomod out analysis/npt07_ring_rmsd.dat
+pucker P508 :508@O5 :508@C1 :508@C2 :508@C3 :508@C4 :508@C5 cremer amplitude theta range360 out analysis/npt07_all_puckers.dat
+rms Ring508_self ref [START] :508@O5,C1,C2,C3,C4,C5 nomod out analysis/npt07_ring_rmsd.dat
+pucker P509 :509@O5 :509@C1 :509@C2 :509@C3 :509@C4 :509@C5 cremer amplitude theta range360 out analysis/npt07_all_puckers.dat
+rms Ring509_self ref [START] :509@O5,C1,C2,C3,C4,C5 nomod out analysis/npt07_ring_rmsd.dat
+pucker P510 :510@O5 :510@C1 :510@C2 :510@C3 :510@C4 :510@C5 cremer amplitude theta range360 out analysis/npt07_all_puckers.dat
+rms Ring510_self ref [START] :510@O5,C1,C2,C3,C4,C5 nomod out analysis/npt07_ring_rmsd.dat
+pucker P511 :511@O5 :511@C1 :511@C2 :511@C3 :511@C4 :511@C5 cremer amplitude theta range360 out analysis/npt07_all_puckers.dat
+rms Ring511_self ref [START] :511@O5,C1,C2,C3,C4,C5 nomod out analysis/npt07_ring_rmsd.dat
+pucker P512 :512@O5 :512@C1 :512@C2 :512@C3 :512@C4 :512@C5 cremer amplitude theta range360 out analysis/npt07_all_puckers.dat
+rms Ring512_self ref [START] :512@O5,C1,C2,C3,C4,C5 nomod out analysis/npt07_ring_rmsd.dat
+pucker P513 :513@O5 :513@C1 :513@C2 :513@C3 :513@C4 :513@C5 cremer amplitude theta range360 out analysis/npt07_all_puckers.dat
+rms Ring513_self ref [START] :513@O5,C1,C2,C3,C4,C5 nomod out analysis/npt07_ring_rmsd.dat
+pucker P514 :514@O5 :514@C1 :514@C2 :514@C3 :514@C4 :514@C5 cremer amplitude theta range360 out analysis/npt07_all_puckers.dat
+rms Ring514_self ref [START] :514@O5,C1,C2,C3,C4,C5 nomod out analysis/npt07_ring_rmsd.dat
+pucker P515 :515@O5 :515@C1 :515@C2 :515@C3 :515@C4 :515@C5 cremer amplitude theta range360 out analysis/npt07_all_puckers.dat
+rms Ring515_self ref [START] :515@O5,C1,C2,C3,C4,C5 nomod out analysis/npt07_ring_rmsd.dat
+pucker P516 :516@O5 :516@C1 :516@C2 :516@C3 :516@C4 :516@C5 cremer amplitude theta range360 out analysis/npt07_all_puckers.dat
+rms Ring516_self ref [START] :516@O5,C1,C2,C3,C4,C5 nomod out analysis/npt07_ring_rmsd.dat
+pucker P517 :517@O5 :517@C1 :517@C2 :517@C3 :517@C4 :517@C5 cremer amplitude theta range360 out analysis/npt07_all_puckers.dat
+rms Ring517_self ref [START] :517@O5,C1,C2,C3,C4,C5 nomod out analysis/npt07_ring_rmsd.dat
+pucker P518 :518@O5 :518@C1 :518@C2 :518@C3 :518@C4 :518@C5 cremer amplitude theta range360 out analysis/npt07_all_puckers.dat
+rms Ring518_self ref [START] :518@O5,C1,C2,C3,C4,C5 nomod out analysis/npt07_ring_rmsd.dat
+pucker P519 :519@O5 :519@C1 :519@C2 :519@C3 :519@C4 :519@C5 cremer amplitude theta range360 out analysis/npt07_all_puckers.dat
+rms Ring519_self ref [START] :519@O5,C1,C2,C3,C4,C5 nomod out analysis/npt07_ring_rmsd.dat
+pucker P520 :520@O5 :520@C1 :520@C2 :520@C3 :520@C4 :520@C5 cremer amplitude theta range360 out analysis/npt07_all_puckers.dat
+rms Ring520_self ref [START] :520@O5,C1,C2,C3,C4,C5 nomod out analysis/npt07_ring_rmsd.dat
+pucker P521 :521@O5 :521@C1 :521@C2 :521@C3 :521@C4 :521@C5 cremer amplitude theta range360 out analysis/npt07_all_puckers.dat
+rms Ring521_self ref [START] :521@O5,C1,C2,C3,C4,C5 nomod out analysis/npt07_ring_rmsd.dat
+pucker P522 :522@O5 :522@C1 :522@C2 :522@C3 :522@C4 :522@C5 cremer amplitude theta range360 out analysis/npt07_all_puckers.dat
+rms Ring522_self ref [START] :522@O5,C1,C2,C3,C4,C5 nomod out analysis/npt07_ring_rmsd.dat
+pucker P524 :524@O5 :524@C1 :524@C2 :524@C3 :524@C4 :524@C5 cremer amplitude theta range360 out analysis/npt07_all_puckers.dat
+rms Ring524_self ref [START] :524@O5,C1,C2,C3,C4,C5 nomod out analysis/npt07_ring_rmsd.dat
+pucker P525 :525@O5 :525@C1 :525@C2 :525@C3 :525@C4 :525@C5 cremer amplitude theta range360 out analysis/npt07_all_puckers.dat
+rms Ring525_self ref [START] :525@O5,C1,C2,C3,C4,C5 nomod out analysis/npt07_ring_rmsd.dat
+pucker P526 :526@O5 :526@C1 :526@C2 :526@C3 :526@C4 :526@C5 cremer amplitude theta range360 out analysis/npt07_all_puckers.dat
+rms Ring526_self ref [START] :526@O5,C1,C2,C3,C4,C5 nomod out analysis/npt07_ring_rmsd.dat
+pucker P527 :527@O5 :527@C1 :527@C2 :527@C3 :527@C4 :527@C5 cremer amplitude theta range360 out analysis/npt07_all_puckers.dat
+rms Ring527_self ref [START] :527@O5,C1,C2,C3,C4,C5 nomod out analysis/npt07_ring_rmsd.dat
+pucker P528 :528@O5 :528@C1 :528@C2 :528@C3 :528@C4 :528@C5 cremer amplitude theta range360 out analysis/npt07_all_puckers.dat
+rms Ring528_self ref [START] :528@O5,C1,C2,C3,C4,C5 nomod out analysis/npt07_ring_rmsd.dat
+pucker P529 :529@O5 :529@C1 :529@C2 :529@C3 :529@C4 :529@C5 cremer amplitude theta range360 out analysis/npt07_all_puckers.dat
+rms Ring529_self ref [START] :529@O5,C1,C2,C3,C4,C5 nomod out analysis/npt07_ring_rmsd.dat
+run

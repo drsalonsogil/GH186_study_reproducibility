@@ -1,0 +1,77 @@
+parm topology/PeOpgD_min04_TIP3P_oct10_v2.prmtop
+trajin equilibration/npt05_300K_relay_distang_1ns.nc
+
+autoimage anchor :1-493
+nativecontacts name MD494 :494&!@H= :1-493&!@H= distance 4.0 mindist out analysis/interface/MD494.dat
+surf SASA494 :494 solutemask :1-530 out analysis/interface/SASA494.dat
+nativecontacts name MD495 :495&!@H= :1-493&!@H= distance 4.0 mindist out analysis/interface/MD495.dat
+surf SASA495 :495 solutemask :1-530 out analysis/interface/SASA495.dat
+nativecontacts name MD496 :496&!@H= :1-493&!@H= distance 4.0 mindist out analysis/interface/MD496.dat
+surf SASA496 :496 solutemask :1-530 out analysis/interface/SASA496.dat
+nativecontacts name MD497 :497&!@H= :1-493&!@H= distance 4.0 mindist out analysis/interface/MD497.dat
+surf SASA497 :497 solutemask :1-530 out analysis/interface/SASA497.dat
+nativecontacts name MD498 :498&!@H= :1-493&!@H= distance 4.0 mindist out analysis/interface/MD498.dat
+surf SASA498 :498 solutemask :1-530 out analysis/interface/SASA498.dat
+nativecontacts name MD499 :499&!@H= :1-493&!@H= distance 4.0 mindist out analysis/interface/MD499.dat
+surf SASA499 :499 solutemask :1-530 out analysis/interface/SASA499.dat
+nativecontacts name MD500 :500&!@H= :1-493&!@H= distance 4.0 mindist out analysis/interface/MD500.dat
+surf SASA500 :500 solutemask :1-530 out analysis/interface/SASA500.dat
+nativecontacts name MD501 :501&!@H= :1-493&!@H= distance 4.0 mindist out analysis/interface/MD501.dat
+surf SASA501 :501 solutemask :1-530 out analysis/interface/SASA501.dat
+nativecontacts name MD502 :502&!@H= :1-493&!@H= distance 4.0 mindist out analysis/interface/MD502.dat
+surf SASA502 :502 solutemask :1-530 out analysis/interface/SASA502.dat
+nativecontacts name MD503 :503&!@H= :1-493&!@H= distance 4.0 mindist out analysis/interface/MD503.dat
+surf SASA503 :503 solutemask :1-530 out analysis/interface/SASA503.dat
+nativecontacts name MD504 :504&!@H= :1-493&!@H= distance 4.0 mindist out analysis/interface/MD504.dat
+surf SASA504 :504 solutemask :1-530 out analysis/interface/SASA504.dat
+nativecontacts name MD505 :505&!@H= :1-493&!@H= distance 4.0 mindist out analysis/interface/MD505.dat
+surf SASA505 :505 solutemask :1-530 out analysis/interface/SASA505.dat
+nativecontacts name MD506 :506&!@H= :1-493&!@H= distance 4.0 mindist out analysis/interface/MD506.dat
+surf SASA506 :506 solutemask :1-530 out analysis/interface/SASA506.dat
+nativecontacts name MD507 :507&!@H= :1-493&!@H= distance 4.0 mindist out analysis/interface/MD507.dat
+surf SASA507 :507 solutemask :1-530 out analysis/interface/SASA507.dat
+nativecontacts name MD508 :508&!@H= :1-493&!@H= distance 4.0 mindist out analysis/interface/MD508.dat
+surf SASA508 :508 solutemask :1-530 out analysis/interface/SASA508.dat
+nativecontacts name MD509 :509&!@H= :1-493&!@H= distance 4.0 mindist out analysis/interface/MD509.dat
+surf SASA509 :509 solutemask :1-530 out analysis/interface/SASA509.dat
+nativecontacts name MD510 :510&!@H= :1-493&!@H= distance 4.0 mindist out analysis/interface/MD510.dat
+surf SASA510 :510 solutemask :1-530 out analysis/interface/SASA510.dat
+nativecontacts name MD511 :511&!@H= :1-493&!@H= distance 4.0 mindist out analysis/interface/MD511.dat
+surf SASA511 :511 solutemask :1-530 out analysis/interface/SASA511.dat
+nativecontacts name MD512 :512&!@H= :1-493&!@H= distance 4.0 mindist out analysis/interface/MD512.dat
+surf SASA512 :512 solutemask :1-530 out analysis/interface/SASA512.dat
+nativecontacts name MD513 :513&!@H= :1-493&!@H= distance 4.0 mindist out analysis/interface/MD513.dat
+surf SASA513 :513 solutemask :1-530 out analysis/interface/SASA513.dat
+nativecontacts name MD514 :514&!@H= :1-493&!@H= distance 4.0 mindist out analysis/interface/MD514.dat
+surf SASA514 :514 solutemask :1-530 out analysis/interface/SASA514.dat
+nativecontacts name MD515 :515&!@H= :1-493&!@H= distance 4.0 mindist out analysis/interface/MD515.dat
+surf SASA515 :515 solutemask :1-530 out analysis/interface/SASA515.dat
+nativecontacts name MD516 :516&!@H= :1-493&!@H= distance 4.0 mindist out analysis/interface/MD516.dat
+surf SASA516 :516 solutemask :1-530 out analysis/interface/SASA516.dat
+nativecontacts name MD517 :517&!@H= :1-493&!@H= distance 4.0 mindist out analysis/interface/MD517.dat
+surf SASA517 :517 solutemask :1-530 out analysis/interface/SASA517.dat
+nativecontacts name MD518 :518&!@H= :1-493&!@H= distance 4.0 mindist out analysis/interface/MD518.dat
+surf SASA518 :518 solutemask :1-530 out analysis/interface/SASA518.dat
+nativecontacts name MD519 :519&!@H= :1-493&!@H= distance 4.0 mindist out analysis/interface/MD519.dat
+surf SASA519 :519 solutemask :1-530 out analysis/interface/SASA519.dat
+nativecontacts name MD520 :520&!@H= :1-493&!@H= distance 4.0 mindist out analysis/interface/MD520.dat
+surf SASA520 :520 solutemask :1-530 out analysis/interface/SASA520.dat
+nativecontacts name MD521 :521&!@H= :1-493&!@H= distance 4.0 mindist out analysis/interface/MD521.dat
+surf SASA521 :521 solutemask :1-530 out analysis/interface/SASA521.dat
+nativecontacts name MD522 :522&!@H= :1-493&!@H= distance 4.0 mindist out analysis/interface/MD522.dat
+surf SASA522 :522 solutemask :1-530 out analysis/interface/SASA522.dat
+nativecontacts name MD523 :523&!@H= :1-493&!@H= distance 4.0 mindist out analysis/interface/MD523.dat
+surf SASA523 :523 solutemask :1-530 out analysis/interface/SASA523.dat
+nativecontacts name MD524 :524&!@H= :1-493&!@H= distance 4.0 mindist out analysis/interface/MD524.dat
+surf SASA524 :524 solutemask :1-530 out analysis/interface/SASA524.dat
+nativecontacts name MD525 :525&!@H= :1-493&!@H= distance 4.0 mindist out analysis/interface/MD525.dat
+surf SASA525 :525 solutemask :1-530 out analysis/interface/SASA525.dat
+nativecontacts name MD526 :526&!@H= :1-493&!@H= distance 4.0 mindist out analysis/interface/MD526.dat
+surf SASA526 :526 solutemask :1-530 out analysis/interface/SASA526.dat
+nativecontacts name MD527 :527&!@H= :1-493&!@H= distance 4.0 mindist out analysis/interface/MD527.dat
+surf SASA527 :527 solutemask :1-530 out analysis/interface/SASA527.dat
+nativecontacts name MD528 :528&!@H= :1-493&!@H= distance 4.0 mindist out analysis/interface/MD528.dat
+surf SASA528 :528 solutemask :1-530 out analysis/interface/SASA528.dat
+nativecontacts name MD529 :529&!@H= :1-493&!@H= distance 4.0 mindist out analysis/interface/MD529.dat
+surf SASA529 :529 solutemask :1-530 out analysis/interface/SASA529.dat
+run

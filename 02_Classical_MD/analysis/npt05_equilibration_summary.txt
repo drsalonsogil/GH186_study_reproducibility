@@ -1,0 +1,418 @@
+==========================================================================================
+NPT05 1-ns EQUILIBRATION / STATIONARITY ANALYSIS
+==========================================================================================
+
+Protein backbone
+  ALL mean=  1.199 std=  0.122 slope=  +0.277 A/ns
+     0- 200 ps mean=  1.096 std=  0.088
+   200- 400 ps mean=  1.141 std=  0.072
+   400- 600 ps mean=  1.155 std=  0.076
+   600- 800 ps mean=  1.314 std=  0.089
+   800-1000 ps mean=  1.290 std=  0.100
+  first->last block delta = +0.193
+  block mean range        = 0.217
+
+Protein heavy atoms
+  ALL mean=  1.577 std=  0.114 slope=  +0.288 A/ns
+     0- 200 ps mean=  1.464 std=  0.073
+   200- 400 ps mean=  1.530 std=  0.063
+   400- 600 ps mean=  1.529 std=  0.059
+   600- 800 ps mean=  1.684 std=  0.084
+   800-1000 ps mean=  1.678 std=  0.076
+  first->last block delta = +0.214
+  block mean range        = 0.221
+
+Glucan chain 1 relative to protein
+  ALL mean=  1.899 std=  0.496 slope=  +1.443 A/ns
+     0- 200 ps mean=  1.567 std=  0.160
+   200- 400 ps mean=  1.452 std=  0.142
+   400- 600 ps mean=  1.624 std=  0.157
+   600- 800 ps mean=  2.172 std=  0.238
+   800-1000 ps mean=  2.679 std=  0.187
+  first->last block delta = +1.112
+  block mean range        = 1.227
+
+Glucan chain 2 relative to protein
+  ALL mean=  1.053 std=  0.163 slope=  -0.070 A/ns
+     0- 200 ps mean=  1.054 std=  0.131
+   200- 400 ps mean=  1.023 std=  0.192
+   400- 600 ps mean=  1.163 std=  0.163
+   600- 800 ps mean=  1.082 std=  0.126
+   800-1000 ps mean=  0.941 std=  0.103
+  first->last block delta = -0.114
+  block mean range        = 0.222
+
+Glucan chain 1 internal
+  ALL mean=  1.172 std=  0.345 slope=  +0.869 A/ns
+     0- 200 ps mean=  1.070 std=  0.104
+   200- 400 ps mean=  0.877 std=  0.100
+   400- 600 ps mean=  0.897 std=  0.071
+   600- 800 ps mean=  1.263 std=  0.173
+   800-1000 ps mean=  1.751 std=  0.144
+  first->last block delta = +0.681
+  block mean range        = 0.875
+
+Glucan chain 2 internal
+  ALL mean=  0.740 std=  0.108 slope=  +0.054 A/ns
+     0- 200 ps mean=  0.767 std=  0.103
+   200- 400 ps mean=  0.691 std=  0.095
+   400- 600 ps mean=  0.671 std=  0.106
+   600- 800 ps mean=  0.814 std=  0.091
+   800-1000 ps mean=  0.756 std=  0.074
+  first->last block delta = -0.010
+  block mean range        = 0.143
+
+Sugar 498 relative to protein
+  ALL mean=  0.642 std=  0.146 slope=  -0.145 A/ns
+     0- 200 ps mean=  0.718 std=  0.166
+   200- 400 ps mean=  0.667 std=  0.130
+   400- 600 ps mean=  0.637 std=  0.137
+   600- 800 ps mean=  0.586 std=  0.123
+   800-1000 ps mean=  0.605 std=  0.130
+  first->last block delta = -0.113
+  block mean range        = 0.132
+
+Sugar 499 relative to protein
+  ALL mean=  0.954 std=  0.149 slope=  -0.010 A/ns
+     0- 200 ps mean=  0.924 std=  0.130
+   200- 400 ps mean=  0.967 std=  0.146
+   400- 600 ps mean=  0.992 std=  0.159
+   600- 800 ps mean=  0.945 std=  0.153
+   800-1000 ps mean=  0.941 std=  0.144
+  first->last block delta = +0.016
+  block mean range        = 0.068
+
+Sugar 500 relative to protein
+  ALL mean=  1.213 std=  0.183 slope=  -0.034 A/ns
+     0- 200 ps mean=  1.245 std=  0.175
+   200- 400 ps mean=  1.211 std=  0.178
+   400- 600 ps mean=  1.171 std=  0.176
+   600- 800 ps mean=  1.206 std=  0.153
+   800-1000 ps mean=  1.234 std=  0.218
+  first->last block delta = -0.011
+  block mean range        = 0.073
+
+Sugar 501 relative to protein
+  ALL mean=  0.672 std=  0.200 slope=  -0.048 A/ns
+     0- 200 ps mean=  0.556 std=  0.135
+   200- 400 ps mean=  0.693 std=  0.144
+   400- 600 ps mean=  0.878 std=  0.160
+   600- 800 ps mean=  0.694 std=  0.198
+   800-1000 ps mean=  0.537 std=  0.143
+  first->last block delta = -0.019
+  block mean range        = 0.342
+
+Sugar 502 relative to protein
+  ALL mean=  0.673 std=  0.141 slope=  +0.039 A/ns
+     0- 200 ps mean=  0.615 std=  0.144
+   200- 400 ps mean=  0.712 std=  0.125
+   400- 600 ps mean=  0.667 std=  0.155
+   600- 800 ps mean=  0.686 std=  0.127
+   800-1000 ps mean=  0.685 std=  0.133
+  first->last block delta = +0.070
+  block mean range        = 0.097
+
+Sugar 503 relative to protein
+  ALL mean=  0.877 std=  0.212 slope=  -0.041 A/ns
+     0- 200 ps mean=  0.841 std=  0.186
+   200- 400 ps mean=  0.981 std=  0.208
+   400- 600 ps mean=  0.805 std=  0.232
+   600- 800 ps mean=  0.907 std=  0.209
+   800-1000 ps mean=  0.850 std=  0.171
+  first->last block delta = +0.008
+  block mean range        = 0.176
+
+Sugar 498 internal
+  ALL mean=  0.116 std=  0.032 slope=  -0.002 A/ns
+     0- 200 ps mean=  0.116 std=  0.030
+   200- 400 ps mean=  0.119 std=  0.035
+   400- 600 ps mean=  0.114 std=  0.031
+   600- 800 ps mean=  0.112 std=  0.028
+   800-1000 ps mean=  0.117 std=  0.034
+  first->last block delta = +0.002
+  block mean range        = 0.007
+
+Sugar 499 internal
+  ALL mean=  0.562 std=  0.044 slope=  +0.025 A/ns
+     0- 200 ps mean=  0.559 std=  0.049
+   200- 400 ps mean=  0.556 std=  0.042
+   400- 600 ps mean=  0.553 std=  0.040
+   600- 800 ps mean=  0.560 std=  0.042
+   800-1000 ps mean=  0.581 std=  0.043
+  first->last block delta = +0.021
+  block mean range        = 0.028
+
+Sugar 500 internal
+  ALL mean=  0.592 std=  0.052 slope=  +0.015 A/ns
+     0- 200 ps mean=  0.582 std=  0.050
+   200- 400 ps mean=  0.580 std=  0.051
+   400- 600 ps mean=  0.613 std=  0.052
+   600- 800 ps mean=  0.592 std=  0.051
+   800-1000 ps mean=  0.593 std=  0.052
+  first->last block delta = +0.011
+  block mean range        = 0.032
+
+Sugar 501 internal
+  ALL mean=  0.262 std=  0.200 slope=  +0.092 A/ns
+     0- 200 ps mean=  0.124 std=  0.036
+   200- 400 ps mean=  0.139 std=  0.043
+   400- 600 ps mean=  0.543 std=  0.096
+   600- 800 ps mean=  0.369 std=  0.211
+   800-1000 ps mean=  0.133 std=  0.035
+  first->last block delta = +0.008
+  block mean range        = 0.419
+
+Sugar 502 internal
+  ALL mean=  0.194 std=  0.052 slope=  +0.062 A/ns
+     0- 200 ps mean=  0.142 std=  0.047
+   200- 400 ps mean=  0.198 std=  0.046
+   400- 600 ps mean=  0.216 std=  0.045
+   600- 800 ps mean=  0.210 std=  0.044
+   800-1000 ps mean=  0.203 std=  0.043
+  first->last block delta = +0.060
+  block mean range        = 0.074
+
+Sugar 503 internal
+  ALL mean=  0.126 std=  0.039 slope=  +0.003 A/ns
+     0- 200 ps mean=  0.124 std=  0.039
+   200- 400 ps mean=  0.122 std=  0.035
+   400- 600 ps mean=  0.130 std=  0.041
+   600- 800 ps mean=  0.130 std=  0.041
+   800-1000 ps mean=  0.125 std=  0.036
+  first->last block delta = +0.000
+  block mean range        = 0.008
+
+ASH346 HD2...O2(501)
+  ALL mean=  3.008 std=  0.531 slope=  +1.244 A/ns
+     0- 200 ps mean=  2.039 std=  0.185
+   200- 400 ps mean=  3.218 std=  0.287
+   400- 600 ps mean=  3.204 std=  0.194
+   600- 800 ps mean=  3.299 std=  0.195
+   800-1000 ps mean=  3.279 std=  0.200
+  first->last block delta = +1.240
+  block mean range        = 1.260
+
+ASH346 OD2...O2(501)
+  ALL mean=  3.014 std=  0.168 slope=  +0.179 A/ns
+     0- 200 ps mean=  2.902 std=  0.159
+   200- 400 ps mean=  3.026 std=  0.154
+   400- 600 ps mean=  3.004 std=  0.144
+   600- 800 ps mean=  3.076 std=  0.158
+   800-1000 ps mean=  3.061 std=  0.166
+  first->last block delta = +0.159
+  block mean range        = 0.174
+
+Scissile O2(501)-C1(502)
+  ALL mean=  1.478 std=  0.033 slope=  +0.001 A/ns
+     0- 200 ps mean=  1.481 std=  0.032
+   200- 400 ps mean=  1.472 std=  0.033
+   400- 600 ps mean=  1.480 std=  0.033
+   600- 800 ps mean=  1.479 std=  0.034
+   800-1000 ps mean=  1.478 std=  0.032
+  first->last block delta = -0.003
+  block mean range        = 0.008
+
+Relay 1 H...A
+  ALL mean=  2.073 std=  0.415 slope=  +0.539 A/ns
+     0- 200 ps mean=  1.851 std=  0.143
+   200- 400 ps mean=  1.901 std=  0.221
+   400- 600 ps mean=  2.025 std=  0.257
+   600- 800 ps mean=  2.539 std=  0.543
+   800-1000 ps mean=  2.051 std=  0.364
+  first->last block delta = +0.200
+  block mean range        = 0.688
+
+Relay 2 H...A
+  ALL mean=  1.954 std=  0.206 slope=  +0.108 A/ns
+     0- 200 ps mean=  1.910 std=  0.190
+   200- 400 ps mean=  1.928 std=  0.188
+   400- 600 ps mean=  1.951 std=  0.204
+   600- 800 ps mean=  2.006 std=  0.219
+   800-1000 ps mean=  1.976 std=  0.215
+  first->last block delta = +0.066
+  block mean range        = 0.095
+
+Relay 3 H...A
+  ALL mean=  1.858 std=  0.159 slope=  -0.039 A/ns
+     0- 200 ps mean=  1.882 std=  0.166
+   200- 400 ps mean=  1.859 std=  0.159
+   400- 600 ps mean=  1.844 std=  0.149
+   600- 800 ps mean=  1.867 std=  0.165
+   800-1000 ps mean=  1.839 std=  0.152
+  first->last block delta = -0.042
+  block mean range        = 0.042
+
+ASH346 donor angle
+     0- 200 ps mean=  151.94 sd= 13.70
+   200- 400 ps mean=   69.62 sd= 16.20
+   400- 600 ps mean=   69.38 sd=  8.32
+   600- 800 ps mean=   68.23 sd=  7.86
+   800-1000 ps mean=   68.45 sd=  7.45
+
+ASH346 O-C-O-H
+     0- 200 ps mean=   14.11 sd= 10.03
+   200- 400 ps mean=  178.71 sd= 23.11
+   400- 600 ps mean=  178.65 sd= 11.42
+   600- 800 ps mean=  178.72 sd= 10.82
+   800-1000 ps mean=  177.87 sd= 10.53
+
+Relay 1 angle
+     0- 200 ps mean=  160.75 sd= 10.82
+   200- 400 ps mean=  151.81 sd= 17.78
+   400- 600 ps mean=  140.98 sd= 19.23
+   600- 800 ps mean=   99.95 sd= 40.29
+   800-1000 ps mean=  137.71 sd= 25.61
+
+Relay 2 angle
+     0- 200 ps mean=  155.66 sd= 14.31
+   200- 400 ps mean=  156.28 sd= 13.02
+   400- 600 ps mean=  157.13 sd= 13.15
+   600- 800 ps mean=  156.16 sd= 13.14
+   800-1000 ps mean=  154.00 sd= 14.82
+
+Relay 3 angle
+     0- 200 ps mean=  159.73 sd= 11.20
+   200- 400 ps mean=  156.83 sd= 11.69
+   400- 600 ps mean=  158.38 sd= 10.80
+   600- 800 ps mean=  158.60 sd= 11.75
+   800-1000 ps mean=  158.20 sd= 10.75
+
+phi_499_500
+     0- 200 ps mean=  -67.51 sd=  6.70
+   200- 400 ps mean=  -67.00 sd=  6.11
+   400- 600 ps mean=  -67.75 sd=  5.97
+   600- 800 ps mean=  -68.74 sd=  6.27
+   800-1000 ps mean=  -66.83 sd=  6.07
+
+psi_499_500
+     0- 200 ps mean=  141.59 sd=  7.57
+   200- 400 ps mean=  141.54 sd=  6.96
+   400- 600 ps mean=  140.82 sd=  6.47
+   600- 800 ps mean=  142.96 sd=  7.39
+   800-1000 ps mean=  143.63 sd=  7.86
+
+phi_500_501
+     0- 200 ps mean= -111.77 sd=  6.95
+   200- 400 ps mean= -110.25 sd=  6.58
+   400- 600 ps mean= -112.24 sd=  7.43
+   600- 800 ps mean= -112.71 sd=  7.10
+   800-1000 ps mean= -110.21 sd=  6.55
+
+psi_500_501
+     0- 200 ps mean=   75.64 sd=  6.13
+   200- 400 ps mean=   72.81 sd=  6.46
+   400- 600 ps mean=   69.55 sd=  6.20
+   600- 800 ps mean=   71.20 sd=  6.07
+   800-1000 ps mean=   72.17 sd=  6.02
+
+phi_501_502
+     0- 200 ps mean= -160.66 sd=  6.22
+   200- 400 ps mean= -159.01 sd=  6.66
+   400- 600 ps mean= -160.43 sd=  6.23
+   600- 800 ps mean= -158.35 sd=  6.21
+   800-1000 ps mean= -158.39 sd=  5.90
+
+psi_501_502
+     0- 200 ps mean=  101.76 sd=  6.76
+   200- 400 ps mean=  100.26 sd=  6.73
+   400- 600 ps mean=   99.41 sd=  6.89
+   600- 800 ps mean=  100.53 sd=  6.49
+   800-1000 ps mean=  100.35 sd=  6.03
+
+omega6_499
+     0- 200 ps mean=  -62.00 sd= 11.64
+   200- 400 ps mean=  -61.46 sd=  9.63
+   400- 600 ps mean=  -63.03 sd= 12.00
+   600- 800 ps mean=  -62.53 sd= 10.18
+   800-1000 ps mean=  -64.78 sd= 10.58
+
+omega6_500
+     0- 200 ps mean=  -64.20 sd= 10.33
+   200- 400 ps mean=  -59.17 sd=  9.74
+   400- 600 ps mean=  -59.36 sd=  9.14
+   600- 800 ps mean=  -59.59 sd=  9.82
+   800-1000 ps mean=  -58.46 sd=  9.09
+
+502 = -1 sugar Cremer-Pople
+  columns: Frame | puck502 | puck502[Amp] | puck502[Theta]
+
+puck502[Theta]
+     0- 200 ps mean= 109.68 std= 10.01 min=  92.1 max= 153.3
+   200- 400 ps mean= 100.05 std=  3.81 min=  90.9 max= 112.1
+   400- 600 ps mean=  98.40 std=  3.41 min=  89.5 max= 106.7
+   600- 800 ps mean=  99.65 std=  3.81 min=  88.1 max= 113.9
+   800-1000 ps mean=  99.48 std=  3.50 min=  89.5 max= 113.5
+
+==========================================================================================
+NPT05 RMSF
+==========================================================================================
+
+--- npt05_rmsf_sugars.dat ---
+#Res           Sugars
+ 494.000       0.8878
+ 495.000       0.7423
+ 496.000       0.6935
+ 497.000       0.6534
+ 498.000       0.3692
+ 499.000       0.5115
+ 500.000       0.4273
+ 501.000       0.4611
+ 502.000       0.3864
+ 503.000       0.4483
+ 504.000       0.4627
+ 505.000       0.4953
+ 506.000       0.6303
+ 507.000       0.6679
+ 508.000       0.9700
+ 509.000       0.9185
+ 510.000       1.4587
+ 511.000       1.8294
+ 512.000       1.4953
+ 513.000       2.2496
+ 514.000       2.1531
+ 515.000       1.5314
+ 516.000       1.5439
+ 517.000       1.1194
+ 518.000       1.3682
+ 519.000       0.7650
+ 520.000       0.5867
+ 521.000       0.6586
+ 522.000       0.6254
+ 523.000       1.2462
+ 524.000       0.9708
+ 525.000       0.8875
+ 526.000       0.5331
+ 527.000       0.9091
+ 528.000       0.6362
+ 529.000       1.0830
+
+--- npt05_rmsf_relay.dat ---
+#Res            Relay
+ 715.000       0.7349
+ 786.000       0.8882
+
+--- npt05_rmsf_Ca.dat ---
+#Atom              Ca
+8557.000       0.5850
+
+20 most flexible protein residues during NPT05:
+   399    3.286
+   400    2.685
+   475    2.677
+   106    2.506
+   398    2.473
+   397    2.367
+   417    2.267
+   112    2.135
+   109    2.037
+   396    2.004
+   420    1.931
+   476    1.907
+   110    1.845
+   111    1.808
+   493    1.692
+   424    1.680
+   395    1.678
+   401    1.659
+   449    1.640
+   108    1.587

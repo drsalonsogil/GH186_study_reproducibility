@@ -1,0 +1,43 @@
+PROTONATION PIPELINE — STAGE 1
+=======================================
+System          : PeOpgD
+pH              : 7.00
+
+Special waters
+--------------
+crystallographic waters: 268 [rebuild/optimize]
+
+Solvent
+-------
+Bulk waters     : 0
+Other ions      : 1
+
+Disulfides
+----------
+No confirmed disulfides.
+
+Explicit protonation overrides
+------------------------------
+A:ASP392 -> ASH [engineered_acid] protonated_O=OD2
+
+Search space
+------------
+Histidine microstates : 10
+Rotatable OH/SH       : 83
+ASN/GLN flip sites    : 48
+Special water sites   : 268
+
+Histidines
+-----------
+A:HIS107   HID/HIE/HIP (input: HIS)
+A:HIS161   HID/HIE/HIP (input: HIS)
+A:HIS167   HID/HIE/HIP (input: HIS)
+A:HIS287   HID/HIE/HIP (input: HIS)
+A:HIS303   HID/HIE/HIP (input: HIS)
+A:HIS359   HID/HIE/HIP (input: HIS)
+A:HIS361   HID/HIE/HIP (input: HIS)
+A:HIS422   HID/HIE/HIP (input: HIS)
+A:HIS426   HID/HIE/HIP (input: HIS)
+A:HIS452   HID/HIE/HIP (input: HIS)
+
+System JSON      : reports/PeOpgD_stage1_system.json
