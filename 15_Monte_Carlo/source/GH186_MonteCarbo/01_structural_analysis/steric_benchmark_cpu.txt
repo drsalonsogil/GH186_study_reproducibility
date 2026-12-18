@@ -1,0 +1,12 @@
+Crystal benchmark: clash threshold scaling is exploratory, no parameter fitting
+CsOpgD2_A_a        d= 3.61 angle= 159.0 NAC=True  crystal scale .65/.70/.75/.80/.85: ok ok ok ok clash
+CsOpgD2_B_b        d= 3.67 angle= 159.9 NAC=True  crystal scale .65/.70/.75/.80/.85: ok ok ok ok clash
+EcOpgD_A_C         d=11.50 angle= 104.9 NAC=False crystal scale .65/.70/.75/.80/.85: ok ok ok ok clash
+EcOpgD_B_E         d=18.22 angle= 110.8 NAC=False crystal scale .65/.70/.75/.80/.85: ok ok ok ok clash
+EcOpgG_A_Y         d=23.26 angle= 115.8 NAC=False crystal scale .65/.70/.75/.80/.85: ok ok ok ok clash
+PeOpgD_A_C         d= 3.60 angle= 157.9 NAC=True  crystal scale .65/.70/.75/.80/.85: ok ok ok ok clash
+RlOpgD_A_C         d= 3.54 angle= 164.7 NAC=True  crystal scale .65/.70/.75/.80/.85: ok ok ok ok clash
+RlOpgD_B_E         d= 3.56 angle= 165.1 NAC=True  crystal scale .65/.70/.75/.80/.85: ok ok ok ok clash
+RpOpgD3_A_C        d= 3.47 angle= 164.1 NAC=True  crystal scale .65/.70/.75/.80/.85: ok ok ok ok ok
+XccOpgD_B_C        d= 5.05 angle= 153.3 NAC=False crystal scale .65/.70/.75/.80/.85: ok ok ok ok clash
+All synthetic controls and anchor fits passed.

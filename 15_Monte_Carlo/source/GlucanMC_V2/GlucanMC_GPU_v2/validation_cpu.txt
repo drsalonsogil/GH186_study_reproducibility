@@ -1,0 +1,14 @@
+No hard core: Z=1 exactly (plain); guided Z: [1.00455399 1.00455399 1.00455399] SE: [0.00697015 0.00697015 0.00697015]
+Plain probabilities (contact, strict, loose):
+ [[0.03651209 0.00295462 0.01803547]
+ [0.0362036  0.00337661 0.01968057]
+ [0.01075642 0.00079746 0.00543786]] 
+Guided:
+ [[0.03648003 0.00274297 0.01720002]
+ [0.03318983 0.00306775 0.01779092]
+ [0.0107366  0.00122455 0.00637627]] 
+Difference / combined SE:
+ [[0.01094169 0.51905449 0.67488072]
+ [1.07378346 0.40925934 1.14698114]
+ [0.01546402 0.8906993  0.95843826]]
+PASS: bridge geometry, normalization, event nesting, histogram integral, guide correction (statistical CPU check).

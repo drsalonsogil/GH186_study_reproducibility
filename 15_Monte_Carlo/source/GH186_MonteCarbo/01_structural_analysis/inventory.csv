@@ -1,0 +1,29 @@
+file,chain,protein_residues,BGC,altloc_atoms,other_residues
+8IP1 (1).pdb,A,502,0,0,PEG:2
+8IP1 (1).pdb,B,503,0,0,PGE:1
+8IP1 (1).pdb,C,0,11,0,
+8IP1 (1).pdb,E,0,13,0,
+8IP2.pdb,A,478,0,0,
+8IP2.pdb,Y,0,16,0,
+8X18 (1).pdb,A,504,0,0,GOL:6
+8X18 (1).pdb,B,490,0,0,GOL:2
+8X18 (1).pdb,C,0,22,0,
+8X18 (1).pdb,D,0,11,0,
+8X18 (1).pdb,E,0,10,0,
+Pesp_a3768_DP21_PeOpgD.pdb,A,486,0,6,CA:1;PEG:1
+Pesp_a3768_DP21_PeOpgD.pdb,C,0,28,0,
+Pesp_a3768_DP21_PeOpgD.pdb,D,0,6,0,
+RLO149_c30420_DP29_RlOpgD.pdb,A,485,0,0,CA:2;EDO:4;NA:2;PEG:1
+RLO149_c30420_DP29_RlOpgD.pdb,B,484,0,0,CA:3;EDO:2;PEG:1
+RLO149_c30420_DP29_RlOpgD.pdb,C,0,37,0,
+RLO149_c30420_DP29_RlOpgD.pdb,D,0,15,0,
+RLO149_c30420_DP29_RlOpgD.pdb,E,0,36,0,
+Rsp0262_DP13_RpOpgD3.pdb,A,502,0,49,NA:1;PEG:2
+Rsp0262_DP13_RpOpgD3.pdb,B,0,18,33,
+Rsp0262_DP13_RpOpgD3.pdb,C,0,20,44,
+Rsp3187_DP18_CsOpgD2.pdb,A,493,0,0,NA:1;PEG:1
+Rsp3187_DP18_CsOpgD2.pdb,B,492,0,0,EDO:1;NA:1;PEG:1
+Rsp3187_DP18_CsOpgD2.pdb,a,0,25,0,
+Rsp3187_DP18_CsOpgD2.pdb,C,0,15,0,
+Rsp3187_DP18_CsOpgD2.pdb,b,0,25,0,
+Rsp3187_DP18_CsOpgD2.pdb,D,0,15,0,
