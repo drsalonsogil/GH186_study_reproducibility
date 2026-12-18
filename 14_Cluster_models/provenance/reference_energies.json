@@ -1,0 +1,9 @@
+{
+  "MLIP_MC_eV": -766290.8178063547,
+  "DFT_MC_Eh": -28507.663026917493,
+  "scan2_step0_eV": -766290.8245474428,
+  "scan2_step0_minus_MC_kcal_mol": -0.15545318494192273,
+  "MC_vs_scan2_step0_RMSD_A": 0.007988348427516691,
+  "EV_to_kcal_mol": 23.060547830619,
+  "Eh_to_kcal_mol": 627.509474
+}

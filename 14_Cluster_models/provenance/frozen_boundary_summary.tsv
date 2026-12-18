@@ -1,0 +1,6 @@
+reference	other	status	fit	source
+MC	PC-1	different_or_unresolved_spatial_frozen_set	common_index_frozen_anchor_fit	optimization summary
+MC	PC-2	different_or_unresolved_spatial_frozen_set	common_index_frozen_anchor_fit	optimization summary
+MC	scan2_seed	same_spatial_frozen_set_raw	common_index_frozen_anchor_fit	frozen
+MC	path_search_seed	same_spatial_frozen_set_raw	common_index_frozen_anchor_fit	frozen
+MC	scan3_seed	same_spatial_frozen_set_raw	common_index_frozen_anchor_fit	frozen

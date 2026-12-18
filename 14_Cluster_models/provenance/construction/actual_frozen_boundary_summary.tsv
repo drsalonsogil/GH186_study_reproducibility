@@ -1,0 +1,7 @@
+role	frame	actual_frozen_count	unique_construction_matches	matched_MC_construction_frozen_count	same_MC_construction_anchor_set	unresolved	summary_sha256
+MC	final	41	41	41	True	0	52dfffe40444fd769a969627a08ca3f3defb385a064b7e09e5e5770e06fec1a2
+MC	first_FIRE	41	41	41	True	0	52dfffe40444fd769a969627a08ca3f3defb385a064b7e09e5e5770e06fec1a2
+PC-1	final	41	23	23	False	18	215d0eb68d1f24b852eeb4772f958e5c61199c4481012821ca50b385dbe88df1
+PC-1	first_FIRE	41	23	23	False	18	215d0eb68d1f24b852eeb4772f958e5c61199c4481012821ca50b385dbe88df1
+PC-2	final	41	23	23	False	18	431f36a8a2c3c7697c018527cb5ed3190e7411dd3bf7810121d70be80b199696
+PC-2	first_FIRE	41	23	23	False	18	431f36a8a2c3c7697c018527cb5ed3190e7411dd3bf7810121d70be80b199696

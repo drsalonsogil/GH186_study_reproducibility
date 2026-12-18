@@ -1,0 +1,16 @@
+index_0based	index_1based	element	PDB_serial	chain	residue	resnum	atom_name	PDB_identity	identity_evidence	inferred_H_parent_index	inferred_H_parent_PDB_identity	H_parent_distance_A	x_A	y_A	z_A	chemical_role
+157	158	O	158	A	ASP	304	OD2	A:ASP304:OD2	heavy_atom_exact_coordinate_and_order				20.966999	14.721	46.525002	PC-1 base OD2
+193	194	O	194	A	GLU	389	OE1	A:GLU389:OE1	heavy_atom_exact_coordinate_and_order				24.370001	14.994	54.210999	PC-2 base carboxylate oxygen
+194	195	O	195	A	GLU	389	OE2	A:GLU389:OE2	heavy_atom_exact_coordinate_and_order				26.23	13.837	54.609001	PC-2 base carboxylate oxygen
+216	217	O	217	A	ASH	392	OD2	A:ASH392:OD2	heavy_atom_exact_coordinate_and_order				25.649	17.177	43.922001	acid donor OD2
+224	225	H							hydrogen_name_unresolved	216	A:ASH392:OD2	1.0227284628280109	25.234330455	18.045831921	44.267187573	acid donor proton
+531	532	O	534	C	BGC	7	O2	C:BGC7:O2	heavy_atom_exact_coordinate_and_order				23.882	19.497	44.745998	glycosidic leaving O2
+541	542	C	544	C	BGC	8	C1	C:BGC8:C1	heavy_atom_exact_coordinate_and_order				23.9	19.650999	46.129002	anomeric C1
+544	545	O	547	C	BGC	8	O4	C:BGC8:O4	heavy_atom_exact_coordinate_and_order				21.628	16.766001	47.957001	acceptor sugar O4
+766	767	O	769	C	BGC	28	O6	C:BGC28:O6	heavy_atom_exact_coordinate_and_order				25.297001	20.018	49.431	nucleophilic O6
+969	970	O	973	A	HOH	985	O	A:HOH985:O	heavy_atom_exact_coordinate_and_order				22.723	16.893999	50.673	relay Ow2
+975	976	O	979	A	HOH	1056	O	A:HOH1056:O	heavy_atom_exact_coordinate_and_order				25.049	17.976	51.173	relay Ow1
+1009	1010	H							hydrogen_name_unresolved	544	C:BGC8:O4	1.0426509805578579	21.313825435	15.947836381	47.392180616	O4 relay proton
+1071	1072	H							hydrogen_name_unresolved	766	C:BGC28:O6	1.010694728464555	25.533808054	19.341512657	50.143594645	O6 relay proton
+1117	1118	H							hydrogen_name_unresolved	969	A:HOH985:O	1.0068923619359056	22.404805376	16.600345647	49.763960882	Ow2 relay proton
+1129	1130	H							hydrogen_name_unresolved	975	A:HOH1056:O	0.9807996871766005	24.082579209	17.862109356	51.050412063	Ow1 relay proton

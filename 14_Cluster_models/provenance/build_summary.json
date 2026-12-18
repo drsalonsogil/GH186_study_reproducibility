@@ -1,0 +1,38 @@
+{
+  "status": "verified_selected_geometries_and_energies_review_required",
+  "raw_MLIP_completed_steps": 49,
+  "raw_MLIP_candidates": 441,
+  "DFT_completed_steps": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+  ],
+  "DFT_local_maxima_discrete": [
+    9
+  ],
+  "selected_DFT_TS_step": 9,
+  "selected_MLIP_max_step": 10,
+  "source_roots": {
+    "orca-clusters": "/home/santi/orca-clusters",
+    "path-search": "/home/santi/path-search",
+    "construction": "Author-supplied PDB/XYZ construction archive (original local path not recorded)"
+  },
+  "warnings": 4,
+  "source_file_count": 2092,
+  "construction_update": {
+    "source_files": 12,
+    "summary": "provenance/construction/construction_summary.json",
+    "source_file_count_including_construction": 2092,
+    "legacy_geometry_export_removed": true
+  }
+}

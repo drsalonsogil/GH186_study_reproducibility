@@ -1,0 +1,917 @@
+REMARK   1 File created by GaussView 6.0.16
+HETATM    1  C2  BGC C   3      32.504  19.412  39.186                       C
+HETATM    2  C2  BGC C   4      29.266  18.406  38.999                       C
+HETATM    3  C3  BGC C   4      28.350  17.298  39.473                       C
+HETATM    4  C4  BGC C   4      28.483  16.086  38.564                       C
+HETATM    5  C5  BGC C   4      29.938  15.660  38.450                       C
+HETATM    6  C6  BGC C   4      30.143  14.553  37.443                       C
+HETATM    7  C1  BGC C   4      30.677  17.888  38.869                       C
+HETATM    8  O2  BGC C   4      29.228  19.533  39.864                       O
+HETATM    9  O3  BGC C   4      27.004  17.750  39.485                       O
+HETATM   10  O4  BGC C   4      27.743  14.992  39.069                       O
+HETATM   11  O5  BGC C   4      30.711  16.768  37.999                       O
+HETATM   12  O6  BGC C   4      29.502  14.838  36.212                       O
+HETATM   13  C2  BGC C   5      28.112  21.493  40.585                       C
+HETATM   14  C3  BGC C   5      27.204  22.609  40.108                       C
+HETATM   15  C4  BGC C   5      27.869  23.348  38.963                       C
+HETATM   16  C5  BGC C   5      28.343  22.390  37.869                       C
+HETATM   17  C6  BGC C   5      29.308  23.059  36.925                       C
+HETATM   18  C1  BGC C   5      28.394  20.562  39.442                       C
+HETATM   19  O2  BGC C   5      27.585  20.764  41.684                       O
+HETATM   20  O3  BGC C   5      26.905  23.519  41.162                       O
+HETATM   21  O4  BGC C   5      26.950  24.257  38.383                       O
+HETATM   22  O5  BGC C   5      29.057  21.271  38.412                       O
+HETATM   23  O6  BGC C   5      28.915  22.872  35.587                       O
+HETATM   24  C2  BGC C   6      27.212  20.707  44.071                       C
+HETATM   25  C3  BGC C   6      27.868  20.991  45.403                       C
+HETATM   26  C4  BGC C   6      29.321  20.544  45.438                       C
+HETATM   27  C5  BGC C   6      30.071  21.026  44.213                       C
+HETATM   28  C6  BGC C   6      31.470  20.466  44.121                       C
+HETATM   29  C1  BGC C   6      28.087  21.147  42.922                       C
+HETATM   30  O2  BGC C   6      25.976  21.408  44.068                       O
+HETATM   31  O3  BGC C   6      27.130  20.350  46.436                       O
+HETATM   32  O4  BGC C   6      29.949  21.090  46.582                       O
+HETATM   33  O5  BGC C   6      29.379  20.582  43.052                       O
+HETATM   34  O6  BGC C   6      32.215  21.121  43.106                       O
+HETATM   35  C2  BGC C   7      23.679  20.642  43.927                       C
+HETATM   36  C3  BGC C   7      22.571  20.370  42.928                       C
+HETATM   37  C4  BGC C   7      22.403  21.539  41.972                       C
+HETATM   38  C5  BGC C   7      23.736  21.919  41.348                       C
+HETATM   39  C6  BGC C   7      23.647  23.190  40.533                       C
+HETATM   40  C1  BGC C   7      24.950  21.035  43.209                       C
+HETATM   41  O2  BGC C   7      23.882  19.497  44.746                       O
+HETATM   42  O3  BGC C   7      21.353  20.117  43.618                       O
+HETATM   43  O4  BGC C   7      21.517  21.200  40.919                       O
+HETATM   44  O5  BGC C   7      24.697  22.160  42.380                       O
+HETATM   45  O6  BGC C   7      23.197  24.280  41.318                       O
+HETATM   46  C2  BGC C   8      22.600  20.123  46.791                       C
+HETATM   47  C3  BGC C   8      22.047  19.118  47.752                       C
+HETATM   48  C4  BGC C   8      22.319  17.742  47.204                       C
+HETATM   49  C5  BGC C   8      23.813  17.467  47.289                       C
+HETATM   50  C6  BGC C   8      24.213  16.237  46.509                       C
+HETATM   51  C1  BGC C   8      23.900  19.651  46.129                       C
+HETATM   52  O2  BGC C   8      22.796  21.333  47.504                       O
+HETATM   53  O3  BGC C   8      20.653  19.347  47.924                       O
+HETATM   54  O4  BGC C   8      21.628  16.766  47.957                       O
+HETATM   55  O5  BGC C   8      24.595  18.581  46.779                       O
+HETATM   56  O6  BGC C   8      25.610  16.007  46.530                       O
+HETATM   57  C2  BGC C   9      21.755  23.476  47.648                       C
+HETATM   58  C3  BGC C   9      21.607  24.779  46.893                       C
+HETATM   59  C4  BGC C   9      22.971  25.305  46.464                       C
+HETATM   60  C5  BGC C   9      23.816  24.228  45.771                       C
+HETATM   61  C6  BGC C   9      25.268  24.619  45.647                       C
+HETATM   62  C1  BGC C   9      22.528  22.496  46.800                       C
+HETATM   63  O2  BGC C   9      20.497  22.928  48.026                       O
+HETATM   64  O3  BGC C   9      20.936  25.740  47.704                       O
+HETATM   65  O4  BGC C   9      22.805  26.388  45.564                       O
+HETATM   66  O5  BGC C   9      23.815  23.020  46.522                       O
+HETATM   67  O6  BGC C   9      25.852  24.842  46.916                       O
+HETATM   68  C2  BGC C  10      18.795  22.847  49.731                       C
+HETATM   69  C3  BGC C  10      18.511  22.447  51.174                       C
+HETATM   70  C4  BGC C  10      19.179  21.125  51.499                       C
+HETATM   71  C5  BGC C  10      20.663  21.235  51.212                       C
+HETATM   72  C6  BGC C  10      21.428  19.972  51.537                       C
+HETATM   73  C1  BGC C  10      20.277  22.737  49.388                       C
+HETATM   74  O2  BGC C  10      18.341  24.174  49.503                       O
+HETATM   75  O3  BGC C  10      17.110  22.363  51.403                       O
+HETATM   76  O4  BGC C  10      18.999  20.794  52.867                       O
+HETATM   77  O5  BGC C  10      20.836  21.497  49.818                       O
+HETATM   78  O6  BGC C  10      20.868  18.827  50.922                       O
+HETATM   79  C2  BGC C  11      16.455  25.422  48.968                       C
+HETATM   80  C3  BGC C  11      15.677  26.108  47.866                       C
+HETATM   81  C4  BGC C  11      16.596  26.563  46.752                       C
+HETATM   82  C5  BGC C  11      17.433  25.395  46.269                       C
+HETATM   83  C6  BGC C  11      18.393  25.783  45.173                       C
+HETATM   84  C1  BGC C  11      17.458  24.400  48.451                       C
+HETATM   85  O2  BGC C  11      15.548  24.801  49.868                       O
+HETATM   86  O3  BGC C  11      14.995  27.228  48.411                       O
+HETATM   87  O4  BGC C  11      15.837  27.067  45.664                       O
+HETATM   88  O5  BGC C  11      18.219  24.916  47.359                       O
+HETATM   89  O6  BGC C  11      18.915  24.644  44.521                       O
+HETATM   90  C2  BGC C  12      13.954  25.250  51.553                       C
+HETATM   91  C3  BGC C  12      13.761  25.714  52.994                       C
+HETATM   92  C4  BGC C  12      14.871  25.195  53.894                       C
+HETATM   93  C5  BGC C  12      16.244  25.472  53.289                       C
+HETATM   94  C6  BGC C  12      17.370  24.838  54.067                       C
+HETATM   95  C1  BGC C  12      15.375  25.456  51.079                       C
+HETATM   96  O2  BGC C  12      13.063  25.918  50.668                       O
+HETATM   97  O3  BGC C  12      12.500  25.268  53.481                       O
+HETATM   98  O4  BGC C  12      14.791  25.821  55.168                       O
+HETATM   99  O5  BGC C  12      16.300  24.902  51.989                       O
+HETATM  100  O6  BGC C  12      17.103  23.473  54.366                       O
+HETATM  101  C2  BGC C  13      10.842  26.222  49.841                       C
+HETATM  102  C3  BGC C  13       9.520  25.510  49.628                       C
+HETATM  103  C4  BGC C  13       9.689  24.227  48.838                       C
+HETATM  104  C5  BGC C  13      10.832  23.377  49.377                       C
+HETATM  105  C6  BGC C  13      11.173  22.248  48.435                       C
+HETATM  106  C1  BGC C  13      11.857  25.271  50.415                       C
+HETATM  107  O2  BGC C  13      10.708  27.389  50.653                       O
+HETATM  108  O3  BGC C  13       8.636  26.379  48.938                       O
+HETATM  109  O4  BGC C  13       8.493  23.467  48.919                       O
+HETATM  110  O5  BGC C  13      12.017  24.171  49.532                       O
+HETATM  111  O6  BGC C  13      12.355  21.581  48.806                       O
+HETATM  112  C2  BGC C  14      10.621  28.543  52.711                       C
+HETATM  113  C3  BGC C  14       9.914  28.683  54.059                       C
+HETATM  114  C4  BGC C  14       8.429  28.379  53.978                       C
+HETATM  115  C5  BGC C  14       8.190  27.100  53.209                       C
+HETATM  116  C6  BGC C  14       6.725  26.800  53.012                       C
+HETATM  117  C1  BGC C  14      10.164  27.331  51.933                       C
+HETATM  118  O2  BGC C  14      12.025  28.463  52.911                       O
+HETATM  119  O3  BGC C  14      10.096  30.001  54.568                       O
+HETATM  120  O4  BGC C  14       7.904  28.224  55.285                       O
+HETATM  121  O5  BGC C  14       8.744  27.272  51.920                       O
+HETATM  122  O6  BGC C  14       6.545  25.525  52.431                       O
+HETATM  123  C2  BGC C  15      13.746  29.765  53.918                       C
+HETATM  124  C3  BGC C  15      14.705  30.903  53.697                       C
+HETATM  125  C4  BGC C  15      15.400  30.756  52.357                       C
+HETATM  126  C5  BGC C  15      14.397  30.530  51.232                       C
+HETATM  127  C6  BGC C  15      15.061  30.202  49.916                       C
+HETATM  128  C1  BGC C  15      12.798  29.604  52.739                       C
+HETATM  129  O2  BGC C  15      13.035  29.973  55.131                       O
+HETATM  130  O3  BGC C  15      15.662  30.931  54.754                       O
+HETATM  131  O4  BGC C  15      16.131  31.938  52.079                       O
+HETATM  132  O5  BGC C  15      13.553  29.418  51.548                       O
+HETATM  133  O6  BGC C  15      16.056  29.203  50.072                       O
+HETATM  134  C2  BGC C  16      13.562  29.722  57.457                       C
+HETATM  135  C3  BGC C  16      13.535  28.731  58.608                       C
+HETATM  136  C4  BGC C  16      12.301  27.853  58.530                       C
+HETATM  137  C5  BGC C  16      12.252  27.165  57.184                       C
+HETATM  138  C6  BGC C  16      11.033  26.292  57.013                       C
+HETATM  139  C1  BGC C  16      13.298  29.037  56.126                       C
+HETATM  140  O2  BGC C  16      14.810  30.400  57.407                       O
+HETATM  141  O3  BGC C  16      13.561  29.410  59.860                       O
+HETATM  142  O4  BGC C  16      12.343  26.872  59.553                       O
+HETATM  143  O5  BGC C  16      12.168  28.173  56.187                       O
+HETATM  144  O6  BGC C  16      11.081  25.546  55.802                       O
+HETATM  145  C2  BGC C  17      16.433  31.877  58.327                       C
+HETATM  146  C3  BGC C  17      16.633  33.224  58.981                       C
+HETATM  147  C4  BGC C  17      15.954  34.298  58.157                       C
+HETATM  148  C5  BGC C  17      14.497  33.945  57.886                       C
+HETATM  149  C6  BGC C  17      13.847  34.896  56.908                       C
+HETATM  150  C1  BGC C  17      14.962  31.601  58.092                       C
+HETATM  151  O2  BGC C  17      17.022  30.857  59.120                       O
+HETATM  152  O3  BGC C  17      18.024  33.509  59.117                       O
+HETATM  153  O4  BGC C  17      15.990  35.520  58.868                       O
+HETATM  154  O5  BGC C  17      14.402  32.637  57.301                       O
+HETATM  155  O6  BGC C  17      12.433  34.769  56.905                       O
+HETATM  156  C2  BGC C  18      19.005  29.494  59.427                       C
+HETATM  157  C3  BGC C  18      19.970  28.584  58.694                       C
+HETATM  158  C4  BGC C  18      19.239  27.757  57.655                       C
+HETATM  159  C5  BGC C  18      18.482  28.685  56.726                       C
+HETATM  160  C6  BGC C  18      17.732  27.968  55.633                       C
+HETATM  161  C1  BGC C  18      18.078  30.227  58.471                       C
+HETATM  162  O2  BGC C  18      19.755  30.423  60.193                       O
+HETATM  163  O3  BGC C  18      20.622  27.738  59.629                       O
+HETATM  164  O4  BGC C  18      20.154  26.978  56.905                       O
+HETATM  165  O5  BGC C  18      17.509  29.355  57.506                       O
+HETATM  166  O6  BGC C  18      17.757  28.707  54.423                       O
+HETATM  167  C2  BGC C  19      20.490  30.539  62.452                       C
+HETATM  168  C3  BGC C  19      20.093  30.987  63.847                       C
+HETATM  169  C4  BGC C  19      19.462  32.367  63.806                       C
+HETATM  170  C5  BGC C  19      18.308  32.373  62.826                       C
+HETATM  171  C6  BGC C  19      17.656  33.729  62.690                       C
+HETATM  172  C1  BGC C  19      19.332  30.691  61.489                       C
+HETATM  173  O2  BGC C  19      20.940  29.190  62.460                       O
+HETATM  174  O3  BGC C  19      21.232  30.995  64.695                       O
+HETATM  175  O4  BGC C  19      18.959  32.714  65.081                       O
+HETATM  176  O5  BGC C  19      18.810  32.013  61.539                       O
+HETATM  177  O6  BGC C  19      18.562  34.707  62.204                       O
+HETATM  178  C2  BGC C  20      22.595  27.525  62.721                       C
+HETATM  179  C3  BGC C  20      23.981  27.072  62.301                       C
+HETATM  180  C4  BGC C  20      24.267  27.419  60.848                       C
+HETATM  181  C5  BGC C  20      23.956  28.879  60.580                       C
+HETATM  182  C6  BGC C  20      24.123  29.260  59.129                       C
+HETATM  183  C1  BGC C  20      22.300  28.950  62.294                       C
+HETATM  184  O2  BGC C  20      22.485  27.395  64.133                       O
+HETATM  185  O3  BGC C  20      24.097  25.669  62.503                       O
+HETATM  186  O4  BGC C  20      25.635  27.194  60.562                       O
+HETATM  187  O5  BGC C  20      22.595  29.125  60.912                       O
+HETATM  188  O6  BGC C  20      23.880  30.640  58.926                       O
+HETATM  189  C2  BGC C  21      21.459  25.785  65.517                       C
+HETATM  190  C3  BGC C  21      20.179  25.447  66.242                       C
+HETATM  191  C4  BGC C  21      19.707  26.644  67.049                       C
+HETATM  192  C5  BGC C  21      19.620  27.895  66.178                       C
+HETATM  193  C6  BGC C  21      19.371  29.139  66.990                       C
+HETATM  194  C1  BGC C  21      21.264  27.018  64.674                       C
+HETATM  195  O2  BGC C  21      21.907  24.710  64.701                       O
+HETATM  196  O3  BGC C  21      20.382  24.328  67.099                       O
+HETATM  197  O4  BGC C  21      18.422  26.397  67.597                       O
+HETATM  198  O5  BGC C  21      20.856  28.105  65.490                       O
+HETATM  199  O6  BGC C  21      20.444  29.388  67.879                       O
+HETATM  200  C2  BGC C  22      22.903  22.541  64.570                       C
+HETATM  201  C3  BGC C  22      24.115  21.742  64.974                       C
+HETATM  202  C4  BGC C  22      25.385  22.541  64.732                       C
+HETATM  203  C5  BGC C  22      25.297  23.900  65.402                       C
+HETATM  204  C6  BGC C  22      26.463  24.790  65.052                       C
+HETATM  205  C1  BGC C  22      22.907  23.905  65.231                       C
+HETATM  206  O2  BGC C  22      21.742  21.798  64.912                       O
+HETATM  207  O3  BGC C  22      24.141  20.520  64.242                       O
+HETATM  208  O4  BGC C  22      26.506  21.862  65.274                       O
+HETATM  209  O5  BGC C  22      24.122  24.585  64.959                       O
+HETATM  210  O6  BGC C  22      26.546  25.895  65.932                       O
+HETATM  211  C2  BGC C  23      20.319  21.033  63.084                       C
+HETATM  212  C3  BGC C  23      19.018  21.371  62.385                       C
+HETATM  213  C4  BGC C  23      17.887  21.514  63.384                       C
+HETATM  214  C5  BGC C  23      18.262  22.460  64.518                       C
+HETATM  215  C6  BGC C  23      17.247  22.453  65.632                       C
+HETATM  216  C1  BGC C  23      20.577  22.030  64.190                       C
+HETATM  217  O2  BGC C  23      21.409  21.007  62.170                       O
+HETATM  218  O3  BGC C  23      18.680  20.364  61.443                       O
+HETATM  219  O4  BGC C  23      16.748  22.031  62.721                       O
+HETATM  220  O5  BGC C  23      19.492  22.039  65.103                       O
+HETATM  221  O6  BGC C  23      17.375  23.603  66.445                       O
+HETATM  222  C2  BGC C  24      22.820  19.785  60.623                       C
+HETATM  223  C3  BGC C  24      23.198  18.382  60.202                       C
+HETATM  224  C4  BGC C  24      23.649  17.578  61.411                       C
+HETATM  225  C5  BGC C  24      22.621  17.640  62.536                       C
+HETATM  226  C6  BGC C  24      23.126  17.000  63.807                       C
+HETATM  227  C1  BGC C  24      21.810  19.743  61.750                       C
+HETATM  228  O2  BGC C  24      22.306  20.511  59.517                       O
+HETATM  229  O3  BGC C  24      24.234  18.417  59.223                       O
+HETATM  230  O4  BGC C  24      23.827  16.224  61.045                       O
+HETATM  231  O5  BGC C  24      22.329  19.005  62.848                       O
+HETATM  232  O6  BGC C  24      22.148  16.999  64.832                       O
+HETATM  233  C2  BGC C  25      23.058  22.160  57.970                       C
+HETATM  234  C3  BGC C  25      23.408  23.625  57.848                       C
+HETATM  235  C4  BGC C  25      22.283  24.473  58.419                       C
+HETATM  236  C5  BGC C  25      21.982  24.041  59.854                       C
+HETATM  237  C6  BGC C  25      20.766  24.714  60.438                       C
+HETATM  238  C1  BGC C  25      22.745  21.823  59.403                       C
+HETATM  239  O2  BGC C  25      24.108  21.330  57.494                       O
+HETATM  240  O3  BGC C  25      23.652  23.953  56.485                       O
+HETATM  241  O4  BGC C  25      22.651  25.841  58.404                       O
+HETATM  242  O5  BGC C  25      21.693  22.647  59.876                       O
+HETATM  243  O6  BGC C  25      19.575  24.193  59.878                       O
+HETATM  244  C2  BGC C  26      25.020  20.566  55.457                       C
+HETATM  245  C3  BGC C  26      24.768  19.710  54.240                       C
+HETATM  246  C4  BGC C  26      24.237  18.346  54.650                       C
+HETATM  247  C5  BGC C  26      23.057  18.452  55.615                       C
+HETATM  248  C6  BGC C  26      22.673  17.109  56.190                       C
+HETATM  249  C1  BGC C  26      23.801  20.604  56.352                       C
+HETATM  250  O2  BGC C  26      25.411  21.882  55.082                       O
+HETATM  251  O3  BGC C  26      25.982  19.559  53.514                       O
+HETATM  252  O4  BGC C  26      23.805  17.636  53.504                       O
+HETATM  253  O5  BGC C  26      23.399  19.291  56.723                       O
+HETATM  254  O6  BGC C  26      21.543  17.170  57.042                       O
+HETATM  255  C2  BGC C  27      27.387  23.082  54.486                       C
+HETATM  256  C3  BGC C  27      28.608  23.810  55.037                       C
+HETATM  257  C4  BGC C  27      28.295  24.504  56.349                       C
+HETATM  258  C5  BGC C  27      27.668  23.520  57.316                       C
+HETATM  259  C6  BGC C  27      27.300  24.139  58.645                       C
+HETATM  260  C1  BGC C  27      26.657  22.286  55.550                       C
+HETATM  261  O2  BGC C  27      27.771  22.213  53.427                       O
+HETATM  262  O3  BGC C  27      29.083  24.769  54.095                       O
+HETATM  263  O4  BGC C  27      29.497  24.999  56.911                       O
+HETATM  264  O5  BGC C  27      26.462  23.047  56.735                       O
+HETATM  265  O6  BGC C  27      26.499  25.295  58.486                       O
+HETATM  266  C2  BGC C  28      28.659  22.591  51.254                       C
+HETATM  267  C3  BGC C  28      28.303  22.887  49.804                       C
+HETATM  268  C4  BGC C  28      27.121  22.044  49.352                       C
+HETATM  269  C5  BGC C  28      25.973  22.145  50.345                       C
+HETATM  270  C6  BGC C  28      24.827  21.223  50.008                       C
+HETATM  271  C1  BGC C  28      27.435  22.625  52.143                       C
+HETATM  272  O2  BGC C  28      29.643  23.495  51.739                       O
+HETATM  273  O3  BGC C  28      29.431  22.632  48.972                       O
+HETATM  274  O4  BGC C  28      26.659  22.479  48.085                       O
+HETATM  275  O5  BGC C  28      26.440  21.754  51.629                       O
+HETATM  276  O6  BGC C  28      25.297  20.018  49.431                       O
+HETATM  277  H2  BGC C   4      28.918  18.730  38.040                       H
+HETATM  278  H3  BGC C   4      28.631  17.019  40.467                       H
+HETATM  279  H4  BGC C   4      28.105  16.367  37.603                       H
+HETATM  280  H5  BGC C   4      30.235  15.313  39.418                       H
+HETATM  281 1H6  BGC C   4      29.654  13.689  37.843                       H
+HETATM  282 2H6  BGC C   4      31.192  14.526  37.236                       H
+HETATM  283 1H1  BGC C   4      30.963  17.532  39.837                       H
+HETATM  284  H2  BGC C   5      29.014  21.951  40.934                       H
+HETATM  285  H3  BGC C   5      26.284  22.176  39.775                       H
+HETATM  286  H4  BGC C   5      28.716  23.863  39.366                       H
+HETATM  287  H5  BGC C   5      27.452  22.078  37.366                       H
+HETATM  288 1H6  BGC C   5      30.244  22.553  37.040                       H
+HETATM  289 2H6  BGC C   5      29.241  24.110  37.117                       H
+HETATM  290  H1  BGC C   5      27.468  20.161  39.087                       H
+HETATM  291  H2  BGC C   6      27.057  19.656  43.944                       H
+HETATM  292  H3  BGC C   6      27.865  22.050  45.553                       H
+HETATM  293  H4  BGC C   6      29.339  19.474  45.463                       H
+HETATM  294  H5  BGC C   6      30.129  22.092  44.286                       H
+HETATM  295 1H6  BGC C   6      31.369  19.447  43.812                       H
+HETATM  296 2H6  BGC C   6      31.951  20.699  45.048                       H
+HETATM  297  H1  BGC C   6      28.118  22.216  42.964                       H
+HETATM  298  H2  BGC C   7      23.394  21.459  44.556                       H
+HETATM  299  H3  BGC C   7      22.835  19.508  42.352                       H
+HETATM  300  H4  BGC C   7      22.012  22.358  42.538                       H
+HETATM  301  H5  BGC C   7      24.019  21.106  40.713                       H
+HETATM  302 1H6  BGC C   7      22.893  23.021  39.793                       H
+HETATM  303 2H6  BGC C   7      24.647  23.427  40.234                       H
+HETATM  304  H1  BGC C   7      25.253  20.169  42.658                       H
+HETATM  305  H4  BGC C   7      21.536  21.889  40.250                       H
+HETATM  306  H2  BGC C   8      21.906  20.265  45.989                       H
+HETATM  307  H3  BGC C   8      22.512  19.206  48.711                       H
+HETATM  308  H4  BGC C   8      21.986  17.697  46.188                       H
+HETATM  309  H5  BGC C   8      24.015  17.317  48.329                       H
+HETATM  310 1H6  BGC C   8      23.961  16.438  45.489                       H
+HETATM  311 2H6  BGC C   8      23.768  15.407  47.016                       H
+HETATM  312  H1  BGC C   8      24.495  20.523  46.300                       H
+HETATM  313  H2  BGC C   9      22.290  23.673  48.554                       H
+HETATM  314  H3  BGC C   9      21.023  24.602  46.014                       H
+HETATM  315  H4  BGC C   9      23.480  25.618  47.352                       H
+HETATM  316  H5  BGC C   9      23.373  24.108  44.804                       H
+HETATM  317 1H6  BGC C   9      25.285  25.560  45.138                       H
+HETATM  318 2H6  BGC C   9      25.773  23.774  45.227                       H
+HETATM  319  H1  BGC C   9      21.938  22.316  45.926                       H
+HETATM  320  H2  BGC C  10      18.267  22.168  49.095                       H
+HETATM  321  H3  BGC C  10      18.915  23.200  51.818                       H
+HETATM  322  H4  BGC C  10      18.736  20.360  50.896                       H
+HETATM  323  H5  BGC C  10      21.045  22.020  51.831                       H
+HETATM  324 1H6  BGC C  10      21.324  19.824  52.592                       H
+HETATM  325 2H6  BGC C  10      22.400  20.095  51.108                       H
+HETATM  326  H1  BGC C  10      20.776  23.518  49.922                       H
+HETATM  327  H2  BGC C  11      17.024  26.177  49.469                       H
+HETATM  328  H3  BGC C  11      14.976  25.412  47.454                       H
+HETATM  329  H4  BGC C  11      17.233  27.336  47.129                       H
+HETATM  330  H5  BGC C  11      16.756  24.658  45.890                       H
+HETATM  331 1H6  BGC C  11      19.221  26.262  45.653                       H
+HETATM  332 2H6  BGC C  11      17.818  26.312  44.442                       H
+HETATM  333  H1  BGC C  11      16.945  23.522  48.118                       H
+HETATM  334  H2  BGC C  12      13.739  24.202  51.543                       H
+HETATM  335  H3  BGC C  12      13.794  26.783  53.005                       H
+HETATM  336  H4  BGC C  12      14.746  24.137  53.995                       H
+HETATM  337  H5  BGC C  12      16.365  26.535  53.292                       H
+HETATM  338 1H6  BGC C  12      17.410  25.349  55.007                       H
+HETATM  339 2H6  BGC C  12      18.222  24.842  53.419                       H
+HETATM  340  H1  BGC C  12      15.543  26.509  50.989                       H
+HETATM  341  H2  BGC C  13      11.186  26.558  48.885                       H
+HETATM  342  H3  BGC C  13       9.122  25.249  50.586                       H
+HETATM  343  H4  BGC C  13       9.910  24.496  47.826                       H
+HETATM  344  H5  BGC C  13      10.506  22.984  50.317                       H
+HETATM  345 1H6  BGC C  13      11.372  22.701  47.486                       H
+HETATM  346 2H6  BGC C  13      10.384  21.532  48.531                       H
+HETATM  347  H1  BGC C  13      11.508  24.902  51.357                       H
+HETATM  348  H2  BGC C  14      10.368  29.410  52.137                       H
+HETATM  349  H3  BGC C  14      10.355  27.963  54.716                       H
+HETATM  350  H4  BGC C  14       7.946  29.191  53.476                       H
+HETATM  351  H5  BGC C  14       8.629  26.298  53.765                       H
+HETATM  352 1H6  BGC C  14       6.363  27.512  52.300                       H
+HETATM  353 2H6  BGC C  14       6.291  26.752  53.989                       H
+HETATM  354  H1  BGC C  14      10.507  26.430  52.398                       H
+HETATM  355  H2  BGC C  15      14.302  28.854  53.996                       H
+HETATM  356  H3  BGC C  15      14.161  31.825  53.692                       H
+HETATM  357  H4  BGC C  15      16.051  29.908  52.412                       H
+HETATM  358  H5  BGC C  15      13.848  31.444  51.138                       H
+HETATM  359 1H6  BGC C  15      15.571  31.090  49.606                       H
+HETATM  360 2H6  BGC C  15      14.302  29.777  49.293                       H
+HETATM  361  H1  BGC C  15      12.182  30.477  52.676                       H
+HETATM  362  H2  BGC C  16      12.782  30.433  57.631                       H
+HETATM  363  H3  BGC C  16      14.406  28.115  58.530                       H
+HETATM  364  H4  BGC C  16      11.431  28.462  58.656                       H
+HETATM  365  H5  BGC C  16      13.125  26.552  57.106                       H
+HETATM  366 1H6  BGC C  16      10.199  26.956  56.923                       H
+HETATM  367 2H6  BGC C  16      11.063  25.576  57.808                       H
+HETATM  368  H1  BGC C  16      14.180  28.474  55.904                       H
+HETATM  369  H6  BGC C  16      10.352  24.922  55.782                       H
+HETATM  370  H2  BGC C  17      16.917  31.887  57.373                       H
+HETATM  371  H3  BGC C  17      16.196  33.205  59.958                       H
+HETATM  372  H4  BGC C  17      16.472  34.380  57.224                       H
+HETATM  373  H5  BGC C  17      14.000  33.999  58.832                       H
+HETATM  374 1H6  BGC C  17      14.177  34.597  55.935                       H
+HETATM  375 2H6  BGC C  17      14.058  35.883  57.264                       H
+HETATM  376  H1  BGC C  17      14.468  31.549  59.040                       H
+HETATM  377  H2  BGC C  18      18.387  28.897  60.064                       H
+HETATM  378  H3  BGC C  18      20.699  29.182  58.189                       H
+HETATM  379  H4  BGC C  18      18.557  27.098  58.151                       H
+HETATM  380  H5  BGC C  18      19.201  29.330  56.266                       H
+HETATM  381 1H6  BGC C  18      16.709  27.931  55.943                       H
+HETATM  382 2H6  BGC C  18      18.267  27.061  55.444                       H
+HETATM  383  H1  BGC C  18      18.702  30.957  57.999                       H
+HETATM  384  H2  BGC C  19      21.294  31.165  62.125                       H
+HETATM  385  H3  BGC C  19      19.372  30.298  64.235                       H
+HETATM  386  H4  BGC C  19      20.211  33.070  63.506                       H
+HETATM  387  H5  BGC C  19      17.576  31.685  63.195                       H
+HETATM  388 1H6  BGC C  19      17.390  34.034  63.680                       H
+HETATM  389 2H6  BGC C  19      16.899  33.624  61.941                       H
+HETATM  390  H1  BGC C  19      18.568  29.999  61.774                       H
+HETATM  391  H2  BGC C  20      21.872  26.906  62.232                       H
+HETATM  392  H3  BGC C  20      24.702  27.587  62.902                       H
+HETATM  393  H4  BGC C  20      23.651  26.801  60.229                       H
+HETATM  394  H5  BGC C  20      24.641  29.453  61.169                       H
+HETATM  395 1H6  BGC C  20      23.361  28.737  58.590                       H
+HETATM  396 2H6  BGC C  20      25.153  29.097  58.891                       H
+HETATM  397  H1  BGC C  20      22.896  29.616  62.883                       H
+HETATM  398  H2  BGC C  21      22.210  25.968  66.257                       H
+HETATM  399  H3  BGC C  21      19.429  25.197  65.521                       H
+HETATM  400  H4  BGC C  21      20.420  26.800  67.831                       H
+HETATM  401  H5  BGC C  21      18.807  27.730  65.502                       H
+HETATM  402 1H6  BGC C  21      18.514  28.937  67.598                       H
+HETATM  403 2H6  BGC C  21      19.356  29.955  66.298                       H
+HETATM  404  H1  BGC C  21      20.535  26.797  63.922                       H
+HETATM  405  H2  BGC C  22      22.915  22.713  63.514                       H
+HETATM  406  H3  BGC C  22      24.060  21.522  66.020                       H
+HETATM  407  H4  BGC C  22      25.496  22.658  63.674                       H
+HETATM  408  H5  BGC C  22      25.287  23.714  66.456                       H
+HETATM  409 1H6  BGC C  22      26.256  25.191  64.082                       H
+HETATM  410 2H6  BGC C  22      27.346  24.208  65.213                       H
+HETATM  411  H1  BGC C  22      22.768  23.740  66.279                       H
+HETATM  412  H2  BGC C  23      20.230  20.053  63.505                       H
+HETATM  413  H3  BGC C  23      19.158  22.302  61.877                       H
+HETATM  414  H4  BGC C  23      17.684  20.549  63.799                       H
+HETATM  415  H5  BGC C  23      18.322  23.438  64.088                       H
+HETATM  416 1H6  BGC C  23      17.485  21.615  66.253                       H
+HETATM  417 2H6  BGC C  23      16.286  22.517  65.166                       H
+HETATM  418  H1  BGC C  23      20.689  22.972  63.695                       H
+HETATM  419  H2  BGC C  24      23.698  20.285  60.976                       H
+HETATM  420  H3  BGC C  24      22.338  17.912  59.772                       H
+HETATM  421  H4  BGC C  24      24.569  18.001  61.756                       H
+HETATM  422  H5  BGC C  24      21.756  17.113  62.190                       H
+HETATM  423 1H6  BGC C  24      23.924  17.621  64.157                       H
+HETATM  424 2H6  BGC C  24      23.311  15.973  63.571                       H
+HETATM  425  H1  BGC C  24      20.940  19.255  61.364                       H
+HETATM  426  H2  BGC C  25      22.196  21.978  57.364                       H
+HETATM  427  H3  BGC C  25      24.298  23.827  58.406                       H
+HETATM  428  H4  BGC C  25      21.409  24.337  57.817                       H
+HETATM  429  H5  BGC C  25      22.847  24.307  60.425                       H
+HETATM  430 1H6  BGC C  25      20.816  25.741  60.140                       H
+HETATM  431 2H6  BGC C  25      20.749  24.458  61.477                       H
+HETATM  432  H1  BGC C  25      23.641  21.970  59.968                       H
+HETATM  433  H2  BGC C  26      25.824  20.125  56.008                       H
+HETATM  434  H3  BGC C  26      24.035  20.186  53.622                       H
+HETATM  435  H4  BGC C  26      25.038  17.835  55.142                       H
+HETATM  436  H5  BGC C  26      22.241  18.853  55.051                       H
+HETATM  437 1H6  BGC C  26      23.493  16.808  56.809                       H
+HETATM  438 2H6  BGC C  26      22.381  16.504  55.357                       H
+HETATM  439  H1  BGC C  26      22.995  21.064  55.819                       H
+HETATM  440  H2  BGC C  27      26.716  23.832  54.123                       H
+HETATM  441  H3  BGC C  27      29.366  23.076  55.214                       H
+HETATM  442  H4  BGC C  27      27.613  25.309  56.168                       H
+HETATM  443  H5  BGC C  27      28.389  22.750  57.494                       H
+HETATM  444 1H6  BGC C  27      28.217  24.469  59.086                       H
+HETATM  445 2H6  BGC C  27      26.691  23.420  59.152                       H
+HETATM  446  H1  BGC C  27      27.266  21.436  55.776                       H
+HETATM  447  H2  BGC C  28      29.066  21.602  51.282                       H
+HETATM  448  H3  BGC C  28      28.027  23.918  49.725                       H
+HETATM  449  H4  BGC C  28      27.453  21.029  49.291                       H
+HETATM  450  H5  BGC C  28      25.629  23.158  50.316                       H
+HETATM  451 1H6  BGC C  28      24.253  21.717  49.252                       H
+HETATM  452 2H6  BGC C  28      24.370  20.956  50.938                       H
+HETATM  453  H1  BGC C  28      27.060  23.627  52.171                       H
+TER     454      BGC C  28
+HETATM  455  O           0      31.435  18.921  38.235                       O
+HETATM  456  H           0      33.374  19.693  38.630                       H
+HETATM  457  H           0      32.138  20.259  39.728                       H
+HETATM  458  H           0      32.756  18.631  39.873                       H
+END
+CONECT    1  455  456  457  458
+CONECT    2    3    7    8  277
+CONECT    3    2    9    4  278
+CONECT    4    3    5   10  279
+CONECT    5    4    6   11  280
+CONECT    6    5   12  281  282
+CONECT    7    2   11  283  455
+CONECT    8    2   18
+CONECT    9    3
+CONECT   10    4
+CONECT   11    5    7
+CONECT   12    6
+CONECT   13   14   18   19  284
+CONECT   14   13   20   15  285
+CONECT   15   14   21   16  286
+CONECT   16   15   17   22  287
+CONECT   17   16   23  288  289
+CONECT   18    8   13   22  290
+CONECT   19   13   29
+CONECT   20   14
+CONECT   21   15
+CONECT   22   16   18
+CONECT   23   17
+CONECT   24   30   29   25  291
+CONECT   25   24   31   26  292
+CONECT   26   25   27   32  293
+CONECT   27   26   28   33  294
+CONECT   28   27   34  295  296
+CONECT   29   19   24   33  297
+CONECT   30   24   40
+CONECT   31   25
+CONECT   32   26
+CONECT   33   27   29
+CONECT   34   28
+CONECT   35   36   40   41  298
+CONECT   36   35   42   37  299
+CONECT   37   36   43   38  300
+CONECT   38   37   39   44  301
+CONECT   39   38   45  302  303
+CONECT   40   30   35   44  304
+CONECT   41   35   51
+CONECT   42   36
+CONECT   43   37  305
+CONECT   44   38   40
+CONECT   45   39
+CONECT   46   47   51   52  306
+CONECT   47   46   53   48  307
+CONECT   48   47   49   54  308
+CONECT   49   48   50   55  309
+CONECT   50   49   56  310  311
+CONECT   51   41   46   55  312
+CONECT   52   46   62
+CONECT   53   47
+CONECT   54   48
+CONECT   55   49   51
+CONECT   56   50
+CONECT   57   63   62   58  313
+CONECT   58   57   64   59  314
+CONECT   59   58   60   65  315
+CONECT   60   59   66   61  316
+CONECT   61   60   67  317  318
+CONECT   62   52   57   66  319
+CONECT   63   57   73
+CONECT   64   58
+CONECT   65   59
+CONECT   66   60   62
+CONECT   67   61
+CONECT   68   73   69   74  320
+CONECT   69   68   70   75  321
+CONECT   70   69   71   76  322
+CONECT   71   70   77   72  323
+CONECT   72   71   78  324  325
+CONECT   73   63   68   77  326
+CONECT   74   68   84
+CONECT   75   69
+CONECT   76   70
+CONECT   77   71   73
+CONECT   78   72
+CONECT   79   80   84   85  327
+CONECT   80   79   86   81  328
+CONECT   81   80   82   87  329
+CONECT   82   81   83   88  330
+CONECT   83   82   89  331  332
+CONECT   84   74   79   88  333
+CONECT   85   79   95
+CONECT   86   80
+CONECT   87   81
+CONECT   88   82   84
+CONECT   89   83
+CONECT   90   91   95   96  334
+CONECT   91   90   92   97  335
+CONECT   92   91   98   93  336
+CONECT   93   92   94   99  337
+CONECT   94   93  100  338  339
+CONECT   95   85   90   99  340
+CONECT   96   90  106
+CONECT   97   91
+CONECT   98   92
+CONECT   99   93   95
+CONECT  100   94
+CONECT  101  102  106  107  341
+CONECT  102  101  108  103  342
+CONECT  103  102  109  104  343
+CONECT  104  103  105  110  344
+CONECT  105  104  111  345  346
+CONECT  106   96  101  110  347
+CONECT  107  101  117
+CONECT  108  102
+CONECT  109  103
+CONECT  110  104  106
+CONECT  111  105
+CONECT  112  113  117  118  348
+CONECT  113  112  114  119  349
+CONECT  114  113  115  120  350
+CONECT  115  114  116  121  351
+CONECT  116  115  122  352  353
+CONECT  117  107  112  121  354
+CONECT  118  112  128
+CONECT  119  113
+CONECT  120  114
+CONECT  121  115  117
+CONECT  122  116
+CONECT  123  124  128  129  355
+CONECT  124  123  125  130  356
+CONECT  125  124  126  131  357
+CONECT  126  125  132  127  358
+CONECT  127  126  133  359  360
+CONECT  128  118  123  132  361
+CONECT  129  123  139
+CONECT  130  124
+CONECT  131  125
+CONECT  132  126  128
+CONECT  133  127
+CONECT  134  139  135  140  362
+CONECT  135  134  136  141  363
+CONECT  136  135  137  142  364
+CONECT  137  136  143  138  365
+CONECT  138  137  144  366  367
+CONECT  139  129  134  143  368
+CONECT  140  134  150
+CONECT  141  135
+CONECT  142  136
+CONECT  143  137  139
+CONECT  144  138  369
+CONECT  145  150  146  151  370
+CONECT  146  145  147  152  371
+CONECT  147  146  148  153  372
+CONECT  148  147  149  154  373
+CONECT  149  148  155  374  375
+CONECT  150  140  145  154  376
+CONECT  151  145  161
+CONECT  152  146
+CONECT  153  147
+CONECT  154  148  150
+CONECT  155  149
+CONECT  156  157  161  162  377
+CONECT  157  156  158  163  378
+CONECT  158  157  159  164  379
+CONECT  159  158  160  165  380
+CONECT  160  159  166  381  382
+CONECT  161  151  156  165  383
+CONECT  162  156  172
+CONECT  163  157
+CONECT  164  158
+CONECT  165  159  161
+CONECT  166  160
+CONECT  167  173  172  168  384
+CONECT  168  167  169  174  385
+CONECT  169  168  170  175  386
+CONECT  170  169  176  171  387
+CONECT  171  170  177  388  389
+CONECT  172  162  167  176  390
+CONECT  173  167  183
+CONECT  174  168
+CONECT  175  169
+CONECT  176  170  172
+CONECT  177  171
+CONECT  178  179  183  184  391
+CONECT  179  178  180  185  392
+CONECT  180  179  181  186  393
+CONECT  181  180  182  187  394
+CONECT  182  181  188  395  396
+CONECT  183  173  178  187  397
+CONECT  184  178  194
+CONECT  185  179
+CONECT  186  180
+CONECT  187  181  183
+CONECT  188  182
+CONECT  189  190  194  195  398
+CONECT  190  189  191  196  399
+CONECT  191  190  192  197  400
+CONECT  192  191  193  198  401
+CONECT  193  192  199  402  403
+CONECT  194  184  189  198  404
+CONECT  195  189  205
+CONECT  196  190
+CONECT  197  191
+CONECT  198  192  194
+CONECT  199  193
+CONECT  200  201  206  205  405
+CONECT  201  200  202  207  406
+CONECT  202  201  208  203  407
+CONECT  203  202  204  209  408
+CONECT  204  203  210  409  410
+CONECT  205  195  200  209  411
+CONECT  206  200  216
+CONECT  207  201
+CONECT  208  202
+CONECT  209  203  205
+CONECT  210  204
+CONECT  211  212  217  216  412
+CONECT  212  211  218  213  413
+CONECT  213  212  214  219  414
+CONECT  214  213  215  220  415
+CONECT  215  214  221  416  417
+CONECT  216  206  211  220  418
+CONECT  217  211  227
+CONECT  218  212
+CONECT  219  213
+CONECT  220  214  216
+CONECT  221  215
+CONECT  222  223  227  228  419
+CONECT  223  222  224  229  420
+CONECT  224  223  230  225  421
+CONECT  225  224  226  231  422
+CONECT  226  225  232  423  424
+CONECT  227  217  222  231  425
+CONECT  228  222  238
+CONECT  229  223
+CONECT  230  224
+CONECT  231  225  227
+CONECT  232  226
+CONECT  233  238  239  234  426
+CONECT  234  233  240  235  427
+CONECT  235  234  236  241  428
+CONECT  236  235  237  242  429
+CONECT  237  236  243  430  431
+CONECT  238  228  233  242  432
+CONECT  239  233  249
+CONECT  240  234
+CONECT  241  235
+CONECT  242  236  238
+CONECT  243  237
+CONECT  244  245  249  250  433
+CONECT  245  244  246  251  434
+CONECT  246  245  247  252  435
+CONECT  247  246  248  253  436
+CONECT  248  247  254  437  438
+CONECT  249  239  244  253  439
+CONECT  250  244  260
+CONECT  251  245
+CONECT  252  246
+CONECT  253  247  249
+CONECT  254  248
+CONECT  255  260  261  256  440
+CONECT  256  255  257  262  441
+CONECT  257  256  258  263  442
+CONECT  258  257  264  259  443
+CONECT  259  258  265  444  445
+CONECT  260  250  255  264  446
+CONECT  261  255  271
+CONECT  262  256
+CONECT  263  257
+CONECT  264  258  260
+CONECT  265  259
+CONECT  266  271  267  272  447
+CONECT  267  266  268  273  448
+CONECT  268  267  269  274  449
+CONECT  269  268  270  275  450
+CONECT  270  269  276  451  452
+CONECT  271  261  266  275  453
+CONECT  272  266
+CONECT  273  267
+CONECT  274  268
+CONECT  275  269  271
+CONECT  276  270
+CONECT  277    2
+CONECT  278    3
+CONECT  279    4
+CONECT  280    5
+CONECT  281    6
+CONECT  282    6
+CONECT  283    7
+CONECT  284   13
+CONECT  285   14
+CONECT  286   15
+CONECT  287   16
+CONECT  288   17
+CONECT  289   17
+CONECT  290   18
+CONECT  291   24
+CONECT  292   25
+CONECT  293   26
+CONECT  294   27
+CONECT  295   28
+CONECT  296   28
+CONECT  297   29
+CONECT  298   35
+CONECT  299   36
+CONECT  300   37
+CONECT  301   38
+CONECT  302   39
+CONECT  303   39
+CONECT  304   40
+CONECT  305   43
+CONECT  306   46
+CONECT  307   47
+CONECT  308   48
+CONECT  309   49
+CONECT  310   50
+CONECT  311   50
+CONECT  312   51
+CONECT  313   57
+CONECT  314   58
+CONECT  315   59
+CONECT  316   60
+CONECT  317   61
+CONECT  318   61
+CONECT  319   62
+CONECT  320   68
+CONECT  321   69
+CONECT  322   70
+CONECT  323   71
+CONECT  324   72
+CONECT  325   72
+CONECT  326   73
+CONECT  327   79
+CONECT  328   80
+CONECT  329   81
+CONECT  330   82
+CONECT  331   83
+CONECT  332   83
+CONECT  333   84
+CONECT  334   90
+CONECT  335   91
+CONECT  336   92
+CONECT  337   93
+CONECT  338   94
+CONECT  339   94
+CONECT  340   95
+CONECT  341  101
+CONECT  342  102
+CONECT  343  103
+CONECT  344  104
+CONECT  345  105
+CONECT  346  105
+CONECT  347  106
+CONECT  348  112
+CONECT  349  113
+CONECT  350  114
+CONECT  351  115
+CONECT  352  116
+CONECT  353  116
+CONECT  354  117
+CONECT  355  123
+CONECT  356  124
+CONECT  357  125
+CONECT  358  126
+CONECT  359  127
+CONECT  360  127
+CONECT  361  128
+CONECT  362  134
+CONECT  363  135
+CONECT  364  136
+CONECT  365  137
+CONECT  366  138
+CONECT  367  138
+CONECT  368  139
+CONECT  369  144
+CONECT  370  145
+CONECT  371  146
+CONECT  372  147
+CONECT  373  148
+CONECT  374  149
+CONECT  375  149
+CONECT  376  150
+CONECT  377  156
+CONECT  378  157
+CONECT  379  158
+CONECT  380  159
+CONECT  381  160
+CONECT  382  160
+CONECT  383  161
+CONECT  384  167
+CONECT  385  168
+CONECT  386  169
+CONECT  387  170
+CONECT  388  171
+CONECT  389  171
+CONECT  390  172
+CONECT  391  178
+CONECT  392  179
+CONECT  393  180
+CONECT  394  181
+CONECT  395  182
+CONECT  396  182
+CONECT  397  183
+CONECT  398  189
+CONECT  399  190
+CONECT  400  191
+CONECT  401  192
+CONECT  402  193
+CONECT  403  193
+CONECT  404  194
+CONECT  405  200
+CONECT  406  201
+CONECT  407  202
+CONECT  408  203
+CONECT  409  204
+CONECT  410  204
+CONECT  411  205
+CONECT  412  211
+CONECT  413  212
+CONECT  414  213
+CONECT  415  214
+CONECT  416  215
+CONECT  417  215
+CONECT  418  216
+CONECT  419  222
+CONECT  420  223
+CONECT  421  224
+CONECT  422  225
+CONECT  423  226
+CONECT  424  226
+CONECT  425  227
+CONECT  426  233
+CONECT  427  234
+CONECT  428  235
+CONECT  429  236
+CONECT  430  237
+CONECT  431  237
+CONECT  432  238
+CONECT  433  244
+CONECT  434  245
+CONECT  435  246
+CONECT  436  247
+CONECT  437  248
+CONECT  438  248
+CONECT  439  249
+CONECT  440  255
+CONECT  441  256
+CONECT  442  257
+CONECT  443  258
+CONECT  444  259
+CONECT  445  259
+CONECT  446  260
+CONECT  447  266
+CONECT  448  267
+CONECT  449  268
+CONECT  450  269
+CONECT  451  270
+CONECT  452  270
+CONECT  453  271
+CONECT  455    7    1
+CONECT  456    1
+CONECT  457    1
+CONECT  458    1

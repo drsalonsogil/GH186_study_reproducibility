@@ -1,0 +1,98 @@
+{
+  "input": ".\\frame_095.extxyz",
+  "n_atoms": 1144,
+  "n_frozen": 41,
+  "scan_type": "relaxed",
+  "cv_definition": "1.000*d(766,1071) + 1.000*d(975,1129) + 1.000*d(969,1117) + 1.000*d(544,1009) + 1.000*d(531,541) - 1.000*d(541,766) - 1.000*d(975,1071) - 1.000*d(969,1129) - 1.000*d(1117,544) - 1.000*d(1009,157)",
+  "terms": [
+    {
+      "pair": [
+        766,
+        1071
+      ],
+      "coefficient": 1.0
+    },
+    {
+      "pair": [
+        975,
+        1129
+      ],
+      "coefficient": 1.0
+    },
+    {
+      "pair": [
+        969,
+        1117
+      ],
+      "coefficient": 1.0
+    },
+    {
+      "pair": [
+        544,
+        1009
+      ],
+      "coefficient": 1.0
+    },
+    {
+      "pair": [
+        531,
+        541
+      ],
+      "coefficient": 1.0
+    },
+    {
+      "pair": [
+        541,
+        766
+      ],
+      "coefficient": -1.0
+    },
+    {
+      "pair": [
+        975,
+        1071
+      ],
+      "coefficient": -1.0
+    },
+    {
+      "pair": [
+        969,
+        1129
+      ],
+      "coefficient": -1.0
+    },
+    {
+      "pair": [
+        1117,
+        544
+      ],
+      "coefficient": -1.0
+    },
+    {
+      "pair": [
+        1009,
+        157
+      ],
+      "coefficient": -1.0
+    }
+  ],
+  "initial_cv_A": -1.3428504764476314,
+  "start_cv_A": -1.34,
+  "stop_cv_A": 5.2,
+  "nsteps": 132,
+  "prepare_mode": "split",
+  "carry_forward": true,
+  "model_path": "mace-mh-0.model",
+  "head_requested": "rgd1_b3lyp",
+  "device": "cpu",
+  "dtype": "float64",
+  "charge": 0.0,
+  "spin": 1.0,
+  "fire_fmax_eV_per_A": 0.08,
+  "fire_steps_per_point": 150,
+  "lbfgs_fmax_eV_per_A": 0.02,
+  "lbfgs_max_steps_per_point": 800,
+  "constraint_epsilon": 1e-07,
+  "energies_csv": "enzyme_local_mh0_rgd1_cv4scan_energies.csv",
+  "scan_traj_extxyz": "enzyme_local_mh0_rgd1_cv4scan_scan.extxyz"
+}

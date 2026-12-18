@@ -1,0 +1,5 @@
+Checkpoint not distributed; obtain exact file by checksum; review license before deposit.
+Frozen boundary MC vs PC-1: different or unresolved spatial atoms; do not claim identical boundary.
+Frozen boundary MC vs PC-2: different or unresolved spatial atoms; do not claim identical boundary.
+MC: first archived FIRE frame recovered, but no exact match to named original input among tested files; upstream construction not established.
+Construction update: 530 heavy labels verified; PDB D392N restored to protonated Asp392; PC-1 D304, PC-2 E389 (author-confirmed). The 41 unchanged construction carbon positions match the MC summary. See provenance/construction/ for actual frozen-atom mapping; unresolved matches and original boundary warnings are retained. The exact extraction/capping workflow and removed-H identities remain unrecorded.

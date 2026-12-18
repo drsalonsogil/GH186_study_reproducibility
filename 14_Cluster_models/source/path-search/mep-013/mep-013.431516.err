@@ -1,0 +1,2 @@
+slurmstepd: error: *** JOB 431516 ON methionine CANCELLED AT 2026-04-25T15:49:18 ***
+slurmstepd: error: *** JOB 431516 STEPD TERMINATED ON methionine AT 2026-04-25T15:50:18 DUE TO JOB NOT ENDING WITH SIGNALS ***

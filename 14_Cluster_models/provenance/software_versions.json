@@ -1,0 +1,17 @@
+{
+  "staging_environment_only": {
+    "python": "3.12.13",
+    "packages": {
+      "numpy": "2.2.6",
+      "ase": "3.29.0",
+      "mace-torch": null,
+      "torch": null,
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "historical_ORCA_version_lines": [
+    "Program Version 6.1.0  -  RELEASE   -"
+  ],
+  "historical_MACE_environment": "not established by current environment; original scripts, exact checkpoint hashes and recorded dtype/head retained"
+}

@@ -1,0 +1,4 @@
+structure	derived_input	source_trajectory	frame_0based	final_LBFGS_match_RMSD_A	frozen_coordinate_max_change_A	matching_named_original_inputs
+MC	replay_inputs/MC_FIRE_frame0.extxyz	opt-mace/opt-mh1/opt-MC/enzyme_local_mh0_rgd1_opt_fire.traj	0	4.888050562573186e-09	0.0	
+PC-1	replay_inputs/PC-1_FIRE_frame0.extxyz	opt-mace/opt-mh1/opt-PC-1/enzyme_local_mh0_rgd1_opt_fire.traj	0	4.942606602943767e-09	0.0	opt-mace/opt-mh1/opt-PC-1/product-1.extxyz; 
+PC-2	replay_inputs/PC-2_FIRE_frame0.extxyz	opt-mace/opt-mh1/enzyme_local_mh0_rgd1_opt_fire.traj	0	4.932090232637446e-09	0.0	opt-mace/opt-mh1/product-2.extxyz; 

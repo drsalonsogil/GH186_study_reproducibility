@@ -1,0 +1,247 @@
+role	frame	actual_index_0based	element	construction_index_0based	distance_A	PDB_identity	inferred_H_parent	evidence
+MC	final	0	C	0	0.0	A:TYR80:CB		unique same-element raw coordinate within 0.001 A
+MC	final	8	C	8	0.0	A:GLN81:CB		unique same-element raw coordinate within 0.001 A
+MC	final	13	C	13	0.0	A:ARG84:CB		unique same-element raw coordinate within 0.001 A
+MC	final	20	C	20	0.0	A:ARG87:CB		unique same-element raw coordinate within 0.001 A
+MC	final	27	C	27	0.0	A:PHE106:CB		unique same-element raw coordinate within 0.001 A
+MC	final	28	C	28	0.0	A:PHE106:CG		unique same-element raw coordinate within 0.001 A
+MC	final	34	C	34	0.0	A:PHE110:CB		unique same-element raw coordinate within 0.001 A
+MC	final	35	C	35	0.0	A:PHE110:CG		unique same-element raw coordinate within 0.001 A
+MC	final	41	C	41	0.0	A:LEU111:CB		unique same-element raw coordinate within 0.001 A
+MC	final	45	C	45	0.0	A:TYR112:CB		unique same-element raw coordinate within 0.001 A
+MC	final	53	C	53	0.0	A:ARG165:CB		unique same-element raw coordinate within 0.001 A
+MC	final	60	C	60	0.0	A:TYR175:CB		unique same-element raw coordinate within 0.001 A
+MC	final	68	C	68	0.0	A:ASP177:CB		unique same-element raw coordinate within 0.001 A
+MC	final	72	C	72	0.0	A:GLU178:CB		unique same-element raw coordinate within 0.001 A
+MC	final	77	C	77	0.0	A:VAL181:CB		unique same-element raw coordinate within 0.001 A
+MC	final	80	C	80	0.0	A:GLN183:C		unique same-element raw coordinate within 0.001 A
+MC	final	87	C	87	0.0	A:TYR187:CB		unique same-element raw coordinate within 0.001 A
+MC	final	95	C	95	0.0	A:ARG189:CB		unique same-element raw coordinate within 0.001 A
+MC	final	102	C	102	0.0	A:VAL196:CA		unique same-element raw coordinate within 0.001 A
+MC	final	106	C	106	0.0	A:TYR197:CB		unique same-element raw coordinate within 0.001 A
+MC	final	114	C	114	0.0	A:SER200:CB		unique same-element raw coordinate within 0.001 A
+MC	final	116	C	116	0.0	A:ARG202:CB		unique same-element raw coordinate within 0.001 A
+MC	final	123	C	123	0.0	A:GLU214:CB		unique same-element raw coordinate within 0.001 A
+MC	final	128	C	128	0.0	A:PHE216:CB		unique same-element raw coordinate within 0.001 A
+MC	final	129	C	129	0.0	A:PHE216:CG		unique same-element raw coordinate within 0.001 A
+MC	final	135	C	135	0.0	A:MET284:CB		unique same-element raw coordinate within 0.001 A
+MC	final	136	C	136	0.0	A:MET284:CG		unique same-element raw coordinate within 0.001 A
+MC	final	139	C	139	0.0	A:TYR298:CB		unique same-element raw coordinate within 0.001 A
+MC	final	147	C	147	0.0	A:ARG299:CB		unique same-element raw coordinate within 0.001 A
+MC	final	154	C	154	0.0	A:ASP304:CB		unique same-element raw coordinate within 0.001 A
+MC	final	158	C	158	0.0	A:ASP355:CB		unique same-element raw coordinate within 0.001 A
+MC	final	162	C	162	0.0	A:GLU357:CA		unique same-element raw coordinate within 0.001 A
+MC	final	168	C	168	0.0	A:ALA358:CB		unique same-element raw coordinate within 0.001 A
+MC	final	169	C	169	0.0	A:TYR360:CB		unique same-element raw coordinate within 0.001 A
+MC	final	177	C	177	0.0	A:ARG363:CB		unique same-element raw coordinate within 0.001 A
+MC	final	184	C	184	0.0	A:ILE384:CB		unique same-element raw coordinate within 0.001 A
+MC	final	185	C	185	0.0	A:ILE384:CG1		unique same-element raw coordinate within 0.001 A
+MC	final	188	C	188	0.0	A:GLU389:C		unique same-element raw coordinate within 0.001 A
+MC	final	190	C	190	0.0	A:GLU389:CB		unique same-element raw coordinate within 0.001 A
+MC	final	200	C	200	0.0	A:THR390:CG2		unique same-element raw coordinate within 0.001 A
+MC	final	982	C	982	0.0	unlabelled:C (PDB serial 987)		unique same-element raw coordinate within 0.001 A
+MC	first_FIRE	0	C	0	0.0	A:TYR80:CB		unique same-element raw coordinate within 0.001 A
+MC	first_FIRE	8	C	8	0.0	A:GLN81:CB		unique same-element raw coordinate within 0.001 A
+MC	first_FIRE	13	C	13	0.0	A:ARG84:CB		unique same-element raw coordinate within 0.001 A
+MC	first_FIRE	20	C	20	0.0	A:ARG87:CB		unique same-element raw coordinate within 0.001 A
+MC	first_FIRE	27	C	27	0.0	A:PHE106:CB		unique same-element raw coordinate within 0.001 A
+MC	first_FIRE	28	C	28	0.0	A:PHE106:CG		unique same-element raw coordinate within 0.001 A
+MC	first_FIRE	34	C	34	0.0	A:PHE110:CB		unique same-element raw coordinate within 0.001 A
+MC	first_FIRE	35	C	35	0.0	A:PHE110:CG		unique same-element raw coordinate within 0.001 A
+MC	first_FIRE	41	C	41	0.0	A:LEU111:CB		unique same-element raw coordinate within 0.001 A
+MC	first_FIRE	45	C	45	0.0	A:TYR112:CB		unique same-element raw coordinate within 0.001 A
+MC	first_FIRE	53	C	53	0.0	A:ARG165:CB		unique same-element raw coordinate within 0.001 A
+MC	first_FIRE	60	C	60	0.0	A:TYR175:CB		unique same-element raw coordinate within 0.001 A
+MC	first_FIRE	68	C	68	0.0	A:ASP177:CB		unique same-element raw coordinate within 0.001 A
+MC	first_FIRE	72	C	72	0.0	A:GLU178:CB		unique same-element raw coordinate within 0.001 A
+MC	first_FIRE	77	C	77	0.0	A:VAL181:CB		unique same-element raw coordinate within 0.001 A
+MC	first_FIRE	80	C	80	0.0	A:GLN183:C		unique same-element raw coordinate within 0.001 A
+MC	first_FIRE	87	C	87	0.0	A:TYR187:CB		unique same-element raw coordinate within 0.001 A
+MC	first_FIRE	95	C	95	0.0	A:ARG189:CB		unique same-element raw coordinate within 0.001 A
+MC	first_FIRE	102	C	102	0.0	A:VAL196:CA		unique same-element raw coordinate within 0.001 A
+MC	first_FIRE	106	C	106	0.0	A:TYR197:CB		unique same-element raw coordinate within 0.001 A
+MC	first_FIRE	114	C	114	0.0	A:SER200:CB		unique same-element raw coordinate within 0.001 A
+MC	first_FIRE	116	C	116	0.0	A:ARG202:CB		unique same-element raw coordinate within 0.001 A
+MC	first_FIRE	123	C	123	0.0	A:GLU214:CB		unique same-element raw coordinate within 0.001 A
+MC	first_FIRE	128	C	128	0.0	A:PHE216:CB		unique same-element raw coordinate within 0.001 A
+MC	first_FIRE	129	C	129	0.0	A:PHE216:CG		unique same-element raw coordinate within 0.001 A
+MC	first_FIRE	135	C	135	0.0	A:MET284:CB		unique same-element raw coordinate within 0.001 A
+MC	first_FIRE	136	C	136	0.0	A:MET284:CG		unique same-element raw coordinate within 0.001 A
+MC	first_FIRE	139	C	139	0.0	A:TYR298:CB		unique same-element raw coordinate within 0.001 A
+MC	first_FIRE	147	C	147	0.0	A:ARG299:CB		unique same-element raw coordinate within 0.001 A
+MC	first_FIRE	154	C	154	0.0	A:ASP304:CB		unique same-element raw coordinate within 0.001 A
+MC	first_FIRE	158	C	158	0.0	A:ASP355:CB		unique same-element raw coordinate within 0.001 A
+MC	first_FIRE	162	C	162	0.0	A:GLU357:CA		unique same-element raw coordinate within 0.001 A
+MC	first_FIRE	168	C	168	0.0	A:ALA358:CB		unique same-element raw coordinate within 0.001 A
+MC	first_FIRE	169	C	169	0.0	A:TYR360:CB		unique same-element raw coordinate within 0.001 A
+MC	first_FIRE	177	C	177	0.0	A:ARG363:CB		unique same-element raw coordinate within 0.001 A
+MC	first_FIRE	184	C	184	0.0	A:ILE384:CB		unique same-element raw coordinate within 0.001 A
+MC	first_FIRE	185	C	185	0.0	A:ILE384:CG1		unique same-element raw coordinate within 0.001 A
+MC	first_FIRE	188	C	188	0.0	A:GLU389:C		unique same-element raw coordinate within 0.001 A
+MC	first_FIRE	190	C	190	0.0	A:GLU389:CB		unique same-element raw coordinate within 0.001 A
+MC	first_FIRE	200	C	200	0.0	A:THR390:CG2		unique same-element raw coordinate within 0.001 A
+MC	first_FIRE	982	C	982	0.0	unlabelled:C (PDB serial 987)		unique same-element raw coordinate within 0.001 A
+PC-1	final	0	C	0	1.7320508072981898e-06	A:TYR80:CB		unique same-element raw coordinate within 0.001 A
+PC-1	final	8	C	8	1.414213561314697e-06	A:GLN81:CB		unique same-element raw coordinate within 0.001 A
+PC-1	final	13	C	13	1.7320508072981898e-06	A:ARG84:CB		unique same-element raw coordinate within 0.001 A
+PC-1	final	20	C	20	1.7320508134516702e-06	A:ARG87:CB		unique same-element raw coordinate within 0.001 A
+PC-1	final	27	C	27	2.4494897438507575e-06	A:PHE106:CB		unique same-element raw coordinate within 0.001 A
+PC-1	final	28	C	28	1.414213561314697e-06	A:PHE106:CG		unique same-element raw coordinate within 0.001 A
+PC-1	final	34	C	34	1.73205081140051e-06	A:PHE110:CB		unique same-element raw coordinate within 0.001 A
+PC-1	final	35	C	35	2.23606797979837e-06	A:PHE110:CG		unique same-element raw coordinate within 0.001 A
+PC-1	final	41	C	41	9.999999974752427e-07	A:LEU111:CB		unique same-element raw coordinate within 0.001 A
+PC-1	final	45	C	45	2.236067978209548e-06	A:TYR112:CB		unique same-element raw coordinate within 0.001 A
+PC-1	final	53	C	53	0.0	A:ARG165:CB		unique same-element raw coordinate within 0.001 A
+PC-1	final	60	C	60	0.0	A:TYR175:CB		unique same-element raw coordinate within 0.001 A
+PC-1	final	68	C	68	1.00000000458067e-06	A:ASP177:CB		unique same-element raw coordinate within 0.001 A
+PC-1	final	72	C	72	1.414213561314697e-06	A:GLU178:CB		unique same-element raw coordinate within 0.001 A
+PC-1	final	77	C	77	1.9999999949504854e-06	A:VAL181:CB		unique same-element raw coordinate within 0.001 A
+PC-1	final	80	C	80	2.4494897438507575e-06	A:GLN183:C		unique same-element raw coordinate within 0.001 A
+PC-1	final	88	C					unresolved
+PC-1	final	96	C					unresolved
+PC-1	final	103	C					unresolved
+PC-1	final	108	C					unresolved
+PC-1	final	113	O					unresolved
+PC-1	final	117	C					unresolved
+PC-1	final	126	O					unresolved
+PC-1	final	130	C					unresolved
+PC-1	final	138	C					unresolved
+PC-1	final	141	C					unresolved
+PC-1	final	145	C					unresolved
+PC-1	final	150	N					unresolved
+PC-1	final	154	C	154	1.0000000010279564e-06	A:ASP304:CB		unique same-element raw coordinate within 0.001 A
+PC-1	final	159	C					unresolved
+PC-1	final	166	O					unresolved
+PC-1	final	171	C					unresolved
+PC-1	final	177	C	177	9.999999974752427e-07	A:ARG363:CB		unique same-element raw coordinate within 0.001 A
+PC-1	final	185	C	185	1.00000000458067e-06	A:ILE384:CG1		unique same-element raw coordinate within 0.001 A
+PC-1	final	188	C	188	1.414213561314697e-06	A:GLU389:C		unique same-element raw coordinate within 0.001 A
+PC-1	final	190	C	190	1.414213558802549e-06	A:GLU389:CB		unique same-element raw coordinate within 0.001 A
+PC-1	final	200	C	200	9.999999974752427e-07	A:THR390:CG2		unique same-element raw coordinate within 0.001 A
+PC-1	final	982	C	982	1.414213561314697e-06	unlabelled:C (PDB serial 987)		unique same-element raw coordinate within 0.001 A
+PC-1	final	1133	H					unresolved
+PC-1	final	1138	H					unresolved
+PC-1	final	1140	H					unresolved
+PC-1	first_FIRE	0	C	0	1.7320508072981898e-06	A:TYR80:CB		unique same-element raw coordinate within 0.001 A
+PC-1	first_FIRE	8	C	8	1.414213561314697e-06	A:GLN81:CB		unique same-element raw coordinate within 0.001 A
+PC-1	first_FIRE	13	C	13	1.7320508072981898e-06	A:ARG84:CB		unique same-element raw coordinate within 0.001 A
+PC-1	first_FIRE	20	C	20	1.7320508134516702e-06	A:ARG87:CB		unique same-element raw coordinate within 0.001 A
+PC-1	first_FIRE	27	C	27	2.4494897438507575e-06	A:PHE106:CB		unique same-element raw coordinate within 0.001 A
+PC-1	first_FIRE	28	C	28	1.414213561314697e-06	A:PHE106:CG		unique same-element raw coordinate within 0.001 A
+PC-1	first_FIRE	34	C	34	1.73205081140051e-06	A:PHE110:CB		unique same-element raw coordinate within 0.001 A
+PC-1	first_FIRE	35	C	35	2.23606797979837e-06	A:PHE110:CG		unique same-element raw coordinate within 0.001 A
+PC-1	first_FIRE	41	C	41	9.999999974752427e-07	A:LEU111:CB		unique same-element raw coordinate within 0.001 A
+PC-1	first_FIRE	45	C	45	2.236067978209548e-06	A:TYR112:CB		unique same-element raw coordinate within 0.001 A
+PC-1	first_FIRE	53	C	53	0.0	A:ARG165:CB		unique same-element raw coordinate within 0.001 A
+PC-1	first_FIRE	60	C	60	0.0	A:TYR175:CB		unique same-element raw coordinate within 0.001 A
+PC-1	first_FIRE	68	C	68	1.00000000458067e-06	A:ASP177:CB		unique same-element raw coordinate within 0.001 A
+PC-1	first_FIRE	72	C	72	1.414213561314697e-06	A:GLU178:CB		unique same-element raw coordinate within 0.001 A
+PC-1	first_FIRE	77	C	77	1.9999999949504854e-06	A:VAL181:CB		unique same-element raw coordinate within 0.001 A
+PC-1	first_FIRE	80	C	80	2.4494897438507575e-06	A:GLN183:C		unique same-element raw coordinate within 0.001 A
+PC-1	first_FIRE	88	C					unresolved
+PC-1	first_FIRE	96	C					unresolved
+PC-1	first_FIRE	103	C					unresolved
+PC-1	first_FIRE	108	C					unresolved
+PC-1	first_FIRE	113	O					unresolved
+PC-1	first_FIRE	117	C					unresolved
+PC-1	first_FIRE	126	O					unresolved
+PC-1	first_FIRE	130	C					unresolved
+PC-1	first_FIRE	138	C					unresolved
+PC-1	first_FIRE	141	C					unresolved
+PC-1	first_FIRE	145	C					unresolved
+PC-1	first_FIRE	150	N					unresolved
+PC-1	first_FIRE	154	C	154	1.0000000010279564e-06	A:ASP304:CB		unique same-element raw coordinate within 0.001 A
+PC-1	first_FIRE	159	C					unresolved
+PC-1	first_FIRE	166	O					unresolved
+PC-1	first_FIRE	171	C					unresolved
+PC-1	first_FIRE	177	C	177	9.999999974752427e-07	A:ARG363:CB		unique same-element raw coordinate within 0.001 A
+PC-1	first_FIRE	185	C	185	1.00000000458067e-06	A:ILE384:CG1		unique same-element raw coordinate within 0.001 A
+PC-1	first_FIRE	188	C	188	1.414213561314697e-06	A:GLU389:C		unique same-element raw coordinate within 0.001 A
+PC-1	first_FIRE	190	C	190	1.414213558802549e-06	A:GLU389:CB		unique same-element raw coordinate within 0.001 A
+PC-1	first_FIRE	200	C	200	9.999999974752427e-07	A:THR390:CG2		unique same-element raw coordinate within 0.001 A
+PC-1	first_FIRE	982	C	982	1.414213561314697e-06	unlabelled:C (PDB serial 987)		unique same-element raw coordinate within 0.001 A
+PC-1	first_FIRE	1133	H					unresolved
+PC-1	first_FIRE	1138	H					unresolved
+PC-1	first_FIRE	1140	H					unresolved
+PC-2	final	0	C	0	0.0	A:TYR80:CB		unique same-element raw coordinate within 0.001 A
+PC-2	final	8	C	8	0.0	A:GLN81:CB		unique same-element raw coordinate within 0.001 A
+PC-2	final	13	C	13	0.0	A:ARG84:CB		unique same-element raw coordinate within 0.001 A
+PC-2	final	20	C	20	0.0	A:ARG87:CB		unique same-element raw coordinate within 0.001 A
+PC-2	final	27	C	27	0.0	A:PHE106:CB		unique same-element raw coordinate within 0.001 A
+PC-2	final	28	C	28	0.0	A:PHE106:CG		unique same-element raw coordinate within 0.001 A
+PC-2	final	34	C	34	0.0	A:PHE110:CB		unique same-element raw coordinate within 0.001 A
+PC-2	final	35	C	35	0.0	A:PHE110:CG		unique same-element raw coordinate within 0.001 A
+PC-2	final	41	C	41	0.0	A:LEU111:CB		unique same-element raw coordinate within 0.001 A
+PC-2	final	45	C	45	0.0	A:TYR112:CB		unique same-element raw coordinate within 0.001 A
+PC-2	final	53	C	53	0.0	A:ARG165:CB		unique same-element raw coordinate within 0.001 A
+PC-2	final	60	C	60	0.0	A:TYR175:CB		unique same-element raw coordinate within 0.001 A
+PC-2	final	68	C	68	0.0	A:ASP177:CB		unique same-element raw coordinate within 0.001 A
+PC-2	final	72	C	72	0.0	A:GLU178:CB		unique same-element raw coordinate within 0.001 A
+PC-2	final	77	C	77	0.0	A:VAL181:CB		unique same-element raw coordinate within 0.001 A
+PC-2	final	80	C	80	0.0	A:GLN183:C		unique same-element raw coordinate within 0.001 A
+PC-2	final	88	C					unresolved
+PC-2	final	96	C					unresolved
+PC-2	final	103	C					unresolved
+PC-2	final	108	C					unresolved
+PC-2	final	113	O					unresolved
+PC-2	final	117	C					unresolved
+PC-2	final	126	O					unresolved
+PC-2	final	130	C					unresolved
+PC-2	final	138	C					unresolved
+PC-2	final	141	C					unresolved
+PC-2	final	145	C					unresolved
+PC-2	final	150	N					unresolved
+PC-2	final	154	C	154	0.0	A:ASP304:CB		unique same-element raw coordinate within 0.001 A
+PC-2	final	159	C					unresolved
+PC-2	final	166	O					unresolved
+PC-2	final	171	C					unresolved
+PC-2	final	177	C	177	0.0	A:ARG363:CB		unique same-element raw coordinate within 0.001 A
+PC-2	final	185	C	185	0.0	A:ILE384:CG1		unique same-element raw coordinate within 0.001 A
+PC-2	final	188	C	188	0.0	A:GLU389:C		unique same-element raw coordinate within 0.001 A
+PC-2	final	190	C	190	0.0	A:GLU389:CB		unique same-element raw coordinate within 0.001 A
+PC-2	final	200	C	200	0.0	A:THR390:CG2		unique same-element raw coordinate within 0.001 A
+PC-2	final	982	C	982	0.0	unlabelled:C (PDB serial 987)		unique same-element raw coordinate within 0.001 A
+PC-2	final	1133	H					unresolved
+PC-2	final	1138	H					unresolved
+PC-2	final	1140	H					unresolved
+PC-2	first_FIRE	0	C	0	0.0	A:TYR80:CB		unique same-element raw coordinate within 0.001 A
+PC-2	first_FIRE	8	C	8	0.0	A:GLN81:CB		unique same-element raw coordinate within 0.001 A
+PC-2	first_FIRE	13	C	13	0.0	A:ARG84:CB		unique same-element raw coordinate within 0.001 A
+PC-2	first_FIRE	20	C	20	0.0	A:ARG87:CB		unique same-element raw coordinate within 0.001 A
+PC-2	first_FIRE	27	C	27	0.0	A:PHE106:CB		unique same-element raw coordinate within 0.001 A
+PC-2	first_FIRE	28	C	28	0.0	A:PHE106:CG		unique same-element raw coordinate within 0.001 A
+PC-2	first_FIRE	34	C	34	0.0	A:PHE110:CB		unique same-element raw coordinate within 0.001 A
+PC-2	first_FIRE	35	C	35	0.0	A:PHE110:CG		unique same-element raw coordinate within 0.001 A
+PC-2	first_FIRE	41	C	41	0.0	A:LEU111:CB		unique same-element raw coordinate within 0.001 A
+PC-2	first_FIRE	45	C	45	0.0	A:TYR112:CB		unique same-element raw coordinate within 0.001 A
+PC-2	first_FIRE	53	C	53	0.0	A:ARG165:CB		unique same-element raw coordinate within 0.001 A
+PC-2	first_FIRE	60	C	60	0.0	A:TYR175:CB		unique same-element raw coordinate within 0.001 A
+PC-2	first_FIRE	68	C	68	0.0	A:ASP177:CB		unique same-element raw coordinate within 0.001 A
+PC-2	first_FIRE	72	C	72	0.0	A:GLU178:CB		unique same-element raw coordinate within 0.001 A
+PC-2	first_FIRE	77	C	77	0.0	A:VAL181:CB		unique same-element raw coordinate within 0.001 A
+PC-2	first_FIRE	80	C	80	0.0	A:GLN183:C		unique same-element raw coordinate within 0.001 A
+PC-2	first_FIRE	88	C					unresolved
+PC-2	first_FIRE	96	C					unresolved
+PC-2	first_FIRE	103	C					unresolved
+PC-2	first_FIRE	108	C					unresolved
+PC-2	first_FIRE	113	O					unresolved
+PC-2	first_FIRE	117	C					unresolved
+PC-2	first_FIRE	126	O					unresolved
+PC-2	first_FIRE	130	C					unresolved
+PC-2	first_FIRE	138	C					unresolved
+PC-2	first_FIRE	141	C					unresolved
+PC-2	first_FIRE	145	C					unresolved
+PC-2	first_FIRE	150	N					unresolved
+PC-2	first_FIRE	154	C	154	0.0	A:ASP304:CB		unique same-element raw coordinate within 0.001 A
+PC-2	first_FIRE	159	C					unresolved
+PC-2	first_FIRE	166	O					unresolved
+PC-2	first_FIRE	171	C					unresolved
+PC-2	first_FIRE	177	C	177	0.0	A:ARG363:CB		unique same-element raw coordinate within 0.001 A
+PC-2	first_FIRE	185	C	185	0.0	A:ILE384:CG1		unique same-element raw coordinate within 0.001 A
+PC-2	first_FIRE	188	C	188	0.0	A:GLU389:C		unique same-element raw coordinate within 0.001 A
+PC-2	first_FIRE	190	C	190	0.0	A:GLU389:CB		unique same-element raw coordinate within 0.001 A
+PC-2	first_FIRE	200	C	200	0.0	A:THR390:CG2		unique same-element raw coordinate within 0.001 A
+PC-2	first_FIRE	982	C	982	0.0	unlabelled:C (PDB serial 987)		unique same-element raw coordinate within 0.001 A
+PC-2	first_FIRE	1133	H					unresolved
+PC-2	first_FIRE	1138	H					unresolved
+PC-2	first_FIRE	1140	H					unresolved

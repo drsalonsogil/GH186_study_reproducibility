@@ -1,0 +1,10 @@
+role	construction_index	construction_PDB_identity	nearest_H_index_0based	distance_A	evidence
+MC	157	A:ASP304:OD2	1009	1.6347251222652799	same element sequence; residue mapping assumed by index, inspect atom order
+MC	193	A:GLU389:OE1	996	1.6089267080153669	same element sequence; residue mapping assumed by index, inspect atom order
+MC	194	A:GLU389:OE2	473	1.6627968008259995	same element sequence; residue mapping assumed by index, inspect atom order
+PC-1	157	A:ASP304:OD2	1009	0.9978712231607763	same element sequence; residue mapping assumed by index, inspect atom order
+PC-1	193	A:GLU389:OE1	996	1.5835093679099146	same element sequence; residue mapping assumed by index, inspect atom order
+PC-1	194	A:GLU389:OE2	473	1.6863013602934738	same element sequence; residue mapping assumed by index, inspect atom order
+PC-2	157	A:ASP304:OD2	1009	1.7931191251646164	same element sequence; residue mapping assumed by index, inspect atom order
+PC-2	193	A:GLU389:OE1	996	1.0128663425643087	same element sequence; residue mapping assumed by index, inspect atom order
+PC-2	194	A:GLU389:OE2	473	1.8637368370063259	same element sequence; residue mapping assumed by index, inspect atom order

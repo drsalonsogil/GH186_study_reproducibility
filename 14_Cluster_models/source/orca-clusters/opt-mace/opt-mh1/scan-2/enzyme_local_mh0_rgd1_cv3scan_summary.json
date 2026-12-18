@@ -1,0 +1,49 @@
+{
+  "input": ".\\enzyme_MC_local_mh0_rgd1_opt_optimized.extxyz",
+  "n_atoms": 1144,
+  "n_frozen": 41,
+  "scan_type": "relaxed",
+  "cv_definition": "1.000*d(531,541) - 1.000*d(224,531) - 1.000*d(541,766)",
+  "terms": [
+    {
+      "pair": [
+        531,
+        541
+      ],
+      "coefficient": 1.0
+    },
+    {
+      "pair": [
+        224,
+        531
+      ],
+      "coefficient": -1.0
+    },
+    {
+      "pair": [
+        541,
+        766
+      ],
+      "coefficient": -1.0
+    }
+  ],
+  "initial_cv_A": -4.17638655102873,
+  "start_cv_A": -4.18,
+  "stop_cv_A": 0.82,
+  "nsteps": 101,
+  "prepare_mode": "split",
+  "carry_forward": true,
+  "model_path": "mace-mh-0.model",
+  "head_requested": "rgd1_b3lyp",
+  "device": "cpu",
+  "dtype": "float64",
+  "charge": 0.0,
+  "spin": 1.0,
+  "fire_fmax_eV_per_A": 0.08,
+  "fire_steps_per_point": 150,
+  "lbfgs_fmax_eV_per_A": 0.02,
+  "lbfgs_max_steps_per_point": 800,
+  "constraint_epsilon": 1e-07,
+  "energies_csv": "enzyme_local_mh0_rgd1_cv3scan_energies.csv",
+  "scan_traj_extxyz": "enzyme_local_mh0_rgd1_cv3scan_scan.extxyz"
+}
