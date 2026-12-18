@@ -1,0 +1,5 @@
+trajin /home/santi/PeOpgD/newqmmm/OPES_1D/MTD_WT/PC_QMMM_MD/PeOpgD_QMMM_free-PC.nc 29 29 1
+autoimage
+trajout /home/santi/PeOpgD/newqmmm/OPES_1D/MTD_WT/representative_PC_FES_minima/PC_chair_full.pdb pdb
+run
+quit

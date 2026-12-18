@@ -1,0 +1,6 @@
+trajin /home/santi/PeOpgD/newqmmm/OPES_1D/MTD_WT/10/PeOpgD_QMMM_PBMTD10_40ps.nc 370 370 1
+autoimage
+strip !(:1-529,715,786)
+trajout /home/santi/PeOpgD/newqmmm/OPES_1D/MTD_WT/representative_PDB/B_refined_clean.pdb pdb
+run
+quit

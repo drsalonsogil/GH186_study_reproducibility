@@ -1,0 +1,34 @@
+# First adjust RC orientation in GUI. This script uses the current camera for ALL states.
+view name mechanism_view
+hide #1-7 models
+show #1 models
+view mechanism_view
+save "images/01_RC.png" width 2800 height 2200 supersample 3
+hide #1-7 models
+show #2 models
+view mechanism_view
+save "images/02_A.png" width 2800 height 2200 supersample 3
+hide #1-7 models
+show #3 models
+view mechanism_view
+save "images/03_TS.png" width 2800 height 2200 supersample 3
+hide #1-7 models
+show #4 models
+view mechanism_view
+save "images/04_B.png" width 2800 height 2200 supersample 3
+hide #1-7 models
+show #5 models
+view mechanism_view
+save "images/05_PC_chair.png" width 2800 height 2200 supersample 3
+hide #1-7 models
+show #6 models
+view mechanism_view
+save "images/06_PC_distorted.png" width 2800 height 2200 supersample 3
+hide #1-7 models
+show #7 models
+view mechanism_view
+save "images/07_PCprime.png" width 2800 height 2200 supersample 3
+hide #1-7 models
+show #1 models
+view mechanism_view
+save "mechanism_views.cxs"

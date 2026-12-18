@@ -1,0 +1,19 @@
+01: 150 saved frames
+02: 150 saved frames
+03: 250 saved frames
+04: 250 saved frames
+05: 250 saved frames
+06: 250 saved frames
+07: 250 saved frames
+08: 500 saved frames
+09: 438 saved frames
+10: 500 saved frames
+PC_QMMM_MD: 200 saved frames
+Retained residues by name: {'SER': 31, 'LEU': 42, 'PHE': 25, 'GLU': 31, 'VAL': 33, 'ILE': 21, 'ALA': 29, 'ARG': 23, 'LYS': 32, 'GLN': 20, 'TYR': 21, 'PRO': 31, 'ASN': 29, 'ASP': 38, 'TRP': 10, 'GLY': 27, 'HID': 4, 'THR': 32, 'HIE': 6, 'MET': 7, 'ASH': 1, 'ROH': 2, '2GB': 32, '0GB': 2, 'WAT': 2}
+RC     :  105 candidates; 02 frame 114, t=41.400 ps, distance RMSD=0.0390 A, RMS z=0.411
+A      :   22 candidates; 03 frame 77, t=52.700 ps, distance RMSD=0.0400 A, RMS z=0.448
+TS     :   48 candidates; 10 frame 285, t=28.500 ps, distance RMSD=0.0589 A, RMS z=0.677
+B      :   19 candidates; 10 frame 476, t=47.600 ps, distance RMSD=0.0762 A, RMS z=0.338
+PC     :  152 candidates; PC_QMMM_MD frame 29, t=136.400 ps, distance RMSD=0.0496 A, RMS z=0.400
+PCprime:   48 candidates; PC_QMMM_MD frame 136, t=147.100 ps, distance RMSD=0.0647 A, RMS z=0.652
+PASS: six clean PDBs with 8562 atoms each; reactive distances preserved

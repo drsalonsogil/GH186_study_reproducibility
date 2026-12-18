@@ -1,0 +1,36 @@
+{
+  "basin_theta_boundary_deg": 50,
+  "pc_d1_cut_A": 2.3013275699999998,
+  "pc_assignment": "original script d1 midpoint proxy; angular references cross-checked",
+  "ring_amber_indices": [
+    7988,
+    7986,
+    8004,
+    8000,
+    7996,
+    7989
+  ],
+  "angle_target": "mean",
+  "angular_weight": 0.5,
+  "prior_angular_statistics": {
+    "PC_chair": {
+      "n_original": 13029,
+      "phi": 155.39219302,
+      "phi_sd": 15.58423902,
+      "theta": 24.97949715,
+      "theta_sd": 9.24386999,
+      "minimum_phi": 155.4,
+      "minimum_theta": 24.3
+    },
+    "PC_distorted": {
+      "n_original": 2173,
+      "phi": 154.61079691,
+      "phi_sd": 6.84281144,
+      "theta": 66.8737554,
+      "theta_sd": 10.11484213,
+      "minimum_phi": 153.0,
+      "minimum_theta": 77.1
+    }
+  },
+  "reference_colvar_rows": 20000
+}

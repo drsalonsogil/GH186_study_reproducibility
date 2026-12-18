@@ -1,0 +1,59 @@
+WARNING: I cannot find /software/PLUMED_2.8.0/patches/ directory. Set PLUMED_ROOT or reinstall PLUMED
+
+PLUMED: PLUMED is starting
+PLUMED: Version: 2.8.0 (git: Unknown) compiled on May 23 2022 at 17:46:17
+PLUMED: Please cite these papers when using PLUMED [1][2]
+PLUMED: For further information see the PLUMED web page at http://www.plumed.org
+PLUMED: Root: /software/PLUMED_2.8.0
+PLUMED: For installed feature, see /software/PLUMED_2.8.0/src/config/config.txt
+PLUMED: Molecular dynamics engine: driver
+PLUMED: Precision of reals: 8
+PLUMED: Running over 1 node
+PLUMED: Number of threads: 1
+PLUMED: Cache line size: 512
+PLUMED: Number of atoms: 6
+PLUMED: File suffix: 
+PLUMED: FILE: plumed.dat
+PLUMED: Action UNITS
+PLUMED:   with label @0
+PLUMED:   length: A = 0.1 nm
+PLUMED:   energy: kcal/mol = 4.184 kj/mol
+PLUMED:   time: ps
+PLUMED:   charge: e
+PLUMED:   mass: amu
+PLUMED:   using physical units
+PLUMED:   inside PLUMED, Boltzmann constant is 0.0019872
+PLUMED: Action PUCKERING
+PLUMED:   with label puck
+PLUMED:   between atoms 1 2 3 4 5 6
+PLUMED:   added component to this action:  puck.qx 
+PLUMED:   added component to this action:  puck.qy 
+PLUMED:   added component to this action:  puck.qz 
+PLUMED:   added component to this action:  puck.phi 
+PLUMED:   added component to this action:  puck.theta 
+PLUMED:   added component to this action:  puck.amplitude 
+PLUMED:   Bibliography [3]
+PLUMED: Action PRINT
+PLUMED:   with label @2
+PLUMED:   with stride 1
+PLUMED:   with arguments puck.phi puck.theta puck.amplitude
+PLUMED:   on file angles.dat
+PLUMED:   with format  %.10f
+PLUMED: END FILE: plumed.dat
+PLUMED: Timestep: 1.000000
+PLUMED: KbT has not been set by the MD engine
+PLUMED: It should be set by hand where needed
+PLUMED: Relevant bibliography:
+PLUMED:   [1] The PLUMED consortium, Nat. Methods 16, 670 (2019)
+PLUMED:   [2] Tribello, Bonomi, Branduardi, Camilloni, and Bussi, Comput. Phys. Commun. 185, 604 (2014)
+PLUMED:   [3] Cremer and Pople, J. Am. Chem. Soc. 97, 1354 (1975)
+PLUMED: Please read and cite where appropriate!
+PLUMED: Finished setup
+PLUMED:                                               Cycles        Total      Average      Minimum      Maximum
+PLUMED:                                                    1     0.004769     0.004769     0.004769     0.004769
+PLUMED: 1 Prepare dependencies                           200     0.000021     0.000000     0.000000     0.000001
+PLUMED: 2 Sharing data                                   200     0.000105     0.000001     0.000000     0.000012
+PLUMED: 3 Waiting for data                               200     0.000027     0.000000     0.000000     0.000001
+PLUMED: 4 Calculating (forward loop)                     200     0.000834     0.000004     0.000004     0.000036
+PLUMED: 5 Applying (backward loop)                       200     0.000289     0.000001     0.000001     0.000011
+PLUMED: 6 Update                                         200     0.000503     0.000003     0.000002     0.000017

@@ -1,0 +1,8 @@
+state,source_PDB,cutoff_A
+RC,/home/santi/PeOpgD/newqmmm/OPES_1D/MTD_WT/representative_PDB/RC_clean.pdb,4.0
+A,/home/santi/PeOpgD/newqmmm/OPES_1D/MTD_WT/representative_PDB/A_clean.pdb,4.0
+TS,/home/santi/PeOpgD/newqmmm/OPES_1D/MTD_WT/representative_PDB/TS_clean.pdb,4.0
+B,/home/santi/PeOpgD/newqmmm/OPES_1D/MTD_WT/representative_PDB/B_refined_clean.pdb,4.0
+PC_chair,/home/santi/PeOpgD/newqmmm/OPES_1D/MTD_WT/representative_PC_FES_minima/PC_chair_clean.pdb,4.0
+PC_distorted,/home/santi/PeOpgD/newqmmm/OPES_1D/MTD_WT/representative_PC_FES_minima/PC_distorted_clean.pdb,4.0
+PCprime,/home/santi/PeOpgD/newqmmm/OPES_1D/MTD_WT/representative_PDB/PCprime_clean.pdb,4.0

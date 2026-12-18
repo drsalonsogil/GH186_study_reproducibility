@@ -1,0 +1,11 @@
+COLVAR: ['time', 'd1', 'd2', 'cv1', 'd3', 'd4']; 20000 rows
+COLVAR_RELAY: ['time', 'd5', 'd6', 'q6', 'd11', 'd12', 'qasp', 'cv3new']; 20000 rows
+COLVAR_PUCK: ['time', 'puck.phi', 'puck.theta']; 20000 rows
+Joined COLVAR records: 20000; basin counts: {'PC_chair': 13058, 'PCprime': 4769, 'PC_distorted': 2173}
+NOTE PC_chair: 13058 current joined COLVAR rows vs 13029 original; verify sampling stride and d1 classification
+Ring: [(np.int64(7988), 'O5'), (np.int64(7986), 'C1'), (np.int64(8004), 'C2'), (np.int64(8000), 'C3'), (np.int64(7996), 'C4'), (np.int64(7989), 'C5')]
+Saved NC candidates: {'PC_chair': 131, 'PCprime': 48, 'PC_distorted': 21}
+       basin  frame    time_ps    phi_deg  theta_deg  distance_RMSD_A  angle_RMS_z    score  within_1SD_angles
+    PC_chair     29 136.399994 159.617143  25.606143         0.044720     0.197602 0.301521               True
+PC_distorted     91 142.600006 155.949597  68.903160         0.084707     0.198159 0.728910               True
+PASS: both PC PDBs preserve distances and puckering

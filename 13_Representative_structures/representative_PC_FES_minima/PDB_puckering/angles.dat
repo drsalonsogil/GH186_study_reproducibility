@@ -1,0 +1,5 @@
+#! FIELDS time puck.phi puck.theta puck.amplitude
+#! SET min_puck.phi 0
+#! SET max_puck.phi 2pi
+ 0.000000 2.7847280344 0.4464909866 0.5245695373
+ 1.000000 2.6435062561 1.4108587098 0.7556827336
