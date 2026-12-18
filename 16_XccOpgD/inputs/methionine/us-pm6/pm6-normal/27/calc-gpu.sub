@@ -1,0 +1,21 @@
+#!/bin/bash
+#SBATCH --job-name=US27-gpu
+#SBATCH --partition=gpu
+#SBATCH --nodes=1
+#SBATCH --ntasks=1
+#SBATCH --ntasks-per-node=1
+#SBATCH --cpus-per-task=1
+#SBATCH --mem=64GB
+#SBATCH --gres=gpu:1
+#SBATCH --nodelist=methionine
+
+source /software/amber22/amber.sh
+source /software/terachem/TeraChem/SetTCVars.sh
+export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$TeraChem/lib:$AMBERHOME/lib:/software/amber22/lib/:/software/PLUMED_2.8.0/lib
+
+export PATH=/software/PLUMED_2.8.0/bin${PATH:+:${PATH}}
+export PLUMED_KERNEL=/software/PLUMED_2.8.0/lib/libplumedKernel.so
+
+#run the executable
+
+sander -O -i qmmm.in -o qmmm.out -p XccOpgD.top -c XccOpgD.US-18.rst -r XccOpgD.US-27.rst -x XccOpgD.US-27.nc -ref XccOpgD.US-18.rst

@@ -1,0 +1,29 @@
+300K constant temp QMMMMD
+&cntrl
+ imin=0,
+ ntx=5, irest=1,
+ ntxo=1, ntpr=50, ntwx=50, ntwr=50, ioutfm=1,
+ ntr=0,
+ nstlim=10000, dt=0.001,
+ ntt=3, temp0=300.0, tempi=300.0, vlimit=20, gamma_ln = 20.0,
+ ntp=1, barostat=2, pres0=1.0, taup=12.0,
+ ntc=2,
+ ntf=2, ntb=2, cut=12.0, ipol=0, ifqnt=1
+ plumed=1, !Activate PLUMED
+ plumedfile="plumed.dat", !Name of PLUMED file
+/
+&qmmm
+ qmmask = " :766@CB,HB2,HB3,CG,OD1,OD2 | :825&!@N,H,CA,HA,C,O | :851&!@N,H,CA,HA,C,O | :854@CB,HB2,HB3,CG,OD1,OD2,HD2 | :1014@C3,H3,O3,H3O,C2,H2,O2 | :1015 | :1016 | :1017@C1,H1,O5,C5,H5,C5,C6,H62,H61,O6,H6O | :1018@C6,H62,H61,O6,H6O | :1030@C3,H3,O3,H3O,C2,H2,O2 | :1031 | :1371 | :1505  "
+ qmcharge = -1,
+ qm_theory = 'PM6',
+ qmshake = 0,    ! no SHAKE for QM region
+ qm_ewald = 0,  !
+ writepdb = 1,     !Writte PDB
+ verbosity = 0,     !
+ qmcut = 10.0,     !use 10 angstrom cut off for QM region
+ dftb_telec = 100, !
+ printcharges = 1, !
+ printdipole = 1,  !
+ peptide_corr = 0, ! Use to 0 when is DFTB3
+ dftb_slko_path = "/software/amber22/dat/slko/3ob-3-1",
+/

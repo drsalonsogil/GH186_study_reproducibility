@@ -1,0 +1,22 @@
+#!/bin/bash
+#SBATCH --job-name=US27_PM6_CPU
+#SBATCH --partition=cpu              # cambia al nombre real de tu partición CPU
+#SBATCH --nodes=1
+#SBATCH --ntasks=1
+#SBATCH --cpus-per-task=8            # prueba 4, 8 y 12
+#SBATCH --mem=64G
+#SBATCH --time=24:00:00
+#SBATCH --nodelist=methionine
+
+source /software/amber22/amber.sh
+
+export PATH=/software/PLUMED_2.8.0/bin:$PATH
+export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$AMBERHOME/lib:/software/amber22/lib:/software/PLUMED_2.8.0/lib
+export PLUMED_KERNEL=/software/PLUMED_2.8.0/lib/libplumedKernel.so
+
+# Hilos para la parte semiempírica / diagonalización
+export OMP_NUM_THREADS=$SLURM_CPUS_PER_TASK
+export MKL_NUM_THREADS=$SLURM_CPUS_PER_TASK
+export OPENBLAS_NUM_THREADS=1
+
+srun --cpu-bind=cores sander -O -i qmmm.in -o qmmm.out -p XccOpgD.top -c XccOpgD.US-18.rst -r XccOpgD.US-27.rst -x XccOpgD.US-27.nc -ref XccOpgD.US-18.rst

@@ -1,0 +1,21 @@
+# Run using SANDER file-based interface for TeraChem
+#
+basis        DEF2-SVP
+method       PBE
+precision    mixed
+maxit      500
+threall      1.0e-11
+convthre     3.0E-05
+dftd         no
+dftgrid        1
+cis          no
+charge         0
+spinmult       1
+scrdir      scr                                                                                                                                                   
+keep_scr    yes                 
+guess       scr/c0                                                                                                                                                
+run         gradient
+coordinates inpfile.xyz
+pointcharges ptchrg.xyz
+pointcharges_self_interaction false
+end

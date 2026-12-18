@@ -1,0 +1,19 @@
+#!/bin/sh
+#SBATCH --job-name=XccOpgD
+#SBATCH --partition=gpu
+#SBATCH --ntasks=1
+#SBATCH --ntasks-per-node=1
+#SBATCH --cpus-per-task=1
+#SBATCH --mem=64GB
+#SBATCH --gres=gpu:1
+
+source /software/amber22/amber.sh
+source /software/terachem/TeraChem/SetTCVars.sh
+export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$TeraChem/lib:$AMBERHOME/lib:/software/amber22/lib/:/software/PLUMED_2.8.0/lib
+
+export PATH=/software/PLUMED_2.8.0/bin${PATH:+:${PATH}}
+export PLUMED_KERNEL=/software/PLUMED_2.8.0/lib/libplumedKernel.so
+
+#run the executable
+sander -O -i qmmm.in -o qmmm.out -p XccOpgD.top -c XccOpgD.pucker-01.rst -r XccOpgD.pucker-02.rst -x XccOpgD.pucker-02.nc -ref XccOpgD.pucker-01.rst
+
